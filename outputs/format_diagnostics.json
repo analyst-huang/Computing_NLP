@@ -1,0 +1,56 @@
+{
+  "simple_python": {
+    "counts": {
+      "at_least_one_officially_parsed_call": 50
+    },
+    "marker_without_parse_ids": []
+  },
+  "multiple": {
+    "counts": {
+      "at_least_one_officially_parsed_call": 49,
+      "no_call_marker": 1
+    },
+    "marker_without_parse_ids": []
+  },
+  "parallel": {
+    "counts": {
+      "at_least_one_officially_parsed_call": 50,
+      "unbalanced_call_tags": 1
+    },
+    "marker_without_parse_ids": []
+  },
+  "live_simple": {
+    "counts": {
+      "at_least_one_officially_parsed_call": 44,
+      "no_call_marker": 6
+    },
+    "marker_without_parse_ids": []
+  },
+  "live_multiple": {
+    "counts": {
+      "at_least_one_officially_parsed_call": 50
+    },
+    "marker_without_parse_ids": []
+  },
+  "irrelevance": {
+    "counts": {
+      "no_call_marker": 43,
+      "at_least_one_officially_parsed_call": 7
+    },
+    "marker_without_parse_ids": []
+  },
+  "live_irrelevance": {
+    "counts": {
+      "no_call_marker": 43,
+      "at_least_one_officially_parsed_call": 7
+    },
+    "marker_without_parse_ids": []
+  },
+  "live_relevance": {
+    "counts": {
+      "at_least_one_officially_parsed_call": 13,
+      "no_call_marker": 3
+    },
+    "marker_without_parse_ids": []
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "bfcl_commit": "6ea57973c7a6097fd7c5915698c54c17c5b1b6c8",
+  "manifest_sha256": "91380a7b8e0fe61b57f60aed6df87411bfd6b03bc83733ead6d2669955331688",
+  "thinking": false,
+  "dtype": "bfloat16",
+  "decoding": "greedy",
+  "max_new_tokens": 512,
+  "batch_size": 4,
+  "torch": "2.10.0+cu128"
+}

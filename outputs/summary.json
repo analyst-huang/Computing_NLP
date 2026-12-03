@@ -1,0 +1,125 @@
+[
+  {
+    "category": "simple_python",
+    "correct": 49,
+    "total": 50,
+    "accuracy": 0.98,
+    "wilson_95": [
+      0.8950455641036219,
+      0.9964607407283539
+    ],
+    "truncated": 0,
+    "error_types": {
+      "value_error:string": 1
+    }
+  },
+  {
+    "category": "multiple",
+    "correct": 46,
+    "total": 50,
+    "accuracy": 0.92,
+    "wilson_95": [
+      0.8116175308165717,
+      0.968450485911407
+    ],
+    "truncated": 0,
+    "error_types": {
+      "value_error:list/tuple": 1,
+      "simple_function_checker:missing_optional": 1,
+      "multiple_function_checker:wrong_count": 1,
+      "value_error:string": 1
+    }
+  },
+  {
+    "category": "parallel",
+    "correct": 40,
+    "total": 50,
+    "accuracy": 0.8,
+    "wilson_95": [
+      0.6696289406777459,
+      0.887562499842239
+    ],
+    "truncated": 0,
+    "error_types": {
+      "parallel_function_checker_no_order:wrong_count": 7,
+      "parallel_function_checker_no_order:cannot_find_match": 3
+    }
+  },
+  {
+    "category": "live_simple",
+    "correct": 35,
+    "total": 50,
+    "accuracy": 0.7,
+    "wilson_95": [
+      0.562496495355466,
+      0.8089644649911906
+    ],
+    "truncated": 0,
+    "error_types": {
+      "value_error:string": 7,
+      "simple_function_checker:wrong_count": 6,
+      "value_error:others": 1,
+      "value_error:dict_value": 1
+    }
+  },
+  {
+    "category": "live_multiple",
+    "correct": 30,
+    "total": 50,
+    "accuracy": 0.6,
+    "wilson_95": [
+      0.4618143774758936,
+      0.7239161026974346
+    ],
+    "truncated": 0,
+    "error_types": {
+      "value_error:string": 12,
+      "value_error:others": 2,
+      "simple_function_checker:wrong_func_name": 3,
+      "simple_function_checker:missing_optional": 1,
+      "multiple_function_checker:wrong_count": 2
+    }
+  },
+  {
+    "category": "irrelevance",
+    "correct": 43,
+    "total": 50,
+    "accuracy": 0.86,
+    "wilson_95": [
+      0.7381380628941446,
+      0.9304916657298371
+    ],
+    "truncated": 0,
+    "error_types": {
+      "irrelevance_error:decoder_success": 7
+    }
+  },
+  {
+    "category": "live_irrelevance",
+    "correct": 43,
+    "total": 50,
+    "accuracy": 0.86,
+    "wilson_95": [
+      0.7381380628941446,
+      0.9304916657298371
+    ],
+    "truncated": 0,
+    "error_types": {
+      "irrelevance_error:decoder_success": 7
+    }
+  },
+  {
+    "category": "live_relevance",
+    "correct": 13,
+    "total": 16,
+    "accuracy": 0.8125,
+    "wilson_95": [
+      0.5699111903802586,
+      0.9340840092857187
+    ],
+    "truncated": 0,
+    "error_types": {
+      "relevance_error:decoder_failed": 3
+    }
+  }
+]
