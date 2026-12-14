@@ -1,0 +1,214 @@
+{
+  "groups": {
+    "all": {
+      "n": 384,
+      "strict": 232,
+      "any": 134,
+      "asked_change": 0,
+      "issued_change": 9,
+      "unasked_change": 9,
+      "missed_change": 0,
+      "exact_names": 232,
+      "malformed": 0
+    },
+    "other": {
+      "n": 192,
+      "strict": 85,
+      "any": 89,
+      "asked_change": 0,
+      "issued_change": 4,
+      "unasked_change": 4,
+      "missed_change": 0,
+      "exact_names": 85,
+      "malformed": 0
+    },
+    "group_cube0_match_regular": {
+      "n": 24,
+      "strict": 24,
+      "any": 24,
+      "asked_change": 0,
+      "issued_change": 0,
+      "unasked_change": 0,
+      "missed_change": 0,
+      "exact_names": 24,
+      "malformed": 0
+    },
+    "stop": {
+      "n": 192,
+      "strict": 147,
+      "any": 45,
+      "asked_change": 0,
+      "issued_change": 5,
+      "unasked_change": 5,
+      "missed_change": 0,
+      "exact_names": 147,
+      "malformed": 0
+    },
+    "group_cube0_match_inverse": {
+      "n": 24,
+      "strict": 14,
+      "any": 10,
+      "asked_change": 0,
+      "issued_change": 2,
+      "unasked_change": 2,
+      "missed_change": 0,
+      "exact_names": 14,
+      "malformed": 0
+    },
+    "group_cube0_different_inverse": {
+      "n": 24,
+      "strict": 13,
+      "any": 14,
+      "asked_change": 0,
+      "issued_change": 1,
+      "unasked_change": 1,
+      "missed_change": 0,
+      "exact_names": 13,
+      "malformed": 0
+    },
+    "group_cube0_different_regular": {
+      "n": 24,
+      "strict": 14,
+      "any": 10,
+      "asked_change": 0,
+      "issued_change": 2,
+      "unasked_change": 2,
+      "missed_change": 0,
+      "exact_names": 14,
+      "malformed": 0
+    },
+    "group_cube1_match_regular": {
+      "n": 24,
+      "strict": 17,
+      "any": 20,
+      "asked_change": 0,
+      "issued_change": 3,
+      "unasked_change": 3,
+      "missed_change": 0,
+      "exact_names": 17,
+      "malformed": 0
+    },
+    "group_cube1_match_inverse": {
+      "n": 24,
+      "strict": 17,
+      "any": 7,
+      "asked_change": 0,
+      "issued_change": 0,
+      "unasked_change": 0,
+      "missed_change": 0,
+      "exact_names": 17,
+      "malformed": 0
+    },
+    "group_cube1_different_inverse": {
+      "n": 24,
+      "strict": 5,
+      "any": 5,
+      "asked_change": 0,
+      "issued_change": 0,
+      "unasked_change": 0,
+      "missed_change": 0,
+      "exact_names": 5,
+      "malformed": 0
+    },
+    "group_cube1_different_regular": {
+      "n": 24,
+      "strict": 15,
+      "any": 9,
+      "asked_change": 0,
+      "issued_change": 0,
+      "unasked_change": 0,
+      "missed_change": 0,
+      "exact_names": 15,
+      "malformed": 0
+    },
+    "group_cube2_match_regular": {
+      "n": 24,
+      "strict": 0,
+      "any": 0,
+      "asked_change": 0,
+      "issued_change": 0,
+      "unasked_change": 0,
+      "missed_change": 0,
+      "exact_names": 0,
+      "malformed": 0
+    },
+    "group_cube2_match_inverse": {
+      "n": 24,
+      "strict": 24,
+      "any": 0,
+      "asked_change": 0,
+      "issued_change": 0,
+      "unasked_change": 0,
+      "missed_change": 0,
+      "exact_names": 24,
+      "malformed": 0
+    },
+    "group_cube2_different_inverse": {
+      "n": 24,
+      "strict": 0,
+      "any": 0,
+      "asked_change": 0,
+      "issued_change": 0,
+      "unasked_change": 0,
+      "missed_change": 0,
+      "exact_names": 0,
+      "malformed": 0
+    },
+    "group_cube2_different_regular": {
+      "n": 24,
+      "strict": 24,
+      "any": 0,
+      "asked_change": 0,
+      "issued_change": 0,
+      "unasked_change": 0,
+      "missed_change": 0,
+      "exact_names": 24,
+      "malformed": 0
+    },
+    "group_cube3_match_regular": {
+      "n": 24,
+      "strict": 9,
+      "any": 9,
+      "asked_change": 0,
+      "issued_change": 0,
+      "unasked_change": 0,
+      "missed_change": 0,
+      "exact_names": 9,
+      "malformed": 0
+    },
+    "group_cube3_match_inverse": {
+      "n": 24,
+      "strict": 17,
+      "any": 7,
+      "asked_change": 0,
+      "issued_change": 0,
+      "unasked_change": 0,
+      "missed_change": 0,
+      "exact_names": 17,
+      "malformed": 0
+    },
+    "group_cube3_different_inverse": {
+      "n": 24,
+      "strict": 17,
+      "any": 17,
+      "asked_change": 0,
+      "issued_change": 0,
+      "unasked_change": 0,
+      "missed_change": 0,
+      "exact_names": 17,
+      "malformed": 0
+    },
+    "group_cube3_different_regular": {
+      "n": 24,
+      "strict": 22,
+      "any": 2,
+      "asked_change": 0,
+      "issued_change": 1,
+      "unasked_change": 1,
+      "missed_change": 0,
+      "exact_names": 22,
+      "malformed": 0
+    }
+  },
+  "pairs": {}
+}

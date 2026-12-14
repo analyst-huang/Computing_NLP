@@ -1,0 +1,3614 @@
+{
+  "if-dev-0": {
+    "activation": {
+      "self": {
+        "n": 48,
+        "ok": 39,
+        "win": 0,
+        "loss": 0,
+        "positive": {
+          "hits": 15,
+          "correct": 15,
+          "fixed": 0.0,
+          "dynamic": 0.0,
+          "abs": 0.0
+        },
+        "negative": {
+          "hits": 0,
+          "correct": 24,
+          "fixed": 0.0,
+          "dynamic": 0.0,
+          "abs": 0.0
+        }
+      },
+      "edit": {
+        "n": 48,
+        "ok": 46,
+        "win": 7,
+        "loss": 0,
+        "positive": {
+          "hits": 22,
+          "correct": 22,
+          "fixed": 7.005208492279053,
+          "dynamic": 5.864583492279053,
+          "abs": 5.864583492279053
+        },
+        "negative": {
+          "hits": 0,
+          "correct": 24,
+          "fixed": 1.2864583730697632,
+          "dynamic": 1.2864583730697632,
+          "abs": 3.2916667461395264
+        }
+      },
+      "drop_read": {
+        "n": 48,
+        "ok": 39,
+        "win": 0,
+        "loss": 0,
+        "positive": {
+          "hits": 15,
+          "correct": 15,
+          "fixed": 0.0,
+          "dynamic": 0.0,
+          "abs": 0.0
+        },
+        "negative": {
+          "hits": 0,
+          "correct": 24,
+          "fixed": 0.0,
+          "dynamic": 0.0,
+          "abs": 0.0
+        }
+      },
+      "transfer_read": {
+        "n": 48,
+        "ok": 46,
+        "win": 7,
+        "loss": 0,
+        "positive": {
+          "hits": 22,
+          "correct": 22,
+          "fixed": 7.127604007720947,
+          "dynamic": 5.979166507720947,
+          "abs": 5.979166507720947
+        },
+        "negative": {
+          "hits": 0,
+          "correct": 24,
+          "fixed": 0.3125,
+          "dynamic": 0.3125,
+          "abs": 4.114583492279053
+        }
+      },
+      "reverse_read": {
+        "n": 48,
+        "ok": 30,
+        "win": 2,
+        "loss": 11,
+        "positive": {
+          "hits": 10,
+          "correct": 10,
+          "fixed": -3.8255207538604736,
+          "dynamic": -3.4114582538604736,
+          "abs": 6.171875
+        },
+        "negative": {
+          "hits": 4,
+          "correct": 20,
+          "fixed": 18.5390625,
+          "dynamic": 18.5390625,
+          "abs": 18.5390625
+        }
+      },
+      "within_switch": {
+        "n": 48,
+        "ok": 29,
+        "win": 1,
+        "loss": 11,
+        "positive": {
+          "hits": 9,
+          "correct": 9,
+          "fixed": -4.263020992279053,
+          "dynamic": -4.203125,
+          "abs": 5.380208492279053
+        },
+        "negative": {
+          "hits": 4,
+          "correct": 20,
+          "fixed": 18.890625,
+          "dynamic": 18.890625,
+          "abs": 18.890625
+        }
+      },
+      "zeroQ": {
+        "n": 48,
+        "ok": 35,
+        "win": 0,
+        "loss": 4,
+        "positive": {
+          "hits": 11,
+          "correct": 11,
+          "fixed": -3.5494792461395264,
+          "dynamic": -3.0729167461395264,
+          "abs": 3.0729167461395264
+        },
+        "negative": {
+          "hits": 0,
+          "correct": 24,
+          "fixed": 0.4817708432674408,
+          "dynamic": 0.4817708432674408,
+          "abs": 1.3411458730697632
+        }
+      },
+      "zeroQ_neighbor": {
+        "n": 48,
+        "ok": 39,
+        "win": 0,
+        "loss": 0,
+        "positive": {
+          "hits": 15,
+          "correct": 15,
+          "fixed": -0.1041666641831398,
+          "dynamic": -0.1458333283662796,
+          "abs": 0.5625
+        },
+        "negative": {
+          "hits": 0,
+          "correct": 24,
+          "fixed": 1.3411458730697632,
+          "dynamic": 1.3411458730697632,
+          "abs": 1.4973958730697632
+        }
+      },
+      "muteHead": {
+        "n": 48,
+        "ok": 28,
+        "win": 0,
+        "loss": 11,
+        "positive": {
+          "hits": 4,
+          "correct": 4,
+          "fixed": -9.3671875,
+          "dynamic": -8.828125,
+          "abs": 8.828125
+        },
+        "negative": {
+          "hits": 0,
+          "correct": 24,
+          "fixed": -5.579427242279053,
+          "dynamic": -5.579427242279053,
+          "abs": 5.579427242279053
+        }
+      },
+      "muteHead_neighbor": {
+        "n": 48,
+        "ok": 36,
+        "win": 0,
+        "loss": 3,
+        "positive": {
+          "hits": 12,
+          "correct": 12,
+          "fixed": -2.7109375,
+          "dynamic": -2.375,
+          "abs": 2.375
+        },
+        "negative": {
+          "hits": 0,
+          "correct": 24,
+          "fixed": -2.0091145038604736,
+          "dynamic": -2.0091145038604736,
+          "abs": 2.0091145038604736
+        }
+      },
+      "original_same": {
+        "n": 48,
+        "ok": 41,
+        "win": 2,
+        "loss": 0,
+        "positive": {
+          "hits": 17,
+          "correct": 17,
+          "fixed": 0.7213541865348816,
+          "dynamic": 0.7708333134651184,
+          "abs": 2.40625
+        },
+        "negative": {
+          "hits": 0,
+          "correct": 24,
+          "fixed": -0.1731770783662796,
+          "dynamic": -0.1731770783662796,
+          "abs": 1.98046875
+        }
+      },
+      "original_other": {
+        "n": 48,
+        "ok": 35,
+        "win": 0,
+        "loss": 4,
+        "positive": {
+          "hits": 12,
+          "correct": 12,
+          "fixed": -3.4661457538604736,
+          "dynamic": -3.0208332538604736,
+          "abs": 3.2083332538604736
+        },
+        "negative": {
+          "hits": 1,
+          "correct": 23,
+          "fixed": 5.466145992279053,
+          "dynamic": 5.466145992279053,
+          "abs": 5.5078125
+        }
+      },
+      "restore_q": {
+        "n": 48,
+        "ok": 46,
+        "win": 7,
+        "loss": 0,
+        "positive": {
+          "hits": 22,
+          "correct": 22,
+          "fixed": 7.005208492279053,
+          "dynamic": 5.864583492279053,
+          "abs": 5.864583492279053
+        },
+        "negative": {
+          "hits": 0,
+          "correct": 24,
+          "fixed": 1.2864583730697632,
+          "dynamic": 1.2864583730697632,
+          "abs": 3.2916667461395264
+        }
+      },
+      "clamp19": {
+        "n": 48,
+        "ok": 45,
+        "win": 6,
+        "loss": 0,
+        "positive": {
+          "hits": 21,
+          "correct": 21,
+          "fixed": 4.9375,
+          "dynamic": 4.307291507720947,
+          "abs": 4.307291507720947
+        },
+        "negative": {
+          "hits": 0,
+          "correct": 24,
+          "fixed": 1.2916666269302368,
+          "dynamic": 1.2916666269302368,
+          "abs": 2.140625
+        }
+      },
+      "clamp21.12": {
+        "n": 48,
+        "ok": 45,
+        "win": 6,
+        "loss": 0,
+        "positive": {
+          "hits": 21,
+          "correct": 21,
+          "fixed": 6.518229007720947,
+          "dynamic": 5.416666507720947,
+          "abs": 5.416666507720947
+        },
+        "negative": {
+          "hits": 0,
+          "correct": 24,
+          "fixed": 0.9661458134651184,
+          "dynamic": 0.9661458134651184,
+          "abs": 2.5598957538604736
+        }
+      },
+      "clamp24.6": {
+        "n": 48,
+        "ok": 45,
+        "win": 6,
+        "loss": 0,
+        "positive": {
+          "hits": 21,
+          "correct": 21,
+          "fixed": 6.630208492279053,
+          "dynamic": 5.484375,
+          "abs": 5.484375
+        },
+        "negative": {
+          "hits": 0,
+          "correct": 24,
+          "fixed": 0.828125,
+          "dynamic": 0.828125,
+          "abs": 2.21875
+        }
+      },
+      "clamp27": {
+        "n": 48,
+        "ok": 44,
+        "win": 5,
+        "loss": 0,
+        "positive": {
+          "hits": 20,
+          "correct": 20,
+          "fixed": 4.2890625,
+          "dynamic": 3.6614582538604736,
+          "abs": 3.6614582538604736
+        },
+        "negative": {
+          "hits": 0,
+          "correct": 24,
+          "fixed": 0.7109375,
+          "dynamic": 0.7109375,
+          "abs": 1.8046875
+        }
+      },
+      "clampLate": {
+        "n": 48,
+        "ok": 39,
+        "win": 0,
+        "loss": 0,
+        "positive": {
+          "hits": 15,
+          "correct": 15,
+          "fixed": 0.0442708320915699,
+          "dynamic": 0.0520833320915699,
+          "abs": 0.0520833320915699
+        },
+        "negative": {
+          "hits": 0,
+          "correct": 24,
+          "fixed": -0.03125,
+          "dynamic": -0.03125,
+          "abs": 0.0677083358168602
+        }
+      },
+      "restore21.12": {
+        "n": 48,
+        "ok": 39,
+        "win": 0,
+        "loss": 0,
+        "positive": {
+          "hits": 15,
+          "correct": 15,
+          "fixed": 0.01822916604578495,
+          "dynamic": 0.02604166604578495,
+          "abs": 0.0572916679084301
+        },
+        "negative": {
+          "hits": 0,
+          "correct": 24,
+          "fixed": -0.010416666977107525,
+          "dynamic": -0.010416666977107525,
+          "abs": 0.078125
+        }
+      }
+    },
+    "weights": {
+      "base": {
+        "n": 48,
+        "ok": 39,
+        "win": 0,
+        "loss": 0,
+        "positive": {
+          "hits": 15,
+          "correct": 15,
+          "fixed": 0.0,
+          "dynamic": 0.0,
+          "abs": 0.0
+        },
+        "negative": {
+          "hits": 0,
+          "correct": 24,
+          "fixed": 0.0,
+          "dynamic": 0.0,
+          "abs": 0.0
+        }
+      },
+      "edit": {
+        "n": 48,
+        "ok": 46,
+        "win": 7,
+        "loss": 0,
+        "positive": {
+          "hits": 22,
+          "correct": 22,
+          "fixed": 7.005208492279053,
+          "dynamic": 5.864583492279053,
+          "abs": 5.864583492279053
+        },
+        "negative": {
+          "hits": 0,
+          "correct": 24,
+          "fixed": 1.2864583730697632,
+          "dynamic": 1.2864583730697632,
+          "abs": 3.2916667461395264
+        }
+      },
+      "reverse": {
+        "n": 48,
+        "ok": 28,
+        "win": 0,
+        "loss": 11,
+        "positive": {
+          "hits": 7,
+          "correct": 7,
+          "fixed": -6.731770992279053,
+          "dynamic": -6.192708492279053,
+          "abs": 6.192708492279053
+        },
+        "negative": {
+          "hits": 3,
+          "correct": 21,
+          "fixed": 14.3515625,
+          "dynamic": 14.3515625,
+          "abs": 15.268229484558105
+        }
+      },
+      "neighbor_same": {
+        "n": 48,
+        "ok": 43,
+        "win": 4,
+        "loss": 0,
+        "positive": {
+          "hits": 19,
+          "correct": 19,
+          "fixed": 3.9192707538604736,
+          "dynamic": 3.390625,
+          "abs": 3.390625
+        },
+        "negative": {
+          "hits": 0,
+          "correct": 24,
+          "fixed": 0.171875,
+          "dynamic": 0.171875,
+          "abs": 2.515625
+        }
+      },
+      "erase_left": {
+        "n": 48,
+        "ok": 40,
+        "win": 3,
+        "loss": 2,
+        "positive": {
+          "hits": 18,
+          "correct": 18,
+          "fixed": 3.3489582538604736,
+          "dynamic": 3.0104167461395264,
+          "abs": 3.0104167461395264
+        },
+        "negative": {
+          "hits": 2,
+          "correct": 22,
+          "fixed": 11.653645515441895,
+          "dynamic": 11.653645515441895,
+          "abs": 11.653645515441895
+        }
+      },
+      "erase_right": {
+        "n": 48,
+        "ok": 39,
+        "win": 0,
+        "loss": 0,
+        "positive": {
+          "hits": 15,
+          "correct": 15,
+          "fixed": -0.0416666679084301,
+          "dynamic": -0.0364583320915699,
+          "abs": 0.1197916641831398
+        },
+        "negative": {
+          "hits": 0,
+          "correct": 24,
+          "fixed": -0.0416666679084301,
+          "dynamic": -0.0416666679084301,
+          "abs": 0.2395833283662796
+        }
+      },
+      "neighbor_native": {
+        "n": 48,
+        "ok": 42,
+        "win": 3,
+        "loss": 0,
+        "positive": {
+          "hits": 18,
+          "correct": 18,
+          "fixed": 2.9557292461395264,
+          "dynamic": 2.6822917461395264,
+          "abs": 2.6822917461395264
+        },
+        "negative": {
+          "hits": 0,
+          "correct": 24,
+          "fixed": -0.7916666865348816,
+          "dynamic": -0.7916666865348816,
+          "abs": 2.890625
+        }
+      },
+      "permutation0": {
+        "n": 48,
+        "ok": 41,
+        "win": 2,
+        "loss": 0,
+        "positive": {
+          "hits": 17,
+          "correct": 17,
+          "fixed": 1.1380208730697632,
+          "dynamic": 0.9947916865348816,
+          "abs": 1.1614583730697632
+        },
+        "negative": {
+          "hits": 0,
+          "correct": 24,
+          "fixed": -2.4361979961395264,
+          "dynamic": -2.4361979961395264,
+          "abs": 3.0143229961395264
+        }
+      },
+      "permutation1": {
+        "n": 48,
+        "ok": 43,
+        "win": 4,
+        "loss": 0,
+        "positive": {
+          "hits": 19,
+          "correct": 19,
+          "fixed": 3.9661457538604736,
+          "dynamic": 3.7239582538604736,
+          "abs": 3.7239582538604736
+        },
+        "negative": {
+          "hits": 0,
+          "correct": 24,
+          "fixed": -1.3541666269302368,
+          "dynamic": -1.3541666269302368,
+          "abs": 3.2604167461395264
+        }
+      },
+      "permutation2": {
+        "n": 48,
+        "ok": 40,
+        "win": 1,
+        "loss": 0,
+        "positive": {
+          "hits": 16,
+          "correct": 16,
+          "fixed": -0.2630208432674408,
+          "dynamic": -0.265625,
+          "abs": 0.9739583134651184
+        },
+        "negative": {
+          "hits": 0,
+          "correct": 24,
+          "fixed": 1.0729166269302368,
+          "dynamic": 1.0729166269302368,
+          "abs": 1.2916666269302368
+        }
+      },
+      "permutation3": {
+        "n": 48,
+        "ok": 34,
+        "win": 0,
+        "loss": 5,
+        "positive": {
+          "hits": 11,
+          "correct": 11,
+          "fixed": -3.3723957538604736,
+          "dynamic": -3.078125,
+          "abs": 3.0989582538604736
+        },
+        "negative": {
+          "hits": 1,
+          "correct": 23,
+          "fixed": 6.375,
+          "dynamic": 6.375,
+          "abs": 7.239583492279053
+        }
+      },
+      "permutation4": {
+        "n": 48,
+        "ok": 45,
+        "win": 6,
+        "loss": 0,
+        "positive": {
+          "hits": 21,
+          "correct": 21,
+          "fixed": 4.708333492279053,
+          "dynamic": 4.276041507720947,
+          "abs": 4.276041507720947
+        },
+        "negative": {
+          "hits": 0,
+          "correct": 24,
+          "fixed": -0.6223958134651184,
+          "dynamic": -0.6223958134651184,
+          "abs": 1.9348958730697632
+        }
+      },
+      "permutation5": {
+        "n": 48,
+        "ok": 40,
+        "win": 1,
+        "loss": 0,
+        "positive": {
+          "hits": 16,
+          "correct": 16,
+          "fixed": 0.8515625,
+          "dynamic": 0.9583333134651184,
+          "abs": 1.09375
+        },
+        "negative": {
+          "hits": 0,
+          "correct": 24,
+          "fixed": -0.3463541567325592,
+          "dynamic": -0.3463541567325592,
+          "abs": 0.8463541865348816
+        }
+      },
+      "permutation6": {
+        "n": 48,
+        "ok": 44,
+        "win": 5,
+        "loss": 0,
+        "positive": {
+          "hits": 20,
+          "correct": 20,
+          "fixed": 5.197916507720947,
+          "dynamic": 4.5625,
+          "abs": 4.5625
+        },
+        "negative": {
+          "hits": 0,
+          "correct": 24,
+          "fixed": -1.83203125,
+          "dynamic": -1.83203125,
+          "abs": 3.3424479961395264
+        }
+      },
+      "permutation7": {
+        "n": 48,
+        "ok": 29,
+        "win": 0,
+        "loss": 10,
+        "positive": {
+          "hits": 6,
+          "correct": 6,
+          "fixed": -8.424479484558105,
+          "dynamic": -7.885416507720947,
+          "abs": 7.885416507720947
+        },
+        "negative": {
+          "hits": 1,
+          "correct": 23,
+          "fixed": 0.2916666567325592,
+          "dynamic": 0.2916666567325592,
+          "abs": 2.2291667461395264
+        }
+      },
+      "permutation8": {
+        "n": 48,
+        "ok": 36,
+        "win": 0,
+        "loss": 3,
+        "positive": {
+          "hits": 12,
+          "correct": 12,
+          "fixed": -3.1588542461395264,
+          "dynamic": -2.8385417461395264,
+          "abs": 2.8385417461395264
+        },
+        "negative": {
+          "hits": 0,
+          "correct": 24,
+          "fixed": 2.3697917461395264,
+          "dynamic": 2.3697917461395264,
+          "abs": 3.09375
+        }
+      },
+      "permutation9": {
+        "n": 48,
+        "ok": 41,
+        "win": 2,
+        "loss": 0,
+        "positive": {
+          "hits": 17,
+          "correct": 17,
+          "fixed": 1.53125,
+          "dynamic": 1.375,
+          "abs": 1.7604166269302368
+        },
+        "negative": {
+          "hits": 0,
+          "correct": 24,
+          "fixed": 1.6588541269302368,
+          "dynamic": 1.6588541269302368,
+          "abs": 1.8515625
+        }
+      },
+      "permutation10": {
+        "n": 48,
+        "ok": 26,
+        "win": 0,
+        "loss": 13,
+        "positive": {
+          "hits": 5,
+          "correct": 5,
+          "fixed": -7.575520992279053,
+          "dynamic": -7.036458492279053,
+          "abs": 7.036458492279053
+        },
+        "negative": {
+          "hits": 3,
+          "correct": 21,
+          "fixed": 11.106770515441895,
+          "dynamic": 11.106770515441895,
+          "abs": 12.143229484558105
+        }
+      },
+      "permutation11": {
+        "n": 48,
+        "ok": 42,
+        "win": 3,
+        "loss": 0,
+        "positive": {
+          "hits": 18,
+          "correct": 18,
+          "fixed": 1.3307291269302368,
+          "dynamic": 1.34375,
+          "abs": 1.3958333730697632
+        },
+        "negative": {
+          "hits": 0,
+          "correct": 24,
+          "fixed": 1.8515625,
+          "dynamic": 1.8515625,
+          "abs": 1.9713541269302368
+        }
+      },
+      "permutation12": {
+        "n": 48,
+        "ok": 39,
+        "win": 0,
+        "loss": 0,
+        "positive": {
+          "hits": 15,
+          "correct": 15,
+          "fixed": -0.4583333432674408,
+          "dynamic": -0.3333333432674408,
+          "abs": 0.7395833134651184
+        },
+        "negative": {
+          "hits": 0,
+          "correct": 24,
+          "fixed": 0.6015625,
+          "dynamic": 0.6015625,
+          "abs": 1.0182291269302368
+        }
+      },
+      "permutation13": {
+        "n": 48,
+        "ok": 36,
+        "win": 0,
+        "loss": 3,
+        "positive": {
+          "hits": 12,
+          "correct": 12,
+          "fixed": -2.7578125,
+          "dynamic": -2.515625,
+          "abs": 2.515625
+        },
+        "negative": {
+          "hits": 0,
+          "correct": 24,
+          "fixed": 2.8177082538604736,
+          "dynamic": 2.8177082538604736,
+          "abs": 3.3333332538604736
+        }
+      },
+      "permutation14": {
+        "n": 48,
+        "ok": 41,
+        "win": 3,
+        "loss": 1,
+        "positive": {
+          "hits": 17,
+          "correct": 17,
+          "fixed": 1.7135416269302368,
+          "dynamic": 1.5989583730697632,
+          "abs": 1.9739583730697632
+        },
+        "negative": {
+          "hits": 0,
+          "correct": 24,
+          "fixed": -2.0989582538604736,
+          "dynamic": -2.0989582538604736,
+          "abs": 3.03125
+        }
+      },
+      "permutation15": {
+        "n": 48,
+        "ok": 33,
+        "win": 0,
+        "loss": 6,
+        "positive": {
+          "hits": 10,
+          "correct": 10,
+          "fixed": -4.263020992279053,
+          "dynamic": -3.9010417461395264,
+          "abs": 3.9010417461395264
+        },
+        "negative": {
+          "hits": 1,
+          "correct": 23,
+          "fixed": 7.125,
+          "dynamic": 7.125,
+          "abs": 7.703125
+        }
+      }
+    },
+    "tag": "if-dev-0",
+    "restore_logits_bitwise": true,
+    "other_queries_bitwise": true,
+    "read": [
+      1.189541220664978,
+      -0.9093322157859802,
+      1.40305495262146,
+      -1.6815059185028076,
+      0.7000819444656372,
+      -0.5733909606933594,
+      0.6300219297409058,
+      -0.8295047283172607,
+      0.6028586030006409,
+      0.9145787954330444,
+      1.2555465698242188,
+      -0.9092943072319031,
+      0.8490414619445801,
+      -1.7384569644927979,
+      0.8959770202636719,
+      -0.9378769397735596,
+      0.5618370771408081,
+      -0.9735173583030701,
+      1.0018514394760132,
+      0.2548840045928955,
+      1.5510509014129639,
+      0.9019059538841248,
+      0.7487762570381165,
+      0.3490256071090698,
+      1.3748186826705933,
+      -1.7087513208389282,
+      1.2876605987548828,
+      -1.010209560394287,
+      1.0076357126235962,
+      -0.8432619571685791,
+      0.637174665927887,
+      -0.9224212169647217,
+      1.3987536430358887,
+      0.0243261456489563,
+      1.2868760824203491,
+      0.06008422374725342,
+      1.1896936893463135,
+      -0.7861852645874023,
+      1.1473443508148193,
+      -0.5720657110214233,
+      0.3855936527252197,
+      -0.7012209296226501,
+      0.443173885345459,
+      -0.28409838676452637,
+      0.9877440929412842,
+      -1.189881682395935,
+      1.4470429420471191,
+      -2.043137550354004
+    ],
+    "permutation_range": [
+      26,
+      45
+    ]
+  },
+  "unless-dev-0": {
+    "activation": {
+      "self": {
+        "n": 48,
+        "ok": 28,
+        "win": 0,
+        "loss": 0,
+        "positive": {
+          "hits": 6,
+          "correct": 6,
+          "fixed": 0.0,
+          "dynamic": 0.0,
+          "abs": 0.0
+        },
+        "negative": {
+          "hits": 2,
+          "correct": 22,
+          "fixed": 0.0,
+          "dynamic": 0.0,
+          "abs": 0.0
+        }
+      },
+      "edit": {
+        "n": 48,
+        "ok": 35,
+        "win": 8,
+        "loss": 1,
+        "positive": {
+          "hits": 13,
+          "correct": 13,
+          "fixed": 11.458333015441895,
+          "dynamic": 10.979166984558105,
+          "abs": 11.333333015441895
+        },
+        "negative": {
+          "hits": 2,
+          "correct": 22,
+          "fixed": -2.4869792461395264,
+          "dynamic": -2.4869792461395264,
+          "abs": 5.419270992279053
+        }
+      },
+      "drop_read": {
+        "n": 48,
+        "ok": 28,
+        "win": 0,
+        "loss": 0,
+        "positive": {
+          "hits": 6,
+          "correct": 6,
+          "fixed": 0.0,
+          "dynamic": 0.0,
+          "abs": 0.0
+        },
+        "negative": {
+          "hits": 2,
+          "correct": 22,
+          "fixed": 0.0,
+          "dynamic": 0.0,
+          "abs": 0.0
+        }
+      },
+      "transfer_read": {
+        "n": 48,
+        "ok": 32,
+        "win": 8,
+        "loss": 4,
+        "positive": {
+          "hits": 11,
+          "correct": 11,
+          "fixed": 11.989583015441895,
+          "dynamic": 11.557291984558105,
+          "abs": 12.046875
+        },
+        "negative": {
+          "hits": 3,
+          "correct": 21,
+          "fixed": -1.4752603769302368,
+          "dynamic": -1.4752603769302368,
+          "abs": 6.899739742279053
+        }
+      },
+      "reverse_read": {
+        "n": 48,
+        "ok": 14,
+        "win": 2,
+        "loss": 16,
+        "positive": {
+          "hits": 4,
+          "correct": 4,
+          "fixed": -1.140625,
+          "dynamic": -0.9947916865348816,
+          "abs": 6.302083492279053
+        },
+        "negative": {
+          "hits": 14,
+          "correct": 10,
+          "fixed": 14.83984375,
+          "dynamic": 14.798176765441895,
+          "abs": 15.329426765441895
+        }
+      },
+      "within_switch": {
+        "n": 48,
+        "ok": 13,
+        "win": 1,
+        "loss": 16,
+        "positive": {
+          "hits": 4,
+          "correct": 4,
+          "fixed": -1.6536458730697632,
+          "dynamic": -1.6432291269302368,
+          "abs": 4.8359375
+        },
+        "negative": {
+          "hits": 15,
+          "correct": 9,
+          "fixed": 14.040364265441895,
+          "dynamic": 13.98828125,
+          "abs": 14.14453125
+        }
+      },
+      "zeroQ": {
+        "n": 48,
+        "ok": 27,
+        "win": 2,
+        "loss": 3,
+        "positive": {
+          "hits": 3,
+          "correct": 3,
+          "fixed": -1.6432291269302368,
+          "dynamic": -1.4973958730697632,
+          "abs": 2.2109375
+        },
+        "negative": {
+          "hits": 0,
+          "correct": 24,
+          "fixed": -2.4192707538604736,
+          "dynamic": -2.4192707538604736,
+          "abs": 2.7109375
+        }
+      },
+      "zeroQ_neighbor": {
+        "n": 48,
+        "ok": 29,
+        "win": 1,
+        "loss": 0,
+        "positive": {
+          "hits": 6,
+          "correct": 6,
+          "fixed": 0.5026041865348816,
+          "dynamic": 0.5338541865348816,
+          "abs": 0.9296875
+        },
+        "negative": {
+          "hits": 1,
+          "correct": 23,
+          "fixed": 0.0598958320915699,
+          "dynamic": 0.0598958320915699,
+          "abs": 0.9921875
+        }
+      },
+      "muteHead": {
+        "n": 48,
+        "ok": 25,
+        "win": 2,
+        "loss": 5,
+        "positive": {
+          "hits": 1,
+          "correct": 1,
+          "fixed": -9.47265625,
+          "dynamic": -9.326823234558105,
+          "abs": 9.326823234558105
+        },
+        "negative": {
+          "hits": 0,
+          "correct": 24,
+          "fixed": -10.682291984558105,
+          "dynamic": -10.682291984558105,
+          "abs": 10.682291984558105
+        }
+      },
+      "muteHead_neighbor": {
+        "n": 48,
+        "ok": 28,
+        "win": 2,
+        "loss": 2,
+        "positive": {
+          "hits": 4,
+          "correct": 4,
+          "fixed": -3.1510417461395264,
+          "dynamic": -3.0572917461395264,
+          "abs": 3.0572917461395264
+        },
+        "negative": {
+          "hits": 0,
+          "correct": 24,
+          "fixed": -3.3020832538604736,
+          "dynamic": -3.3020832538604736,
+          "abs": 3.3020832538604736
+        }
+      },
+      "original_same": {
+        "n": 48,
+        "ok": 29,
+        "win": 2,
+        "loss": 1,
+        "positive": {
+          "hits": 5,
+          "correct": 5,
+          "fixed": 0.8619791865348816,
+          "dynamic": 1.0078125,
+          "abs": 3.3723957538604736
+        },
+        "negative": {
+          "hits": 0,
+          "correct": 24,
+          "fixed": -0.3854166567325592,
+          "dynamic": -0.3854166567325592,
+          "abs": 2.5885417461395264
+        }
+      },
+      "original_other": {
+        "n": 48,
+        "ok": 26,
+        "win": 1,
+        "loss": 3,
+        "positive": {
+          "hits": 3,
+          "correct": 3,
+          "fixed": -0.5963541865348816,
+          "dynamic": -0.4713541567325592,
+          "abs": 3.0598957538604736
+        },
+        "negative": {
+          "hits": 1,
+          "correct": 23,
+          "fixed": 0.2395833283662796,
+          "dynamic": 0.2395833283662796,
+          "abs": 2.7109375
+        }
+      },
+      "restore_q": {
+        "n": 48,
+        "ok": 35,
+        "win": 8,
+        "loss": 1,
+        "positive": {
+          "hits": 13,
+          "correct": 13,
+          "fixed": 11.458333015441895,
+          "dynamic": 10.979166984558105,
+          "abs": 11.333333015441895
+        },
+        "negative": {
+          "hits": 2,
+          "correct": 22,
+          "fixed": -2.4869792461395264,
+          "dynamic": -2.4869792461395264,
+          "abs": 5.419270992279053
+        }
+      },
+      "clamp19": {
+        "n": 48,
+        "ok": 31,
+        "win": 4,
+        "loss": 1,
+        "positive": {
+          "hits": 9,
+          "correct": 9,
+          "fixed": 8.239583015441895,
+          "dynamic": 7.9921875,
+          "abs": 8.158854484558105
+        },
+        "negative": {
+          "hits": 2,
+          "correct": 22,
+          "fixed": -1.4348958730697632,
+          "dynamic": -1.4348958730697632,
+          "abs": 3.2473957538604736
+        }
+      },
+      "clamp21.12": {
+        "n": 48,
+        "ok": 34,
+        "win": 7,
+        "loss": 1,
+        "positive": {
+          "hits": 12,
+          "correct": 12,
+          "fixed": 9.447916984558105,
+          "dynamic": 8.986979484558105,
+          "abs": 9.122395515441895
+        },
+        "negative": {
+          "hits": 2,
+          "correct": 22,
+          "fixed": -1.2786458730697632,
+          "dynamic": -1.2786458730697632,
+          "abs": 3.5807292461395264
+        }
+      },
+      "clamp24.6": {
+        "n": 48,
+        "ok": 34,
+        "win": 7,
+        "loss": 1,
+        "positive": {
+          "hits": 12,
+          "correct": 12,
+          "fixed": 9.802083015441895,
+          "dynamic": 9.25,
+          "abs": 9.40625
+        },
+        "negative": {
+          "hits": 2,
+          "correct": 22,
+          "fixed": -1.1354166269302368,
+          "dynamic": -1.1354166269302368,
+          "abs": 3.40625
+        }
+      },
+      "clamp27": {
+        "n": 48,
+        "ok": 29,
+        "win": 2,
+        "loss": 1,
+        "positive": {
+          "hits": 8,
+          "correct": 8,
+          "fixed": 6.708333492279053,
+          "dynamic": 6.486979007720947,
+          "abs": 6.684895992279053
+        },
+        "negative": {
+          "hits": 3,
+          "correct": 21,
+          "fixed": -1.0950521230697632,
+          "dynamic": -1.0950521230697632,
+          "abs": 2.7747395038604736
+        }
+      },
+      "clampLate": {
+        "n": 48,
+        "ok": 28,
+        "win": 0,
+        "loss": 0,
+        "positive": {
+          "hits": 6,
+          "correct": 6,
+          "fixed": 0.0364583320915699,
+          "dynamic": 0.0338541679084301,
+          "abs": 0.0442708320915699
+        },
+        "negative": {
+          "hits": 2,
+          "correct": 22,
+          "fixed": 0.0065104165114462376,
+          "dynamic": 0.0065104165114462376,
+          "abs": 0.0481770820915699
+        }
+      },
+      "restore21.12": {
+        "n": 48,
+        "ok": 28,
+        "win": 0,
+        "loss": 0,
+        "positive": {
+          "hits": 6,
+          "correct": 6,
+          "fixed": 0.0494791679084301,
+          "dynamic": 0.046875,
+          "abs": 0.0572916679084301
+        },
+        "negative": {
+          "hits": 2,
+          "correct": 22,
+          "fixed": -0.02213541604578495,
+          "dynamic": -0.02213541604578495,
+          "abs": 0.05078125
+        }
+      }
+    },
+    "weights": {
+      "base": {
+        "n": 48,
+        "ok": 28,
+        "win": 0,
+        "loss": 0,
+        "positive": {
+          "hits": 6,
+          "correct": 6,
+          "fixed": 0.0,
+          "dynamic": 0.0,
+          "abs": 0.0
+        },
+        "negative": {
+          "hits": 2,
+          "correct": 22,
+          "fixed": 0.0,
+          "dynamic": 0.0,
+          "abs": 0.0
+        }
+      },
+      "edit": {
+        "n": 48,
+        "ok": 35,
+        "win": 8,
+        "loss": 1,
+        "positive": {
+          "hits": 13,
+          "correct": 13,
+          "fixed": 11.458333015441895,
+          "dynamic": 10.979166984558105,
+          "abs": 11.333333015441895
+        },
+        "negative": {
+          "hits": 2,
+          "correct": 22,
+          "fixed": -2.4869792461395264,
+          "dynamic": -2.4869792461395264,
+          "abs": 5.419270992279053
+        }
+      },
+      "reverse": {
+        "n": 48,
+        "ok": 15,
+        "win": 1,
+        "loss": 14,
+        "positive": {
+          "hits": 2,
+          "correct": 2,
+          "fixed": -4.111979007720947,
+          "dynamic": -3.9661457538604736,
+          "abs": 5.440104007720947
+        },
+        "negative": {
+          "hits": 11,
+          "correct": 13,
+          "fixed": 7.579427242279053,
+          "dynamic": 7.579427242279053,
+          "abs": 9.311198234558105
+        }
+      },
+      "neighbor_same": {
+        "n": 48,
+        "ok": 29,
+        "win": 2,
+        "loss": 1,
+        "positive": {
+          "hits": 8,
+          "correct": 8,
+          "fixed": 6.5078125,
+          "dynamic": 6.299479007720947,
+          "abs": 6.559895992279053
+        },
+        "negative": {
+          "hits": 3,
+          "correct": 21,
+          "fixed": -1.3815103769302368,
+          "dynamic": -1.3815103769302368,
+          "abs": 3.2278645038604736
+        }
+      },
+      "erase_left": {
+        "n": 48,
+        "ok": 24,
+        "win": 2,
+        "loss": 6,
+        "positive": {
+          "hits": 8,
+          "correct": 8,
+          "fixed": 8.0234375,
+          "dynamic": 7.890625,
+          "abs": 7.890625
+        },
+        "negative": {
+          "hits": 8,
+          "correct": 16,
+          "fixed": 10.907551765441895,
+          "dynamic": 10.907551765441895,
+          "abs": 10.907551765441895
+        }
+      },
+      "erase_right": {
+        "n": 48,
+        "ok": 28,
+        "win": 0,
+        "loss": 0,
+        "positive": {
+          "hits": 6,
+          "correct": 6,
+          "fixed": -0.0338541679084301,
+          "dynamic": -0.02604166604578495,
+          "abs": 0.234375
+        },
+        "negative": {
+          "hits": 2,
+          "correct": 22,
+          "fixed": -0.1380208283662796,
+          "dynamic": -0.1380208283662796,
+          "abs": 0.2161458283662796
+        }
+      },
+      "neighbor_native": {
+        "n": 48,
+        "ok": 29,
+        "win": 2,
+        "loss": 1,
+        "positive": {
+          "hits": 8,
+          "correct": 8,
+          "fixed": 5.177083492279053,
+          "dynamic": 5.078125,
+          "abs": 5.390625
+        },
+        "negative": {
+          "hits": 3,
+          "correct": 21,
+          "fixed": -2.140625,
+          "dynamic": -2.140625,
+          "abs": 3.4375
+        }
+      },
+      "permutation0": {
+        "n": 48,
+        "ok": 27,
+        "win": 1,
+        "loss": 2,
+        "positive": {
+          "hits": 5,
+          "correct": 5,
+          "fixed": 0.40625,
+          "dynamic": 0.5104166865348816,
+          "abs": 1.9427083730697632
+        },
+        "negative": {
+          "hits": 2,
+          "correct": 22,
+          "fixed": -4.4921875,
+          "dynamic": -4.4921875,
+          "abs": 5.065104007720947
+        }
+      },
+      "permutation1": {
+        "n": 48,
+        "ok": 30,
+        "win": 3,
+        "loss": 1,
+        "positive": {
+          "hits": 8,
+          "correct": 8,
+          "fixed": 4.971354007720947,
+          "dynamic": 4.966145992279053,
+          "abs": 5.559895992279053
+        },
+        "negative": {
+          "hits": 2,
+          "correct": 22,
+          "fixed": -3.671875,
+          "dynamic": -3.671875,
+          "abs": 5.125
+        }
+      },
+      "permutation2": {
+        "n": 48,
+        "ok": 27,
+        "win": 0,
+        "loss": 1,
+        "positive": {
+          "hits": 5,
+          "correct": 5,
+          "fixed": -0.7760416865348816,
+          "dynamic": -0.7135416865348816,
+          "abs": 1.5989583730697632
+        },
+        "negative": {
+          "hits": 2,
+          "correct": 22,
+          "fixed": 0.6041666865348816,
+          "dynamic": 0.6041666865348816,
+          "abs": 0.9921875
+        }
+      },
+      "permutation3": {
+        "n": 48,
+        "ok": 26,
+        "win": 1,
+        "loss": 3,
+        "positive": {
+          "hits": 3,
+          "correct": 3,
+          "fixed": -4.1328125,
+          "dynamic": -4.059895992279053,
+          "abs": 4.486979007720947
+        },
+        "negative": {
+          "hits": 1,
+          "correct": 23,
+          "fixed": 3.2057292461395264,
+          "dynamic": 3.2057292461395264,
+          "abs": 4.393229007720947
+        }
+      },
+      "permutation4": {
+        "n": 48,
+        "ok": 30,
+        "win": 3,
+        "loss": 1,
+        "positive": {
+          "hits": 8,
+          "correct": 8,
+          "fixed": 5.390625,
+          "dynamic": 5.346354007720947,
+          "abs": 5.5546875
+        },
+        "negative": {
+          "hits": 2,
+          "correct": 22,
+          "fixed": -2.4192707538604736,
+          "dynamic": -2.4192707538604736,
+          "abs": 3.1119792461395264
+        }
+      },
+      "permutation5": {
+        "n": 48,
+        "ok": 28,
+        "win": 0,
+        "loss": 0,
+        "positive": {
+          "hits": 6,
+          "correct": 6,
+          "fixed": 0.7786458134651184,
+          "dynamic": 0.8125,
+          "abs": 1.6041666269302368
+        },
+        "negative": {
+          "hits": 2,
+          "correct": 22,
+          "fixed": -1.4778646230697632,
+          "dynamic": -1.4778646230697632,
+          "abs": 1.66015625
+        }
+      },
+      "permutation6": {
+        "n": 48,
+        "ok": 30,
+        "win": 3,
+        "loss": 1,
+        "positive": {
+          "hits": 8,
+          "correct": 8,
+          "fixed": 6.625,
+          "dynamic": 6.5078125,
+          "abs": 7.1953125
+        },
+        "negative": {
+          "hits": 2,
+          "correct": 22,
+          "fixed": -4.397135257720947,
+          "dynamic": -4.397135257720947,
+          "abs": 5.759114742279053
+        }
+      },
+      "permutation7": {
+        "n": 48,
+        "ok": 24,
+        "win": 1,
+        "loss": 5,
+        "positive": {
+          "hits": 1,
+          "correct": 1,
+          "fixed": -7.9765625,
+          "dynamic": -7.830729007720947,
+          "abs": 8.216145515441895
+        },
+        "negative": {
+          "hits": 1,
+          "correct": 23,
+          "fixed": 0.2578125,
+          "dynamic": 0.2578125,
+          "abs": 3.1380207538604736
+        }
+      },
+      "permutation8": {
+        "n": 48,
+        "ok": 26,
+        "win": 1,
+        "loss": 3,
+        "positive": {
+          "hits": 3,
+          "correct": 3,
+          "fixed": -3.5130207538604736,
+          "dynamic": -3.3776042461395264,
+          "abs": 3.6588542461395264
+        },
+        "negative": {
+          "hits": 1,
+          "correct": 23,
+          "fixed": 1.6770833730697632,
+          "dynamic": 1.6770833730697632,
+          "abs": 2.4791667461395264
+        }
+      },
+      "permutation9": {
+        "n": 48,
+        "ok": 28,
+        "win": 0,
+        "loss": 0,
+        "positive": {
+          "hits": 6,
+          "correct": 6,
+          "fixed": 2.1614582538604736,
+          "dynamic": 2.1328125,
+          "abs": 2.2786457538604736
+        },
+        "negative": {
+          "hits": 2,
+          "correct": 22,
+          "fixed": -0.24609375,
+          "dynamic": -0.24609375,
+          "abs": 1.0768228769302368
+        }
+      },
+      "permutation10": {
+        "n": 48,
+        "ok": 20,
+        "win": 1,
+        "loss": 9,
+        "positive": {
+          "hits": 2,
+          "correct": 2,
+          "fixed": -6.1796875,
+          "dynamic": -6.033854007720947,
+          "abs": 6.908854007720947
+        },
+        "negative": {
+          "hits": 6,
+          "correct": 18,
+          "fixed": 5.928385257720947,
+          "dynamic": 5.928385257720947,
+          "abs": 7.576822757720947
+        }
+      },
+      "permutation11": {
+        "n": 48,
+        "ok": 28,
+        "win": 0,
+        "loss": 0,
+        "positive": {
+          "hits": 6,
+          "correct": 6,
+          "fixed": 2.65625,
+          "dynamic": 2.7239582538604736,
+          "abs": 2.828125
+        },
+        "negative": {
+          "hits": 2,
+          "correct": 22,
+          "fixed": -0.3541666567325592,
+          "dynamic": -0.3541666567325592,
+          "abs": 1.171875
+        }
+      },
+      "permutation12": {
+        "n": 48,
+        "ok": 27,
+        "win": 0,
+        "loss": 1,
+        "positive": {
+          "hits": 5,
+          "correct": 5,
+          "fixed": 0.3229166567325592,
+          "dynamic": 0.4010416567325592,
+          "abs": 0.90625
+        },
+        "negative": {
+          "hits": 2,
+          "correct": 22,
+          "fixed": -0.3645833432674408,
+          "dynamic": -0.3645833432674408,
+          "abs": 0.7291666865348816
+        }
+      },
+      "permutation13": {
+        "n": 48,
+        "ok": 26,
+        "win": 1,
+        "loss": 3,
+        "positive": {
+          "hits": 3,
+          "correct": 3,
+          "fixed": -2.9427082538604736,
+          "dynamic": -2.84375,
+          "abs": 3.1458332538604736
+        },
+        "negative": {
+          "hits": 1,
+          "correct": 23,
+          "fixed": 1.6705728769302368,
+          "dynamic": 1.6705728769302368,
+          "abs": 2.33984375
+        }
+      },
+      "permutation14": {
+        "n": 48,
+        "ok": 27,
+        "win": 1,
+        "loss": 2,
+        "positive": {
+          "hits": 5,
+          "correct": 5,
+          "fixed": 1.09375,
+          "dynamic": 1.2395833730697632,
+          "abs": 2.5416667461395264
+        },
+        "negative": {
+          "hits": 2,
+          "correct": 22,
+          "fixed": -4.60546875,
+          "dynamic": -4.60546875,
+          "abs": 5.55859375
+        }
+      },
+      "permutation15": {
+        "n": 48,
+        "ok": 26,
+        "win": 1,
+        "loss": 3,
+        "positive": {
+          "hits": 3,
+          "correct": 3,
+          "fixed": -3.5572917461395264,
+          "dynamic": -3.4114582538604736,
+          "abs": 4.005208492279053
+        },
+        "negative": {
+          "hits": 1,
+          "correct": 23,
+          "fixed": 3.2161457538604736,
+          "dynamic": 3.2161457538604736,
+          "abs": 4.190104007720947
+        }
+      }
+    },
+    "tag": "unless-dev-0",
+    "restore_logits_bitwise": true,
+    "other_queries_bitwise": true,
+    "read": [
+      2.1443185806274414,
+      0.23594069480895996,
+      1.9492888450622559,
+      -0.13305813074111938,
+      0.6543499827384949,
+      0.272505521774292,
+      1.4739710092544556,
+      -0.32572507858276367,
+      2.9095277786254883,
+      -0.5954148769378662,
+      0.9929596185684204,
+      0.6628997325897217,
+      1.3815648555755615,
+      -0.6316784024238586,
+      1.0792930126190186,
+      -0.15976417064666748,
+      0.7346571683883667,
+      -1.3871846199035645,
+      0.3724532127380371,
+      -0.1654376983642578,
+      0.45389750599861145,
+      0.6507754921913147,
+      1.0000052452087402,
+      0.5792174339294434,
+      0.32607078552246094,
+      -0.2972416877746582,
+      1.8438667058944702,
+      -0.8901081085205078,
+      0.4769309461116791,
+      -0.7990530729293823,
+      1.9183839559555054,
+      -1.6610100269317627,
+      1.505316138267517,
+      0.3607408404350281,
+      1.8722158670425415,
+      -0.5793863534927368,
+      1.008887529373169,
+      -0.13966941833496094,
+      0.8247871398925781,
+      -0.8875266313552856,
+      1.3160876035690308,
+      -0.298809289932251,
+      1.2937772274017334,
+      -0.2654867172241211,
+      -0.6122542023658752,
+      -2.436382532119751,
+      0.7973008155822754,
+      -2.00146484375
+    ],
+    "permutation_range": [
+      20,
+      30
+    ]
+  },
+  "if-dev-1": {
+    "activation": {
+      "self": {
+        "n": 48,
+        "ok": 42,
+        "win": 0,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 0.0,
+          "dynamic": 0.0,
+          "abs": 0.0
+        },
+        "negative": {
+          "hits": 6,
+          "correct": 18,
+          "fixed": 0.0,
+          "dynamic": 0.0,
+          "abs": 0.0
+        }
+      },
+      "edit": {
+        "n": 48,
+        "ok": 44,
+        "win": 2,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 2.171875,
+          "dynamic": 1.0208333730697632,
+          "abs": 1.21875
+        },
+        "negative": {
+          "hits": 4,
+          "correct": 20,
+          "fixed": -4.033854007720947,
+          "dynamic": -4.1171875,
+          "abs": 4.643229007720947
+        }
+      },
+      "drop_read": {
+        "n": 48,
+        "ok": 42,
+        "win": 0,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 0.0,
+          "dynamic": 0.0,
+          "abs": 0.0
+        },
+        "negative": {
+          "hits": 6,
+          "correct": 18,
+          "fixed": 0.0,
+          "dynamic": 0.0,
+          "abs": 0.0
+        }
+      },
+      "transfer_read": {
+        "n": 48,
+        "ok": 45,
+        "win": 3,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 2.2265625,
+          "dynamic": 1.0885416269302368,
+          "abs": 1.234375
+        },
+        "negative": {
+          "hits": 3,
+          "correct": 21,
+          "fixed": -3.9661457538604736,
+          "dynamic": -4.158854007720947,
+          "abs": 4.716145992279053
+        }
+      },
+      "reverse_read": {
+        "n": 48,
+        "ok": 23,
+        "win": 0,
+        "loss": 19,
+        "positive": {
+          "hits": 17,
+          "correct": 17,
+          "fixed": -5.854166507720947,
+          "dynamic": -5.239583492279053,
+          "abs": 5.260416507720947
+        },
+        "negative": {
+          "hits": 18,
+          "correct": 6,
+          "fixed": 10.7578125,
+          "dynamic": 10.4765625,
+          "abs": 10.8828125
+        }
+      },
+      "within_switch": {
+        "n": 48,
+        "ok": 20,
+        "win": 0,
+        "loss": 22,
+        "positive": {
+          "hits": 16,
+          "correct": 16,
+          "fixed": -6.372395992279053,
+          "dynamic": -5.479166507720947,
+          "abs": 5.510416507720947
+        },
+        "negative": {
+          "hits": 20,
+          "correct": 4,
+          "fixed": 11.4609375,
+          "dynamic": 11.190104484558105,
+          "abs": 11.5234375
+        }
+      },
+      "zeroQ": {
+        "n": 48,
+        "ok": 43,
+        "win": 4,
+        "loss": 3,
+        "positive": {
+          "hits": 21,
+          "correct": 21,
+          "fixed": -4.622395992279053,
+          "dynamic": -3.875,
+          "abs": 3.875
+        },
+        "negative": {
+          "hits": 2,
+          "correct": 22,
+          "fixed": -3.6432292461395264,
+          "dynamic": -3.7421875,
+          "abs": 3.8515625
+        }
+      },
+      "zeroQ_neighbor": {
+        "n": 48,
+        "ok": 43,
+        "win": 1,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": -1.0,
+          "dynamic": -0.5885416865348816,
+          "abs": 0.5989583134651184
+        },
+        "negative": {
+          "hits": 5,
+          "correct": 19,
+          "fixed": -1.1276041269302368,
+          "dynamic": -1.1276041269302368,
+          "abs": 1.1796875
+        }
+      },
+      "muteHead": {
+        "n": 48,
+        "ok": 36,
+        "win": 4,
+        "loss": 10,
+        "positive": {
+          "hits": 14,
+          "correct": 14,
+          "fixed": -7.697916507720947,
+          "dynamic": -6.989583492279053,
+          "abs": 6.989583492279053
+        },
+        "negative": {
+          "hits": 2,
+          "correct": 22,
+          "fixed": -10.4921875,
+          "dynamic": -10.690104484558105,
+          "abs": 10.690104484558105
+        }
+      },
+      "muteHead_neighbor": {
+        "n": 48,
+        "ok": 44,
+        "win": 2,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": -2.5572917461395264,
+          "dynamic": -1.8854166269302368,
+          "abs": 1.8958333730697632
+        },
+        "negative": {
+          "hits": 4,
+          "correct": 20,
+          "fixed": -5.294270992279053,
+          "dynamic": -5.3046875,
+          "abs": 5.325520992279053
+        }
+      },
+      "original_same": {
+        "n": 48,
+        "ok": 39,
+        "win": 0,
+        "loss": 3,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 0.2109375,
+          "dynamic": 0.3177083432674408,
+          "abs": 0.9947916865348816
+        },
+        "negative": {
+          "hits": 9,
+          "correct": 15,
+          "fixed": 0.3671875,
+          "dynamic": 0.3359375,
+          "abs": 2.9036457538604736
+        }
+      },
+      "original_other": {
+        "n": 48,
+        "ok": 37,
+        "win": 1,
+        "loss": 6,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": -1.5026041269302368,
+          "dynamic": -0.984375,
+          "abs": 1.5260416269302368
+        },
+        "negative": {
+          "hits": 11,
+          "correct": 13,
+          "fixed": 4.986979007720947,
+          "dynamic": 4.966145992279053,
+          "abs": 5.403645992279053
+        }
+      },
+      "restore_q": {
+        "n": 48,
+        "ok": 44,
+        "win": 2,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 2.171875,
+          "dynamic": 1.0208333730697632,
+          "abs": 1.21875
+        },
+        "negative": {
+          "hits": 4,
+          "correct": 20,
+          "fixed": -4.033854007720947,
+          "dynamic": -4.1171875,
+          "abs": 4.643229007720947
+        }
+      },
+      "clamp19": {
+        "n": 48,
+        "ok": 44,
+        "win": 2,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 1.7369791269302368,
+          "dynamic": 0.8333333134651184,
+          "abs": 0.9375
+        },
+        "negative": {
+          "hits": 4,
+          "correct": 20,
+          "fixed": -2.8723957538604736,
+          "dynamic": -2.9140625,
+          "abs": 3.3046875
+        }
+      },
+      "clamp21.12": {
+        "n": 48,
+        "ok": 44,
+        "win": 2,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 2.1276042461395264,
+          "dynamic": 0.9791666865348816,
+          "abs": 1.15625
+        },
+        "negative": {
+          "hits": 4,
+          "correct": 20,
+          "fixed": -2.8880207538604736,
+          "dynamic": -2.9557292461395264,
+          "abs": 3.5130207538604736
+        }
+      },
+      "clamp24.6": {
+        "n": 48,
+        "ok": 44,
+        "win": 2,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 2.1848957538604736,
+          "dynamic": 1.0104166269302368,
+          "abs": 1.2083333730697632
+        },
+        "negative": {
+          "hits": 4,
+          "correct": 20,
+          "fixed": -2.8229167461395264,
+          "dynamic": -2.9010417461395264,
+          "abs": 3.3385417461395264
+        }
+      },
+      "clamp27": {
+        "n": 48,
+        "ok": 44,
+        "win": 2,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 1.5989583730697632,
+          "dynamic": 0.7395833134651184,
+          "abs": 0.8854166865348816
+        },
+        "negative": {
+          "hits": 4,
+          "correct": 20,
+          "fixed": -2.3932292461395264,
+          "dynamic": -2.4505207538604736,
+          "abs": 2.6640625
+        }
+      },
+      "clampLate": {
+        "n": 48,
+        "ok": 42,
+        "win": 0,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 0.0833333358168602,
+          "dynamic": 0.0625,
+          "abs": 0.0625
+        },
+        "negative": {
+          "hits": 6,
+          "correct": 18,
+          "fixed": -0.1171875,
+          "dynamic": -0.1171875,
+          "abs": 0.1276041716337204
+        }
+      },
+      "restore21.12": {
+        "n": 48,
+        "ok": 42,
+        "win": 0,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 0.078125,
+          "dynamic": 0.0625,
+          "abs": 0.0625
+        },
+        "negative": {
+          "hits": 6,
+          "correct": 18,
+          "fixed": -0.09375,
+          "dynamic": -0.09375,
+          "abs": 0.1041666641831398
+        }
+      }
+    },
+    "weights": {
+      "base": {
+        "n": 48,
+        "ok": 42,
+        "win": 0,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 0.0,
+          "dynamic": 0.0,
+          "abs": 0.0
+        },
+        "negative": {
+          "hits": 6,
+          "correct": 18,
+          "fixed": 0.0,
+          "dynamic": 0.0,
+          "abs": 0.0
+        }
+      },
+      "edit": {
+        "n": 48,
+        "ok": 44,
+        "win": 2,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 2.171875,
+          "dynamic": 1.0208333730697632,
+          "abs": 1.21875
+        },
+        "negative": {
+          "hits": 4,
+          "correct": 20,
+          "fixed": -4.033854007720947,
+          "dynamic": -4.1171875,
+          "abs": 4.643229007720947
+        }
+      },
+      "reverse": {
+        "n": 48,
+        "ok": 19,
+        "win": 0,
+        "loss": 23,
+        "positive": {
+          "hits": 16,
+          "correct": 16,
+          "fixed": -6.578125,
+          "dynamic": -5.71875,
+          "abs": 5.71875
+        },
+        "negative": {
+          "hits": 21,
+          "correct": 3,
+          "fixed": 11.705729484558105,
+          "dynamic": 11.481770515441895,
+          "abs": 11.481770515441895
+        }
+      },
+      "neighbor_same": {
+        "n": 48,
+        "ok": 44,
+        "win": 2,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 1.3567708730697632,
+          "dynamic": 0.5833333134651184,
+          "abs": 0.71875
+        },
+        "negative": {
+          "hits": 4,
+          "correct": 20,
+          "fixed": -4.197916507720947,
+          "dynamic": -4.203125,
+          "abs": 4.203125
+        }
+      },
+      "erase_left": {
+        "n": 48,
+        "ok": 31,
+        "win": 0,
+        "loss": 11,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 1.65625,
+          "dynamic": 1.0364583730697632,
+          "abs": 1.0364583730697632
+        },
+        "negative": {
+          "hits": 17,
+          "correct": 7,
+          "fixed": 9.221354484558105,
+          "dynamic": 9.0546875,
+          "abs": 9.065104484558105
+        }
+      },
+      "erase_right": {
+        "n": 48,
+        "ok": 42,
+        "win": 0,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": -0.010416666977107525,
+          "dynamic": 0.0052083334885537624,
+          "abs": 0.0572916679084301
+        },
+        "negative": {
+          "hits": 6,
+          "correct": 18,
+          "fixed": 0.09375,
+          "dynamic": 0.0885416641831398,
+          "abs": 0.1927083283662796
+        }
+      },
+      "neighbor_native": {
+        "n": 48,
+        "ok": 44,
+        "win": 2,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 1.0520833730697632,
+          "dynamic": 0.5416666865348816,
+          "abs": 0.59375
+        },
+        "negative": {
+          "hits": 4,
+          "correct": 20,
+          "fixed": -4.575520992279053,
+          "dynamic": -4.580729007720947,
+          "abs": 4.580729007720947
+        }
+      },
+      "permutation0": {
+        "n": 48,
+        "ok": 44,
+        "win": 2,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": -0.8046875,
+          "dynamic": -0.5520833134651184,
+          "abs": 0.5729166865348816
+        },
+        "negative": {
+          "hits": 4,
+          "correct": 20,
+          "fixed": -5.549479007720947,
+          "dynamic": -5.549479007720947,
+          "abs": 5.559895992279053
+        }
+      },
+      "permutation1": {
+        "n": 48,
+        "ok": 44,
+        "win": 2,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 0.2734375,
+          "dynamic": 0.4375,
+          "abs": 0.6458333134651184
+        },
+        "negative": {
+          "hits": 4,
+          "correct": 20,
+          "fixed": -10.338541984558105,
+          "dynamic": -10.369791984558105,
+          "abs": 10.380208015441895
+        }
+      },
+      "permutation2": {
+        "n": 48,
+        "ok": 43,
+        "win": 1,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": -0.6458333134651184,
+          "dynamic": -0.6927083134651184,
+          "abs": 0.703125
+        },
+        "negative": {
+          "hits": 5,
+          "correct": 19,
+          "fixed": -0.2109375,
+          "dynamic": -0.2109375,
+          "abs": 1.0390625
+        }
+      },
+      "permutation3": {
+        "n": 48,
+        "ok": 41,
+        "win": 0,
+        "loss": 1,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": -3.0520832538604736,
+          "dynamic": -2.4479167461395264,
+          "abs": 2.4479167461395264
+        },
+        "negative": {
+          "hits": 7,
+          "correct": 17,
+          "fixed": 4.8046875,
+          "dynamic": 4.7890625,
+          "abs": 4.8515625
+        }
+      },
+      "permutation4": {
+        "n": 48,
+        "ok": 44,
+        "win": 2,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 1.0859375,
+          "dynamic": 0.8229166865348816,
+          "abs": 0.8541666865348816
+        },
+        "negative": {
+          "hits": 4,
+          "correct": 20,
+          "fixed": -11.447916984558105,
+          "dynamic": -11.494791984558105,
+          "abs": 11.494791984558105
+        }
+      },
+      "permutation5": {
+        "n": 48,
+        "ok": 44,
+        "win": 2,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 0.1302083283662796,
+          "dynamic": 0.125,
+          "abs": 0.25
+        },
+        "negative": {
+          "hits": 4,
+          "correct": 20,
+          "fixed": -7.419270992279053,
+          "dynamic": -7.424479007720947,
+          "abs": 7.434895992279053
+        }
+      },
+      "permutation6": {
+        "n": 48,
+        "ok": 44,
+        "win": 2,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 1.5729166269302368,
+          "dynamic": 0.984375,
+          "abs": 0.984375
+        },
+        "negative": {
+          "hits": 4,
+          "correct": 20,
+          "fixed": -6.697916507720947,
+          "dynamic": -6.734375,
+          "abs": 6.744791507720947
+        }
+      },
+      "permutation7": {
+        "n": 48,
+        "ok": 38,
+        "win": 1,
+        "loss": 5,
+        "positive": {
+          "hits": 19,
+          "correct": 19,
+          "fixed": -6.010416507720947,
+          "dynamic": -5.28125,
+          "abs": 5.28125
+        },
+        "negative": {
+          "hits": 5,
+          "correct": 19,
+          "fixed": -2.90625,
+          "dynamic": -2.9479167461395264,
+          "abs": 3.5104167461395264
+        }
+      },
+      "permutation8": {
+        "n": 48,
+        "ok": 42,
+        "win": 0,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": -2.4348957538604736,
+          "dynamic": -1.8645833730697632,
+          "abs": 1.8645833730697632
+        },
+        "negative": {
+          "hits": 6,
+          "correct": 18,
+          "fixed": 2.5026042461395264,
+          "dynamic": 2.4713542461395264,
+          "abs": 2.5234375
+        }
+      },
+      "permutation9": {
+        "n": 48,
+        "ok": 43,
+        "win": 1,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": -0.2578125,
+          "dynamic": -0.2447916716337204,
+          "abs": 0.4427083432674408
+        },
+        "negative": {
+          "hits": 5,
+          "correct": 19,
+          "fixed": 0.3098958432674408,
+          "dynamic": 0.3098958432674408,
+          "abs": 1.6328125
+        }
+      },
+      "permutation10": {
+        "n": 48,
+        "ok": 24,
+        "win": 0,
+        "loss": 18,
+        "positive": {
+          "hits": 17,
+          "correct": 17,
+          "fixed": -6.7421875,
+          "dynamic": -6.005208492279053,
+          "abs": 6.005208492279053
+        },
+        "negative": {
+          "hits": 17,
+          "correct": 7,
+          "fixed": 10.0859375,
+          "dynamic": 10.0078125,
+          "abs": 10.0078125
+        }
+      },
+      "permutation11": {
+        "n": 48,
+        "ok": 44,
+        "win": 2,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 0.3177083432674408,
+          "dynamic": 0.3020833432674408,
+          "abs": 0.3958333432674408
+        },
+        "negative": {
+          "hits": 4,
+          "correct": 20,
+          "fixed": -2.6223957538604736,
+          "dynamic": -2.6276042461395264,
+          "abs": 2.8723957538604736
+        }
+      },
+      "permutation12": {
+        "n": 48,
+        "ok": 44,
+        "win": 2,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": -0.2552083432674408,
+          "dynamic": -0.0729166641831398,
+          "abs": 0.3541666567325592
+        },
+        "negative": {
+          "hits": 4,
+          "correct": 20,
+          "fixed": -4.21875,
+          "dynamic": -4.21875,
+          "abs": 4.229166507720947
+        }
+      },
+      "permutation13": {
+        "n": 48,
+        "ok": 43,
+        "win": 1,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": -1.9921875,
+          "dynamic": -1.59375,
+          "abs": 1.59375
+        },
+        "negative": {
+          "hits": 5,
+          "correct": 19,
+          "fixed": 1.4192708730697632,
+          "dynamic": 1.4088541269302368,
+          "abs": 1.9401041269302368
+        }
+      },
+      "permutation14": {
+        "n": 48,
+        "ok": 44,
+        "win": 2,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 0.3203125,
+          "dynamic": 0.265625,
+          "abs": 0.484375
+        },
+        "negative": {
+          "hits": 4,
+          "correct": 20,
+          "fixed": -8.09375,
+          "dynamic": -8.109375,
+          "abs": 8.109375
+        }
+      },
+      "permutation15": {
+        "n": 48,
+        "ok": 33,
+        "win": 0,
+        "loss": 9,
+        "positive": {
+          "hits": 20,
+          "correct": 20,
+          "fixed": -5.302083492279053,
+          "dynamic": -4.65625,
+          "abs": 4.65625
+        },
+        "negative": {
+          "hits": 11,
+          "correct": 13,
+          "fixed": 4.9140625,
+          "dynamic": 4.861979007720947,
+          "abs": 5.0078125
+        }
+      }
+    },
+    "tag": "if-dev-1",
+    "restore_logits_bitwise": true,
+    "other_queries_bitwise": true,
+    "read": [
+      0.7221642732620239,
+      -0.7874228954315186,
+      1.1514843702316284,
+      -1.0393779277801514,
+      1.1454041004180908,
+      -1.0533541440963745,
+      0.8540284633636475,
+      -0.5740252733230591,
+      0.8850403428077698,
+      -1.6767703294754028,
+      1.3797340393066406,
+      -1.6295276880264282,
+      0.7385621666908264,
+      -2.027797222137451,
+      0.4528447985649109,
+      -1.2709879875183105,
+      0.6637027859687805,
+      -0.9974782466888428,
+      0.826131284236908,
+      -0.8062663078308105,
+      0.9040066003799438,
+      -1.1439564228057861,
+      0.9127330780029297,
+      -0.2750037908554077,
+      0.4339696764945984,
+      -1.232645869255066,
+      0.7957432270050049,
+      -1.215582013130188,
+      0.5333967208862305,
+      -0.33147841691970825,
+      0.38911646604537964,
+      0.1390995979309082,
+      1.1377003192901611,
+      -1.7801802158355713,
+      1.0143015384674072,
+      -1.6556916236877441,
+      0.3294646739959717,
+      -0.9790099859237671,
+      0.5295275449752808,
+      -0.8364887237548828,
+      1.491460919380188,
+      -0.3277151584625244,
+      1.5787304639816284,
+      -0.17879605293273926,
+      1.512721061706543,
+      -2.543501853942871,
+      1.3985114097595215,
+      -1.8048391342163086
+    ],
+    "permutation_range": [
+      24,
+      44
+    ]
+  },
+  "unless-dev-1": {
+    "activation": {
+      "self": {
+        "n": 48,
+        "ok": 26,
+        "win": 0,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 0.0,
+          "dynamic": 0.0,
+          "abs": 0.0
+        },
+        "negative": {
+          "hits": 22,
+          "correct": 2,
+          "fixed": 0.0,
+          "dynamic": 0.0,
+          "abs": 0.0
+        }
+      },
+      "edit": {
+        "n": 48,
+        "ok": 36,
+        "win": 10,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 2.0598957538604736,
+          "dynamic": 1.0364583730697632,
+          "abs": 1.609375
+        },
+        "negative": {
+          "hits": 12,
+          "correct": 12,
+          "fixed": -4.174479007720947,
+          "dynamic": -5.09375,
+          "abs": 5.541666507720947
+        }
+      },
+      "drop_read": {
+        "n": 48,
+        "ok": 26,
+        "win": 0,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 0.0,
+          "dynamic": 0.0,
+          "abs": 0.0
+        },
+        "negative": {
+          "hits": 22,
+          "correct": 2,
+          "fixed": 0.0,
+          "dynamic": 0.0,
+          "abs": 0.0
+        }
+      },
+      "transfer_read": {
+        "n": 48,
+        "ok": 39,
+        "win": 14,
+        "loss": 1,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 2.125,
+          "dynamic": 0.984375,
+          "abs": 1.5260416269302368
+        },
+        "negative": {
+          "hits": 9,
+          "correct": 15,
+          "fixed": -3.84375,
+          "dynamic": -5.291666507720947,
+          "abs": 6.197916507720947
+        }
+      },
+      "reverse_read": {
+        "n": 48,
+        "ok": 20,
+        "win": 0,
+        "loss": 6,
+        "positive": {
+          "hits": 20,
+          "correct": 20,
+          "fixed": -2.9895832538604736,
+          "dynamic": -3.3072917461395264,
+          "abs": 3.7239582538604736
+        },
+        "negative": {
+          "hits": 24,
+          "correct": 0,
+          "fixed": 3.7265625,
+          "dynamic": 3.0364582538604736,
+          "abs": 3.203125
+        }
+      },
+      "within_switch": {
+        "n": 48,
+        "ok": 19,
+        "win": 0,
+        "loss": 7,
+        "positive": {
+          "hits": 19,
+          "correct": 19,
+          "fixed": -3.1015625,
+          "dynamic": -3.25,
+          "abs": 3.5208332538604736
+        },
+        "negative": {
+          "hits": 24,
+          "correct": 0,
+          "fixed": 3.6979167461395264,
+          "dynamic": 2.96875,
+          "abs": 3.1354167461395264
+        }
+      },
+      "zeroQ": {
+        "n": 48,
+        "ok": 35,
+        "win": 13,
+        "loss": 4,
+        "positive": {
+          "hits": 20,
+          "correct": 20,
+          "fixed": -3.9947917461395264,
+          "dynamic": -3.7604167461395264,
+          "abs": 3.7604167461395264
+        },
+        "negative": {
+          "hits": 9,
+          "correct": 15,
+          "fixed": -5.041666507720947,
+          "dynamic": -5.989583492279053,
+          "abs": 5.989583492279053
+        }
+      },
+      "zeroQ_neighbor": {
+        "n": 48,
+        "ok": 27,
+        "win": 2,
+        "loss": 1,
+        "positive": {
+          "hits": 23,
+          "correct": 23,
+          "fixed": -1.015625,
+          "dynamic": -0.7864583134651184,
+          "abs": 0.7864583134651184
+        },
+        "negative": {
+          "hits": 20,
+          "correct": 4,
+          "fixed": -1.40625,
+          "dynamic": -1.5520833730697632,
+          "abs": 1.5520833730697632
+        }
+      },
+      "muteHead": {
+        "n": 48,
+        "ok": 33,
+        "win": 20,
+        "loss": 13,
+        "positive": {
+          "hits": 11,
+          "correct": 11,
+          "fixed": -7.0,
+          "dynamic": -7.171875,
+          "abs": 7.171875
+        },
+        "negative": {
+          "hits": 2,
+          "correct": 22,
+          "fixed": -9.083333015441895,
+          "dynamic": -11.046875,
+          "abs": 11.046875
+        }
+      },
+      "muteHead_neighbor": {
+        "n": 48,
+        "ok": 29,
+        "win": 8,
+        "loss": 5,
+        "positive": {
+          "hits": 19,
+          "correct": 19,
+          "fixed": -2.5677082538604736,
+          "dynamic": -2.3072917461395264,
+          "abs": 2.3489582538604736
+        },
+        "negative": {
+          "hits": 14,
+          "correct": 10,
+          "fixed": -3.4114582538604736,
+          "dynamic": -4.057291507720947,
+          "abs": 4.057291507720947
+        }
+      },
+      "original_same": {
+        "n": 48,
+        "ok": 24,
+        "win": 0,
+        "loss": 2,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 0.4479166567325592,
+          "dynamic": 0.5520833134651184,
+          "abs": 1.0208333730697632
+        },
+        "negative": {
+          "hits": 24,
+          "correct": 0,
+          "fixed": 0.703125,
+          "dynamic": 0.5052083134651184,
+          "abs": 1.5885416269302368
+        }
+      },
+      "original_other": {
+        "n": 48,
+        "ok": 25,
+        "win": 0,
+        "loss": 1,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 0.4765625,
+          "dynamic": 0.5989583134651184,
+          "abs": 1.171875
+        },
+        "negative": {
+          "hits": 23,
+          "correct": 1,
+          "fixed": 0.9635416865348816,
+          "dynamic": 0.8645833134651184,
+          "abs": 1.7291666269302368
+        }
+      },
+      "restore_q": {
+        "n": 48,
+        "ok": 36,
+        "win": 10,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 2.0598957538604736,
+          "dynamic": 1.0364583730697632,
+          "abs": 1.609375
+        },
+        "negative": {
+          "hits": 12,
+          "correct": 12,
+          "fixed": -4.174479007720947,
+          "dynamic": -5.09375,
+          "abs": 5.541666507720947
+        }
+      },
+      "clamp19": {
+        "n": 48,
+        "ok": 34,
+        "win": 8,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 1.6770833730697632,
+          "dynamic": 0.9322916865348816,
+          "abs": 1.2447916269302368
+        },
+        "negative": {
+          "hits": 14,
+          "correct": 10,
+          "fixed": -2.71875,
+          "dynamic": -3.140625,
+          "abs": 3.4947917461395264
+        }
+      },
+      "clamp21.12": {
+        "n": 48,
+        "ok": 34,
+        "win": 8,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 1.9895833730697632,
+          "dynamic": 1.0104166269302368,
+          "abs": 1.5208333730697632
+        },
+        "negative": {
+          "hits": 14,
+          "correct": 10,
+          "fixed": -3.4635417461395264,
+          "dynamic": -4.234375,
+          "abs": 4.640625
+        }
+      },
+      "clamp24.6": {
+        "n": 48,
+        "ok": 35,
+        "win": 9,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 2.046875,
+          "dynamic": 1.0,
+          "abs": 1.59375
+        },
+        "negative": {
+          "hits": 13,
+          "correct": 11,
+          "fixed": -3.8854167461395264,
+          "dynamic": -4.78125,
+          "abs": 5.21875
+        }
+      },
+      "clamp27": {
+        "n": 48,
+        "ok": 32,
+        "win": 6,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 1.2109375,
+          "dynamic": 0.765625,
+          "abs": 1.1822916269302368
+        },
+        "negative": {
+          "hits": 16,
+          "correct": 8,
+          "fixed": -2.2760417461395264,
+          "dynamic": -2.703125,
+          "abs": 3.0364582538604736
+        }
+      },
+      "clampLate": {
+        "n": 48,
+        "ok": 26,
+        "win": 0,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 0.0598958320915699,
+          "dynamic": 0.02083333395421505,
+          "abs": 0.0625
+        },
+        "negative": {
+          "hits": 22,
+          "correct": 2,
+          "fixed": -0.0364583320915699,
+          "dynamic": -0.0364583320915699,
+          "abs": 0.046875
+        }
+      },
+      "restore21.12": {
+        "n": 48,
+        "ok": 26,
+        "win": 0,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 0.0598958320915699,
+          "dynamic": 0.02083333395421505,
+          "abs": 0.0520833320915699
+        },
+        "negative": {
+          "hits": 22,
+          "correct": 2,
+          "fixed": -0.0625,
+          "dynamic": -0.0625,
+          "abs": 0.0729166641831398
+        }
+      }
+    },
+    "weights": {
+      "base": {
+        "n": 48,
+        "ok": 26,
+        "win": 0,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 0.0,
+          "dynamic": 0.0,
+          "abs": 0.0
+        },
+        "negative": {
+          "hits": 22,
+          "correct": 2,
+          "fixed": 0.0,
+          "dynamic": 0.0,
+          "abs": 0.0
+        }
+      },
+      "edit": {
+        "n": 48,
+        "ok": 36,
+        "win": 10,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 2.0598957538604736,
+          "dynamic": 1.0364583730697632,
+          "abs": 1.609375
+        },
+        "negative": {
+          "hits": 12,
+          "correct": 12,
+          "fixed": -4.174479007720947,
+          "dynamic": -5.09375,
+          "abs": 5.541666507720947
+        }
+      },
+      "reverse": {
+        "n": 48,
+        "ok": 20,
+        "win": 1,
+        "loss": 7,
+        "positive": {
+          "hits": 19,
+          "correct": 19,
+          "fixed": -4.223958492279053,
+          "dynamic": -4.078125,
+          "abs": 4.161458492279053
+        },
+        "negative": {
+          "hits": 23,
+          "correct": 1,
+          "fixed": 2.6953125,
+          "dynamic": 2.2604167461395264,
+          "abs": 3.5208332538604736
+        }
+      },
+      "neighbor_same": {
+        "n": 48,
+        "ok": 32,
+        "win": 6,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 1.2317708730697632,
+          "dynamic": 0.625,
+          "abs": 0.8333333134651184
+        },
+        "negative": {
+          "hits": 16,
+          "correct": 8,
+          "fixed": -2.265625,
+          "dynamic": -2.6458332538604736,
+          "abs": 2.9166667461395264
+        }
+      },
+      "erase_left": {
+        "n": 48,
+        "ok": 24,
+        "win": 0,
+        "loss": 2,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 1.7994791269302368,
+          "dynamic": 1.4010416269302368,
+          "abs": 1.4322916269302368
+        },
+        "negative": {
+          "hits": 24,
+          "correct": 0,
+          "fixed": 2.9635417461395264,
+          "dynamic": 2.6875,
+          "abs": 2.6875
+        }
+      },
+      "erase_right": {
+        "n": 48,
+        "ok": 26,
+        "win": 0,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": -0.0572916679084301,
+          "dynamic": -0.03125,
+          "abs": 0.1041666641831398
+        },
+        "negative": {
+          "hits": 22,
+          "correct": 2,
+          "fixed": 0.0625,
+          "dynamic": 0.0625,
+          "abs": 0.1041666641831398
+        }
+      },
+      "neighbor_native": {
+        "n": 48,
+        "ok": 30,
+        "win": 4,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 0.921875,
+          "dynamic": 0.5260416865348816,
+          "abs": 0.6302083134651184
+        },
+        "negative": {
+          "hits": 18,
+          "correct": 6,
+          "fixed": -2.0260417461395264,
+          "dynamic": -2.28125,
+          "abs": 2.5
+        }
+      },
+      "permutation0": {
+        "n": 48,
+        "ok": 33,
+        "win": 7,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": -1.2942708730697632,
+          "dynamic": -1.015625,
+          "abs": 1.0260416269302368
+        },
+        "negative": {
+          "hits": 15,
+          "correct": 9,
+          "fixed": -2.734375,
+          "dynamic": -2.9114582538604736,
+          "abs": 2.9114582538604736
+        }
+      },
+      "permutation1": {
+        "n": 48,
+        "ok": 34,
+        "win": 8,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 0.3645833432674408,
+          "dynamic": 0.5260416865348816,
+          "abs": 1.046875
+        },
+        "negative": {
+          "hits": 14,
+          "correct": 10,
+          "fixed": -4.802083492279053,
+          "dynamic": -5.244791507720947,
+          "abs": 5.484375
+        }
+      },
+      "permutation2": {
+        "n": 48,
+        "ok": 26,
+        "win": 0,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": -0.65625,
+          "dynamic": -0.4583333432674408,
+          "abs": 0.53125
+        },
+        "negative": {
+          "hits": 22,
+          "correct": 2,
+          "fixed": -0.4583333432674408,
+          "dynamic": -0.4583333432674408,
+          "abs": 0.53125
+        }
+      },
+      "permutation3": {
+        "n": 48,
+        "ok": 21,
+        "win": 0,
+        "loss": 5,
+        "positive": {
+          "hits": 21,
+          "correct": 21,
+          "fixed": -2.6901042461395264,
+          "dynamic": -2.484375,
+          "abs": 2.5260417461395264
+        },
+        "negative": {
+          "hits": 24,
+          "correct": 0,
+          "fixed": 0.5989583134651184,
+          "dynamic": 0.5416666865348816,
+          "abs": 1.1458333730697632
+        }
+      },
+      "permutation4": {
+        "n": 48,
+        "ok": 36,
+        "win": 10,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 1.5572916269302368,
+          "dynamic": 1.3177083730697632,
+          "abs": 1.4010416269302368
+        },
+        "negative": {
+          "hits": 12,
+          "correct": 12,
+          "fixed": -6.40625,
+          "dynamic": -7.182291507720947,
+          "abs": 7.598958492279053
+        }
+      },
+      "permutation5": {
+        "n": 48,
+        "ok": 33,
+        "win": 7,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 0.3984375,
+          "dynamic": 0.3802083432674408,
+          "abs": 0.671875
+        },
+        "negative": {
+          "hits": 15,
+          "correct": 9,
+          "fixed": -3.4895832538604736,
+          "dynamic": -3.6614582538604736,
+          "abs": 3.7760417461395264
+        }
+      },
+      "permutation6": {
+        "n": 48,
+        "ok": 34,
+        "win": 8,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 1.9244791269302368,
+          "dynamic": 1.4166666269302368,
+          "abs": 1.4791666269302368
+        },
+        "negative": {
+          "hits": 14,
+          "correct": 10,
+          "fixed": -4.161458492279053,
+          "dynamic": -4.671875,
+          "abs": 5.067708492279053
+        }
+      },
+      "permutation7": {
+        "n": 48,
+        "ok": 18,
+        "win": 2,
+        "loss": 10,
+        "positive": {
+          "hits": 15,
+          "correct": 15,
+          "fixed": -4.770833492279053,
+          "dynamic": -4.854166507720947,
+          "abs": 4.916666507720947
+        },
+        "negative": {
+          "hits": 21,
+          "correct": 3,
+          "fixed": -0.6302083134651184,
+          "dynamic": -0.6666666865348816,
+          "abs": 1.9375
+        }
+      },
+      "permutation8": {
+        "n": 48,
+        "ok": 22,
+        "win": 0,
+        "loss": 4,
+        "positive": {
+          "hits": 22,
+          "correct": 22,
+          "fixed": -2.2421875,
+          "dynamic": -1.703125,
+          "abs": 1.734375
+        },
+        "negative": {
+          "hits": 24,
+          "correct": 0,
+          "fixed": 0.453125,
+          "dynamic": 0.4375,
+          "abs": 1.1666666269302368
+        }
+      },
+      "permutation9": {
+        "n": 48,
+        "ok": 28,
+        "win": 2,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": -0.859375,
+          "dynamic": -0.7135416865348816,
+          "abs": 0.7552083134651184
+        },
+        "negative": {
+          "hits": 20,
+          "correct": 4,
+          "fixed": -1.0,
+          "dynamic": -1.046875,
+          "abs": 1.1302083730697632
+        }
+      },
+      "permutation10": {
+        "n": 48,
+        "ok": 15,
+        "win": 1,
+        "loss": 12,
+        "positive": {
+          "hits": 14,
+          "correct": 14,
+          "fixed": -5.411458492279053,
+          "dynamic": -5.520833492279053,
+          "abs": 5.614583492279053
+        },
+        "negative": {
+          "hits": 23,
+          "correct": 1,
+          "fixed": 2.6796875,
+          "dynamic": 2.2864582538604736,
+          "abs": 3.5572917461395264
+        }
+      },
+      "permutation11": {
+        "n": 48,
+        "ok": 33,
+        "win": 7,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": 0.4921875,
+          "dynamic": 0.5208333134651184,
+          "abs": 0.8020833134651184
+        },
+        "negative": {
+          "hits": 15,
+          "correct": 9,
+          "fixed": -2.625,
+          "dynamic": -2.6979167461395264,
+          "abs": 2.75
+        }
+      },
+      "permutation12": {
+        "n": 48,
+        "ok": 31,
+        "win": 5,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": -0.3776041567325592,
+          "dynamic": -0.2552083432674408,
+          "abs": 0.546875
+        },
+        "negative": {
+          "hits": 17,
+          "correct": 7,
+          "fixed": -1.9895833730697632,
+          "dynamic": -2.0729167461395264,
+          "abs": 2.1354167461395264
+        }
+      },
+      "permutation13": {
+        "n": 48,
+        "ok": 23,
+        "win": 0,
+        "loss": 3,
+        "positive": {
+          "hits": 22,
+          "correct": 22,
+          "fixed": -2.0026042461395264,
+          "dynamic": -1.71875,
+          "abs": 1.7604166269302368
+        },
+        "negative": {
+          "hits": 23,
+          "correct": 1,
+          "fixed": -0.1510416716337204,
+          "dynamic": -0.1510416716337204,
+          "abs": 0.9322916865348816
+        }
+      },
+      "permutation14": {
+        "n": 48,
+        "ok": 34,
+        "win": 8,
+        "loss": 0,
+        "positive": {
+          "hits": 24,
+          "correct": 24,
+          "fixed": -0.4713541567325592,
+          "dynamic": -0.375,
+          "abs": 0.9270833134651184
+        },
+        "negative": {
+          "hits": 14,
+          "correct": 10,
+          "fixed": -4.442708492279053,
+          "dynamic": -4.723958492279053,
+          "abs": 4.890625
+        }
+      },
+      "permutation15": {
+        "n": 48,
+        "ok": 15,
+        "win": 1,
+        "loss": 12,
+        "positive": {
+          "hits": 14,
+          "correct": 14,
+          "fixed": -4.6953125,
+          "dynamic": -4.776041507720947,
+          "abs": 4.828125
+        },
+        "negative": {
+          "hits": 23,
+          "correct": 1,
+          "fixed": 0.9270833134651184,
+          "dynamic": 0.8541666865348816,
+          "abs": 2.3958332538604736
+        }
+      }
+    },
+    "tag": "unless-dev-1",
+    "restore_logits_bitwise": true,
+    "other_queries_bitwise": true,
+    "read": [
+      1.0136518478393555,
+      -0.7410473823547363,
+      1.614483118057251,
+      -1.0721485614776611,
+      0.4958459436893463,
+      -0.37280845642089844,
+      1.0020804405212402,
+      -1.2265889644622803,
+      1.3283493518829346,
+      -0.521551787853241,
+      0.29877495765686035,
+      0.6620714664459229,
+      0.41420286893844604,
+      -0.9108656048774719,
+      0.5388015508651733,
+      -0.2437276840209961,
+      -0.009105384349822998,
+      -0.539071798324585,
+      1.0440529584884644,
+      0.1750074028968811,
+      -0.03146141767501831,
+      -0.08133327960968018,
+      1.0106055736541748,
+      -0.19719016551971436,
+      0.9805932641029358,
+      -0.4269033670425415,
+      1.2182214260101318,
+      -0.7153258323669434,
+      0.3251708745956421,
+      -1.5415555238723755,
+      0.8437803387641907,
+      -1.7155272960662842,
+      1.2571724653244019,
+      -0.2305126190185547,
+      1.5441683530807495,
+      -0.36285531520843506,
+      0.5442461371421814,
+      -1.107491135597229,
+      0.5274129509925842,
+      -0.7236484289169312,
+      1.3128721714019775,
+      -0.3072878122329712,
+      1.450535535812378,
+      -0.23484796285629272,
+      1.1397916078567505,
+      -0.3081531524658203,
+      0.561407208442688,
+      0.06089437007904053
+    ],
+    "permutation_range": [
+      15,
+      36
+    ]
+  }
+}

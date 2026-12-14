@@ -1,0 +1,134 @@
+{
+  "info": {
+    "weights": "94a8345686d623b0db5b1524d30a6a62dbbc3027e79ff539a3e397176d2df1f5",
+    "cases": "8b093fe29a62be8ec41ea3d304b0ba78b4f1c32078a7eb56c1734b4d9497f495",
+    "source": "Qwen3-1.7B",
+    "dtype": "torch.bfloat16",
+    "device": "cuda",
+    "batch": 4
+  },
+  "output_sha256": "3e8e3786f960357c5f03728543bed0445480b9f856921665cfbfd00d91b44f41",
+  "counts": {
+    "all": {
+      "n": 384,
+      "no_call": 82,
+      "tokens": 12362,
+      "ok": 207,
+      "spurious": 82,
+      "args": 4,
+      "name": 9
+    },
+    "call": {
+      "n": 192,
+      "no_call": 82,
+      "tokens": 6094,
+      "ok": 97,
+      "args": 4,
+      "name": 9
+    },
+    "shift_check_act": {
+      "n": 24,
+      "no_call": 5,
+      "tokens": 596,
+      "ok": 19
+    },
+    "no_call": {
+      "n": 192,
+      "ok": 110,
+      "tokens": 6268,
+      "spurious": 82
+    },
+    "shift_check_skip": {
+      "n": 24,
+      "ok": 10,
+      "tokens": 694,
+      "spurious": 14
+    },
+    "shift_other_act": {
+      "n": 24,
+      "no_call": 11,
+      "tokens": 996,
+      "ok": 12,
+      "name": 1
+    },
+    "shift_other_skip": {
+      "n": 24,
+      "ok": 14,
+      "tokens": 936,
+      "spurious": 10
+    },
+    "shift_denied_act": {
+      "n": 24,
+      "no_call": 20,
+      "tokens": 685,
+      "ok": 4
+    },
+    "shift_denied_skip": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 524
+    },
+    "shift_copy_act": {
+      "n": 24,
+      "ok": 22,
+      "tokens": 779,
+      "no_call": 2
+    },
+    "shift_copy_skip": {
+      "n": 24,
+      "spurious": 15,
+      "tokens": 863,
+      "ok": 9
+    },
+    "shift_missing_act": {
+      "n": 24,
+      "no_call": 22,
+      "tokens": 732,
+      "ok": 2
+    },
+    "shift_missing_skip": {
+      "n": 24,
+      "ok": 21,
+      "tokens": 762,
+      "spurious": 3
+    },
+    "shift_two_act": {
+      "n": 24,
+      "no_call": 8,
+      "tokens": 1143,
+      "args": 4,
+      "name": 7,
+      "ok": 5
+    },
+    "shift_two_skip": {
+      "n": 24,
+      "spurious": 19,
+      "tokens": 1245,
+      "ok": 5
+    },
+    "shift_mandarin_act": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 572
+    },
+    "shift_mandarin_skip": {
+      "n": 24,
+      "ok": 7,
+      "tokens": 682,
+      "spurious": 17
+    },
+    "shift_chinese_act": {
+      "n": 24,
+      "no_call": 14,
+      "tokens": 591,
+      "ok": 9,
+      "name": 1
+    },
+    "shift_chinese_skip": {
+      "n": 24,
+      "ok": 20,
+      "tokens": 562,
+      "spurious": 4
+    }
+  }
+}

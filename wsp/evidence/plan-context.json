@@ -1,0 +1,122 @@
+{
+  "mismatch.16": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "mismatch.16",
+      "scale": 0.5
+    }
+  ],
+  "mismatch.20": [
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "mismatch.20",
+      "scale": 0.5
+    }
+  ],
+  "mismatch.23": [
+    {
+      "op": "mlp",
+      "layer": 23,
+      "name": "mismatch.23",
+      "scale": 0.5
+    }
+  ],
+  "missing.16": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "missing.16",
+      "scale": 0.5
+    }
+  ],
+  "missing.20": [
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "missing.20",
+      "scale": 0.5
+    }
+  ],
+  "missing.23": [
+    {
+      "op": "mlp",
+      "layer": 23,
+      "name": "missing.23",
+      "scale": 0.5
+    }
+  ],
+  "change.16": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "change.16",
+      "scale": 0.5
+    }
+  ],
+  "change.20": [
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "change.20",
+      "scale": 0.5
+    }
+  ],
+  "change.23": [
+    {
+      "op": "mlp",
+      "layer": 23,
+      "name": "change.23",
+      "scale": 0.5
+    }
+  ],
+  "next.16": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "next.16",
+      "scale": 0.5
+    }
+  ],
+  "next.20": [
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "next.20",
+      "scale": 0.5
+    }
+  ],
+  "next.23": [
+    {
+      "op": "mlp",
+      "layer": 23,
+      "name": "next.23",
+      "scale": 0.5
+    }
+  ],
+  "omit.16": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "omit.16",
+      "scale": 0.5
+    }
+  ],
+  "omit.20": [
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "omit.20",
+      "scale": 0.5
+    }
+  ],
+  "omit.23": [
+    {
+      "op": "mlp",
+      "layer": 23,
+      "name": "omit.23",
+      "scale": 0.5
+    }
+  ]
+}

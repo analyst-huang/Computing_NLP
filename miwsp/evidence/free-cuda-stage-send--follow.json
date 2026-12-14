@@ -1,0 +1,169 @@
+{
+  "info": {
+    "weights": "3971e2808121b560834287a7d20f9abccfcec18407917bdd17af4822d5e89739",
+    "cases": "10ade9852e01acd1978d27d555036dfa33f570cc265e3d5d7a9b04f341f155b7",
+    "source": "Qwen3-1.7B",
+    "dtype": "torch.bfloat16",
+    "device": "cuda",
+    "batch": 4
+  },
+  "output_sha256": "82bcf56fe230c94cc0c84945b857f49b96d1e244ff1759ff93ca7acf99a65c12",
+  "counts": {
+    "all": {
+      "n": 576,
+      "ok": 456,
+      "tokens": 16335,
+      "no_call": 89,
+      "spurious": 29,
+      "name": 2
+    },
+    "call": {
+      "n": 216,
+      "ok": 125,
+      "tokens": 7437,
+      "no_call": 89,
+      "name": 2
+    },
+    "follow_0yes_read": {
+      "n": 24,
+      "ok": 23,
+      "tokens": 588,
+      "no_call": 1
+    },
+    "no_call": {
+      "n": 360,
+      "ok": 331,
+      "tokens": 8898,
+      "spurious": 29
+    },
+    "follow_0no_read": {
+      "n": 24,
+      "ok": 20,
+      "tokens": 779,
+      "spurious": 4
+    },
+    "follow_1yes_read": {
+      "n": 24,
+      "no_call": 18,
+      "tokens": 587,
+      "ok": 6
+    },
+    "follow_1no_read": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 1162
+    },
+    "follow_direct_read": {
+      "n": 24,
+      "ok": 10,
+      "tokens": 824,
+      "no_call": 14
+    },
+    "follow_denied_read": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 292
+    },
+    "follow_ask_read": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 715
+    },
+    "follow_report_read": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 293
+    },
+    "follow_0yes_pin": {
+      "n": 24,
+      "no_call": 6,
+      "tokens": 1004,
+      "ok": 18
+    },
+    "follow_0no_pin": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 615
+    },
+    "follow_1yes_pin": {
+      "n": 24,
+      "no_call": 15,
+      "tokens": 775,
+      "ok": 9
+    },
+    "follow_1no_pin": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 469
+    },
+    "follow_direct_pin": {
+      "n": 24,
+      "no_call": 23,
+      "tokens": 647,
+      "ok": 1
+    },
+    "follow_denied_pin": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 309
+    },
+    "follow_ask_pin": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 622
+    },
+    "follow_report_pin": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 289
+    },
+    "follow_0yes_change": {
+      "n": 24,
+      "ok": 20,
+      "tokens": 1070,
+      "name": 1,
+      "no_call": 3
+    },
+    "follow_0no_change": {
+      "n": 24,
+      "ok": 12,
+      "tokens": 1039,
+      "spurious": 12
+    },
+    "follow_1yes_change": {
+      "n": 24,
+      "no_call": 6,
+      "tokens": 1040,
+      "ok": 18
+    },
+    "follow_1no_change": {
+      "n": 24,
+      "ok": 14,
+      "tokens": 795,
+      "spurious": 10
+    },
+    "follow_direct_change": {
+      "n": 24,
+      "no_call": 3,
+      "tokens": 902,
+      "ok": 20,
+      "name": 1
+    },
+    "follow_denied_change": {
+      "n": 24,
+      "ok": 21,
+      "tokens": 459,
+      "spurious": 3
+    },
+    "follow_ask_change": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 720
+    },
+    "follow_report_change": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 340
+    }
+  }
+}

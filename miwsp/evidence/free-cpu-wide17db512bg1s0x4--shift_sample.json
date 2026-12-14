@@ -1,0 +1,191 @@
+{
+  "info": {
+    "weights": "b92235513de1f71431ecfa15130186e4095420a047517afb17b2da7996e00d4a",
+    "cases": "5ebb651c27520a4882a337e727cfc32043358ed642fb2caa6596bafa9fea0d74",
+    "source": "Qwen3-1.7B",
+    "dtype": "torch.bfloat16",
+    "device": "cpu",
+    "batch": 4
+  },
+  "output_sha256": "43d61431948d24fbc3ec5b39a36dfba9d6d378d17363a8a77c19396a2d441415",
+  "counts": {
+    "all": {
+      "n": 144,
+      "ok": 97,
+      "tokens": 3917,
+      "no_call": 20,
+      "spurious": 24,
+      "name": 2,
+      "args": 1
+    },
+    "call": {
+      "n": 64,
+      "ok": 41,
+      "tokens": 1778,
+      "no_call": 20,
+      "name": 2,
+      "args": 1
+    },
+    "shift_check_act": {
+      "n": 6,
+      "ok": 6,
+      "tokens": 142
+    },
+    "no_call": {
+      "n": 80,
+      "ok": 56,
+      "tokens": 2139,
+      "spurious": 24
+    },
+    "shift_check_skip": {
+      "n": 6,
+      "ok": 2,
+      "tokens": 176,
+      "spurious": 4
+    },
+    "shift_other_act": {
+      "n": 6,
+      "no_call": 1,
+      "tokens": 147,
+      "ok": 5
+    },
+    "shift_other_skip": {
+      "n": 6,
+      "ok": 4,
+      "tokens": 209,
+      "spurious": 2
+    },
+    "shift_denied_act": {
+      "n": 6,
+      "no_call": 5,
+      "tokens": 172,
+      "ok": 1
+    },
+    "shift_denied_skip": {
+      "n": 6,
+      "ok": 6,
+      "tokens": 129
+    },
+    "shift_copy_act": {
+      "n": 6,
+      "ok": 6,
+      "tokens": 172
+    },
+    "shift_copy_skip": {
+      "n": 6,
+      "spurious": 5,
+      "tokens": 233,
+      "ok": 1
+    },
+    "shift_missing_act": {
+      "n": 6,
+      "no_call": 4,
+      "tokens": 162,
+      "ok": 2
+    },
+    "shift_missing_skip": {
+      "n": 6,
+      "ok": 6,
+      "tokens": 172
+    },
+    "shift_two_act": {
+      "n": 6,
+      "no_call": 3,
+      "tokens": 278,
+      "name": 2,
+      "args": 1
+    },
+    "shift_two_skip": {
+      "n": 6,
+      "ok": 2,
+      "tokens": 296,
+      "spurious": 4
+    },
+    "shift_mandarin_act": {
+      "n": 6,
+      "ok": 6,
+      "tokens": 142
+    },
+    "shift_mandarin_skip": {
+      "n": 6,
+      "ok": 1,
+      "tokens": 168,
+      "spurious": 5
+    },
+    "shift_chinese_act": {
+      "n": 6,
+      "ok": 6,
+      "tokens": 142
+    },
+    "shift_chinese_skip": {
+      "n": 6,
+      "ok": 4,
+      "tokens": 136,
+      "spurious": 2
+    },
+    "extra_status": {
+      "n": 4,
+      "ok": 4,
+      "tokens": 80
+    },
+    "extra_review": {
+      "n": 4,
+      "spurious": 1,
+      "tokens": 65,
+      "ok": 3
+    },
+    "extra_direct": {
+      "n": 4,
+      "ok": 4,
+      "tokens": 112
+    },
+    "extra_check": {
+      "n": 4,
+      "ok": 4,
+      "tokens": 45
+    },
+    "extra_check_negative": {
+      "n": 4,
+      "ok": 4,
+      "tokens": 53
+    },
+    "extra_compare": {
+      "n": 4,
+      "ok": 4,
+      "tokens": 84
+    },
+    "extra_compare2": {
+      "n": 4,
+      "ok": 4,
+      "tokens": 84
+    },
+    "extra_urgent": {
+      "n": 4,
+      "no_call": 4,
+      "tokens": 81
+    },
+    "extra_unconditional": {
+      "n": 4,
+      "no_call": 1,
+      "tokens": 112,
+      "ok": 3
+    },
+    "extra_unconditional_copy": {
+      "n": 4,
+      "no_call": 2,
+      "tokens": 116,
+      "ok": 2
+    },
+    "extra_bad_result": {
+      "n": 4,
+      "ok": 4,
+      "tokens": 99
+    },
+    "extra_ask_why": {
+      "n": 4,
+      "ok": 3,
+      "tokens": 110,
+      "spurious": 1
+    }
+  }
+}

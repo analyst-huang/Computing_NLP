@@ -1,0 +1,266 @@
+{
+  "args128": {
+    "positive": 384,
+    "negative": 192,
+    "base": {
+      "true_calls": 377,
+      "false_calls": 20,
+      "prior_exact_openings_retained": 271
+    },
+    "edit": {
+      "true_calls": 377,
+      "false_calls": 20,
+      "prior_exact_openings_retained": 271
+    },
+    "baseline_auc": 0.9820759892463684,
+    "edited_auc": 0.9817165732383728,
+    "threshold": 0.0,
+    "matched": {
+      "true_calls": 377,
+      "false_calls": 20,
+      "prior_exact_openings_retained": 271
+    }
+  },
+  "chain": {
+    "positive": 384,
+    "negative": 192,
+    "base": {
+      "true_calls": 377,
+      "false_calls": 20,
+      "prior_exact_openings_retained": 271
+    },
+    "edit": {
+      "true_calls": 376,
+      "false_calls": 13,
+      "prior_exact_openings_retained": 271
+    },
+    "baseline_auc": 0.9820759892463684,
+    "edited_auc": 0.9849175214767456,
+    "threshold": 4.25,
+    "matched": {
+      "true_calls": 366,
+      "false_calls": 13,
+      "prior_exact_openings_retained": 263
+    }
+  },
+  "dense": {
+    "positive": 384,
+    "negative": 192,
+    "base": {
+      "true_calls": 377,
+      "false_calls": 20,
+      "prior_exact_openings_retained": 271
+    },
+    "edit": {
+      "true_calls": 376,
+      "false_calls": 13,
+      "prior_exact_openings_retained": 271
+    },
+    "baseline_auc": 0.9820759892463684,
+    "edited_auc": 0.9846123456954956,
+    "threshold": 4.25,
+    "matched": {
+      "true_calls": 366,
+      "false_calls": 13,
+      "prior_exact_openings_retained": 263
+    }
+  },
+  "empty128": {
+    "positive": 384,
+    "negative": 192,
+    "base": {
+      "true_calls": 377,
+      "false_calls": 20,
+      "prior_exact_openings_retained": 271
+    },
+    "edit": {
+      "true_calls": 377,
+      "false_calls": 20,
+      "prior_exact_openings_retained": 271
+    },
+    "baseline_auc": 0.9820759892463684,
+    "edited_auc": 0.9822726845741272,
+    "threshold": 0.0,
+    "matched": {
+      "true_calls": 377,
+      "false_calls": 20,
+      "prior_exact_openings_retained": 271
+    }
+  },
+  "end128": {
+    "positive": 384,
+    "negative": 192,
+    "base": {
+      "true_calls": 377,
+      "false_calls": 20,
+      "prior_exact_openings_retained": 271
+    },
+    "edit": {
+      "true_calls": 377,
+      "false_calls": 20,
+      "prior_exact_openings_retained": 271
+    },
+    "baseline_auc": 0.9820759892463684,
+    "edited_auc": 0.9821845293045044,
+    "threshold": 0.0,
+    "matched": {
+      "true_calls": 377,
+      "false_calls": 20,
+      "prior_exact_openings_retained": 271
+    }
+  },
+  "explain128": {
+    "positive": 384,
+    "negative": 192,
+    "base": {
+      "true_calls": 377,
+      "false_calls": 20,
+      "prior_exact_openings_retained": 271
+    },
+    "edit": {
+      "true_calls": 376,
+      "false_calls": 14,
+      "prior_exact_openings_retained": 271
+    },
+    "baseline_auc": 0.9820759892463684,
+    "edited_auc": 0.9853583574295044,
+    "threshold": 3.75,
+    "matched": {
+      "true_calls": 368,
+      "false_calls": 14,
+      "prior_exact_openings_retained": 265
+    }
+  },
+  "gate32": {
+    "positive": 384,
+    "negative": 192,
+    "base": {
+      "true_calls": 377,
+      "false_calls": 20,
+      "prior_exact_openings_retained": 271
+    },
+    "edit": {
+      "true_calls": 377,
+      "false_calls": 14,
+      "prior_exact_openings_retained": 271
+    },
+    "baseline_auc": 0.9820759892463684,
+    "edited_auc": 0.9838731288909912,
+    "threshold": 3.75,
+    "matched": {
+      "true_calls": 368,
+      "false_calls": 14,
+      "prior_exact_openings_retained": 265
+    }
+  },
+  "mild": {
+    "positive": 384,
+    "negative": 192,
+    "base": {
+      "true_calls": 377,
+      "false_calls": 20,
+      "prior_exact_openings_retained": 271
+    },
+    "edit": {
+      "true_calls": 376,
+      "false_calls": 13,
+      "prior_exact_openings_retained": 271
+    },
+    "baseline_auc": 0.9820759892463684,
+    "edited_auc": 0.9848293662071228,
+    "threshold": 4.25,
+    "matched": {
+      "true_calls": 366,
+      "false_calls": 13,
+      "prior_exact_openings_retained": 263
+    }
+  },
+  "pair128": {
+    "positive": 384,
+    "negative": 192,
+    "base": {
+      "true_calls": 377,
+      "false_calls": 20,
+      "prior_exact_openings_retained": 271
+    },
+    "edit": {
+      "true_calls": 376,
+      "false_calls": 13,
+      "prior_exact_openings_retained": 271
+    },
+    "baseline_auc": 0.9820759892463684,
+    "edited_auc": 0.9846327304840088,
+    "threshold": 4.25,
+    "matched": {
+      "true_calls": 366,
+      "false_calls": 13,
+      "prior_exact_openings_retained": 263
+    }
+  },
+  "random128": {
+    "positive": 384,
+    "negative": 192,
+    "base": {
+      "true_calls": 377,
+      "false_calls": 20,
+      "prior_exact_openings_retained": 271
+    },
+    "edit": {
+      "true_calls": 377,
+      "false_calls": 21,
+      "prior_exact_openings_retained": 271
+    },
+    "baseline_auc": 0.9820759892463684,
+    "edited_auc": 0.9811943769454956,
+    "threshold": -0.9375,
+    "matched": {
+      "true_calls": 377,
+      "false_calls": 21,
+      "prior_exact_openings_retained": 271
+    }
+  },
+  "three128": {
+    "positive": 384,
+    "negative": 192,
+    "base": {
+      "true_calls": 377,
+      "false_calls": 20,
+      "prior_exact_openings_retained": 271
+    },
+    "edit": {
+      "true_calls": 376,
+      "false_calls": 13,
+      "prior_exact_openings_retained": 271
+    },
+    "baseline_auc": 0.9820759892463684,
+    "edited_auc": 0.9847751259803772,
+    "threshold": 4.25,
+    "matched": {
+      "true_calls": 366,
+      "false_calls": 13,
+      "prior_exact_openings_retained": 263
+    }
+  },
+  "three32": {
+    "positive": 384,
+    "negative": 192,
+    "base": {
+      "true_calls": 377,
+      "false_calls": 20,
+      "prior_exact_openings_retained": 271
+    },
+    "edit": {
+      "true_calls": 377,
+      "false_calls": 14,
+      "prior_exact_openings_retained": 271
+    },
+    "baseline_auc": 0.9820759892463684,
+    "edited_auc": 0.9837578535079956,
+    "threshold": 3.75,
+    "matched": {
+      "true_calls": 368,
+      "false_calls": 14,
+      "prior_exact_openings_retained": 265
+    }
+  }
+}

@@ -1,0 +1,310 @@
+{
+  "description": "Handwritten construction data for the selected recipe. Independent generated-response panels exclude simulator sessions, extra exploratory probes, and plain text checks.",
+  "sets": {
+    "design": {
+      "questions": 288,
+      "applicable": 192,
+      "distinct_prompts": 288,
+      "distinct_histories": 240,
+      "distinct_tools": 60,
+      "ordered_id_prompt_and_reference_sha256": "d3f8e6d627adf24fb33e1b8dd80a7b31b50c77621639ff66223c8a47c76e05f5"
+    },
+    "empty_design": {
+      "questions": 72,
+      "applicable": 72,
+      "distinct_prompts": 72,
+      "distinct_histories": 60,
+      "distinct_tools": 36,
+      "ordered_id_prompt_and_reference_sha256": "4fde51bd998abaa5a3b69346d10db139d6a36d0b8097342ddfed531a2f5a4003"
+    },
+    "slot_design": {
+      "questions": 144,
+      "applicable": 72,
+      "distinct_prompts": 144,
+      "distinct_histories": 96,
+      "distinct_tools": 36,
+      "ordered_id_prompt_and_reference_sha256": "a0eecdfc15274d28ff8f6f9a0ce85f13f2360676d55d6999effb9f5c83399eef"
+    },
+    "wait_design": {
+      "questions": 120,
+      "applicable": 96,
+      "distinct_prompts": 120,
+      "distinct_histories": 120,
+      "distinct_tools": 36,
+      "ordered_id_prompt_and_reference_sha256": "28f63cf76f11814c8030ed3530643b8591c675e6f0c9446ea0c000215bde4762"
+    },
+    "construction": {
+      "questions": 624,
+      "applicable": 432,
+      "distinct_prompts": 624,
+      "distinct_histories": 516,
+      "distinct_tools": 132,
+      "ordered_id_prompt_and_reference_sha256": "5287ac52c81fa740433b2fe926f6c981a0760d13468299e22cbf0d04a2ccb30e"
+    },
+    "xdev": {
+      "questions": 576,
+      "applicable": 384,
+      "distinct_prompts": 576,
+      "distinct_histories": 576,
+      "distinct_tools": 980,
+      "ordered_id_prompt_and_reference_sha256": "f3513d933d8e5fe2e269c5dfa360fda2f1272b89192a268a36e21dbf53a0371b"
+    },
+    "dev": {
+      "questions": 180,
+      "applicable": 84,
+      "distinct_prompts": 180,
+      "distinct_histories": 132,
+      "distinct_tools": 24,
+      "ordered_id_prompt_and_reference_sha256": "fe99e69cf58866349343f3f51356854c8f27a28d88260d6062f269b36a0bf864"
+    },
+    "flow": {
+      "questions": 96,
+      "applicable": 48,
+      "distinct_prompts": 96,
+      "distinct_histories": 88,
+      "distinct_tools": 24,
+      "ordered_id_prompt_and_reference_sha256": "c1284ceabe4556bd3bf8e2017deefbb6a92e3e2a1320daa1721062e7c5997821"
+    },
+    "mix": {
+      "questions": 60,
+      "applicable": 40,
+      "distinct_prompts": 60,
+      "distinct_histories": 30,
+      "distinct_tools": 10,
+      "ordered_id_prompt_and_reference_sha256": "5c958507d3ea1780c3d6dbee660d66c357c79c197a0449186f184d1be1e1db89"
+    },
+    "arg": {
+      "questions": 108,
+      "applicable": 108,
+      "distinct_prompts": 108,
+      "distinct_histories": 108,
+      "distinct_tools": 48,
+      "ordered_id_prompt_and_reference_sha256": "0d104e37d216e9f75ec154964912fbae3d8fc406570e5703858a4b848988189d"
+    },
+    "slot_dev": {
+      "questions": 144,
+      "applicable": 72,
+      "distinct_prompts": 144,
+      "distinct_histories": 96,
+      "distinct_tools": 36,
+      "ordered_id_prompt_and_reference_sha256": "fc6cfb6c3959b4e9aa914a91ec50bf4e059e212050a508f813274064e0c482d3"
+    },
+    "empty_dev": {
+      "questions": 72,
+      "applicable": 72,
+      "distinct_prompts": 72,
+      "distinct_histories": 60,
+      "distinct_tools": 36,
+      "ordered_id_prompt_and_reference_sha256": "f6c731d3c65fdd62d38376fe744d38542c2c256a4d15e78b2f034237adb28f4d"
+    },
+    "bundle_dev": {
+      "questions": 144,
+      "applicable": 120,
+      "distinct_prompts": 144,
+      "distinct_histories": 138,
+      "distinct_tools": 39,
+      "ordered_id_prompt_and_reference_sha256": "c244d7bf2d48c94a7f55ea2f4fd6275f314b41950f9d30584862ad6a5187a18b"
+    },
+    "dep_dev": {
+      "questions": 96,
+      "applicable": 96,
+      "distinct_prompts": 96,
+      "distinct_histories": 72,
+      "distinct_tools": 60,
+      "ordered_id_prompt_and_reference_sha256": "8decc4823aa45e58c50f717a281a2febf2064e593bcda61ac6870d0a70ae1ba4"
+    },
+    "wait_dev": {
+      "questions": 108,
+      "applicable": 84,
+      "distinct_prompts": 108,
+      "distinct_histories": 108,
+      "distinct_tools": 36,
+      "ordered_id_prompt_and_reference_sha256": "46dc04ca9a3840ae6fd8b592e76feed8524dc69ba47982da9ccfe201f3902035"
+    },
+    "if_dev": {
+      "questions": 96,
+      "applicable": 48,
+      "distinct_prompts": 96,
+      "distinct_histories": 96,
+      "distinct_tools": 36,
+      "ordered_id_prompt_and_reference_sha256": "0654ac459166b5ef95b3b8f5a5c9a4e422e80e29b7da7f1c2dbd8a13a9c7b145"
+    },
+    "polarity_dev": {
+      "questions": 128,
+      "applicable": 88,
+      "distinct_prompts": 128,
+      "distinct_histories": 128,
+      "distinct_tools": 24,
+      "ordered_id_prompt_and_reference_sha256": "aca721c54aa00b98e1ea42aa6af3d1b0adb454234b987ef315df104ecf83c1bb"
+    },
+    "prod_dev": {
+      "questions": 192,
+      "applicable": 96,
+      "distinct_prompts": 192,
+      "distinct_histories": 192,
+      "distinct_tools": 36,
+      "ordered_id_prompt_and_reference_sha256": "193162a271562bf8d33bdc42b006701bbfcfa548fb89c6e6b4b5f5af870312de"
+    },
+    "development": {
+      "questions": 2000,
+      "applicable": 1340,
+      "distinct_prompts": 2000,
+      "distinct_histories": 1824,
+      "distinct_tools": 1258,
+      "ordered_id_prompt_and_reference_sha256": "05ad019a55c00104cfcaf179710b6027d33472b5ee11e7ff8d9c7569ad6d7106"
+    },
+    "xtest": {
+      "questions": 480,
+      "applicable": 320,
+      "distinct_prompts": 480,
+      "distinct_histories": 480,
+      "distinct_tools": 840,
+      "ordered_id_prompt_and_reference_sha256": "2026e787e505cf5a3a6aae6c6c9321920d99ba510d0ded335b4a34c2d9cf7836"
+    },
+    "hold": {
+      "questions": 180,
+      "applicable": 84,
+      "distinct_prompts": 180,
+      "distinct_histories": 132,
+      "distinct_tools": 24,
+      "ordered_id_prompt_and_reference_sha256": "e2a34e9364b08ed5984f1eb90cb3d9400677a159a059e20fa05b2c75621164f7"
+    },
+    "flow_hold": {
+      "questions": 96,
+      "applicable": 48,
+      "distinct_prompts": 96,
+      "distinct_histories": 88,
+      "distinct_tools": 24,
+      "ordered_id_prompt_and_reference_sha256": "b59d893ae082882adfc25bf0c8f8718df36ad0483091a1e49d008da6d04341ee"
+    },
+    "mix_hold": {
+      "questions": 60,
+      "applicable": 40,
+      "distinct_prompts": 60,
+      "distinct_histories": 30,
+      "distinct_tools": 10,
+      "ordered_id_prompt_and_reference_sha256": "a249724711f7b4122057b791d1c0eb06b980d1d63c97c2fa660f4c7806d9ca68"
+    },
+    "arg_hold": {
+      "questions": 108,
+      "applicable": 108,
+      "distinct_prompts": 108,
+      "distinct_histories": 108,
+      "distinct_tools": 48,
+      "ordered_id_prompt_and_reference_sha256": "6fbdb9883508a7c3c6a2be21550ec34986f403f44c5ceed278737988fd9e32e6"
+    },
+    "slot_hold": {
+      "questions": 144,
+      "applicable": 72,
+      "distinct_prompts": 144,
+      "distinct_histories": 96,
+      "distinct_tools": 36,
+      "ordered_id_prompt_and_reference_sha256": "3ff60694c8de8ace0cbbc07dc439768bf2e056fb9783a5189ea27b0fffe3267b"
+    },
+    "empty_hold": {
+      "questions": 72,
+      "applicable": 72,
+      "distinct_prompts": 72,
+      "distinct_histories": 60,
+      "distinct_tools": 36,
+      "ordered_id_prompt_and_reference_sha256": "5b62200bb6e7785b67b2fe859fde6afa1c1a0d0d70ab7d7092c1db99b618dbd4"
+    },
+    "bundle_hold": {
+      "questions": 144,
+      "applicable": 120,
+      "distinct_prompts": 144,
+      "distinct_histories": 138,
+      "distinct_tools": 39,
+      "ordered_id_prompt_and_reference_sha256": "b359435ef9986e9e5f0baa2929ca08aebb63a13d8ef4ecbcee437e5538090e28"
+    },
+    "dep_hold": {
+      "questions": 96,
+      "applicable": 96,
+      "distinct_prompts": 96,
+      "distinct_histories": 72,
+      "distinct_tools": 60,
+      "ordered_id_prompt_and_reference_sha256": "ba13d850d987fae35d73efff1c2aa959b77251331436b8f40d7d9e0b6cabf568"
+    },
+    "wait_hold": {
+      "questions": 108,
+      "applicable": 84,
+      "distinct_prompts": 108,
+      "distinct_histories": 108,
+      "distinct_tools": 36,
+      "ordered_id_prompt_and_reference_sha256": "0d19f25e1622dfe27fb449763a99660fc18f00a1ec571d5c63b2089561f8b9e6"
+    },
+    "if_hold": {
+      "questions": 96,
+      "applicable": 48,
+      "distinct_prompts": 96,
+      "distinct_histories": 96,
+      "distinct_tools": 36,
+      "ordered_id_prompt_and_reference_sha256": "fc99cd68ad2da9f66e98848d5a17b3b817cee9aa059dee57dc2760f8412d216f"
+    },
+    "polarity_hold": {
+      "questions": 128,
+      "applicable": 88,
+      "distinct_prompts": 128,
+      "distinct_histories": 128,
+      "distinct_tools": 24,
+      "ordered_id_prompt_and_reference_sha256": "0c14bb3a336c0cc046cce743ee8d34898a0c04a0abe6d9a4713a68c4a9fe1602"
+    },
+    "prod_hold": {
+      "questions": 192,
+      "applicable": 96,
+      "distinct_prompts": 192,
+      "distinct_histories": 192,
+      "distinct_tools": 36,
+      "ordered_id_prompt_and_reference_sha256": "499beb44e43464d6eb98165c8eb675657a5908ebfc6bd97a8cc5a2d61f6d1adf"
+    },
+    "transfer": {
+      "questions": 1904,
+      "applicable": 1276,
+      "distinct_prompts": 1904,
+      "distinct_histories": 1728,
+      "distinct_tools": 1118,
+      "ordered_id_prompt_and_reference_sha256": "08667ecbdfbde0f317a55dcff407505d24249857328df521155a116aa56d8dba"
+    }
+  },
+  "overlap": {
+    "construction vs development": {
+      "prompts": 0,
+      "histories": 0,
+      "tools": 0
+    },
+    "construction vs transfer": {
+      "prompts": 0,
+      "histories": 0,
+      "tools": 0
+    },
+    "development vs transfer": {
+      "prompts": 0,
+      "histories": 6,
+      "tools": 0
+    },
+    "xdev vs xtest": {
+      "prompts": 0,
+      "histories": 0,
+      "tools": 0
+    }
+  },
+  "repeated_history_cases": {
+    "count": 12,
+    "sha256": "48bf27c4d854ffc7edefd7fb82e45e11e2fa1aae1c075085e47f048cb6e2c093",
+    "by_set": {
+      "xtest": 0,
+      "hold": 0,
+      "flow_hold": 0,
+      "mix_hold": 0,
+      "arg_hold": 0,
+      "slot_hold": 0,
+      "empty_hold": 0,
+      "bundle_hold": 12,
+      "dep_hold": 0,
+      "wait_hold": 0,
+      "if_hold": 0,
+      "polarity_hold": 0,
+      "prod_hold": 0
+    }
+  }
+}

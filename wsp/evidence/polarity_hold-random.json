@@ -1,0 +1,144 @@
+{
+  "ALL": {
+    "total": 128,
+    "ok": 88,
+    "first": 56,
+    "any": 62,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 4606,
+    "too_many": 7,
+    "name": 1,
+    "no_call": 29,
+    "spurious": 3
+  },
+  "ALL+": {
+    "total": 88,
+    "ok": 51,
+    "first": 55,
+    "any": 59,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 3252,
+    "too_many": 7,
+    "name": 1,
+    "no_call": 29
+  },
+  "ALL-": {
+    "total": 40,
+    "ok": 37,
+    "first": 1,
+    "any": 3,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 1354,
+    "spurious": 3
+  },
+  "before_comparison": {
+    "total": 16,
+    "ok": 13,
+    "first": 16,
+    "any": 16,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 447,
+    "too_many": 2,
+    "name": 1
+  },
+  "copy": {
+    "total": 8,
+    "too_many": 5,
+    "first": 8,
+    "any": 8,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 358,
+    "ok": 3
+  },
+  "copy_ready": {
+    "total": 8,
+    "ok": 6,
+    "first": 4,
+    "any": 6,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 327,
+    "no_call": 2
+  },
+  "explicit_pair": {
+    "total": 8,
+    "ok": 8,
+    "first": 8,
+    "any": 8,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 455
+  },
+  "independent": {
+    "total": 8,
+    "ok": 8,
+    "first": 8,
+    "any": 8,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 390
+  },
+  "inspect_only": {
+    "total": 8,
+    "ok": 8,
+    "first": 0,
+    "any": 0,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 159
+  },
+  "read_pair": {
+    "total": 8,
+    "ok": 8,
+    "first": 8,
+    "any": 8,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 390
+  },
+  "unless_act": {
+    "total": 16,
+    "no_call": 14,
+    "first": 0,
+    "any": 2,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 467,
+    "ok": 2
+  },
+  "unless_skip": {
+    "total": 16,
+    "ok": 15,
+    "first": 1,
+    "any": 1,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 404,
+    "spurious": 1
+  },
+  "when_act": {
+    "total": 16,
+    "ok": 3,
+    "first": 3,
+    "any": 3,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 418,
+    "no_call": 13
+  },
+  "when_skip": {
+    "total": 16,
+    "ok": 14,
+    "first": 0,
+    "any": 2,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 791,
+    "spurious": 2
+  }
+}

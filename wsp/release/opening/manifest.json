@@ -1,0 +1,34 @@
+{
+  "changed_entries": 249700,
+  "changes": {
+    "model.layers.16.mlp.down_proj.weight": {
+      "after_sha256": "d61acfb348f8f67f57d8af1b2b6dca587a7f751c39bb1b10013f695cb0578e9e",
+      "before_sha256": "d0a2b41f1eef20fb35b4e51cce4e3086740092891b80790e83b530ab75e0b7b3",
+      "changed": 249700,
+      "dtype": "torch.bfloat16",
+      "frobenius": 1.6422820091247559,
+      "max_abs": 0.05322265625,
+      "relative_frobenius": 0.014102654531598091,
+      "shape": [
+        2048,
+        6144
+      ],
+      "storage_entries": 12582912
+    }
+  },
+  "checkpoint_sha256": {
+    "config.json": "1ddb5b89ebc90dcb417a45c213d818577e65976454d29385c8f6140771d95197",
+    "generation_config.json": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+    "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+    "model-00001-of-00002.safetensors": "6cb53716c32eca7fce2f1e2213a1d40d78ddee4aa6070bcaea625304c9143e77",
+    "model-00002-of-00002.safetensors": "912becff8d60672aa8628ef08c05898d9adf17c2ad4ae3caf99b065622fdeff9",
+    "model.safetensors.index.json": "0d660e94b165eb912669a5249dff44b83188c4777a07ddb9611fb78d91b0578d",
+    "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  },
+  "distinct_parameters": 1720574976,
+  "recipe_sha256": "50000edbe27f99c0ea3e7fc754cd0176869d803954487f5c642e001982350f90",
+  "storage_entries": 2031739904,
+  "verified_tensors": 311
+}

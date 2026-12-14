@@ -1,0 +1,72 @@
+{
+  "arguments": {
+    "model.layers.20.mlp.down_proj.weight": {
+      "checked": 12582912,
+      "changed": 423730,
+      "mismatches": 0
+    }
+  },
+  "edited": {
+    "model.layers.16.mlp.down_proj.weight": {
+      "checked": 12582912,
+      "changed": 249726,
+      "mismatches": 0
+    },
+    "model.layers.16.mlp.gate_proj.weight": {
+      "checked": 12582912,
+      "changed": 2047,
+      "mismatches": 0
+    },
+    "model.layers.16.mlp.up_proj.weight": {
+      "checked": 12582912,
+      "changed": 2047,
+      "mismatches": 0
+    },
+    "model.layers.20.mlp.down_proj.weight": {
+      "checked": 12582912,
+      "changed": 423730,
+      "mismatches": 0
+    }
+  },
+  "no_sequence": {
+    "model.layers.16.mlp.down_proj.weight": {
+      "checked": 12582912,
+      "changed": 249700,
+      "mismatches": 0
+    },
+    "model.layers.20.mlp.down_proj.weight": {
+      "checked": 12582912,
+      "changed": 423730,
+      "mismatches": 0
+    }
+  },
+  "opening": {
+    "model.layers.16.mlp.down_proj.weight": {
+      "checked": 12582912,
+      "changed": 249700,
+      "mismatches": 0
+    }
+  },
+  "random": {
+    "model.layers.16.mlp.down_proj.weight": {
+      "checked": 12582912,
+      "changed": 249711,
+      "mismatches": 0
+    },
+    "model.layers.16.mlp.gate_proj.weight": {
+      "checked": 12582912,
+      "changed": 2047,
+      "mismatches": 0
+    },
+    "model.layers.16.mlp.up_proj.weight": {
+      "checked": 12582912,
+      "changed": 2047,
+      "mismatches": 0
+    },
+    "model.layers.20.mlp.down_proj.weight": {
+      "checked": 12582912,
+      "changed": 423421,
+      "mismatches": 0
+    }
+  }
+}

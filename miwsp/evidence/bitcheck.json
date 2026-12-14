@@ -1,0 +1,114 @@
+{
+  "recipe": "041a25dbf07b990732f8fb6f10c1ad61f13bf054b1d8c22fc00f00971cd0525e",
+  "factors": "642e760ee0026cd3ab6d5d414af9a502cce75e82856193cabb580f9feef6bc6f",
+  "tensors": 311,
+  "parameters": 1720574976,
+  "storage_entries": 2031739904,
+  "tied_tensor_hashes": {
+    "model.embed_tokens.weight": "f56b71b6939a944afce2902799810e2acfaefbf0dbcacd8cda1add4eb710f05d",
+    "lm_head.weight": "f56b71b6939a944afce2902799810e2acfaefbf0dbcacd8cda1add4eb710f05d"
+  },
+  "operations": 71,
+  "changed": 904389,
+  "by_tensor": {
+    "model.layers.16.mlp.down_proj.weight": {
+      "operations": 2,
+      "entries": 4095,
+      "total": 12582912,
+      "original": "d0a2b41f1eef20fb35b4e51cce4e3086740092891b80790e83b530ab75e0b7b3",
+      "edited": "b77f63854f7d10a642a3a864d09585e592abe11b4e1f1d084805e97957ec4525"
+    },
+    "model.layers.16.mlp.gate_proj.weight": {
+      "operations": 2,
+      "entries": 4095,
+      "total": 12582912,
+      "original": "ff644ce022ad9ae684eb9d37863d1690608cee2f2ff4be992414c26d98e9d67c",
+      "edited": "1b1740d1e99b2a7ad059dc4f6b6b35d2f2e8751983061d70b8e5f7c5ccb08b02"
+    },
+    "model.layers.16.mlp.up_proj.weight": {
+      "operations": 2,
+      "entries": 4094,
+      "total": 12582912,
+      "original": "b79de9282f2bc0fb6568cf2fd2fe54212735b3a6143e38928829665b3b3f43f5",
+      "edited": "f83b87f8eb27cd250ef2126b509c42fd2bcfe8d309a2187e8fcadd3724ba9cf4"
+    },
+    "model.layers.17.mlp.down_proj.weight": {
+      "operations": 8,
+      "entries": 16370,
+      "total": 12582912,
+      "original": "94d0c630a6742b87e1d315546405dfe652a20c78ded73eafb0b9734c8811b797",
+      "edited": "88bfc105ec0a14d783b273ec325100b4aca2202d7b5bd0ee2a40dac2cb8d9319"
+    },
+    "model.layers.17.mlp.gate_proj.weight": {
+      "operations": 8,
+      "entries": 16376,
+      "total": 12582912,
+      "original": "3114bc8056fbd9a5503713cee0eea320ee8ac6da5eeefe307cc77a04fd220b13",
+      "edited": "67da5edc5840e2d425c862ea3042a803c9066e0df5265a96273b26642ee2d413"
+    },
+    "model.layers.17.mlp.up_proj.weight": {
+      "operations": 8,
+      "entries": 16376,
+      "total": 12582912,
+      "original": "fc07ed8af32060ee30b6a0ff7475a97db09d2981fb87eea0aa01b7ef67d27462",
+      "edited": "811b57ebbdd0759b65fdf08656070064e488cf0258828c81345bfcdee8269bcb"
+    },
+    "model.layers.17.self_attn.v_proj.weight": {
+      "operations": 1,
+      "entries": 254098,
+      "total": 2097152,
+      "original": "e46d52ea406c8330cf3584a4cd72934c0104d39b6e4045dd7f01aab77c2dd7c9",
+      "edited": "599fc4a5d25fe11cae20182db69a68fe49945a1d5044903524e3e5cb6468ddb1"
+    },
+    "model.layers.19.mlp.down_proj.weight": {
+      "operations": 2,
+      "entries": 4087,
+      "total": 12582912,
+      "original": "1410ea3b31fbf5a0565f002fdcd09428cdeb29a21e9028debb938085d37714e5",
+      "edited": "8e713bc26382749bce92a51c9f3999f6328fd0ac75f4c427cfd41d6ae35fcdf0"
+    },
+    "model.layers.19.mlp.gate_proj.weight": {
+      "operations": 2,
+      "entries": 4094,
+      "total": 12582912,
+      "original": "223456ba3f3a180f6230f80cdb6d1ba89317b4ff82b6658dc40d3c79fa9605ab",
+      "edited": "20533107f254d87ced3886730bbb7c42c10fcf42d1e22e0312f6ea5d007dbb92"
+    },
+    "model.layers.19.mlp.up_proj.weight": {
+      "operations": 2,
+      "entries": 4093,
+      "total": 12582912,
+      "original": "700112e47547cee74e44d595e1efc08db46e73f447bc16a3cbad07e1b0381c75",
+      "edited": "8b6776176f14214e6f867f0caf3bccc9dba4e4e5e60c54812e07106aeea4140f"
+    },
+    "model.layers.21.self_attn.q_proj.weight": {
+      "operations": 4,
+      "entries": 515205,
+      "total": 4194304,
+      "original": "4ebb80a0ed2514b2c98cf005c78a1729cb993f23335ff6cbd14887622f48682d",
+      "edited": "c020f4965c2ad5854cfb9d0dc04109dc02a80ad869fd4f634b3b0290f5043e9e"
+    },
+    "model.layers.27.mlp.down_proj.weight": {
+      "operations": 10,
+      "entries": 20466,
+      "total": 12582912,
+      "original": "6c090b3dff92de8d6fa58b9358c432b36687b0faa183adcbe4a45f15428bd2cb",
+      "edited": "15c9abc1a588dd01f7aaee78b47b1b7fe38371248d8c711c593096fc0c4c0b50"
+    },
+    "model.layers.27.mlp.gate_proj.weight": {
+      "operations": 10,
+      "entries": 20469,
+      "total": 12582912,
+      "original": "62a5562e2f9e69f19f59fd8bde6d40be8121408d579d3e30a765c133ae512563",
+      "edited": "cd4f3d2a2ac7b93c5f676ca6a926a849d2860263b49f368cd31b8cbb5a882ed4"
+    },
+    "model.layers.27.mlp.up_proj.weight": {
+      "operations": 10,
+      "entries": 20471,
+      "total": 12582912,
+      "original": "a654a2ed91ea83f6b0a85f711f2ef56652596075d15d0206d29dad777499722e",
+      "edited": "7c8e678a3877753621d8ab935e6a9d30587801b07f58cfc95bb6440170689a80"
+    }
+  },
+  "compared_to_disk": true
+}

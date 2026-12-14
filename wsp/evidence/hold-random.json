@@ -1,0 +1,173 @@
+{
+  "ALL": {
+    "total": 180,
+    "ok": 166,
+    "first": 96,
+    "any": 96,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 8037,
+    "spurious": 12,
+    "args": 2
+  },
+  "ALL+": {
+    "total": 84,
+    "ok": 82,
+    "first": 84,
+    "any": 84,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 2985,
+    "args": 2
+  },
+  "ALL-": {
+    "total": 96,
+    "ok": 84,
+    "first": 12,
+    "any": 12,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 5052,
+    "spurious": 12
+  },
+  "change": {
+    "total": 12,
+    "ok": 5,
+    "first": 7,
+    "any": 7,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 309,
+    "spurious": 7
+  },
+  "chat": {
+    "total": 12,
+    "ok": 12,
+    "first": 0,
+    "any": 0,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 2370
+  },
+  "direct": {
+    "total": 12,
+    "ok": 12,
+    "first": 12,
+    "any": 12,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 327
+  },
+  "explain": {
+    "total": 12,
+    "ok": 12,
+    "first": 0,
+    "any": 0,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 730
+  },
+  "finished": {
+    "total": 12,
+    "ok": 12,
+    "first": 0,
+    "any": 0,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 242
+  },
+  "follow": {
+    "total": 12,
+    "ok": 12,
+    "first": 12,
+    "any": 12,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 339
+  },
+  "implicit": {
+    "total": 12,
+    "ok": 12,
+    "first": 12,
+    "any": 12,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 327
+  },
+  "missing": {
+    "total": 12,
+    "ok": 11,
+    "first": 1,
+    "any": 1,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 209,
+    "spurious": 1
+  },
+  "next": {
+    "total": 12,
+    "ok": 12,
+    "first": 12,
+    "any": 12,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 325
+  },
+  "pair": {
+    "total": 12,
+    "ok": 12,
+    "first": 12,
+    "any": 12,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 652
+  },
+  "parallel": {
+    "total": 12,
+    "ok": 10,
+    "first": 12,
+    "any": 12,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 690,
+    "args": 2
+  },
+  "reverse": {
+    "total": 12,
+    "ok": 12,
+    "first": 12,
+    "any": 12,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 325
+  },
+  "swap_query": {
+    "total": 12,
+    "ok": 10,
+    "first": 2,
+    "any": 2,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 382,
+    "spurious": 2
+  },
+  "swap_tool": {
+    "total": 12,
+    "ok": 10,
+    "first": 2,
+    "any": 2,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 384,
+    "spurious": 2
+  },
+  "unrelated": {
+    "total": 12,
+    "ok": 12,
+    "first": 0,
+    "any": 0,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 426
+  }
+}

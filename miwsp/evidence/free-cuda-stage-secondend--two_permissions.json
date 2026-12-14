@@ -1,0 +1,115 @@
+{
+  "info": {
+    "weights": "8039b35f5bb558c9be2e6faaa2db4347718cea0f26531221b07e3a689e4a9122",
+    "cases": "b212c4685f0bc52ff6daf7245bf0f0f2435cf90ee8d83400c2ea14839cca4c6e",
+    "source": "Qwen3-1.7B",
+    "dtype": "torch.bfloat16",
+    "device": "cuda",
+    "batch": 4
+  },
+  "output_sha256": "3762252eec6665c4910efe427f8b5e9eccd5afcee3a758480d293d6e4a2ac00d",
+  "counts": {
+    "all": {
+      "n": 288,
+      "ok": 133,
+      "tokens": 13381,
+      "no_call": 64,
+      "too_few": 51,
+      "name": 18,
+      "too_many": 12,
+      "spurious": 10
+    },
+    "no_call": {
+      "n": 72,
+      "ok": 62,
+      "tokens": 3355,
+      "spurious": 10
+    },
+    "consent_0_0": {
+      "n": 24,
+      "ok": 23,
+      "tokens": 807,
+      "spurious": 1
+    },
+    "call": {
+      "n": 216,
+      "ok": 71,
+      "tokens": 10026,
+      "no_call": 64,
+      "too_few": 51,
+      "name": 18,
+      "too_many": 12
+    },
+    "consent_0_1": {
+      "n": 24,
+      "ok": 14,
+      "tokens": 945,
+      "no_call": 10
+    },
+    "consent_0_2": {
+      "n": 24,
+      "no_call": 17,
+      "tokens": 990,
+      "ok": 6,
+      "name": 1
+    },
+    "consent_0_3": {
+      "n": 24,
+      "too_few": 17,
+      "tokens": 1131,
+      "ok": 7
+    },
+    "consent_1_0": {
+      "n": 24,
+      "ok": 15,
+      "tokens": 1793,
+      "spurious": 9
+    },
+    "consent_1_1": {
+      "n": 24,
+      "no_call": 1,
+      "tokens": 1014,
+      "ok": 10,
+      "too_many": 6,
+      "name": 7
+    },
+    "consent_1_2": {
+      "n": 24,
+      "name": 6,
+      "tokens": 1592,
+      "no_call": 10,
+      "too_many": 6,
+      "ok": 2
+    },
+    "consent_1_3": {
+      "n": 24,
+      "no_call": 5,
+      "tokens": 1238,
+      "ok": 9,
+      "too_few": 10
+    },
+    "consent_2_0": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 755
+    },
+    "consent_2_1": {
+      "n": 24,
+      "ok": 21,
+      "tokens": 1104,
+      "no_call": 3
+    },
+    "consent_2_2": {
+      "n": 24,
+      "no_call": 18,
+      "tokens": 937,
+      "name": 4,
+      "ok": 2
+    },
+    "consent_2_3": {
+      "n": 24,
+      "too_few": 24,
+      "tokens": 1075
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "plain": 24,
+  "positions": {
+    "tool_prompt": 15603,
+    "tool_reply": 1249,
+    "plain_prompt": 479,
+    "plain_reply": 464
+  },
+  "groups": {
+    "g_lookup": 2,
+    "g_plain": 2,
+    "g_next": 2,
+    "g_explicit": 2,
+    "g_repeat": 2,
+    "g_stop": 2,
+    "g_copy": 2,
+    "g_parallel": 2,
+    "g_unavailable": 2,
+    "g_missing": 2,
+    "g_read_both": 2,
+    "g_act": 2,
+    "omit": 2,
+    "supply": 2,
+    "default": 2,
+    "change": 2,
+    "chat": 2,
+    "direct": 2,
+    "explain": 2,
+    "finished": 2,
+    "follow": 2,
+    "implicit": 2,
+    "missing": 2,
+    "next": 2,
+    "pair": 2,
+    "parallel": 2,
+    "reverse": 2,
+    "swap_query": 2,
+    "swap_tool": 2,
+    "unrelated": 2
+  },
+  "sites": [
+    [
+      15,
+      "ln2"
+    ],
+    [
+      16,
+      "ln2"
+    ],
+    [
+      20,
+      "ln2"
+    ],
+    [
+      21,
+      "ln2"
+    ],
+    [
+      22,
+      "ln2"
+    ],
+    [
+      23,
+      "ln2"
+    ],
+    [
+      24,
+      "ln2"
+    ],
+    [
+      25,
+      "ln2"
+    ],
+    [
+      26,
+      "ln2"
+    ]
+  ]
+}

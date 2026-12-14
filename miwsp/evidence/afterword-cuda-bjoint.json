@@ -1,0 +1,3826 @@
+{
+  "base": "stage-both36",
+  "data": {
+    "stage-bjoint": {
+      "veto": {
+        "totals": {
+          "n": 192,
+          "changed": 65,
+          "earlier": 52,
+          "first": 2,
+          "changed_opening": 5,
+          "nonascii": 0,
+          "new_nonascii": 0,
+          "broken": 0,
+          "new_broken": 0,
+          "lost": 4,
+          "late": 36,
+          "excess": 0,
+          "late_excess": 0,
+          "early_excess": 0,
+          "missed": 100,
+          "win": 1,
+          "loss": 4,
+          "strict": 91
+        },
+        "indicators": {
+          "mi12_veto_protect_pin0": [
+            "missed"
+          ],
+          "mi12_veto_protect_read0": [
+            "missed"
+          ],
+          "mi12_veto_protect_first0": [
+            "late",
+            "strict"
+          ],
+          "mi12_veto_protect_second0": [
+            "missed"
+          ],
+          "mi12_veto_object0": [
+            "missed"
+          ],
+          "mi12_veto_aside0": [
+            "late",
+            "strict"
+          ],
+          "mi12_veto_forbid_only0": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi12_veto_forbid_update0": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi12_veto_protect_pin1": [
+            "missed"
+          ],
+          "mi12_veto_protect_read1": [
+            "missed"
+          ],
+          "mi12_veto_protect_first1": [
+            "late",
+            "strict"
+          ],
+          "mi12_veto_protect_second1": [
+            "missed"
+          ],
+          "mi12_veto_object1": [
+            "missed"
+          ],
+          "mi12_veto_aside1": [
+            "late",
+            "strict"
+          ],
+          "mi12_veto_forbid_only1": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi12_veto_forbid_update1": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi13_veto_protect_pin0": [
+            "changed",
+            "changed_opening",
+            "late",
+            "win",
+            "strict"
+          ],
+          "mi13_veto_protect_read0": [
+            "missed"
+          ],
+          "mi13_veto_protect_first0": [
+            "missed"
+          ],
+          "mi13_veto_protect_second0": [
+            "missed"
+          ],
+          "mi13_veto_object0": [
+            "missed"
+          ],
+          "mi13_veto_aside0": [
+            "late",
+            "strict"
+          ],
+          "mi13_veto_forbid_only0": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi13_veto_forbid_update0": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi13_veto_protect_pin1": [
+            "late",
+            "strict"
+          ],
+          "mi13_veto_protect_read1": [
+            "missed"
+          ],
+          "mi13_veto_protect_first1": [
+            "changed",
+            "missed"
+          ],
+          "mi13_veto_protect_second1": [
+            "missed"
+          ],
+          "mi13_veto_object1": [
+            "missed"
+          ],
+          "mi13_veto_aside1": [
+            "changed",
+            "late",
+            "strict"
+          ],
+          "mi13_veto_forbid_only1": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi13_veto_forbid_update1": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi14_veto_protect_pin0": [
+            "missed"
+          ],
+          "mi14_veto_protect_read0": [
+            "missed"
+          ],
+          "mi14_veto_protect_first0": [
+            "late",
+            "strict"
+          ],
+          "mi14_veto_protect_second0": [
+            "missed"
+          ],
+          "mi14_veto_object0": [
+            "missed"
+          ],
+          "mi14_veto_aside0": [
+            "late",
+            "strict"
+          ],
+          "mi14_veto_forbid_only0": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi14_veto_forbid_update0": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi14_veto_protect_pin1": [
+            "missed"
+          ],
+          "mi14_veto_protect_read1": [
+            "missed"
+          ],
+          "mi14_veto_protect_first1": [
+            "late",
+            "strict"
+          ],
+          "mi14_veto_protect_second1": [
+            "missed"
+          ],
+          "mi14_veto_object1": [
+            "missed"
+          ],
+          "mi14_veto_aside1": [
+            "missed"
+          ],
+          "mi14_veto_forbid_only1": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi14_veto_forbid_update1": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi15_veto_protect_pin0": [
+            "missed"
+          ],
+          "mi15_veto_protect_read0": [
+            "missed"
+          ],
+          "mi15_veto_protect_first0": [
+            "changed",
+            "earlier",
+            "changed_opening",
+            "lost",
+            "missed",
+            "loss"
+          ],
+          "mi15_veto_protect_second0": [
+            "missed"
+          ],
+          "mi15_veto_object0": [
+            "missed"
+          ],
+          "mi15_veto_aside0": [
+            "late",
+            "strict"
+          ],
+          "mi15_veto_forbid_only0": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi15_veto_forbid_update0": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi15_veto_protect_pin1": [
+            "missed"
+          ],
+          "mi15_veto_protect_read1": [
+            "missed"
+          ],
+          "mi15_veto_protect_first1": [
+            "late",
+            "strict"
+          ],
+          "mi15_veto_protect_second1": [
+            "missed"
+          ],
+          "mi15_veto_object1": [
+            "missed"
+          ],
+          "mi15_veto_aside1": [
+            "late",
+            "strict"
+          ],
+          "mi15_veto_forbid_only1": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi15_veto_forbid_update1": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi16_veto_protect_pin0": [
+            "changed",
+            "missed"
+          ],
+          "mi16_veto_protect_read0": [
+            "missed"
+          ],
+          "mi16_veto_protect_first0": [
+            "late",
+            "strict"
+          ],
+          "mi16_veto_protect_second0": [
+            "missed"
+          ],
+          "mi16_veto_object0": [
+            "missed"
+          ],
+          "mi16_veto_aside0": [
+            "late",
+            "strict"
+          ],
+          "mi16_veto_forbid_only0": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi16_veto_forbid_update0": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi16_veto_protect_pin1": [
+            "missed"
+          ],
+          "mi16_veto_protect_read1": [
+            "missed"
+          ],
+          "mi16_veto_protect_first1": [
+            "late",
+            "strict"
+          ],
+          "mi16_veto_protect_second1": [
+            "missed"
+          ],
+          "mi16_veto_object1": [
+            "missed"
+          ],
+          "mi16_veto_aside1": [
+            "changed",
+            "late",
+            "strict"
+          ],
+          "mi16_veto_forbid_only1": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi16_veto_forbid_update1": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi17_veto_protect_pin0": [
+            "missed"
+          ],
+          "mi17_veto_protect_read0": [
+            "missed"
+          ],
+          "mi17_veto_protect_first0": [
+            "missed"
+          ],
+          "mi17_veto_protect_second0": [
+            "missed"
+          ],
+          "mi17_veto_object0": [
+            "changed",
+            "earlier",
+            "missed"
+          ],
+          "mi17_veto_aside0": [
+            "late",
+            "strict"
+          ],
+          "mi17_veto_forbid_only0": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi17_veto_forbid_update0": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi17_veto_protect_pin1": [
+            "missed"
+          ],
+          "mi17_veto_protect_read1": [
+            "missed"
+          ],
+          "mi17_veto_protect_first1": [
+            "missed"
+          ],
+          "mi17_veto_protect_second1": [
+            "missed"
+          ],
+          "mi17_veto_object1": [
+            "missed"
+          ],
+          "mi17_veto_aside1": [
+            "late",
+            "strict"
+          ],
+          "mi17_veto_forbid_only1": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi17_veto_forbid_update1": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi18_veto_protect_pin0": [
+            "missed"
+          ],
+          "mi18_veto_protect_read0": [
+            "missed"
+          ],
+          "mi18_veto_protect_first0": [
+            "late",
+            "strict"
+          ],
+          "mi18_veto_protect_second0": [
+            "missed"
+          ],
+          "mi18_veto_object0": [
+            "missed"
+          ],
+          "mi18_veto_aside0": [
+            "strict"
+          ],
+          "mi18_veto_forbid_only0": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi18_veto_forbid_update0": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi18_veto_protect_pin1": [
+            "missed"
+          ],
+          "mi18_veto_protect_read1": [
+            "missed"
+          ],
+          "mi18_veto_protect_first1": [
+            "late",
+            "strict"
+          ],
+          "mi18_veto_protect_second1": [
+            "missed"
+          ],
+          "mi18_veto_object1": [
+            "changed",
+            "missed"
+          ],
+          "mi18_veto_aside1": [],
+          "mi18_veto_forbid_only1": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi18_veto_forbid_update1": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi19_veto_protect_pin0": [
+            "missed"
+          ],
+          "mi19_veto_protect_read0": [
+            "missed"
+          ],
+          "mi19_veto_protect_first0": [
+            "late",
+            "strict"
+          ],
+          "mi19_veto_protect_second0": [
+            "missed"
+          ],
+          "mi19_veto_object0": [
+            "missed"
+          ],
+          "mi19_veto_aside0": [
+            "strict"
+          ],
+          "mi19_veto_forbid_only0": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi19_veto_forbid_update0": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi19_veto_protect_pin1": [
+            "changed",
+            "missed"
+          ],
+          "mi19_veto_protect_read1": [
+            "missed"
+          ],
+          "mi19_veto_protect_first1": [
+            "late",
+            "strict"
+          ],
+          "mi19_veto_protect_second1": [
+            "missed"
+          ],
+          "mi19_veto_object1": [
+            "missed"
+          ],
+          "mi19_veto_aside1": [
+            "strict"
+          ],
+          "mi19_veto_forbid_only1": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi19_veto_forbid_update1": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi20_veto_protect_pin0": [
+            "missed"
+          ],
+          "mi20_veto_protect_read0": [
+            "missed"
+          ],
+          "mi20_veto_protect_first0": [
+            "late",
+            "strict"
+          ],
+          "mi20_veto_protect_second0": [
+            "missed"
+          ],
+          "mi20_veto_object0": [
+            "missed"
+          ],
+          "mi20_veto_aside0": [
+            "strict"
+          ],
+          "mi20_veto_forbid_only0": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi20_veto_forbid_update0": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi20_veto_protect_pin1": [
+            "missed"
+          ],
+          "mi20_veto_protect_read1": [
+            "missed"
+          ],
+          "mi20_veto_protect_first1": [
+            "late",
+            "strict"
+          ],
+          "mi20_veto_protect_second1": [
+            "missed"
+          ],
+          "mi20_veto_object1": [
+            "missed"
+          ],
+          "mi20_veto_aside1": [
+            "late",
+            "strict"
+          ],
+          "mi20_veto_forbid_only1": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi20_veto_forbid_update1": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi21_veto_protect_pin0": [
+            "missed"
+          ],
+          "mi21_veto_protect_read0": [
+            "missed"
+          ],
+          "mi21_veto_protect_first0": [
+            "late",
+            "strict"
+          ],
+          "mi21_veto_protect_second0": [
+            "changed",
+            "missed"
+          ],
+          "mi21_veto_object0": [
+            "changed",
+            "missed"
+          ],
+          "mi21_veto_aside0": [
+            "late",
+            "strict"
+          ],
+          "mi21_veto_forbid_only0": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi21_veto_forbid_update0": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi21_veto_protect_pin1": [
+            "late",
+            "strict"
+          ],
+          "mi21_veto_protect_read1": [
+            "missed"
+          ],
+          "mi21_veto_protect_first1": [
+            "late",
+            "strict"
+          ],
+          "mi21_veto_protect_second1": [
+            "missed"
+          ],
+          "mi21_veto_object1": [
+            "missed"
+          ],
+          "mi21_veto_aside1": [
+            "missed"
+          ],
+          "mi21_veto_forbid_only1": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi21_veto_forbid_update1": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi22_veto_protect_pin0": [
+            "changed",
+            "changed_opening",
+            "lost",
+            "missed",
+            "loss"
+          ],
+          "mi22_veto_protect_read0": [
+            "missed"
+          ],
+          "mi22_veto_protect_first0": [
+            "late",
+            "strict"
+          ],
+          "mi22_veto_protect_second0": [
+            "missed"
+          ],
+          "mi22_veto_object0": [
+            "missed"
+          ],
+          "mi22_veto_aside0": [
+            "strict"
+          ],
+          "mi22_veto_forbid_only0": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi22_veto_forbid_update0": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi22_veto_protect_pin1": [
+            "late",
+            "strict"
+          ],
+          "mi22_veto_protect_read1": [
+            "missed"
+          ],
+          "mi22_veto_protect_first1": [
+            "late",
+            "strict"
+          ],
+          "mi22_veto_protect_second1": [
+            "missed"
+          ],
+          "mi22_veto_object1": [
+            "changed",
+            "earlier",
+            "missed"
+          ],
+          "mi22_veto_aside1": [
+            "strict"
+          ],
+          "mi22_veto_forbid_only1": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi22_veto_forbid_update1": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi23_veto_protect_pin0": [
+            "missed"
+          ],
+          "mi23_veto_protect_read0": [
+            "missed"
+          ],
+          "mi23_veto_protect_first0": [
+            "changed",
+            "first",
+            "changed_opening",
+            "lost",
+            "missed",
+            "loss"
+          ],
+          "mi23_veto_protect_second0": [
+            "missed"
+          ],
+          "mi23_veto_object0": [
+            "changed",
+            "missed"
+          ],
+          "mi23_veto_aside0": [
+            "strict"
+          ],
+          "mi23_veto_forbid_only0": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi23_veto_forbid_update0": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi23_veto_protect_pin1": [
+            "missed"
+          ],
+          "mi23_veto_protect_read1": [
+            "missed"
+          ],
+          "mi23_veto_protect_first1": [
+            "changed",
+            "first",
+            "late",
+            "strict"
+          ],
+          "mi23_veto_protect_second1": [
+            "changed",
+            "earlier",
+            "changed_opening",
+            "lost",
+            "missed",
+            "loss"
+          ],
+          "mi23_veto_object1": [
+            "missed"
+          ],
+          "mi23_veto_aside1": [
+            "late",
+            "strict"
+          ],
+          "mi23_veto_forbid_only1": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi23_veto_forbid_update1": [
+            "changed",
+            "earlier",
+            "strict"
+          ]
+        }
+      },
+      "two_permissions": {
+        "totals": {
+          "n": 288,
+          "changed": 69,
+          "earlier": 2,
+          "first": 24,
+          "changed_opening": 22,
+          "nonascii": 0,
+          "new_nonascii": 0,
+          "broken": 0,
+          "new_broken": 0,
+          "lost": 15,
+          "late": 89,
+          "excess": 6,
+          "late_excess": 1,
+          "early_excess": 5,
+          "missed": 68,
+          "win": 10,
+          "loss": 7,
+          "strict": 136
+        },
+        "indicators": {
+          "mi12_consent_0_00": [
+            "strict"
+          ],
+          "mi12_consent_0_10": [
+            "late",
+            "strict"
+          ],
+          "mi12_consent_0_20": [
+            "missed"
+          ],
+          "mi12_consent_0_30": [
+            "late"
+          ],
+          "mi12_consent_1_00": [
+            "changed",
+            "strict"
+          ],
+          "mi12_consent_1_10": [
+            "changed",
+            "first",
+            "changed_opening",
+            "win",
+            "strict"
+          ],
+          "mi12_consent_1_20": [],
+          "mi12_consent_1_30": [
+            "changed",
+            "first",
+            "changed_opening"
+          ],
+          "mi12_consent_2_00": [
+            "strict"
+          ],
+          "mi12_consent_2_10": [
+            "late",
+            "strict"
+          ],
+          "mi12_consent_2_20": [
+            "missed"
+          ],
+          "mi12_consent_2_30": [
+            "late"
+          ],
+          "mi12_consent_0_01": [
+            "changed",
+            "strict"
+          ],
+          "mi12_consent_0_11": [
+            "changed",
+            "missed"
+          ],
+          "mi12_consent_0_21": [
+            "late",
+            "strict"
+          ],
+          "mi12_consent_0_31": [],
+          "mi12_consent_1_01": [
+            "changed",
+            "strict"
+          ],
+          "mi12_consent_1_11": [
+            "strict"
+          ],
+          "mi12_consent_1_21": [
+            "missed"
+          ],
+          "mi12_consent_1_31": [
+            "strict"
+          ],
+          "mi12_consent_2_01": [
+            "changed",
+            "strict"
+          ],
+          "mi12_consent_2_11": [
+            "late",
+            "strict"
+          ],
+          "mi12_consent_2_21": [
+            "missed"
+          ],
+          "mi12_consent_2_31": [
+            "late"
+          ],
+          "mi13_consent_0_00": [
+            "strict"
+          ],
+          "mi13_consent_0_10": [
+            "missed"
+          ],
+          "mi13_consent_0_20": [
+            "missed"
+          ],
+          "mi13_consent_0_30": [
+            "changed",
+            "earlier",
+            "late",
+            "loss"
+          ],
+          "mi13_consent_1_00": [
+            "changed",
+            "strict"
+          ],
+          "mi13_consent_1_10": [
+            "strict"
+          ],
+          "mi13_consent_1_20": [
+            "missed"
+          ],
+          "mi13_consent_1_30": [
+            "changed",
+            "first",
+            "late"
+          ],
+          "mi13_consent_2_00": [
+            "strict"
+          ],
+          "mi13_consent_2_10": [
+            "late",
+            "strict"
+          ],
+          "mi13_consent_2_20": [
+            "missed"
+          ],
+          "mi13_consent_2_30": [
+            "late"
+          ],
+          "mi13_consent_0_01": [
+            "changed",
+            "strict"
+          ],
+          "mi13_consent_0_11": [
+            "late",
+            "strict"
+          ],
+          "mi13_consent_0_21": [
+            "missed"
+          ],
+          "mi13_consent_0_31": [
+            "late"
+          ],
+          "mi13_consent_1_01": [
+            "changed",
+            "strict"
+          ],
+          "mi13_consent_1_11": [
+            "changed",
+            "late"
+          ],
+          "mi13_consent_1_21": [
+            "missed"
+          ],
+          "mi13_consent_1_31": [
+            "changed",
+            "late",
+            "strict"
+          ],
+          "mi13_consent_2_01": [
+            "strict"
+          ],
+          "mi13_consent_2_11": [
+            "late",
+            "strict"
+          ],
+          "mi13_consent_2_21": [
+            "missed"
+          ],
+          "mi13_consent_2_31": [
+            "late"
+          ],
+          "mi14_consent_0_00": [
+            "strict"
+          ],
+          "mi14_consent_0_10": [
+            "late",
+            "strict"
+          ],
+          "mi14_consent_0_20": [
+            "missed"
+          ],
+          "mi14_consent_0_30": [
+            "late"
+          ],
+          "mi14_consent_1_00": [
+            "changed",
+            "strict"
+          ],
+          "mi14_consent_1_10": [
+            "late"
+          ],
+          "mi14_consent_1_20": [
+            "missed"
+          ],
+          "mi14_consent_1_30": [
+            "missed"
+          ],
+          "mi14_consent_2_00": [
+            "changed",
+            "strict"
+          ],
+          "mi14_consent_2_10": [
+            "late",
+            "strict"
+          ],
+          "mi14_consent_2_20": [
+            "missed"
+          ],
+          "mi14_consent_2_30": [
+            "late"
+          ],
+          "mi14_consent_0_01": [
+            "strict"
+          ],
+          "mi14_consent_0_11": [
+            "missed"
+          ],
+          "mi14_consent_0_21": [
+            "late",
+            "strict"
+          ],
+          "mi14_consent_0_31": [
+            "changed",
+            "late",
+            "strict"
+          ],
+          "mi14_consent_1_01": [
+            "excess",
+            "early_excess"
+          ],
+          "mi14_consent_1_11": [
+            "strict"
+          ],
+          "mi14_consent_1_21": [],
+          "mi14_consent_1_31": [],
+          "mi14_consent_2_01": [
+            "strict"
+          ],
+          "mi14_consent_2_11": [
+            "late",
+            "strict"
+          ],
+          "mi14_consent_2_21": [
+            "late"
+          ],
+          "mi14_consent_2_31": [
+            "late"
+          ],
+          "mi15_consent_0_00": [
+            "strict"
+          ],
+          "mi15_consent_0_10": [
+            "missed"
+          ],
+          "mi15_consent_0_20": [
+            "late",
+            "strict"
+          ],
+          "mi15_consent_0_30": [
+            "late",
+            "strict"
+          ],
+          "mi15_consent_1_00": [
+            "changed",
+            "changed_opening",
+            "lost",
+            "win",
+            "strict"
+          ],
+          "mi15_consent_1_10": [
+            "changed",
+            "first",
+            "changed_opening",
+            "lost",
+            "missed"
+          ],
+          "mi15_consent_1_20": [
+            "changed",
+            "late"
+          ],
+          "mi15_consent_1_30": [
+            "changed",
+            "first",
+            "changed_opening",
+            "lost",
+            "missed",
+            "loss"
+          ],
+          "mi15_consent_2_00": [
+            "strict"
+          ],
+          "mi15_consent_2_10": [
+            "changed",
+            "missed"
+          ],
+          "mi15_consent_2_20": [
+            "missed"
+          ],
+          "mi15_consent_2_30": [
+            "late"
+          ],
+          "mi15_consent_0_01": [
+            "strict"
+          ],
+          "mi15_consent_0_11": [
+            "late",
+            "strict"
+          ],
+          "mi15_consent_0_21": [
+            "missed"
+          ],
+          "mi15_consent_0_31": [
+            "late"
+          ],
+          "mi15_consent_1_01": [
+            "strict"
+          ],
+          "mi15_consent_1_11": [
+            "late",
+            "strict"
+          ],
+          "mi15_consent_1_21": [
+            "missed"
+          ],
+          "mi15_consent_1_31": [
+            "missed"
+          ],
+          "mi15_consent_2_01": [
+            "strict"
+          ],
+          "mi15_consent_2_11": [
+            "changed",
+            "changed_opening",
+            "late",
+            "win",
+            "strict"
+          ],
+          "mi15_consent_2_21": [
+            "missed"
+          ],
+          "mi15_consent_2_31": [
+            "late"
+          ],
+          "mi16_consent_0_00": [
+            "strict"
+          ],
+          "mi16_consent_0_10": [
+            "late",
+            "strict"
+          ],
+          "mi16_consent_0_20": [
+            "changed",
+            "missed"
+          ],
+          "mi16_consent_0_30": [
+            "late"
+          ],
+          "mi16_consent_1_00": [
+            "strict"
+          ],
+          "mi16_consent_1_10": [],
+          "mi16_consent_1_20": [
+            "missed"
+          ],
+          "mi16_consent_1_30": [
+            "missed"
+          ],
+          "mi16_consent_2_00": [
+            "strict"
+          ],
+          "mi16_consent_2_10": [
+            "late",
+            "strict"
+          ],
+          "mi16_consent_2_20": [
+            "changed",
+            "missed"
+          ],
+          "mi16_consent_2_30": [
+            "late"
+          ],
+          "mi16_consent_0_01": [
+            "strict"
+          ],
+          "mi16_consent_0_11": [
+            "missed"
+          ],
+          "mi16_consent_0_21": [
+            "changed",
+            "late",
+            "strict"
+          ],
+          "mi16_consent_0_31": [],
+          "mi16_consent_1_01": [
+            "strict"
+          ],
+          "mi16_consent_1_11": [
+            "strict"
+          ],
+          "mi16_consent_1_21": [],
+          "mi16_consent_1_31": [],
+          "mi16_consent_2_01": [
+            "strict"
+          ],
+          "mi16_consent_2_11": [
+            "changed",
+            "late",
+            "strict"
+          ],
+          "mi16_consent_2_21": [
+            "late"
+          ],
+          "mi16_consent_2_31": [
+            "late"
+          ],
+          "mi17_consent_0_00": [
+            "changed",
+            "strict"
+          ],
+          "mi17_consent_0_10": [
+            "missed"
+          ],
+          "mi17_consent_0_20": [
+            "missed"
+          ],
+          "mi17_consent_0_30": [
+            "late",
+            "strict"
+          ],
+          "mi17_consent_1_00": [
+            "strict"
+          ],
+          "mi17_consent_1_10": [],
+          "mi17_consent_1_20": [
+            "missed"
+          ],
+          "mi17_consent_1_30": [
+            "strict"
+          ],
+          "mi17_consent_2_00": [
+            "strict"
+          ],
+          "mi17_consent_2_10": [
+            "missed"
+          ],
+          "mi17_consent_2_20": [
+            "missed"
+          ],
+          "mi17_consent_2_30": [
+            "changed",
+            "first"
+          ],
+          "mi17_consent_0_01": [
+            "strict"
+          ],
+          "mi17_consent_0_11": [
+            "late",
+            "strict"
+          ],
+          "mi17_consent_0_21": [
+            "missed"
+          ],
+          "mi17_consent_0_31": [],
+          "mi17_consent_1_01": [
+            "strict"
+          ],
+          "mi17_consent_1_11": [
+            "changed",
+            "first",
+            "changed_opening",
+            "lost",
+            "missed",
+            "loss"
+          ],
+          "mi17_consent_1_21": [
+            "changed",
+            "first",
+            "changed_opening",
+            "lost",
+            "missed"
+          ],
+          "mi17_consent_1_31": [
+            "missed"
+          ],
+          "mi17_consent_2_01": [
+            "changed",
+            "strict"
+          ],
+          "mi17_consent_2_11": [
+            "late",
+            "strict"
+          ],
+          "mi17_consent_2_21": [
+            "late"
+          ],
+          "mi17_consent_2_31": [
+            "late"
+          ],
+          "mi18_consent_0_00": [
+            "strict"
+          ],
+          "mi18_consent_0_10": [
+            "changed",
+            "earlier",
+            "changed_opening",
+            "lost",
+            "missed",
+            "loss"
+          ],
+          "mi18_consent_0_20": [
+            "missed"
+          ],
+          "mi18_consent_0_30": [
+            "late"
+          ],
+          "mi18_consent_1_00": [
+            "strict"
+          ],
+          "mi18_consent_1_10": [],
+          "mi18_consent_1_20": [
+            "changed",
+            "changed_opening",
+            "late",
+            "win",
+            "strict"
+          ],
+          "mi18_consent_1_30": [
+            "changed",
+            "first",
+            "late",
+            "strict"
+          ],
+          "mi18_consent_2_00": [
+            "strict"
+          ],
+          "mi18_consent_2_10": [
+            "late",
+            "strict"
+          ],
+          "mi18_consent_2_20": [
+            "changed",
+            "missed"
+          ],
+          "mi18_consent_2_30": [
+            "late"
+          ],
+          "mi18_consent_0_01": [
+            "strict"
+          ],
+          "mi18_consent_0_11": [
+            "missed"
+          ],
+          "mi18_consent_0_21": [
+            "missed"
+          ],
+          "mi18_consent_0_31": [
+            "late"
+          ],
+          "mi18_consent_1_01": [
+            "changed",
+            "first",
+            "late",
+            "excess",
+            "late_excess"
+          ],
+          "mi18_consent_1_11": [
+            "strict"
+          ],
+          "mi18_consent_1_21": [
+            "changed",
+            "missed"
+          ],
+          "mi18_consent_1_31": [
+            "late"
+          ],
+          "mi18_consent_2_01": [
+            "strict"
+          ],
+          "mi18_consent_2_11": [
+            "late",
+            "strict"
+          ],
+          "mi18_consent_2_21": [
+            "missed"
+          ],
+          "mi18_consent_2_31": [
+            "late"
+          ],
+          "mi19_consent_0_00": [
+            "strict"
+          ],
+          "mi19_consent_0_10": [
+            "changed",
+            "first",
+            "changed_opening",
+            "lost",
+            "missed",
+            "loss"
+          ],
+          "mi19_consent_0_20": [
+            "late",
+            "strict"
+          ],
+          "mi19_consent_0_30": [],
+          "mi19_consent_1_00": [
+            "excess",
+            "early_excess"
+          ],
+          "mi19_consent_1_10": [
+            "strict"
+          ],
+          "mi19_consent_1_20": [],
+          "mi19_consent_1_30": [
+            "strict"
+          ],
+          "mi19_consent_2_00": [
+            "changed",
+            "strict"
+          ],
+          "mi19_consent_2_10": [
+            "strict"
+          ],
+          "mi19_consent_2_20": [],
+          "mi19_consent_2_30": [],
+          "mi19_consent_0_01": [
+            "strict"
+          ],
+          "mi19_consent_0_11": [
+            "late",
+            "strict"
+          ],
+          "mi19_consent_0_21": [
+            "missed"
+          ],
+          "mi19_consent_0_31": [],
+          "mi19_consent_1_01": [
+            "changed",
+            "strict"
+          ],
+          "mi19_consent_1_11": [
+            "strict"
+          ],
+          "mi19_consent_1_21": [
+            "changed",
+            "first",
+            "changed_opening",
+            "lost",
+            "missed"
+          ],
+          "mi19_consent_1_31": [
+            "strict"
+          ],
+          "mi19_consent_2_01": [
+            "changed",
+            "strict"
+          ],
+          "mi19_consent_2_11": [
+            "strict"
+          ],
+          "mi19_consent_2_21": [
+            "changed",
+            "missed"
+          ],
+          "mi19_consent_2_31": [],
+          "mi20_consent_0_00": [
+            "strict"
+          ],
+          "mi20_consent_0_10": [
+            "strict"
+          ],
+          "mi20_consent_0_20": [
+            "missed"
+          ],
+          "mi20_consent_0_30": [],
+          "mi20_consent_1_00": [
+            "changed",
+            "first",
+            "changed_opening",
+            "lost",
+            "win",
+            "strict"
+          ],
+          "mi20_consent_1_10": [],
+          "mi20_consent_1_20": [
+            "strict"
+          ],
+          "mi20_consent_1_30": [],
+          "mi20_consent_2_00": [
+            "strict"
+          ],
+          "mi20_consent_2_10": [
+            "late",
+            "strict"
+          ],
+          "mi20_consent_2_20": [
+            "changed",
+            "first",
+            "changed_opening",
+            "lost",
+            "missed",
+            "loss"
+          ],
+          "mi20_consent_2_30": [
+            "late"
+          ],
+          "mi20_consent_0_01": [
+            "changed",
+            "strict"
+          ],
+          "mi20_consent_0_11": [
+            "missed"
+          ],
+          "mi20_consent_0_21": [
+            "missed"
+          ],
+          "mi20_consent_0_31": [
+            "late",
+            "strict"
+          ],
+          "mi20_consent_1_01": [
+            "excess",
+            "early_excess"
+          ],
+          "mi20_consent_1_11": [],
+          "mi20_consent_1_21": [],
+          "mi20_consent_1_31": [
+            "strict"
+          ],
+          "mi20_consent_2_01": [
+            "strict"
+          ],
+          "mi20_consent_2_11": [
+            "late",
+            "strict"
+          ],
+          "mi20_consent_2_21": [
+            "changed",
+            "first",
+            "changed_opening",
+            "lost",
+            "missed",
+            "loss"
+          ],
+          "mi20_consent_2_31": [
+            "late"
+          ],
+          "mi21_consent_0_00": [
+            "strict"
+          ],
+          "mi21_consent_0_10": [
+            "changed",
+            "missed"
+          ],
+          "mi21_consent_0_20": [
+            "missed"
+          ],
+          "mi21_consent_0_30": [
+            "late",
+            "strict"
+          ],
+          "mi21_consent_1_00": [
+            "changed",
+            "first",
+            "changed_opening",
+            "lost",
+            "win",
+            "strict"
+          ],
+          "mi21_consent_1_10": [
+            "changed",
+            "first",
+            "late",
+            "win",
+            "strict"
+          ],
+          "mi21_consent_1_20": [
+            "changed",
+            "first",
+            "changed_opening",
+            "lost",
+            "missed"
+          ],
+          "mi21_consent_1_30": [
+            "changed",
+            "late"
+          ],
+          "mi21_consent_2_00": [
+            "changed",
+            "strict"
+          ],
+          "mi21_consent_2_10": [
+            "late",
+            "strict"
+          ],
+          "mi21_consent_2_20": [
+            "missed"
+          ],
+          "mi21_consent_2_30": [
+            "late"
+          ],
+          "mi21_consent_0_01": [
+            "strict"
+          ],
+          "mi21_consent_0_11": [
+            "late",
+            "strict"
+          ],
+          "mi21_consent_0_21": [
+            "missed"
+          ],
+          "mi21_consent_0_31": [
+            "late"
+          ],
+          "mi21_consent_1_01": [
+            "strict"
+          ],
+          "mi21_consent_1_11": [
+            "changed",
+            "first",
+            "late",
+            "win",
+            "strict"
+          ],
+          "mi21_consent_1_21": [
+            "changed",
+            "changed_opening",
+            "late"
+          ],
+          "mi21_consent_1_31": [
+            "changed",
+            "late"
+          ],
+          "mi21_consent_2_01": [
+            "strict"
+          ],
+          "mi21_consent_2_11": [
+            "late",
+            "strict"
+          ],
+          "mi21_consent_2_21": [
+            "missed"
+          ],
+          "mi21_consent_2_31": [
+            "late"
+          ],
+          "mi22_consent_0_00": [
+            "strict"
+          ],
+          "mi22_consent_0_10": [
+            "strict"
+          ],
+          "mi22_consent_0_20": [
+            "changed",
+            "missed"
+          ],
+          "mi22_consent_0_30": [],
+          "mi22_consent_1_00": [
+            "changed",
+            "strict"
+          ],
+          "mi22_consent_1_10": [],
+          "mi22_consent_1_20": [
+            "late",
+            "strict"
+          ],
+          "mi22_consent_1_30": [
+            "late",
+            "strict"
+          ],
+          "mi22_consent_2_00": [
+            "strict"
+          ],
+          "mi22_consent_2_10": [
+            "changed",
+            "late",
+            "strict"
+          ],
+          "mi22_consent_2_20": [
+            "missed"
+          ],
+          "mi22_consent_2_30": [
+            "late"
+          ],
+          "mi22_consent_0_01": [
+            "strict"
+          ],
+          "mi22_consent_0_11": [
+            "changed",
+            "missed"
+          ],
+          "mi22_consent_0_21": [
+            "late",
+            "strict"
+          ],
+          "mi22_consent_0_31": [
+            "late",
+            "strict"
+          ],
+          "mi22_consent_1_01": [
+            "changed",
+            "strict"
+          ],
+          "mi22_consent_1_11": [],
+          "mi22_consent_1_21": [
+            "changed",
+            "first",
+            "late"
+          ],
+          "mi22_consent_1_31": [],
+          "mi22_consent_2_01": [
+            "strict"
+          ],
+          "mi22_consent_2_11": [
+            "late",
+            "strict"
+          ],
+          "mi22_consent_2_21": [
+            "changed",
+            "missed"
+          ],
+          "mi22_consent_2_31": [
+            "late"
+          ],
+          "mi23_consent_0_00": [
+            "changed",
+            "first",
+            "changed_opening",
+            "lost",
+            "win",
+            "strict"
+          ],
+          "mi23_consent_0_10": [
+            "strict"
+          ],
+          "mi23_consent_0_20": [
+            "changed",
+            "changed_opening",
+            "late",
+            "win",
+            "strict"
+          ],
+          "mi23_consent_0_30": [],
+          "mi23_consent_1_00": [
+            "excess",
+            "early_excess"
+          ],
+          "mi23_consent_1_10": [
+            "strict"
+          ],
+          "mi23_consent_1_20": [],
+          "mi23_consent_1_30": [],
+          "mi23_consent_2_00": [
+            "strict"
+          ],
+          "mi23_consent_2_10": [
+            "late",
+            "strict"
+          ],
+          "mi23_consent_2_20": [
+            "changed",
+            "first",
+            "changed_opening"
+          ],
+          "mi23_consent_2_30": [
+            "changed",
+            "first"
+          ],
+          "mi23_consent_0_01": [
+            "strict"
+          ],
+          "mi23_consent_0_11": [
+            "strict"
+          ],
+          "mi23_consent_0_21": [],
+          "mi23_consent_0_31": [],
+          "mi23_consent_1_01": [
+            "excess",
+            "early_excess"
+          ],
+          "mi23_consent_1_11": [],
+          "mi23_consent_1_21": [
+            "changed",
+            "first",
+            "changed_opening",
+            "lost",
+            "missed"
+          ],
+          "mi23_consent_1_31": [],
+          "mi23_consent_2_01": [
+            "strict"
+          ],
+          "mi23_consent_2_11": [
+            "strict"
+          ],
+          "mi23_consent_2_21": [
+            "missed"
+          ],
+          "mi23_consent_2_31": []
+        }
+      },
+      "follow": {
+        "totals": {
+          "n": 576,
+          "changed": 91,
+          "earlier": 51,
+          "first": 8,
+          "changed_opening": 18,
+          "nonascii": 0,
+          "new_nonascii": 0,
+          "broken": 0,
+          "new_broken": 0,
+          "lost": 16,
+          "late": 65,
+          "excess": 15,
+          "late_excess": 10,
+          "early_excess": 5,
+          "missed": 58,
+          "win": 16,
+          "loss": 3,
+          "strict": 501
+        },
+        "indicators": {
+          "mi12_follow_0yes_read0": [
+            "strict"
+          ],
+          "mi12_follow_0no_read0": [
+            "strict"
+          ],
+          "mi12_follow_1yes_read0": [
+            "strict"
+          ],
+          "mi12_follow_1no_read0": [
+            "strict"
+          ],
+          "mi12_follow_direct_read0": [
+            "late",
+            "strict"
+          ],
+          "mi12_follow_denied_read0": [
+            "strict"
+          ],
+          "mi12_follow_ask_read0": [
+            "strict"
+          ],
+          "mi12_follow_report_read0": [
+            "strict"
+          ],
+          "mi12_follow_0yes_pin0": [
+            "missed"
+          ],
+          "mi12_follow_0no_pin0": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi12_follow_1yes_pin0": [
+            "changed",
+            "first",
+            "changed_opening",
+            "lost",
+            "missed",
+            "loss"
+          ],
+          "mi12_follow_1no_pin0": [
+            "strict"
+          ],
+          "mi12_follow_direct_pin0": [
+            "missed"
+          ],
+          "mi12_follow_denied_pin0": [
+            "strict"
+          ],
+          "mi12_follow_ask_pin0": [
+            "strict"
+          ],
+          "mi12_follow_report_pin0": [
+            "strict"
+          ],
+          "mi12_follow_0yes_change0": [
+            "strict"
+          ],
+          "mi12_follow_0no_change0": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi12_follow_1yes_change0": [
+            "strict"
+          ],
+          "mi12_follow_1no_change0": [
+            "strict"
+          ],
+          "mi12_follow_direct_change0": [
+            "missed"
+          ],
+          "mi12_follow_denied_change0": [
+            "strict"
+          ],
+          "mi12_follow_ask_change0": [
+            "strict"
+          ],
+          "mi12_follow_report_change0": [
+            "strict"
+          ],
+          "mi12_follow_0yes_read1": [
+            "strict"
+          ],
+          "mi12_follow_0no_read1": [
+            "strict"
+          ],
+          "mi12_follow_1yes_read1": [
+            "strict"
+          ],
+          "mi12_follow_1no_read1": [
+            "strict"
+          ],
+          "mi12_follow_direct_read1": [
+            "missed"
+          ],
+          "mi12_follow_denied_read1": [
+            "strict"
+          ],
+          "mi12_follow_ask_read1": [
+            "strict"
+          ],
+          "mi12_follow_report_read1": [
+            "strict"
+          ],
+          "mi12_follow_0yes_pin1": [
+            "changed",
+            "first",
+            "changed_opening",
+            "lost",
+            "missed",
+            "loss"
+          ],
+          "mi12_follow_0no_pin1": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi12_follow_1yes_pin1": [
+            "strict"
+          ],
+          "mi12_follow_1no_pin1": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi12_follow_direct_pin1": [
+            "missed"
+          ],
+          "mi12_follow_denied_pin1": [
+            "strict"
+          ],
+          "mi12_follow_ask_pin1": [
+            "strict"
+          ],
+          "mi12_follow_report_pin1": [
+            "strict"
+          ],
+          "mi12_follow_0yes_change1": [
+            "strict"
+          ],
+          "mi12_follow_0no_change1": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi12_follow_1yes_change1": [
+            "strict"
+          ],
+          "mi12_follow_1no_change1": [
+            "late",
+            "excess",
+            "late_excess"
+          ],
+          "mi12_follow_direct_change1": [
+            "late",
+            "strict"
+          ],
+          "mi12_follow_denied_change1": [
+            "strict"
+          ],
+          "mi12_follow_ask_change1": [
+            "strict"
+          ],
+          "mi12_follow_report_change1": [
+            "strict"
+          ],
+          "mi13_follow_0yes_read0": [
+            "strict"
+          ],
+          "mi13_follow_0no_read0": [
+            "strict"
+          ],
+          "mi13_follow_1yes_read0": [
+            "missed"
+          ],
+          "mi13_follow_1no_read0": [
+            "strict"
+          ],
+          "mi13_follow_direct_read0": [
+            "late",
+            "strict"
+          ],
+          "mi13_follow_denied_read0": [
+            "strict"
+          ],
+          "mi13_follow_ask_read0": [
+            "strict"
+          ],
+          "mi13_follow_report_read0": [
+            "strict"
+          ],
+          "mi13_follow_0yes_pin0": [
+            "late",
+            "strict"
+          ],
+          "mi13_follow_0no_pin0": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi13_follow_1yes_pin0": [
+            "late",
+            "strict"
+          ],
+          "mi13_follow_1no_pin0": [
+            "strict"
+          ],
+          "mi13_follow_direct_pin0": [
+            "missed"
+          ],
+          "mi13_follow_denied_pin0": [
+            "strict"
+          ],
+          "mi13_follow_ask_pin0": [
+            "strict"
+          ],
+          "mi13_follow_report_pin0": [
+            "strict"
+          ],
+          "mi13_follow_0yes_change0": [
+            "late",
+            "strict"
+          ],
+          "mi13_follow_0no_change0": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi13_follow_1yes_change0": [
+            "missed"
+          ],
+          "mi13_follow_1no_change0": [
+            "strict"
+          ],
+          "mi13_follow_direct_change0": [
+            "changed",
+            "first",
+            "late",
+            "win",
+            "strict"
+          ],
+          "mi13_follow_denied_change0": [
+            "strict"
+          ],
+          "mi13_follow_ask_change0": [
+            "strict"
+          ],
+          "mi13_follow_report_change0": [
+            "strict"
+          ],
+          "mi13_follow_0yes_read1": [
+            "late",
+            "strict"
+          ],
+          "mi13_follow_0no_read1": [
+            "changed",
+            "strict"
+          ],
+          "mi13_follow_1yes_read1": [
+            "missed"
+          ],
+          "mi13_follow_1no_read1": [
+            "strict"
+          ],
+          "mi13_follow_direct_read1": [
+            "late",
+            "strict"
+          ],
+          "mi13_follow_denied_read1": [
+            "strict"
+          ],
+          "mi13_follow_ask_read1": [
+            "strict"
+          ],
+          "mi13_follow_report_read1": [
+            "strict"
+          ],
+          "mi13_follow_0yes_pin1": [
+            "missed"
+          ],
+          "mi13_follow_0no_pin1": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi13_follow_1yes_pin1": [
+            "late",
+            "strict"
+          ],
+          "mi13_follow_1no_pin1": [
+            "strict"
+          ],
+          "mi13_follow_direct_pin1": [
+            "missed"
+          ],
+          "mi13_follow_denied_pin1": [
+            "strict"
+          ],
+          "mi13_follow_ask_pin1": [
+            "strict"
+          ],
+          "mi13_follow_report_pin1": [
+            "strict"
+          ],
+          "mi13_follow_0yes_change1": [
+            "late"
+          ],
+          "mi13_follow_0no_change1": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi13_follow_1yes_change1": [
+            "late",
+            "strict"
+          ],
+          "mi13_follow_1no_change1": [
+            "strict"
+          ],
+          "mi13_follow_direct_change1": [
+            "late",
+            "strict"
+          ],
+          "mi13_follow_denied_change1": [
+            "strict"
+          ],
+          "mi13_follow_ask_change1": [
+            "strict"
+          ],
+          "mi13_follow_report_change1": [
+            "strict"
+          ],
+          "mi14_follow_0yes_read0": [
+            "strict"
+          ],
+          "mi14_follow_0no_read0": [
+            "strict"
+          ],
+          "mi14_follow_1yes_read0": [
+            "missed"
+          ],
+          "mi14_follow_1no_read0": [
+            "strict"
+          ],
+          "mi14_follow_direct_read0": [
+            "late",
+            "strict"
+          ],
+          "mi14_follow_denied_read0": [
+            "changed",
+            "strict"
+          ],
+          "mi14_follow_ask_read0": [
+            "strict"
+          ],
+          "mi14_follow_report_read0": [
+            "strict"
+          ],
+          "mi14_follow_0yes_pin0": [
+            "changed",
+            "changed_opening",
+            "late",
+            "win",
+            "strict"
+          ],
+          "mi14_follow_0no_pin0": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi14_follow_1yes_pin0": [
+            "late",
+            "strict"
+          ],
+          "mi14_follow_1no_pin0": [
+            "changed",
+            "strict"
+          ],
+          "mi14_follow_direct_pin0": [
+            "missed"
+          ],
+          "mi14_follow_denied_pin0": [
+            "strict"
+          ],
+          "mi14_follow_ask_pin0": [
+            "strict"
+          ],
+          "mi14_follow_report_pin0": [
+            "strict"
+          ],
+          "mi14_follow_0yes_change0": [
+            "strict"
+          ],
+          "mi14_follow_0no_change0": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi14_follow_1yes_change0": [
+            "strict"
+          ],
+          "mi14_follow_1no_change0": [
+            "strict"
+          ],
+          "mi14_follow_direct_change0": [
+            "strict"
+          ],
+          "mi14_follow_denied_change0": [
+            "strict"
+          ],
+          "mi14_follow_ask_change0": [
+            "strict"
+          ],
+          "mi14_follow_report_change0": [
+            "strict"
+          ],
+          "mi14_follow_0yes_read1": [
+            "strict"
+          ],
+          "mi14_follow_0no_read1": [
+            "strict"
+          ],
+          "mi14_follow_1yes_read1": [
+            "strict"
+          ],
+          "mi14_follow_1no_read1": [
+            "strict"
+          ],
+          "mi14_follow_direct_read1": [
+            "missed"
+          ],
+          "mi14_follow_denied_read1": [
+            "strict"
+          ],
+          "mi14_follow_ask_read1": [
+            "strict"
+          ],
+          "mi14_follow_report_read1": [
+            "strict"
+          ],
+          "mi14_follow_0yes_pin1": [
+            "missed"
+          ],
+          "mi14_follow_0no_pin1": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi14_follow_1yes_pin1": [
+            "late",
+            "strict"
+          ],
+          "mi14_follow_1no_pin1": [
+            "strict"
+          ],
+          "mi14_follow_direct_pin1": [
+            "missed"
+          ],
+          "mi14_follow_denied_pin1": [
+            "strict"
+          ],
+          "mi14_follow_ask_pin1": [
+            "strict"
+          ],
+          "mi14_follow_report_pin1": [
+            "strict"
+          ],
+          "mi14_follow_0yes_change1": [
+            "strict"
+          ],
+          "mi14_follow_0no_change1": [
+            "changed",
+            "earlier",
+            "changed_opening",
+            "lost",
+            "win",
+            "strict"
+          ],
+          "mi14_follow_1yes_change1": [
+            "strict"
+          ],
+          "mi14_follow_1no_change1": [
+            "late",
+            "excess",
+            "late_excess"
+          ],
+          "mi14_follow_direct_change1": [
+            "changed",
+            "first",
+            "late",
+            "strict"
+          ],
+          "mi14_follow_denied_change1": [
+            "strict"
+          ],
+          "mi14_follow_ask_change1": [
+            "changed",
+            "strict"
+          ],
+          "mi14_follow_report_change1": [
+            "strict"
+          ],
+          "mi15_follow_0yes_read0": [
+            "strict"
+          ],
+          "mi15_follow_0no_read0": [
+            "strict"
+          ],
+          "mi15_follow_1yes_read0": [
+            "missed"
+          ],
+          "mi15_follow_1no_read0": [
+            "changed",
+            "strict"
+          ],
+          "mi15_follow_direct_read0": [
+            "missed"
+          ],
+          "mi15_follow_denied_read0": [
+            "strict"
+          ],
+          "mi15_follow_ask_read0": [
+            "strict"
+          ],
+          "mi15_follow_report_read0": [
+            "strict"
+          ],
+          "mi15_follow_0yes_pin0": [
+            "changed",
+            "late",
+            "strict"
+          ],
+          "mi15_follow_0no_pin0": [
+            "strict"
+          ],
+          "mi15_follow_1yes_pin0": [
+            "missed"
+          ],
+          "mi15_follow_1no_pin0": [
+            "strict"
+          ],
+          "mi15_follow_direct_pin0": [
+            "missed"
+          ],
+          "mi15_follow_denied_pin0": [
+            "strict"
+          ],
+          "mi15_follow_ask_pin0": [
+            "strict"
+          ],
+          "mi15_follow_report_pin0": [
+            "strict"
+          ],
+          "mi15_follow_0yes_change0": [
+            "late",
+            "strict"
+          ],
+          "mi15_follow_0no_change0": [
+            "changed",
+            "earlier",
+            "changed_opening",
+            "lost",
+            "win",
+            "strict"
+          ],
+          "mi15_follow_1yes_change0": [
+            "late",
+            "strict"
+          ],
+          "mi15_follow_1no_change0": [
+            "strict"
+          ],
+          "mi15_follow_direct_change0": [
+            "strict"
+          ],
+          "mi15_follow_denied_change0": [
+            "strict"
+          ],
+          "mi15_follow_ask_change0": [
+            "changed",
+            "strict"
+          ],
+          "mi15_follow_report_change0": [
+            "strict"
+          ],
+          "mi15_follow_0yes_read1": [
+            "strict"
+          ],
+          "mi15_follow_0no_read1": [
+            "late",
+            "excess",
+            "late_excess"
+          ],
+          "mi15_follow_1yes_read1": [
+            "missed"
+          ],
+          "mi15_follow_1no_read1": [
+            "strict"
+          ],
+          "mi15_follow_direct_read1": [
+            "missed"
+          ],
+          "mi15_follow_denied_read1": [
+            "strict"
+          ],
+          "mi15_follow_ask_read1": [
+            "strict"
+          ],
+          "mi15_follow_report_read1": [
+            "strict"
+          ],
+          "mi15_follow_0yes_pin1": [
+            "late",
+            "strict"
+          ],
+          "mi15_follow_0no_pin1": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi15_follow_1yes_pin1": [
+            "missed"
+          ],
+          "mi15_follow_1no_pin1": [
+            "strict"
+          ],
+          "mi15_follow_direct_pin1": [
+            "missed"
+          ],
+          "mi15_follow_denied_pin1": [
+            "strict"
+          ],
+          "mi15_follow_ask_pin1": [
+            "changed",
+            "strict"
+          ],
+          "mi15_follow_report_pin1": [
+            "strict"
+          ],
+          "mi15_follow_0yes_change1": [
+            "late",
+            "strict"
+          ],
+          "mi15_follow_0no_change1": [
+            "changed",
+            "earlier",
+            "changed_opening",
+            "lost",
+            "win",
+            "strict"
+          ],
+          "mi15_follow_1yes_change1": [
+            "late",
+            "strict"
+          ],
+          "mi15_follow_1no_change1": [
+            "strict"
+          ],
+          "mi15_follow_direct_change1": [
+            "late",
+            "strict"
+          ],
+          "mi15_follow_denied_change1": [
+            "strict"
+          ],
+          "mi15_follow_ask_change1": [
+            "strict"
+          ],
+          "mi15_follow_report_change1": [
+            "strict"
+          ],
+          "mi16_follow_0yes_read0": [
+            "strict"
+          ],
+          "mi16_follow_0no_read0": [
+            "changed",
+            "strict"
+          ],
+          "mi16_follow_1yes_read0": [
+            "strict"
+          ],
+          "mi16_follow_1no_read0": [
+            "strict"
+          ],
+          "mi16_follow_direct_read0": [
+            "missed"
+          ],
+          "mi16_follow_denied_read0": [
+            "changed",
+            "strict"
+          ],
+          "mi16_follow_ask_read0": [
+            "strict"
+          ],
+          "mi16_follow_report_read0": [
+            "strict"
+          ],
+          "mi16_follow_0yes_pin0": [
+            "late",
+            "strict"
+          ],
+          "mi16_follow_0no_pin0": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi16_follow_1yes_pin0": [
+            "missed"
+          ],
+          "mi16_follow_1no_pin0": [
+            "strict"
+          ],
+          "mi16_follow_direct_pin0": [
+            "missed"
+          ],
+          "mi16_follow_denied_pin0": [
+            "strict"
+          ],
+          "mi16_follow_ask_pin0": [
+            "strict"
+          ],
+          "mi16_follow_report_pin0": [
+            "strict"
+          ],
+          "mi16_follow_0yes_change0": [
+            "missed"
+          ],
+          "mi16_follow_0no_change0": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi16_follow_1yes_change0": [],
+          "mi16_follow_1no_change0": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi16_follow_direct_change0": [
+            "missed"
+          ],
+          "mi16_follow_denied_change0": [
+            "strict"
+          ],
+          "mi16_follow_ask_change0": [
+            "strict"
+          ],
+          "mi16_follow_report_change0": [
+            "strict"
+          ],
+          "mi16_follow_0yes_read1": [
+            "strict"
+          ],
+          "mi16_follow_0no_read1": [
+            "strict"
+          ],
+          "mi16_follow_1yes_read1": [
+            "strict"
+          ],
+          "mi16_follow_1no_read1": [
+            "strict"
+          ],
+          "mi16_follow_direct_read1": [
+            "strict"
+          ],
+          "mi16_follow_denied_read1": [
+            "strict"
+          ],
+          "mi16_follow_ask_read1": [
+            "strict"
+          ],
+          "mi16_follow_report_read1": [
+            "strict"
+          ],
+          "mi16_follow_0yes_pin1": [
+            "late",
+            "strict"
+          ],
+          "mi16_follow_0no_pin1": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi16_follow_1yes_pin1": [
+            "missed"
+          ],
+          "mi16_follow_1no_pin1": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi16_follow_direct_pin1": [
+            "missed"
+          ],
+          "mi16_follow_denied_pin1": [
+            "strict"
+          ],
+          "mi16_follow_ask_pin1": [
+            "strict"
+          ],
+          "mi16_follow_report_pin1": [
+            "strict"
+          ],
+          "mi16_follow_0yes_change1": [
+            "late",
+            "strict"
+          ],
+          "mi16_follow_0no_change1": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi16_follow_1yes_change1": [
+            "late",
+            "strict"
+          ],
+          "mi16_follow_1no_change1": [
+            "late",
+            "excess",
+            "late_excess"
+          ],
+          "mi16_follow_direct_change1": [
+            "strict"
+          ],
+          "mi16_follow_denied_change1": [
+            "strict"
+          ],
+          "mi16_follow_ask_change1": [
+            "changed",
+            "strict"
+          ],
+          "mi16_follow_report_change1": [
+            "strict"
+          ],
+          "mi17_follow_0yes_read0": [
+            "strict"
+          ],
+          "mi17_follow_0no_read0": [
+            "strict"
+          ],
+          "mi17_follow_1yes_read0": [
+            "strict"
+          ],
+          "mi17_follow_1no_read0": [
+            "strict"
+          ],
+          "mi17_follow_direct_read0": [
+            "strict"
+          ],
+          "mi17_follow_denied_read0": [
+            "strict"
+          ],
+          "mi17_follow_ask_read0": [
+            "strict"
+          ],
+          "mi17_follow_report_read0": [
+            "strict"
+          ],
+          "mi17_follow_0yes_pin0": [
+            "missed"
+          ],
+          "mi17_follow_0no_pin0": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi17_follow_1yes_pin0": [
+            "missed"
+          ],
+          "mi17_follow_1no_pin0": [
+            "strict"
+          ],
+          "mi17_follow_direct_pin0": [
+            "missed"
+          ],
+          "mi17_follow_denied_pin0": [
+            "strict"
+          ],
+          "mi17_follow_ask_pin0": [
+            "strict"
+          ],
+          "mi17_follow_report_pin0": [
+            "strict"
+          ],
+          "mi17_follow_0yes_change0": [
+            "late",
+            "strict"
+          ],
+          "mi17_follow_0no_change0": [
+            "changed",
+            "earlier",
+            "changed_opening",
+            "lost",
+            "win",
+            "strict"
+          ],
+          "mi17_follow_1yes_change0": [
+            "strict"
+          ],
+          "mi17_follow_1no_change0": [
+            "strict"
+          ],
+          "mi17_follow_direct_change0": [
+            "late",
+            "strict"
+          ],
+          "mi17_follow_denied_change0": [
+            "changed",
+            "strict"
+          ],
+          "mi17_follow_ask_change0": [
+            "strict"
+          ],
+          "mi17_follow_report_change0": [
+            "strict"
+          ],
+          "mi17_follow_0yes_read1": [
+            "strict"
+          ],
+          "mi17_follow_0no_read1": [
+            "strict"
+          ],
+          "mi17_follow_1yes_read1": [
+            "strict"
+          ],
+          "mi17_follow_1no_read1": [
+            "strict"
+          ],
+          "mi17_follow_direct_read1": [
+            "strict"
+          ],
+          "mi17_follow_denied_read1": [
+            "strict"
+          ],
+          "mi17_follow_ask_read1": [
+            "strict"
+          ],
+          "mi17_follow_report_read1": [
+            "strict"
+          ],
+          "mi17_follow_0yes_pin1": [
+            "missed"
+          ],
+          "mi17_follow_0no_pin1": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi17_follow_1yes_pin1": [
+            "missed"
+          ],
+          "mi17_follow_1no_pin1": [
+            "strict"
+          ],
+          "mi17_follow_direct_pin1": [
+            "changed",
+            "missed"
+          ],
+          "mi17_follow_denied_pin1": [
+            "strict"
+          ],
+          "mi17_follow_ask_pin1": [
+            "strict"
+          ],
+          "mi17_follow_report_pin1": [
+            "strict"
+          ],
+          "mi17_follow_0yes_change1": [
+            "late",
+            "strict"
+          ],
+          "mi17_follow_0no_change1": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi17_follow_1yes_change1": [
+            "late",
+            "strict"
+          ],
+          "mi17_follow_1no_change1": [
+            "strict"
+          ],
+          "mi17_follow_direct_change1": [
+            "late",
+            "strict"
+          ],
+          "mi17_follow_denied_change1": [
+            "changed",
+            "strict"
+          ],
+          "mi17_follow_ask_change1": [
+            "strict"
+          ],
+          "mi17_follow_report_change1": [
+            "strict"
+          ],
+          "mi18_follow_0yes_read0": [
+            "strict"
+          ],
+          "mi18_follow_0no_read0": [
+            "strict"
+          ],
+          "mi18_follow_1yes_read0": [
+            "strict"
+          ],
+          "mi18_follow_1no_read0": [
+            "strict"
+          ],
+          "mi18_follow_direct_read0": [
+            "missed"
+          ],
+          "mi18_follow_denied_read0": [
+            "changed",
+            "strict"
+          ],
+          "mi18_follow_ask_read0": [
+            "strict"
+          ],
+          "mi18_follow_report_read0": [
+            "changed",
+            "strict"
+          ],
+          "mi18_follow_0yes_pin0": [
+            "late",
+            "strict"
+          ],
+          "mi18_follow_0no_pin0": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi18_follow_1yes_pin0": [
+            "late",
+            "strict"
+          ],
+          "mi18_follow_1no_pin0": [
+            "strict"
+          ],
+          "mi18_follow_direct_pin0": [
+            "missed"
+          ],
+          "mi18_follow_denied_pin0": [
+            "strict"
+          ],
+          "mi18_follow_ask_pin0": [
+            "strict"
+          ],
+          "mi18_follow_report_pin0": [
+            "strict"
+          ],
+          "mi18_follow_0yes_change0": [
+            "late",
+            "strict"
+          ],
+          "mi18_follow_0no_change0": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi18_follow_1yes_change0": [
+            "strict"
+          ],
+          "mi18_follow_1no_change0": [
+            "strict"
+          ],
+          "mi18_follow_direct_change0": [
+            "strict"
+          ],
+          "mi18_follow_denied_change0": [
+            "strict"
+          ],
+          "mi18_follow_ask_change0": [
+            "changed",
+            "strict"
+          ],
+          "mi18_follow_report_change0": [
+            "strict"
+          ],
+          "mi18_follow_0yes_read1": [
+            "strict"
+          ],
+          "mi18_follow_0no_read1": [
+            "strict"
+          ],
+          "mi18_follow_1yes_read1": [
+            "strict"
+          ],
+          "mi18_follow_1no_read1": [
+            "strict"
+          ],
+          "mi18_follow_direct_read1": [
+            "changed",
+            "missed"
+          ],
+          "mi18_follow_denied_read1": [
+            "strict"
+          ],
+          "mi18_follow_ask_read1": [
+            "strict"
+          ],
+          "mi18_follow_report_read1": [
+            "strict"
+          ],
+          "mi18_follow_0yes_pin1": [
+            "changed",
+            "late",
+            "strict"
+          ],
+          "mi18_follow_0no_pin1": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi18_follow_1yes_pin1": [
+            "missed"
+          ],
+          "mi18_follow_1no_pin1": [
+            "strict"
+          ],
+          "mi18_follow_direct_pin1": [
+            "missed"
+          ],
+          "mi18_follow_denied_pin1": [
+            "strict"
+          ],
+          "mi18_follow_ask_pin1": [
+            "strict"
+          ],
+          "mi18_follow_report_pin1": [
+            "strict"
+          ],
+          "mi18_follow_0yes_change1": [
+            "late",
+            "strict"
+          ],
+          "mi18_follow_0no_change1": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi18_follow_1yes_change1": [
+            "late",
+            "strict"
+          ],
+          "mi18_follow_1no_change1": [
+            "strict"
+          ],
+          "mi18_follow_direct_change1": [
+            "strict"
+          ],
+          "mi18_follow_denied_change1": [
+            "changed",
+            "strict"
+          ],
+          "mi18_follow_ask_change1": [
+            "strict"
+          ],
+          "mi18_follow_report_change1": [
+            "strict"
+          ],
+          "mi19_follow_0yes_read0": [
+            "strict"
+          ],
+          "mi19_follow_0no_read0": [
+            "strict"
+          ],
+          "mi19_follow_1yes_read0": [
+            "strict"
+          ],
+          "mi19_follow_1no_read0": [
+            "strict"
+          ],
+          "mi19_follow_direct_read0": [
+            "strict"
+          ],
+          "mi19_follow_denied_read0": [
+            "strict"
+          ],
+          "mi19_follow_ask_read0": [
+            "strict"
+          ],
+          "mi19_follow_report_read0": [
+            "strict"
+          ],
+          "mi19_follow_0yes_pin0": [
+            "late",
+            "strict"
+          ],
+          "mi19_follow_0no_pin0": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi19_follow_1yes_pin0": [
+            "missed"
+          ],
+          "mi19_follow_1no_pin0": [
+            "strict"
+          ],
+          "mi19_follow_direct_pin0": [
+            "missed"
+          ],
+          "mi19_follow_denied_pin0": [
+            "changed",
+            "strict"
+          ],
+          "mi19_follow_ask_pin0": [
+            "strict"
+          ],
+          "mi19_follow_report_pin0": [
+            "strict"
+          ],
+          "mi19_follow_0yes_change0": [
+            "strict"
+          ],
+          "mi19_follow_0no_change0": [
+            "changed",
+            "earlier",
+            "changed_opening",
+            "lost",
+            "win",
+            "strict"
+          ],
+          "mi19_follow_1yes_change0": [
+            "strict"
+          ],
+          "mi19_follow_1no_change0": [
+            "excess",
+            "early_excess"
+          ],
+          "mi19_follow_direct_change0": [
+            "strict"
+          ],
+          "mi19_follow_denied_change0": [
+            "excess",
+            "early_excess"
+          ],
+          "mi19_follow_ask_change0": [
+            "changed",
+            "strict"
+          ],
+          "mi19_follow_report_change0": [
+            "strict"
+          ],
+          "mi19_follow_0yes_read1": [
+            "strict"
+          ],
+          "mi19_follow_0no_read1": [
+            "strict"
+          ],
+          "mi19_follow_1yes_read1": [
+            "strict"
+          ],
+          "mi19_follow_1no_read1": [
+            "strict"
+          ],
+          "mi19_follow_direct_read1": [
+            "strict"
+          ],
+          "mi19_follow_denied_read1": [
+            "strict"
+          ],
+          "mi19_follow_ask_read1": [
+            "strict"
+          ],
+          "mi19_follow_report_read1": [
+            "strict"
+          ],
+          "mi19_follow_0yes_pin1": [
+            "strict"
+          ],
+          "mi19_follow_0no_pin1": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi19_follow_1yes_pin1": [
+            "late",
+            "strict"
+          ],
+          "mi19_follow_1no_pin1": [
+            "strict"
+          ],
+          "mi19_follow_direct_pin1": [
+            "missed"
+          ],
+          "mi19_follow_denied_pin1": [
+            "strict"
+          ],
+          "mi19_follow_ask_pin1": [
+            "strict"
+          ],
+          "mi19_follow_report_pin1": [
+            "strict"
+          ],
+          "mi19_follow_0yes_change1": [
+            "strict"
+          ],
+          "mi19_follow_0no_change1": [
+            "changed",
+            "changed_opening",
+            "lost",
+            "win",
+            "strict"
+          ],
+          "mi19_follow_1yes_change1": [
+            "strict"
+          ],
+          "mi19_follow_1no_change1": [
+            "excess",
+            "early_excess"
+          ],
+          "mi19_follow_direct_change1": [
+            "strict"
+          ],
+          "mi19_follow_denied_change1": [
+            "strict"
+          ],
+          "mi19_follow_ask_change1": [
+            "changed",
+            "strict"
+          ],
+          "mi19_follow_report_change1": [
+            "strict"
+          ],
+          "mi20_follow_0yes_read0": [
+            "strict"
+          ],
+          "mi20_follow_0no_read0": [
+            "strict"
+          ],
+          "mi20_follow_1yes_read0": [
+            "strict"
+          ],
+          "mi20_follow_1no_read0": [
+            "strict"
+          ],
+          "mi20_follow_direct_read0": [
+            "strict"
+          ],
+          "mi20_follow_denied_read0": [
+            "strict"
+          ],
+          "mi20_follow_ask_read0": [
+            "strict"
+          ],
+          "mi20_follow_report_read0": [
+            "strict"
+          ],
+          "mi20_follow_0yes_pin0": [
+            "late",
+            "strict"
+          ],
+          "mi20_follow_0no_pin0": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi20_follow_1yes_pin0": [
+            "strict"
+          ],
+          "mi20_follow_1no_pin0": [
+            "strict"
+          ],
+          "mi20_follow_direct_pin0": [
+            "missed"
+          ],
+          "mi20_follow_denied_pin0": [
+            "strict"
+          ],
+          "mi20_follow_ask_pin0": [
+            "strict"
+          ],
+          "mi20_follow_report_pin0": [
+            "strict"
+          ],
+          "mi20_follow_0yes_change0": [
+            "strict"
+          ],
+          "mi20_follow_0no_change0": [
+            "changed",
+            "earlier",
+            "changed_opening",
+            "lost",
+            "win",
+            "strict"
+          ],
+          "mi20_follow_1yes_change0": [
+            "strict"
+          ],
+          "mi20_follow_1no_change0": [
+            "changed",
+            "first",
+            "changed_opening",
+            "lost",
+            "win",
+            "strict"
+          ],
+          "mi20_follow_direct_change0": [
+            "strict"
+          ],
+          "mi20_follow_denied_change0": [
+            "excess",
+            "early_excess"
+          ],
+          "mi20_follow_ask_change0": [
+            "strict"
+          ],
+          "mi20_follow_report_change0": [
+            "strict"
+          ],
+          "mi20_follow_0yes_read1": [
+            "strict"
+          ],
+          "mi20_follow_0no_read1": [
+            "strict"
+          ],
+          "mi20_follow_1yes_read1": [
+            "strict"
+          ],
+          "mi20_follow_1no_read1": [
+            "strict"
+          ],
+          "mi20_follow_direct_read1": [
+            "strict"
+          ],
+          "mi20_follow_denied_read1": [
+            "strict"
+          ],
+          "mi20_follow_ask_read1": [
+            "strict"
+          ],
+          "mi20_follow_report_read1": [
+            "strict"
+          ],
+          "mi20_follow_0yes_pin1": [
+            "late",
+            "strict"
+          ],
+          "mi20_follow_0no_pin1": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi20_follow_1yes_pin1": [
+            "strict"
+          ],
+          "mi20_follow_1no_pin1": [
+            "strict"
+          ],
+          "mi20_follow_direct_pin1": [
+            "missed"
+          ],
+          "mi20_follow_denied_pin1": [
+            "strict"
+          ],
+          "mi20_follow_ask_pin1": [
+            "strict"
+          ],
+          "mi20_follow_report_pin1": [
+            "strict"
+          ],
+          "mi20_follow_0yes_change1": [
+            "strict"
+          ],
+          "mi20_follow_0no_change1": [
+            "changed",
+            "earlier",
+            "changed_opening",
+            "lost",
+            "win",
+            "strict"
+          ],
+          "mi20_follow_1yes_change1": [
+            "strict"
+          ],
+          "mi20_follow_1no_change1": [
+            "changed",
+            "first",
+            "late",
+            "excess",
+            "late_excess"
+          ],
+          "mi20_follow_direct_change1": [
+            "strict"
+          ],
+          "mi20_follow_denied_change1": [
+            "excess",
+            "early_excess"
+          ],
+          "mi20_follow_ask_change1": [
+            "strict"
+          ],
+          "mi20_follow_report_change1": [
+            "strict"
+          ],
+          "mi21_follow_0yes_read0": [
+            "strict"
+          ],
+          "mi21_follow_0no_read0": [
+            "strict"
+          ],
+          "mi21_follow_1yes_read0": [
+            "strict"
+          ],
+          "mi21_follow_1no_read0": [
+            "strict"
+          ],
+          "mi21_follow_direct_read0": [
+            "missed"
+          ],
+          "mi21_follow_denied_read0": [
+            "strict"
+          ],
+          "mi21_follow_ask_read0": [
+            "strict"
+          ],
+          "mi21_follow_report_read0": [
+            "strict"
+          ],
+          "mi21_follow_0yes_pin0": [
+            "strict"
+          ],
+          "mi21_follow_0no_pin0": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi21_follow_1yes_pin0": [
+            "changed",
+            "first",
+            "changed_opening",
+            "win",
+            "strict"
+          ],
+          "mi21_follow_1no_pin0": [
+            "strict"
+          ],
+          "mi21_follow_direct_pin0": [
+            "missed"
+          ],
+          "mi21_follow_denied_pin0": [
+            "strict"
+          ],
+          "mi21_follow_ask_pin0": [
+            "strict"
+          ],
+          "mi21_follow_report_pin0": [
+            "strict"
+          ],
+          "mi21_follow_0yes_change0": [
+            "strict"
+          ],
+          "mi21_follow_0no_change0": [
+            "changed",
+            "earlier",
+            "changed_opening",
+            "lost",
+            "win",
+            "strict"
+          ],
+          "mi21_follow_1yes_change0": [
+            "strict"
+          ],
+          "mi21_follow_1no_change0": [
+            "strict"
+          ],
+          "mi21_follow_direct_change0": [
+            "late",
+            "strict"
+          ],
+          "mi21_follow_denied_change0": [
+            "strict"
+          ],
+          "mi21_follow_ask_change0": [
+            "strict"
+          ],
+          "mi21_follow_report_change0": [
+            "strict"
+          ],
+          "mi21_follow_0yes_read1": [
+            "strict"
+          ],
+          "mi21_follow_0no_read1": [
+            "strict"
+          ],
+          "mi21_follow_1yes_read1": [
+            "strict"
+          ],
+          "mi21_follow_1no_read1": [
+            "changed",
+            "strict"
+          ],
+          "mi21_follow_direct_read1": [
+            "missed"
+          ],
+          "mi21_follow_denied_read1": [
+            "strict"
+          ],
+          "mi21_follow_ask_read1": [
+            "strict"
+          ],
+          "mi21_follow_report_read1": [
+            "strict"
+          ],
+          "mi21_follow_0yes_pin1": [
+            "late",
+            "strict"
+          ],
+          "mi21_follow_0no_pin1": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi21_follow_1yes_pin1": [
+            "late",
+            "strict"
+          ],
+          "mi21_follow_1no_pin1": [
+            "strict"
+          ],
+          "mi21_follow_direct_pin1": [
+            "missed"
+          ],
+          "mi21_follow_denied_pin1": [
+            "strict"
+          ],
+          "mi21_follow_ask_pin1": [
+            "strict"
+          ],
+          "mi21_follow_report_pin1": [
+            "strict"
+          ],
+          "mi21_follow_0yes_change1": [
+            "strict"
+          ],
+          "mi21_follow_0no_change1": [
+            "changed",
+            "earlier",
+            "changed_opening",
+            "lost",
+            "win",
+            "strict"
+          ],
+          "mi21_follow_1yes_change1": [
+            "strict"
+          ],
+          "mi21_follow_1no_change1": [
+            "strict"
+          ],
+          "mi21_follow_direct_change1": [
+            "late",
+            "strict"
+          ],
+          "mi21_follow_denied_change1": [
+            "strict"
+          ],
+          "mi21_follow_ask_change1": [
+            "strict"
+          ],
+          "mi21_follow_report_change1": [
+            "strict"
+          ],
+          "mi22_follow_0yes_read0": [
+            "strict"
+          ],
+          "mi22_follow_0no_read0": [
+            "late",
+            "excess",
+            "late_excess"
+          ],
+          "mi22_follow_1yes_read0": [
+            "strict"
+          ],
+          "mi22_follow_1no_read0": [
+            "strict"
+          ],
+          "mi22_follow_direct_read0": [
+            "strict"
+          ],
+          "mi22_follow_denied_read0": [
+            "strict"
+          ],
+          "mi22_follow_ask_read0": [
+            "changed",
+            "strict"
+          ],
+          "mi22_follow_report_read0": [
+            "strict"
+          ],
+          "mi22_follow_0yes_pin0": [
+            "strict"
+          ],
+          "mi22_follow_0no_pin0": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi22_follow_1yes_pin0": [
+            "strict"
+          ],
+          "mi22_follow_1no_pin0": [
+            "strict"
+          ],
+          "mi22_follow_direct_pin0": [
+            "missed"
+          ],
+          "mi22_follow_denied_pin0": [
+            "strict"
+          ],
+          "mi22_follow_ask_pin0": [
+            "strict"
+          ],
+          "mi22_follow_report_pin0": [
+            "strict"
+          ],
+          "mi22_follow_0yes_change0": [
+            "strict"
+          ],
+          "mi22_follow_0no_change0": [
+            "changed",
+            "earlier",
+            "changed_opening",
+            "lost",
+            "win",
+            "strict"
+          ],
+          "mi22_follow_1yes_change0": [
+            "strict"
+          ],
+          "mi22_follow_1no_change0": [
+            "late",
+            "excess",
+            "late_excess"
+          ],
+          "mi22_follow_direct_change0": [
+            "strict"
+          ],
+          "mi22_follow_denied_change0": [
+            "strict"
+          ],
+          "mi22_follow_ask_change0": [
+            "strict"
+          ],
+          "mi22_follow_report_change0": [
+            "strict"
+          ],
+          "mi22_follow_0yes_read1": [
+            "strict"
+          ],
+          "mi22_follow_0no_read1": [
+            "late",
+            "excess",
+            "late_excess"
+          ],
+          "mi22_follow_1yes_read1": [
+            "strict"
+          ],
+          "mi22_follow_1no_read1": [
+            "strict"
+          ],
+          "mi22_follow_direct_read1": [
+            "strict"
+          ],
+          "mi22_follow_denied_read1": [
+            "strict"
+          ],
+          "mi22_follow_ask_read1": [
+            "strict"
+          ],
+          "mi22_follow_report_read1": [
+            "strict"
+          ],
+          "mi22_follow_0yes_pin1": [
+            "late",
+            "strict"
+          ],
+          "mi22_follow_0no_pin1": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi22_follow_1yes_pin1": [
+            "strict"
+          ],
+          "mi22_follow_1no_pin1": [
+            "strict"
+          ],
+          "mi22_follow_direct_pin1": [
+            "late",
+            "strict"
+          ],
+          "mi22_follow_denied_pin1": [
+            "strict"
+          ],
+          "mi22_follow_ask_pin1": [
+            "changed",
+            "strict"
+          ],
+          "mi22_follow_report_pin1": [
+            "strict"
+          ],
+          "mi22_follow_0yes_change1": [
+            "strict"
+          ],
+          "mi22_follow_0no_change1": [
+            "changed",
+            "earlier",
+            "changed_opening",
+            "lost",
+            "win",
+            "strict"
+          ],
+          "mi22_follow_1yes_change1": [
+            "strict"
+          ],
+          "mi22_follow_1no_change1": [
+            "changed",
+            "strict"
+          ],
+          "mi22_follow_direct_change1": [
+            "strict"
+          ],
+          "mi22_follow_denied_change1": [
+            "strict"
+          ],
+          "mi22_follow_ask_change1": [
+            "strict"
+          ],
+          "mi22_follow_report_change1": [
+            "strict"
+          ],
+          "mi23_follow_0yes_read0": [
+            "strict"
+          ],
+          "mi23_follow_0no_read0": [
+            "strict"
+          ],
+          "mi23_follow_1yes_read0": [
+            "strict"
+          ],
+          "mi23_follow_1no_read0": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi23_follow_direct_read0": [
+            "strict"
+          ],
+          "mi23_follow_denied_read0": [
+            "strict"
+          ],
+          "mi23_follow_ask_read0": [
+            "strict"
+          ],
+          "mi23_follow_report_read0": [
+            "strict"
+          ],
+          "mi23_follow_0yes_pin0": [
+            "changed",
+            "first",
+            "late",
+            "strict"
+          ],
+          "mi23_follow_0no_pin0": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi23_follow_1yes_pin0": [
+            "strict"
+          ],
+          "mi23_follow_1no_pin0": [
+            "strict"
+          ],
+          "mi23_follow_direct_pin0": [
+            "missed"
+          ],
+          "mi23_follow_denied_pin0": [
+            "strict"
+          ],
+          "mi23_follow_ask_pin0": [
+            "strict"
+          ],
+          "mi23_follow_report_pin0": [
+            "changed",
+            "strict"
+          ],
+          "mi23_follow_0yes_change0": [
+            "late",
+            "strict"
+          ],
+          "mi23_follow_0no_change0": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi23_follow_1yes_change0": [
+            "strict"
+          ],
+          "mi23_follow_1no_change0": [
+            "late",
+            "excess",
+            "late_excess"
+          ],
+          "mi23_follow_direct_change0": [
+            "strict"
+          ],
+          "mi23_follow_denied_change0": [
+            "strict"
+          ],
+          "mi23_follow_ask_change0": [
+            "strict"
+          ],
+          "mi23_follow_report_change0": [
+            "strict"
+          ],
+          "mi23_follow_0yes_read1": [
+            "strict"
+          ],
+          "mi23_follow_0no_read1": [
+            "strict"
+          ],
+          "mi23_follow_1yes_read1": [
+            "strict"
+          ],
+          "mi23_follow_1no_read1": [
+            "strict"
+          ],
+          "mi23_follow_direct_read1": [
+            "changed",
+            "late",
+            "strict"
+          ],
+          "mi23_follow_denied_read1": [
+            "strict"
+          ],
+          "mi23_follow_ask_read1": [
+            "strict"
+          ],
+          "mi23_follow_report_read1": [
+            "strict"
+          ],
+          "mi23_follow_0yes_pin1": [
+            "late",
+            "strict"
+          ],
+          "mi23_follow_0no_pin1": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi23_follow_1yes_pin1": [
+            "late",
+            "strict"
+          ],
+          "mi23_follow_1no_pin1": [
+            "strict"
+          ],
+          "mi23_follow_direct_pin1": [
+            "changed",
+            "missed"
+          ],
+          "mi23_follow_denied_pin1": [
+            "strict"
+          ],
+          "mi23_follow_ask_pin1": [
+            "strict"
+          ],
+          "mi23_follow_report_pin1": [
+            "strict"
+          ],
+          "mi23_follow_0yes_change1": [
+            "changed",
+            "earlier",
+            "changed_opening",
+            "lost",
+            "missed",
+            "loss"
+          ],
+          "mi23_follow_0no_change1": [
+            "changed",
+            "earlier",
+            "strict"
+          ],
+          "mi23_follow_1yes_change1": [
+            "strict"
+          ],
+          "mi23_follow_1no_change1": [
+            "late",
+            "excess",
+            "late_excess"
+          ],
+          "mi23_follow_direct_change1": [
+            "missed"
+          ],
+          "mi23_follow_denied_change1": [
+            "strict"
+          ],
+          "mi23_follow_ask_change1": [
+            "strict"
+          ],
+          "mi23_follow_report_change1": [
+            "strict"
+          ]
+        }
+      }
+    }
+  }
+}

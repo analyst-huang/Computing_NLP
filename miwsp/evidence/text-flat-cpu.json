@@ -1,0 +1,101 @@
+{
+  "stage-flatmean512": {
+    "n": 598,
+    "mean_kl": 0.0015703939134255052,
+    "max_kl": 0.18128180503845215,
+    "changed": 6,
+    "mean_delta_nll": -8.476896618958563e-05,
+    "mean_abs_delta_nll": 0.05974677577614784,
+    "mean_nll": 5.264893531799316
+  },
+  "stage-flatmeanp512": {
+    "n": 598,
+    "mean_kl": 0.0013729081256315112,
+    "max_kl": 0.12704706192016602,
+    "changed": 9,
+    "mean_delta_nll": 0.005687325727194548,
+    "mean_abs_delta_nll": 0.06102432310581207,
+    "mean_nll": 5.270665168762207
+  },
+  "stage-flatmeanp1024": {
+    "n": 598,
+    "mean_kl": 0.001539811259135604,
+    "max_kl": 0.18128180503845215,
+    "changed": 6,
+    "mean_delta_nll": 0.006496336776763201,
+    "mean_abs_delta_nll": 0.06065865606069565,
+    "mean_nll": 5.271474838256836
+  },
+  "stage-flatmeanplvf512": {
+    "n": 598,
+    "mean_kl": 0.001508208573795855,
+    "max_kl": 0.18128180503845215,
+    "changed": 7,
+    "mean_delta_nll": 0.0034052457194775343,
+    "mean_abs_delta_nll": 0.05840320512652397,
+    "mean_nll": 5.268383979797363
+  },
+  "stage-flatmeanplvf1024": {
+    "n": 598,
+    "mean_kl": 0.001637944602407515,
+    "max_kl": 0.18128180503845215,
+    "changed": 6,
+    "mean_delta_nll": 0.005901547614485025,
+    "mean_abs_delta_nll": 0.06378744542598724,
+    "mean_nll": 5.270880222320557
+  },
+  "stage-flatmeanplvf128": {
+    "n": 598,
+    "mean_kl": 0.0015766830183565617,
+    "max_kl": 0.18128180503845215,
+    "changed": 7,
+    "mean_delta_nll": 0.005119532812386751,
+    "mean_abs_delta_nll": 0.05898023396730423,
+    "mean_nll": 5.270097732543945
+  },
+  "stage-flatmeanpvf1024": {
+    "n": 598,
+    "mean_kl": 0.001615757355466485,
+    "max_kl": 0.18128180503845215,
+    "changed": 4,
+    "mean_delta_nll": 0.007023958023637533,
+    "mean_abs_delta_nll": 0.0608789324760437,
+    "mean_nll": 5.272002696990967
+  },
+  "stage-flatmeanplvfvflf512": {
+    "n": 598,
+    "mean_kl": 0.001555633032694459,
+    "max_kl": 0.18128442764282227,
+    "changed": 5,
+    "mean_delta_nll": 0.002950131194666028,
+    "mean_abs_delta_nll": 0.0617370679974556,
+    "mean_nll": 5.267928600311279
+  },
+  "stage-flatshuffle": {
+    "n": 598,
+    "mean_kl": 0.0015042064478620887,
+    "max_kl": 0.18203023076057434,
+    "changed": 4,
+    "mean_delta_nll": 0.004462869837880135,
+    "mean_abs_delta_nll": 0.06194311007857323,
+    "mean_nll": 5.269441604614258
+  },
+  "stage-flatmore": {
+    "n": 598,
+    "mean_kl": 0.0014951463090255857,
+    "max_kl": 0.16608233749866486,
+    "changed": 7,
+    "mean_delta_nll": 0.006291641853749752,
+    "mean_abs_delta_nll": 0.05750422552227974,
+    "mean_nll": 5.271269798278809
+  },
+  "stage-flatback": {
+    "n": 598,
+    "mean_kl": 0.0016013067215681076,
+    "max_kl": 0.16608233749866486,
+    "changed": 4,
+    "mean_delta_nll": 0.0040841600857675076,
+    "mean_abs_delta_nll": 0.06525490432977676,
+    "mean_nll": 5.269063472747803
+  }
+}

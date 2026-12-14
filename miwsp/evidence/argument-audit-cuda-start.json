@@ -1,0 +1,298 @@
+{
+  "base": {
+    "xdev": {
+      "n": 576,
+      "raw_args": 95,
+      "strict": {
+        "args": 95,
+        "ok": 443,
+        "no_call": 7,
+        "name": 3,
+        "too_many": 1,
+        "too_few": 7,
+        "spurious": 19,
+        "malformed": 1
+      },
+      "signals": {
+        "extra": 30,
+        "extra+missing+value": 1,
+        "value": 51,
+        "extra+value": 6,
+        "extra+missing": 1,
+        "missing+value": 3,
+        "missing": 3
+      },
+      "details": {
+        "extra_optional": 28,
+        "needed_optional": 6,
+        "substitution": 26,
+        "int": 10,
+        "punctuation": 7,
+        "extra_required": 11,
+        "case_or_whitespace": 4,
+        "number_rendering": 8,
+        "substring": 12,
+        "type": 1,
+        "needed_required": 2
+      },
+      "concentration": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "position_per_call": {
+        "optional:str:last": 7,
+        "optional:start:last": 8,
+        "required:start:between": 5,
+        "required:str:last": 2,
+        "optional:start:between": 1,
+        "optional:list:last": 4,
+        "optional:float:last": 1,
+        "required:start:last": 3,
+        "optional:bool:last": 1,
+        "optional:int:last": 2,
+        "required:int:last": 1
+      }
+    },
+    "fields": {
+      "n": 96,
+      "raw_args": 10,
+      "strict": {
+        "ok": 86,
+        "args": 10
+      },
+      "signals": {
+        "extra": 8,
+        "value": 2
+      },
+      "details": {
+        "extra_optional": 8,
+        "substitution": 2
+      },
+      "concentration": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "position_per_call": {
+        "optional:str:last": 8
+      }
+    },
+    "field_pairs": {
+      "n": 96,
+      "raw_args": 37,
+      "strict": {
+        "args": 37,
+        "ok": 52,
+        "no_call": 7
+      },
+      "signals": {
+        "extra": 37
+      },
+      "details": {
+        "extra_optional": 37
+      },
+      "concentration": [
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2
+      ],
+      "position_per_call": {
+        "optional:str:last": 37
+      }
+    },
+    "param": {
+      "n": 192,
+      "raw_args": 11,
+      "strict": {
+        "ok": 181,
+        "args": 11
+      },
+      "signals": {
+        "extra": 11
+      },
+      "details": {
+        "extra_optional": 11
+      },
+      "concentration": [
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "position_per_call": {
+        "optional:int:last": 2,
+        "optional:str:last": 9
+      }
+    },
+    "role": {
+      "n": 384,
+      "raw_args": 2,
+      "strict": {
+        "ok": 198,
+        "spurious": 169,
+        "no_call": 15,
+        "args": 2
+      },
+      "signals": {
+        "value": 2
+      },
+      "details": {
+        "substitution": 2
+      },
+      "concentration": [
+        2
+      ],
+      "position_per_call": {}
+    },
+    "cube": {
+      "n": 384,
+      "raw_args": 0,
+      "strict": {
+        "ok": 232,
+        "no_call": 103,
+        "spurious": 45,
+        "name": 4
+      },
+      "signals": {},
+      "details": {},
+      "concentration": [],
+      "position_per_call": {}
+    },
+    "goal": {
+      "n": 288,
+      "raw_args": 5,
+      "strict": {
+        "ok": 190,
+        "no_call": 74,
+        "name": 18,
+        "args": 5,
+        "too_many": 1
+      },
+      "signals": {
+        "value": 5
+      },
+      "details": {
+        "substitution": 5
+      },
+      "concentration": [
+        3,
+        1,
+        1
+      ],
+      "position_per_call": {}
+    }
+  }
+}

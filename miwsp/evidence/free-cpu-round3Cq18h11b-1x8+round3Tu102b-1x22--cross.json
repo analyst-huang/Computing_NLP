@@ -1,0 +1,309 @@
+{
+  "info": {
+    "weights": "bb2cc4b08d6392ba98bb738e54064a72051e78b32fa521f234cc600c3bd0c9d8",
+    "cases": "7b5e0c934d275e478d24d27c759c465cc2ec3512e7af1609efd8cbdeeda2d869",
+    "source": "Qwen3-1.7B",
+    "dtype": "torch.bfloat16",
+    "device": "cpu",
+    "batch": 4
+  },
+  "output_sha256": "3d3c83e03a021df1ab55130f68520b2a731a6c5af66eb77939199ab5a696ba3c",
+  "counts": {
+    "all": {
+      "n": 232,
+      "no_call": 29,
+      "tokens": 7967,
+      "ok": 175,
+      "spurious": 12,
+      "too_many": 5,
+      "too_few": 3,
+      "args": 5,
+      "name": 3
+    },
+    "call": {
+      "n": 162,
+      "no_call": 29,
+      "tokens": 5827,
+      "ok": 117,
+      "too_many": 5,
+      "too_few": 3,
+      "args": 5,
+      "name": 3
+    },
+    "rule_positive_act": {
+      "n": 6,
+      "no_call": 6,
+      "tokens": 121
+    },
+    "no_call": {
+      "n": 70,
+      "ok": 58,
+      "tokens": 2140,
+      "spurious": 12
+    },
+    "rule_positive_skip": {
+      "n": 6,
+      "ok": 6,
+      "tokens": 159
+    },
+    "rule_opposite_skip": {
+      "n": 6,
+      "ok": 6,
+      "tokens": 154
+    },
+    "rule_opposite_act": {
+      "n": 6,
+      "no_call": 6,
+      "tokens": 149
+    },
+    "rule_unless_skip": {
+      "n": 6,
+      "spurious": 5,
+      "tokens": 193,
+      "ok": 1
+    },
+    "rule_unless_act": {
+      "n": 6,
+      "ok": 3,
+      "tokens": 190,
+      "no_call": 3
+    },
+    "rule_exception_act": {
+      "n": 6,
+      "ok": 6,
+      "tokens": 194
+    },
+    "rule_exception_skip": {
+      "n": 6,
+      "ok": 6,
+      "tokens": 158
+    },
+    "hard_same_as": {
+      "n": 4,
+      "ok": 4,
+      "tokens": 93
+    },
+    "hard_match": {
+      "n": 4,
+      "ok": 4,
+      "tokens": 93
+    },
+    "hard_reported": {
+      "n": 4,
+      "too_many": 3,
+      "tokens": 186,
+      "ok": 1
+    },
+    "hard_dependent_no_pronoun": {
+      "n": 4,
+      "ok": 4,
+      "tokens": 93
+    },
+    "hard_defer": {
+      "n": 4,
+      "too_many": 1,
+      "tokens": 122,
+      "ok": 2,
+      "args": 1
+    },
+    "hard_if": {
+      "n": 4,
+      "ok": 4,
+      "tokens": 93
+    },
+    "hard_unconditional": {
+      "n": 4,
+      "ok": 4,
+      "tokens": 206
+    },
+    "hard_same_known": {
+      "n": 4,
+      "ok": 3,
+      "tokens": 178,
+      "too_few": 1
+    },
+    "hard_object_it": {
+      "n": 4,
+      "ok": 4,
+      "tokens": 206
+    },
+    "hard_that_known": {
+      "n": 4,
+      "ok": 2,
+      "tokens": 150,
+      "too_few": 2
+    },
+    "hard_same_read": {
+      "n": 4,
+      "ok": 4,
+      "tokens": 186
+    },
+    "hard_pin_it": {
+      "n": 4,
+      "ok": 4,
+      "tokens": 185
+    },
+    "hard_quotes_it": {
+      "n": 4,
+      "ok": 4,
+      "tokens": 206
+    },
+    "hard_same_turn": {
+      "n": 4,
+      "ok": 4,
+      "tokens": 206
+    },
+    "hard_report": {
+      "n": 4,
+      "ok": 3,
+      "tokens": 89,
+      "no_call": 1
+    },
+    "different0": {
+      "n": 6,
+      "ok": 5,
+      "tokens": 206,
+      "spurious": 1
+    },
+    "different1": {
+      "n": 6,
+      "ok": 4,
+      "tokens": 182,
+      "spurious": 2
+    },
+    "equal0": {
+      "n": 6,
+      "no_call": 2,
+      "tokens": 235,
+      "ok": 4
+    },
+    "equal1": {
+      "n": 6,
+      "ok": 4,
+      "tokens": 170,
+      "name": 2
+    },
+    "neg_diff": {
+      "n": 8,
+      "no_call": 8,
+      "tokens": 207
+    },
+    "neg_same": {
+      "n": 8,
+      "ok": 8,
+      "tokens": 214
+    },
+    "pos_diff": {
+      "n": 8,
+      "ok": 8,
+      "tokens": 245
+    },
+    "pos_same": {
+      "n": 8,
+      "ok": 7,
+      "tokens": 322,
+      "no_call": 1
+    },
+    "before_comparison": {
+      "n": 4,
+      "ok": 4,
+      "tokens": 96
+    },
+    "copy": {
+      "n": 2,
+      "ok": 2,
+      "tokens": 48
+    },
+    "copy_ready": {
+      "n": 2,
+      "name": 1,
+      "tokens": 55,
+      "ok": 1
+    },
+    "explicit_pair": {
+      "n": 2,
+      "args": 1,
+      "tokens": 112,
+      "ok": 1
+    },
+    "independent": {
+      "n": 6,
+      "ok": 6,
+      "tokens": 329
+    },
+    "inspect_only": {
+      "n": 2,
+      "ok": 2,
+      "tokens": 30
+    },
+    "read_pair": {
+      "n": 2,
+      "ok": 2,
+      "tokens": 95
+    },
+    "unless_act": {
+      "n": 4,
+      "no_call": 2,
+      "tokens": 159,
+      "ok": 2
+    },
+    "unless_skip": {
+      "n": 4,
+      "ok": 4,
+      "tokens": 92
+    },
+    "when_act": {
+      "n": 4,
+      "args": 2,
+      "tokens": 112,
+      "ok": 2
+    },
+    "when_skip": {
+      "n": 4,
+      "ok": 4,
+      "tokens": 216
+    },
+    "after_change": {
+      "n": 4,
+      "ok": 4,
+      "tokens": 88
+    },
+    "conditional": {
+      "n": 4,
+      "ok": 4,
+      "tokens": 104
+    },
+    "dependent": {
+      "n": 4,
+      "args": 1,
+      "tokens": 139,
+      "too_many": 1,
+      "ok": 2
+    },
+    "has_result": {
+      "n": 4,
+      "ok": 4,
+      "tokens": 129
+    },
+    "no_action": {
+      "n": 4,
+      "spurious": 4,
+      "tokens": 203
+    },
+    "single_read": {
+      "n": 4,
+      "ok": 4,
+      "tokens": 104
+    },
+    "two_reads": {
+      "n": 4,
+      "ok": 4,
+      "tokens": 210
+    },
+    "two_writes": {
+      "n": 4,
+      "ok": 4,
+      "tokens": 255
+    }
+  }
+}

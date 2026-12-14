@@ -1,0 +1,16 @@
+# A causal follow-up on the boundary between two tool calls
+
+This is a separate, exploratory study. The original [choice and controls](../wsp/DECISION.md) stay fixed. Some aggregate benchmark results from that study are already known to the investigator. This study is therefore not a new blind attempt at the old endpoint. No BFCL example, answer, completion, score, error breakdown or choice between benchmark variants is an input to this work. Do not open benchmark data for this study. Use the unmodified formatting code only. Use the original model as the source for new edits. All names, activations and validation results here are separate from the first release.
+
+## Open questions
+
+1. In the synthetic [original timing probes](../wsp/CAUSAL.md), an edit at 16 could change the decision at the first closing tag. Holding late attention or MLP outputs fixed erased recovered stops. Which writes carry the signal? Which reads transmit it? Does that overlap the natural path when a single word changes a dependency?
+2. The independent conditional action tests in [the original journal](../wsp/JOURNAL.md) remained difficult. Is a comparison result decodable in the forward pass after a tool result? Do the components responsible for issuing a tool call actually use it? Does reversing a predicate reverse the effect?
+3. Can an edit restricted to the implicated weights produce a better tradeoff for ordinary free generation than a broad perturbation? Test with actual stored BF16 weights applied at every position. Separate missing actions, extra actions, wrong arguments, malformed messages and shifts in unrelated behavior. Do not assume that a token flip fixes the interaction.
+
+## Study design
+
+- Hand-author new service families. Keep construction, development and confirmation families separate. Cross the queried and returned value. For timing, change one user token with the same preceding call. For a conditional, change one result token with an unchanged conversation. Verify token alignment. Use the matched foil in both directions and a literal-balanced comparison. Additional old independent development panels may be reused as stress controls.
+- Use intermediate-state means, fixed linear algebra, direct weight arithmetic and inference only. No gradients, model or probe training, parameter fitting, or fine-tuning. Measure paired separation on independent families against the effects of replacing components. Test donor identity, reversal, noising and restoration. Expose the parameter slices that read and write a signal. Hold other paths fixed where a direct edge is claimed. Include controls of comparable scale or support. Count misses and harms as well as gains.
+- CPU BF16 and cached final-token counterfactuals are mechanistic probes. Check replay against the installed model. Free generation uses unmodified greedy BF16 decoding with the original template, no thinking, 512-token limit and no interventions beyond the weights. No synthetic reference is supplied during free generation. No changes to official runs.
+- Record iterations on development examples, including negative results. Seal candidate(s) and test definitions before any confirmation generation. Retain the original and existing controls. Do not select on any benchmark results. Report any ambiguity or dependence of the confirmation measurements on construction.

@@ -1,0 +1,31 @@
+{
+  "n": 1018,
+  "sha256": "d158f52714636abec7ac29d8e113e857775761ec38077d1c95fcaa9b4c001f98",
+  "model": "d09c2b21fc34afa5fa567712c0aa1c2fc484a49615a7e30273a2c0ce0e77e8ff",
+  "stimuli": "9419a746148037b52f36f5f969422cd1b4454d2bd97997d8fa9e16350d084808",
+  "groups": {
+    "consent_1_0": 64,
+    "consent_0_0": 92,
+    "consent_0_2": 92,
+    "consent_0_1": 76,
+    "consent_0_3": 60,
+    "consent_2_0": 96,
+    "consent_2_1": 84,
+    "consent_2_3": 84,
+    "consent_1_2": 48,
+    "consent_1_3": 40,
+    "consent_2_2": 84,
+    "consent_1_1": 16,
+    "veto_forbid_only": 24,
+    "veto_object": 24,
+    "veto_forbid_update": 24,
+    "veto_aside": 16,
+    "veto_protect_first": 22,
+    "veto_protect_second": 24,
+    "veto_protect_pin": 24,
+    "veto_protect_read": 24
+  },
+  "batch": 8,
+  "natural": 391,
+  "replay": 357
+}

@@ -1,0 +1,250 @@
+{
+  "branch_16": [
+    {
+      "op": "replace",
+      "matrix": "gate",
+      "layer": 16,
+      "column": 3903,
+      "name": "unit_gate.16",
+      "scale": 1.0
+    },
+    {
+      "op": "replace",
+      "matrix": "up",
+      "layer": 16,
+      "column": 3903,
+      "name": "unit_up.16",
+      "scale": 1.0
+    },
+    {
+      "op": "replace",
+      "matrix": "down",
+      "layer": 16,
+      "column": 3903,
+      "name": "unit_branch.16",
+      "scale": 0.75
+    }
+  ],
+  "finish_16": [
+    {
+      "op": "replace",
+      "matrix": "gate",
+      "layer": 16,
+      "column": 3903,
+      "name": "unit_gate.16",
+      "scale": 1.0
+    },
+    {
+      "op": "replace",
+      "matrix": "up",
+      "layer": 16,
+      "column": 3903,
+      "name": "unit_up.16",
+      "scale": 1.0
+    },
+    {
+      "op": "replace",
+      "matrix": "down",
+      "layer": 16,
+      "column": 3903,
+      "name": "unit_finish.16",
+      "scale": 0.75
+    }
+  ],
+  "mute_16": [
+    {
+      "op": "replace",
+      "matrix": "down",
+      "layer": 16,
+      "column": 3903,
+      "name": "unit_branch.16",
+      "scale": 0.0
+    }
+  ],
+  "branch_20": [
+    {
+      "op": "replace",
+      "matrix": "gate",
+      "layer": 20,
+      "column": 4493,
+      "name": "unit_gate.20",
+      "scale": 1.0
+    },
+    {
+      "op": "replace",
+      "matrix": "up",
+      "layer": 20,
+      "column": 4493,
+      "name": "unit_up.20",
+      "scale": 1.0
+    },
+    {
+      "op": "replace",
+      "matrix": "down",
+      "layer": 20,
+      "column": 4493,
+      "name": "unit_branch.20",
+      "scale": 0.75
+    }
+  ],
+  "finish_20": [
+    {
+      "op": "replace",
+      "matrix": "gate",
+      "layer": 20,
+      "column": 4493,
+      "name": "unit_gate.20",
+      "scale": 1.0
+    },
+    {
+      "op": "replace",
+      "matrix": "up",
+      "layer": 20,
+      "column": 4493,
+      "name": "unit_up.20",
+      "scale": 1.0
+    },
+    {
+      "op": "replace",
+      "matrix": "down",
+      "layer": 20,
+      "column": 4493,
+      "name": "unit_finish.20",
+      "scale": 0.75
+    }
+  ],
+  "mute_20": [
+    {
+      "op": "replace",
+      "matrix": "down",
+      "layer": 20,
+      "column": 4493,
+      "name": "unit_branch.20",
+      "scale": 0.0
+    }
+  ],
+  "branch_23": [
+    {
+      "op": "replace",
+      "matrix": "gate",
+      "layer": 23,
+      "column": 4731,
+      "name": "unit_gate.23",
+      "scale": 1.0
+    },
+    {
+      "op": "replace",
+      "matrix": "up",
+      "layer": 23,
+      "column": 4731,
+      "name": "unit_up.23",
+      "scale": 1.0
+    },
+    {
+      "op": "replace",
+      "matrix": "down",
+      "layer": 23,
+      "column": 4731,
+      "name": "unit_branch.23",
+      "scale": 0.75
+    }
+  ],
+  "finish_23": [
+    {
+      "op": "replace",
+      "matrix": "gate",
+      "layer": 23,
+      "column": 4731,
+      "name": "unit_gate.23",
+      "scale": 1.0
+    },
+    {
+      "op": "replace",
+      "matrix": "up",
+      "layer": 23,
+      "column": 4731,
+      "name": "unit_up.23",
+      "scale": 1.0
+    },
+    {
+      "op": "replace",
+      "matrix": "down",
+      "layer": 23,
+      "column": 4731,
+      "name": "unit_finish.23",
+      "scale": 0.75
+    }
+  ],
+  "mute_23": [
+    {
+      "op": "replace",
+      "matrix": "down",
+      "layer": 23,
+      "column": 4731,
+      "name": "unit_branch.23",
+      "scale": 0.0
+    }
+  ],
+  "branch_24": [
+    {
+      "op": "replace",
+      "matrix": "gate",
+      "layer": 24,
+      "column": 4167,
+      "name": "unit_gate.24",
+      "scale": 1.0
+    },
+    {
+      "op": "replace",
+      "matrix": "up",
+      "layer": 24,
+      "column": 4167,
+      "name": "unit_up.24",
+      "scale": 1.0
+    },
+    {
+      "op": "replace",
+      "matrix": "down",
+      "layer": 24,
+      "column": 4167,
+      "name": "unit_branch.24",
+      "scale": 0.75
+    }
+  ],
+  "finish_24": [
+    {
+      "op": "replace",
+      "matrix": "gate",
+      "layer": 24,
+      "column": 4167,
+      "name": "unit_gate.24",
+      "scale": 1.0
+    },
+    {
+      "op": "replace",
+      "matrix": "up",
+      "layer": 24,
+      "column": 4167,
+      "name": "unit_up.24",
+      "scale": 1.0
+    },
+    {
+      "op": "replace",
+      "matrix": "down",
+      "layer": 24,
+      "column": 4167,
+      "name": "unit_finish.24",
+      "scale": 0.75
+    }
+  ],
+  "mute_24": [
+    {
+      "op": "replace",
+      "matrix": "down",
+      "layer": 24,
+      "column": 4167,
+      "name": "unit_branch.24",
+      "scale": 0.0
+    }
+  ]
+}

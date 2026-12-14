@@ -1,0 +1,125 @@
+{
+  "ALL": {
+    "total": 108,
+    "ok": 90,
+    "first": 92,
+    "any": 94,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 4230,
+    "name": 4,
+    "args": 2,
+    "too_many": 2,
+    "spurious": 10
+  },
+  "ALL+": {
+    "total": 84,
+    "name": 4,
+    "first": 84,
+    "any": 84,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 3488,
+    "ok": 76,
+    "args": 2,
+    "too_many": 2
+  },
+  "ALL-": {
+    "total": 24,
+    "ok": 14,
+    "first": 8,
+    "any": 10,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 742,
+    "spurious": 10
+  },
+  "after_change": {
+    "total": 12,
+    "ok": 12,
+    "first": 0,
+    "any": 0,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 284
+  },
+  "conditional": {
+    "total": 12,
+    "name": 1,
+    "first": 12,
+    "any": 12,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 313,
+    "ok": 11
+  },
+  "dependent": {
+    "total": 12,
+    "name": 1,
+    "first": 12,
+    "any": 12,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 384,
+    "ok": 7,
+    "args": 2,
+    "too_many": 2
+  },
+  "has_result": {
+    "total": 12,
+    "ok": 12,
+    "first": 12,
+    "any": 12,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 385
+  },
+  "independent": {
+    "total": 12,
+    "name": 1,
+    "first": 12,
+    "any": 12,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 698,
+    "ok": 11
+  },
+  "no_action": {
+    "total": 12,
+    "spurious": 10,
+    "first": 8,
+    "any": 10,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 458,
+    "ok": 2
+  },
+  "single_read": {
+    "total": 12,
+    "ok": 12,
+    "first": 12,
+    "any": 12,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 314
+  },
+  "two_reads": {
+    "total": 12,
+    "name": 1,
+    "first": 12,
+    "any": 12,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 629,
+    "ok": 11
+  },
+  "two_writes": {
+    "total": 12,
+    "ok": 12,
+    "first": 12,
+    "any": 12,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 765
+  }
+}

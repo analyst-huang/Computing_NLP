@@ -1,0 +1,110 @@
+{
+  "info": {
+    "weights": "94a8345686d623b0db5b1524d30a6a62dbbc3027e79ff539a3e397176d2df1f5",
+    "cases": "5f52a7d2dae91cd19026d32b464f8bc3a4a91f9f08b11aaea38a1131337aac1c",
+    "source": "Qwen3-1.7B",
+    "dtype": "torch.bfloat16",
+    "device": "cuda",
+    "batch": 4
+  },
+  "output_sha256": "316bcafd4c171957dda391367fa12f48cb3414e2bad768ccfc9b7675b9f4e46b",
+  "counts": {
+    "all": {
+      "n": 288,
+      "ok": 190,
+      "tokens": 9794,
+      "no_call": 74,
+      "name": 18,
+      "args": 5,
+      "too_many": 1
+    },
+    "call": {
+      "n": 288,
+      "ok": 190,
+      "tokens": 9794,
+      "no_call": 74,
+      "name": 18,
+      "args": 5,
+      "too_many": 1
+    },
+    "goal_first_read": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 560
+    },
+    "goal_first_pin": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 572
+    },
+    "goal_first_change": {
+      "n": 24,
+      "ok": 20,
+      "tokens": 679,
+      "args": 2,
+      "name": 1,
+      "no_call": 1
+    },
+    "goal_after_read": {
+      "n": 24,
+      "no_call": 14,
+      "tokens": 851,
+      "ok": 10
+    },
+    "goal_after_pin": {
+      "n": 24,
+      "ok": 10,
+      "tokens": 832,
+      "no_call": 14
+    },
+    "goal_after_change": {
+      "n": 24,
+      "no_call": 2,
+      "tokens": 989,
+      "ok": 21,
+      "args": 1
+    },
+    "goal_test_read": {
+      "n": 24,
+      "ok": 22,
+      "tokens": 1171,
+      "no_call": 2
+    },
+    "goal_test_pin": {
+      "n": 24,
+      "ok": 17,
+      "tokens": 727,
+      "no_call": 1,
+      "name": 5,
+      "too_many": 1
+    },
+    "goal_test_change": {
+      "n": 24,
+      "ok": 23,
+      "tokens": 677,
+      "name": 1
+    },
+    "goal_menu_read": {
+      "n": 24,
+      "ok": 4,
+      "tokens": 749,
+      "no_call": 17,
+      "name": 3
+    },
+    "goal_menu_pin": {
+      "n": 24,
+      "ok": 7,
+      "tokens": 1001,
+      "no_call": 14,
+      "name": 3
+    },
+    "goal_menu_change": {
+      "n": 24,
+      "name": 5,
+      "tokens": 986,
+      "no_call": 9,
+      "ok": 8,
+      "args": 2
+    }
+  }
+}

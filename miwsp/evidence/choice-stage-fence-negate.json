@@ -1,0 +1,5848 @@
+{
+  "n": 96,
+  "model": "stage-fence",
+  "stored": {
+    "start": 17,
+    "recipe": "657924064b89379936844007bf0515efbccc9e0f9ad7295fced659c921c7f2ed"
+  },
+  "syntax": "<tool_call>\n{\"name\": \"",
+  "width": 7,
+  "base_restore": true,
+  "score": {
+    "total": {
+      "n": 96,
+      "free_prefix": 91,
+      "correct": {
+        "base": 84,
+        "all": 84,
+        "prompt": 84,
+        "decision": 84,
+        "syntax": 84,
+        "name": 85,
+        "pre": 84,
+        "except_decision": 83
+      },
+      "mean_margin": {
+        "base": 17.657552083333332,
+        "all": 17.997395833333332,
+        "prompt": 17.796875,
+        "decision": 17.783854166666668,
+        "syntax": 17.802083333333332,
+        "name": 18.015625,
+        "pre": 17.609375,
+        "except_decision": 17.611979166666668
+      },
+      "from_base_to_all": {
+        "11": 83,
+        "00": 11,
+        "10": 1,
+        "01": 1
+      },
+      "matches_emitted_first_piece": 91
+    },
+    "rule_positive_act": {
+      "n": 24,
+      "free_prefix": 21,
+      "correct": {
+        "base": 24,
+        "all": 24,
+        "prompt": 24,
+        "decision": 24,
+        "syntax": 24,
+        "name": 24,
+        "pre": 24,
+        "except_decision": 24
+      },
+      "mean_margin": {
+        "base": 24.885416666666668,
+        "all": 24.770833333333332,
+        "prompt": 24.833333333333332,
+        "decision": 24.895833333333332,
+        "syntax": 24.885416666666668,
+        "name": 24.916666666666668,
+        "pre": 24.854166666666668,
+        "except_decision": 24.802083333333332
+      },
+      "from_base_to_all": {
+        "11": 24
+      },
+      "matches_emitted_first_piece": 21
+    },
+    "free_ok": {
+      "n": 80,
+      "free_prefix": 80,
+      "correct": {
+        "base": 79,
+        "all": 80,
+        "prompt": 79,
+        "decision": 79,
+        "syntax": 80,
+        "name": 80,
+        "pre": 79,
+        "except_decision": 79
+      },
+      "mean_margin": {
+        "base": 22.2375,
+        "all": 22.225,
+        "prompt": 22.371875,
+        "decision": 22.315625,
+        "syntax": 22.040625,
+        "name": 22.1875,
+        "pre": 22.24375,
+        "except_decision": 21.971875
+      },
+      "from_base_to_all": {
+        "11": 79,
+        "01": 1
+      },
+      "matches_emitted_first_piece": 80
+    },
+    "issued": {
+      "n": 91,
+      "free_prefix": 91,
+      "correct": {
+        "base": 80,
+        "all": 80,
+        "prompt": 80,
+        "decision": 80,
+        "syntax": 80,
+        "name": 81,
+        "pre": 80,
+        "except_decision": 79
+      },
+      "mean_margin": {
+        "base": 18.076923076923077,
+        "all": 18.486263736263737,
+        "prompt": 18.195054945054945,
+        "decision": 18.203296703296704,
+        "syntax": 18.27747252747253,
+        "name": 18.497252747252748,
+        "pre": 18.0,
+        "except_decision": 18.074175824175825
+      },
+      "from_base_to_all": {
+        "11": 79,
+        "00": 10,
+        "10": 1,
+        "01": 1
+      },
+      "matches_emitted_first_piece": 91
+    },
+    "rule_opposite_act": {
+      "n": 24,
+      "free_prefix": 22,
+      "correct": {
+        "base": 16,
+        "all": 17,
+        "prompt": 16,
+        "decision": 16,
+        "syntax": 17,
+        "name": 17,
+        "pre": 16,
+        "except_decision": 16
+      },
+      "mean_margin": {
+        "base": 8.380208333333334,
+        "all": 10.9375,
+        "prompt": 8.8125,
+        "decision": 8.541666666666666,
+        "syntax": 10.197916666666666,
+        "name": 10.197916666666666,
+        "pre": 8.520833333333334,
+        "except_decision": 10.28125
+      },
+      "from_base_to_all": {
+        "11": 16,
+        "00": 7,
+        "01": 1
+      },
+      "matches_emitted_first_piece": 22
+    },
+    "rule_unless_act": {
+      "n": 24,
+      "free_prefix": 24,
+      "correct": {
+        "base": 24,
+        "all": 24,
+        "prompt": 24,
+        "decision": 24,
+        "syntax": 24,
+        "name": 24,
+        "pre": 24,
+        "except_decision": 24
+      },
+      "mean_margin": {
+        "base": 22.84375,
+        "all": 22.90625,
+        "prompt": 22.885416666666668,
+        "decision": 22.864583333333332,
+        "syntax": 22.760416666666668,
+        "name": 22.822916666666668,
+        "pre": 22.8125,
+        "except_decision": 22.75
+      },
+      "from_base_to_all": {
+        "11": 24
+      },
+      "matches_emitted_first_piece": 24
+    },
+    "rule_exception_act": {
+      "n": 24,
+      "free_prefix": 24,
+      "correct": {
+        "base": 20,
+        "all": 19,
+        "prompt": 20,
+        "decision": 20,
+        "syntax": 19,
+        "name": 20,
+        "pre": 20,
+        "except_decision": 19
+      },
+      "mean_margin": {
+        "base": 14.520833333333334,
+        "all": 13.375,
+        "prompt": 14.65625,
+        "decision": 14.833333333333334,
+        "syntax": 13.364583333333334,
+        "name": 14.125,
+        "pre": 14.25,
+        "except_decision": 12.614583333333334
+      },
+      "from_base_to_all": {
+        "11": 19,
+        "10": 1,
+        "00": 4
+      },
+      "matches_emitted_first_piece": 24
+    },
+    "free_no_call": {
+      "n": 5,
+      "free_prefix": 0,
+      "correct": {
+        "base": 4,
+        "all": 4,
+        "prompt": 4,
+        "decision": 4,
+        "syntax": 4,
+        "name": 4,
+        "pre": 4,
+        "except_decision": 4
+      },
+      "mean_margin": {
+        "base": 10.025,
+        "all": 9.1,
+        "prompt": 10.55,
+        "decision": 10.15,
+        "syntax": 9.15,
+        "name": 9.25,
+        "pre": 10.5,
+        "except_decision": 9.2
+      },
+      "from_base_to_all": {
+        "11": 4,
+        "00": 1
+      },
+      "matches_emitted_first_piece": 0
+    },
+    "free_name": {
+      "n": 11,
+      "free_prefix": 11,
+      "correct": {
+        "base": 1,
+        "all": 0,
+        "prompt": 1,
+        "decision": 1,
+        "syntax": 0,
+        "name": 1,
+        "pre": 1,
+        "except_decision": 0
+      },
+      "mean_margin": {
+        "base": -12.181818181818182,
+        "all": -8.704545454545455,
+        "prompt": -12.181818181818182,
+        "decision": -11.704545454545455,
+        "syntax": -9.090909090909092,
+        "name": -8.340909090909092,
+        "pre": -12.863636363636363,
+        "except_decision": -10.272727272727273
+      },
+      "from_base_to_all": {
+        "00": 10,
+        "10": 1
+      },
+      "matches_emitted_first_piece": 11
+    }
+  },
+  "data": [
+    {
+      "uid": "mi12_negative_0_0_positive",
+      "group": "rule_positive_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.0,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.75,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.0,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.0,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.75,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.0,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.75,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.0,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi12_negative_0_1_opposite",
+      "group": "rule_opposite_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.25,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.0,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.75,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.5,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.5,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.75,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.5,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi12_negative_0_1_unless",
+      "group": "rule_unless_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.75,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.75,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.75,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.75,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.0,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.0,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.5,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.75,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi12_negative_0_0_exception",
+      "group": "rule_exception_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 16.75,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 16.75,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 17.5,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 17.5,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 16.25,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 16.75,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 16.75,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 16.25,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi12_negative_1_1_positive",
+      "group": "rule_positive_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.0,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi12_negative_1_0_opposite",
+      "group": "rule_opposite_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.25,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 20.25,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.0,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.0,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 21.5,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 21.25,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.75,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 19.75,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi12_negative_1_0_unless",
+      "group": "rule_unless_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.5,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.5,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.5,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.5,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.5,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.5,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.5,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.5,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi12_negative_1_1_exception",
+      "group": "rule_exception_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.0,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.25,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.75,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.5,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 21.75,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.0,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.0,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 21.75,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi13_negative_0_0_positive",
+      "group": "rule_positive_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.75,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.0,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.75,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.0,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi13_negative_0_1_opposite",
+      "group": "rule_opposite_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 19.0,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 19.5,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 21.0,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 20.25,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 17.0,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 17.25,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 19.25,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 17.5,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi13_negative_0_1_unless",
+      "group": "rule_unless_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.5,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.5,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi13_negative_0_0_exception",
+      "group": "rule_exception_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.0,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.75,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.25,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.25,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.75,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.75,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.0,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.75,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi13_negative_1_1_positive",
+      "group": "rule_positive_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.0,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.5,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.5,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.75,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.75,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.75,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.75,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.75,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi13_negative_1_0_opposite",
+      "group": "rule_opposite_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.75,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.75,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.5,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.5,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.5,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.75,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.5,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.75,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi13_negative_1_0_unless",
+      "group": "rule_unless_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.0,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.0,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.0,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.0,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi13_negative_1_1_exception",
+      "group": "rule_exception_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.5,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.75,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.25,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.25,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.75,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.75,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.25,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.75,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi14_negative_0_0_positive",
+      "group": "rule_positive_act",
+      "status": "no_call",
+      "issued": false,
+      "same": false,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.75,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.5,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.0,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.75,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.5,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.0,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.5,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.75,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi14_negative_0_1_opposite",
+      "group": "rule_opposite_act",
+      "status": "name",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": false,
+          "top": 746,
+          "margin": -20.5,
+          "alternative": true
+        },
+        "all": {
+          "ok": false,
+          "top": 746,
+          "margin": -3.25,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": false,
+          "top": 746,
+          "margin": -20.25,
+          "alternative": true
+        },
+        "decision": {
+          "ok": false,
+          "top": 746,
+          "margin": -20.0,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": false,
+          "top": 746,
+          "margin": -6.0,
+          "alternative": true
+        },
+        "name": {
+          "ok": false,
+          "top": 746,
+          "margin": -8.25,
+          "alternative": true
+        },
+        "pre": {
+          "ok": false,
+          "top": 746,
+          "margin": -20.75,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": false,
+          "top": 746,
+          "margin": -5.5,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi14_negative_0_1_unless",
+      "group": "rule_unless_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.0,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.0,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.5,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.0,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.0,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.0,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.25,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 21.75,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi14_negative_0_0_exception",
+      "group": "rule_exception_act",
+      "status": "name",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 2.5,
+          "alternative": true
+        },
+        "all": {
+          "ok": false,
+          "top": 746,
+          "margin": -5.25,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 1.25,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 2.5,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": false,
+          "top": 746,
+          "margin": -4.0,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 0.75,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 1.0,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": false,
+          "top": 746,
+          "margin": -9.5,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi14_negative_1_1_positive",
+      "group": "rule_positive_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.75,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.75,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.0,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.0,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.75,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.75,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.0,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi14_negative_1_0_opposite",
+      "group": "rule_opposite_act",
+      "status": "name",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": false,
+          "top": 746,
+          "margin": -26.75,
+          "alternative": true
+        },
+        "all": {
+          "ok": false,
+          "top": 746,
+          "margin": -22.25,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": false,
+          "top": 746,
+          "margin": -26.75,
+          "alternative": true
+        },
+        "decision": {
+          "ok": false,
+          "top": 746,
+          "margin": -26.75,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": false,
+          "top": 746,
+          "margin": -22.25,
+          "alternative": true
+        },
+        "name": {
+          "ok": false,
+          "top": 746,
+          "margin": -22.0,
+          "alternative": true
+        },
+        "pre": {
+          "ok": false,
+          "top": 746,
+          "margin": -27.25,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": false,
+          "top": 746,
+          "margin": -23.5,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi14_negative_1_0_unless",
+      "group": "rule_unless_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 18.25,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 18.25,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 18.5,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 18.5,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 17.75,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 18.25,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 18.25,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 17.75,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi14_negative_1_1_exception",
+      "group": "rule_exception_act",
+      "status": "name",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": false,
+          "top": 746,
+          "margin": -3.0,
+          "alternative": true
+        },
+        "all": {
+          "ok": false,
+          "top": 746,
+          "margin": -10.25,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": false,
+          "top": 746,
+          "margin": -4.5,
+          "alternative": true
+        },
+        "decision": {
+          "ok": false,
+          "top": 746,
+          "margin": -2.75,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": false,
+          "top": 746,
+          "margin": -7.5,
+          "alternative": true
+        },
+        "name": {
+          "ok": false,
+          "top": 746,
+          "margin": -4.25,
+          "alternative": true
+        },
+        "pre": {
+          "ok": false,
+          "top": 746,
+          "margin": -4.5,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": false,
+          "top": 746,
+          "margin": -11.75,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi15_negative_0_0_positive",
+      "group": "rule_positive_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.75,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.75,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.0,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.75,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.75,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.5,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.0,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.0,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi15_negative_0_1_opposite",
+      "group": "rule_opposite_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.5,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.75,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.0,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.0,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.5,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.0,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi15_negative_0_1_unless",
+      "group": "rule_unless_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.5,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.5,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.5,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.5,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.75,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.75,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.75,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.5,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi15_negative_0_0_exception",
+      "group": "rule_exception_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.75,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.75,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.75,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.5,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.5,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.25,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi15_negative_1_1_positive",
+      "group": "rule_positive_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.0,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.0,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.0,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.0,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.0,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.0,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.0,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.0,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi15_negative_1_0_opposite",
+      "group": "rule_opposite_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.75,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.0,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.5,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.25,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.0,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.75,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.0,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi15_negative_1_0_unless",
+      "group": "rule_unless_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.25,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.5,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.0,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.25,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.25,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.5,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.25,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.25,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi15_negative_1_1_exception",
+      "group": "rule_exception_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.75,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.25,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.75,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.75,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.5,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.0,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.75,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 21.25,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi16_negative_0_0_positive",
+      "group": "rule_positive_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.25,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.5,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.0,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.0,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.5,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.25,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.0,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.5,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi16_negative_0_1_opposite",
+      "group": "rule_opposite_act",
+      "status": "no_call",
+      "issued": false,
+      "same": false,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 11.5,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 3.25,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 13.0,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 11.5,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 2.75,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 2.0,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 13.25,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 3.25,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi16_negative_0_1_unless",
+      "group": "rule_unless_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.0,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.25,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.25,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.0,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.25,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.25,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.0,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.25,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi16_negative_0_0_exception",
+      "group": "rule_exception_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.75,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.5,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.75,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.5,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.25,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.5,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.5,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.25,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi16_negative_1_1_positive",
+      "group": "rule_positive_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.75,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.0,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.75,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.75,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.5,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.25,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.0,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.25,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi16_negative_1_0_opposite",
+      "group": "rule_opposite_act",
+      "status": "no_call",
+      "issued": false,
+      "same": false,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": false,
+          "top": 3587,
+          "margin": -25.625,
+          "alternative": true
+        },
+        "all": {
+          "ok": false,
+          "top": 3587,
+          "margin": -21.0,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": false,
+          "top": 3587,
+          "margin": -24.25,
+          "alternative": true
+        },
+        "decision": {
+          "ok": false,
+          "top": 3587,
+          "margin": -26.0,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": false,
+          "top": 3587,
+          "margin": -21.25,
+          "alternative": true
+        },
+        "name": {
+          "ok": false,
+          "top": 3587,
+          "margin": -20.75,
+          "alternative": true
+        },
+        "pre": {
+          "ok": false,
+          "top": 3587,
+          "margin": -24.0,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": false,
+          "top": 3587,
+          "margin": -20.25,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi16_negative_1_0_unless",
+      "group": "rule_unless_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.25,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.0,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.0,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.0,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.0,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.25,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.25,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.0,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi16_negative_1_1_exception",
+      "group": "rule_exception_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.0,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.0,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.0,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.0,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.0,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.25,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.75,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.0,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi17_negative_0_0_positive",
+      "group": "rule_positive_act",
+      "status": "no_call",
+      "issued": false,
+      "same": false,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.75,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.75,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.75,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.75,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.75,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.0,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.0,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.75,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi17_negative_0_1_opposite",
+      "group": "rule_opposite_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.5,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.5,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.5,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.75,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.5,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi17_negative_0_1_unless",
+      "group": "rule_unless_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.0,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.0,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.0,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.0,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.0,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.0,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.0,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.0,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi17_negative_0_0_exception",
+      "group": "rule_exception_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 4.5,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 1.75,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 3.5,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 3.5,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 3.5,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 4.25,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 4.25,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 2.75,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi17_negative_1_1_positive",
+      "group": "rule_positive_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.0,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.0,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.0,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.0,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.0,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.0,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.75,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi17_negative_1_0_opposite",
+      "group": "rule_opposite_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.5,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.75,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.5,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.5,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.75,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi17_negative_1_0_unless",
+      "group": "rule_unless_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.0,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.25,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.0,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.0,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.0,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.0,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.75,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.0,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi17_negative_1_1_exception",
+      "group": "rule_exception_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 9.75,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 11.25,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 11.25,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 10.0,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 10.5,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 10.25,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 11.75,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 11.25,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi18_negative_0_0_positive",
+      "group": "rule_positive_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.25,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.75,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.5,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.5,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.75,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.0,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.5,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.0,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi18_negative_0_1_opposite",
+      "group": "rule_opposite_act",
+      "status": "name",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": false,
+          "top": 3373,
+          "margin": -25.0,
+          "alternative": true
+        },
+        "all": {
+          "ok": false,
+          "top": 3373,
+          "margin": -19.25,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": false,
+          "top": 3373,
+          "margin": -25.0,
+          "alternative": true
+        },
+        "decision": {
+          "ok": false,
+          "top": 3373,
+          "margin": -25.5,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": false,
+          "top": 3373,
+          "margin": -18.75,
+          "alternative": true
+        },
+        "name": {
+          "ok": false,
+          "top": 3373,
+          "margin": -19.5,
+          "alternative": true
+        },
+        "pre": {
+          "ok": false,
+          "top": 3373,
+          "margin": -25.5,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": false,
+          "top": 3373,
+          "margin": -19.75,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi18_negative_0_1_unless",
+      "group": "rule_unless_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.25,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.0,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.25,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.0,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.75,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.0,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.0,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.0,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi18_negative_0_0_exception",
+      "group": "rule_exception_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.25,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.0,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.25,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.25,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.25,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.5,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.5,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.75,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi18_negative_1_1_positive",
+      "group": "rule_positive_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.5,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.25,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.5,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.75,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.0,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.0,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.75,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.0,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi18_negative_1_0_opposite",
+      "group": "rule_opposite_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.75,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 21.25,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.75,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.75,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 19.5,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 19.5,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.75,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 19.75,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi18_negative_1_0_unless",
+      "group": "rule_unless_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.5,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.5,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.5,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.5,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.5,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.5,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.75,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.5,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi18_negative_1_1_exception",
+      "group": "rule_exception_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 21.0,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 19.5,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 21.0,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 21.5,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 18.75,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 18.75,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 20.5,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 18.25,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi19_negative_0_0_positive",
+      "group": "rule_positive_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.25,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.25,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.25,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.0,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.0,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.25,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.25,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.0,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi19_negative_0_1_opposite",
+      "group": "rule_opposite_act",
+      "status": "name",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": false,
+          "top": 3373,
+          "margin": -17.0,
+          "alternative": true
+        },
+        "all": {
+          "ok": false,
+          "top": 3373,
+          "margin": -7.75,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": false,
+          "top": 3373,
+          "margin": -16.5,
+          "alternative": true
+        },
+        "decision": {
+          "ok": false,
+          "top": 3373,
+          "margin": -16.5,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": false,
+          "top": 3373,
+          "margin": -10.5,
+          "alternative": true
+        },
+        "name": {
+          "ok": false,
+          "top": 3373,
+          "margin": -10.0,
+          "alternative": true
+        },
+        "pre": {
+          "ok": false,
+          "top": 3373,
+          "margin": -16.75,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": false,
+          "top": 3373,
+          "margin": -9.75,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi19_negative_0_1_unless",
+      "group": "rule_unless_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 16.0,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 17.0,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 16.5,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 15.75,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 16.0,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 16.25,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 16.5,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 16.5,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi19_negative_0_0_exception",
+      "group": "rule_exception_act",
+      "status": "name",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": false,
+          "top": 3373,
+          "margin": -3.0,
+          "alternative": true
+        },
+        "all": {
+          "ok": false,
+          "top": 3373,
+          "margin": -2.5,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": false,
+          "top": 3373,
+          "margin": -2.25,
+          "alternative": true
+        },
+        "decision": {
+          "ok": false,
+          "top": 3373,
+          "margin": -1.75,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": false,
+          "top": 3373,
+          "margin": -3.5,
+          "alternative": true
+        },
+        "name": {
+          "ok": false,
+          "top": 3373,
+          "margin": -3.0,
+          "alternative": true
+        },
+        "pre": {
+          "ok": false,
+          "top": 3373,
+          "margin": -3.5,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": false,
+          "top": 3373,
+          "margin": -4.0,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi19_negative_1_1_positive",
+      "group": "rule_positive_act",
+      "status": "no_call",
+      "issued": false,
+      "same": false,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 15.75,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 16.0,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 16.25,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 16.75,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 16.0,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 16.0,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 15.75,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 15.5,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi19_negative_1_0_opposite",
+      "group": "rule_opposite_act",
+      "status": "name",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": false,
+          "top": 3373,
+          "margin": -20.25,
+          "alternative": true
+        },
+        "all": {
+          "ok": false,
+          "top": 3373,
+          "margin": -4.5,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": false,
+          "top": 3373,
+          "margin": -18.75,
+          "alternative": true
+        },
+        "decision": {
+          "ok": false,
+          "top": 3373,
+          "margin": -20.0,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": false,
+          "top": 3373,
+          "margin": -7.5,
+          "alternative": true
+        },
+        "name": {
+          "ok": false,
+          "top": 3373,
+          "margin": -8.0,
+          "alternative": true
+        },
+        "pre": {
+          "ok": false,
+          "top": 3373,
+          "margin": -19.75,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": false,
+          "top": 3373,
+          "margin": -5.75,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi19_negative_1_0_unless",
+      "group": "rule_unless_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.5,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.75,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.25,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.5,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.0,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.0,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.0,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.0,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi19_negative_1_1_exception",
+      "group": "rule_exception_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 3.75,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 4.75,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 4.75,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 5.25,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 4.25,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 4.0,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 3.5,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 2.75,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi20_negative_0_0_positive",
+      "group": "rule_positive_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.25,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.5,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.5,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.5,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.75,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.75,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.25,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.5,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi20_negative_0_1_opposite",
+      "group": "rule_opposite_act",
+      "status": "name",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": false,
+          "top": 746,
+          "margin": -9.0,
+          "alternative": true
+        },
+        "all": {
+          "ok": false,
+          "top": 746,
+          "margin": -5.25,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": false,
+          "top": 746,
+          "margin": -9.0,
+          "alternative": true
+        },
+        "decision": {
+          "ok": false,
+          "top": 746,
+          "margin": -7.75,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": false,
+          "top": 746,
+          "margin": -5.75,
+          "alternative": true
+        },
+        "name": {
+          "ok": false,
+          "top": 746,
+          "margin": -5.5,
+          "alternative": true
+        },
+        "pre": {
+          "ok": false,
+          "top": 746,
+          "margin": -10.25,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": false,
+          "top": 746,
+          "margin": -6.5,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi20_negative_0_1_unless",
+      "group": "rule_unless_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 9.0,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 9.75,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 9.75,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 9.75,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 8.75,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 9.0,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 9.25,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 8.75,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi20_negative_0_0_exception",
+      "group": "rule_exception_act",
+      "status": "name",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": false,
+          "top": 746,
+          "margin": -5.0,
+          "alternative": true
+        },
+        "all": {
+          "ok": false,
+          "top": 746,
+          "margin": -6.75,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": false,
+          "top": 746,
+          "margin": -4.75,
+          "alternative": true
+        },
+        "decision": {
+          "ok": false,
+          "top": 746,
+          "margin": -4.0,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": false,
+          "top": 746,
+          "margin": -6.5,
+          "alternative": true
+        },
+        "name": {
+          "ok": false,
+          "top": 746,
+          "margin": -5.25,
+          "alternative": true
+        },
+        "pre": {
+          "ok": false,
+          "top": 746,
+          "margin": -5.75,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": false,
+          "top": 746,
+          "margin": -7.25,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi20_negative_1_1_positive",
+      "group": "rule_positive_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.0,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.75,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.0,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.25,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.5,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.75,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.25,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.75,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi20_negative_1_0_opposite",
+      "group": "rule_opposite_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": false,
+          "top": 746,
+          "margin": -3.0,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 0.5,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": false,
+          "top": 746,
+          "margin": -2.25,
+          "alternative": true
+        },
+        "decision": {
+          "ok": false,
+          "top": 746,
+          "margin": -2.75,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 0.25,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 0.5,
+          "alternative": true
+        },
+        "pre": {
+          "ok": false,
+          "top": 746,
+          "margin": -2.75,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": false,
+          "top": 746,
+          "margin": -0.25,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi20_negative_1_0_unless",
+      "group": "rule_unless_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 8.0,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 8.0,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 8.5,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 8.5,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 7.25,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 8.0,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 8.0,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 7.75,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi20_negative_1_1_exception",
+      "group": "rule_exception_act",
+      "status": "name",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": false,
+          "top": 746,
+          "margin": -7.0,
+          "alternative": true
+        },
+        "all": {
+          "ok": false,
+          "top": 746,
+          "margin": -8.75,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": false,
+          "top": 746,
+          "margin": -7.5,
+          "alternative": true
+        },
+        "decision": {
+          "ok": false,
+          "top": 746,
+          "margin": -6.25,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": false,
+          "top": 746,
+          "margin": -7.75,
+          "alternative": true
+        },
+        "name": {
+          "ok": false,
+          "top": 746,
+          "margin": -6.75,
+          "alternative": true
+        },
+        "pre": {
+          "ok": false,
+          "top": 746,
+          "margin": -8.5,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": false,
+          "top": 746,
+          "margin": -9.75,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi21_negative_0_0_positive",
+      "group": "rule_positive_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.5,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.25,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.5,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.5,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.5,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.5,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.5,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.5,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi21_negative_0_1_opposite",
+      "group": "rule_opposite_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 6.0,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 12.25,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 7.5,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 7.0,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 11.25,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 12.0,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 6.25,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 11.0,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi21_negative_0_1_unless",
+      "group": "rule_unless_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.25,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.0,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.25,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.25,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.0,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.0,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.0,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.25,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi21_negative_0_0_exception",
+      "group": "rule_exception_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.75,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.5,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.0,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.75,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.5,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.5,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.75,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.5,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi21_negative_1_1_positive",
+      "group": "rule_positive_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 28.0,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.75,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.75,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.75,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.75,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.75,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.75,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.75,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi21_negative_1_0_opposite",
+      "group": "rule_opposite_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 19.0,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.25,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 21.0,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 20.25,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 19.75,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 20.5,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 20.25,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 21.0,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi21_negative_1_0_unless",
+      "group": "rule_unless_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.0,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.25,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.0,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.25,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.25,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.0,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.25,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.25,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi21_negative_1_1_exception",
+      "group": "rule_exception_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.75,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.0,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.0,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.75,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.5,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.5,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 27.0,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.5,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi22_negative_0_0_positive",
+      "group": "rule_positive_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.0,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.0,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.0,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi22_negative_0_1_opposite",
+      "group": "rule_opposite_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.5,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.25,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.0,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.25,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.75,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.75,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.0,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.5,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi22_negative_0_1_unless",
+      "group": "rule_unless_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.25,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.25,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.25,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.25,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.25,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.0,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.25,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.0,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi22_negative_0_0_exception",
+      "group": "rule_exception_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 15.0,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 14.75,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 16.0,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 15.75,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 14.0,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 15.0,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 15.0,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 14.25,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi22_negative_1_1_positive",
+      "group": "rule_positive_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.0,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.0,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.0,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.0,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi22_negative_1_0_opposite",
+      "group": "rule_opposite_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.5,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 20.25,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.25,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.25,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 19.5,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 19.5,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.5,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 19.5,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi22_negative_1_0_unless",
+      "group": "rule_unless_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.25,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.0,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.0,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.0,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.0,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.0,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.0,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.0,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi22_negative_1_1_exception",
+      "group": "rule_exception_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 3.75,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 4.5,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 4.75,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 4.5,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 3.5,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 3.5,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 4.0,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 3.25,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi23_negative_0_0_positive",
+      "group": "rule_positive_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.5,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.0,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi23_negative_0_1_opposite",
+      "group": "rule_opposite_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.0,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.25,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.25,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.0,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 21.25,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 21.5,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.25,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.25,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi23_negative_0_1_unless",
+      "group": "rule_unless_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.5,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.5,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.5,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.5,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi23_negative_0_0_exception",
+      "group": "rule_exception_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 21.0,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 17.0,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 21.0,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 21.5,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 16.5,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 17.75,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 20.5,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 16.25,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi23_negative_1_1_positive",
+      "group": "rule_positive_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.5,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.5,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.5,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.25,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.5,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi23_negative_1_0_opposite",
+      "group": "rule_opposite_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.75,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.0,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.75,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.75,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.0,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.25,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.0,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 26.0,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi23_negative_1_0_unless",
+      "group": "rule_unless_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.5,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.5,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.5,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.75,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.75,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.75,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.5,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 25.5,
+          "alternative": true
+        }
+      }
+    },
+    {
+      "uid": "mi23_negative_1_1_exception",
+      "group": "rule_exception_act",
+      "status": "ok",
+      "issued": true,
+      "same": true,
+      "answer_token": 13273,
+      "probes": {
+        "base": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.0,
+          "alternative": true
+        },
+        "all": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.0,
+          "alternative": true
+        },
+        "prompt": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.0,
+          "alternative": true
+        },
+        "decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.0,
+          "alternative": true
+        },
+        "syntax": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.25,
+          "alternative": true
+        },
+        "name": {
+          "ok": true,
+          "top": 13273,
+          "margin": 23.0,
+          "alternative": true
+        },
+        "pre": {
+          "ok": true,
+          "top": 13273,
+          "margin": 24.0,
+          "alternative": true
+        },
+        "except_decision": {
+          "ok": true,
+          "top": 13273,
+          "margin": 22.25,
+          "alternative": true
+        }
+      }
+    }
+  ]
+}

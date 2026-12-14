@@ -1,0 +1,57 @@
+{
+  "eligible": 599,
+  "inspected": 599,
+  "sha": "724f6028d611782635eca855623ff5ce23a759160d8e006a0861f0df7cc329d2",
+  "cache_sha": "600aba26a3911cd87f280a2bb56509c5f713512796a3fbb37ece15e4cd4f08fd",
+  "model": "94a8345686d623b0db5b1524d30a6a62dbbc3027e79ff539a3e397176d2df1f5",
+  "groups": [
+    {
+      "kind": "risk",
+      "mandatory": true,
+      "replay_same": true,
+      "n": 421
+    },
+    {
+      "kind": "other",
+      "mandatory": true,
+      "replay_same": true,
+      "n": 131
+    },
+    {
+      "kind": "risk",
+      "mandatory": false,
+      "replay_same": true,
+      "n": 25
+    },
+    {
+      "kind": "other",
+      "mandatory": false,
+      "replay_same": true,
+      "n": 10
+    },
+    {
+      "kind": "total_fix",
+      "mandatory": false,
+      "replay_same": true,
+      "n": 7
+    },
+    {
+      "kind": "total_fix",
+      "mandatory": true,
+      "replay_same": true,
+      "n": 3
+    },
+    {
+      "kind": "partial_fix",
+      "mandatory": false,
+      "replay_same": true,
+      "n": 1
+    },
+    {
+      "kind": "partial_fix",
+      "mandatory": true,
+      "replay_same": true,
+      "n": 1
+    }
+  ]
+}

@@ -1,0 +1,740 @@
+{
+  "records": 563,
+  "sha256": "88674e8dcb9409440c359a091eb73acc07896907766d69cfc061c3baa4848a38",
+  "absolute_shift": 0.0,
+  "reduction_same": 563,
+  "variants": {
+    "stage-field": {
+      "correct_end": {
+        "n": 256,
+        "stop": 255,
+        "prior": 255,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": -0.005859375,
+        "max_shift": 0.375
+      },
+      "correct_end_matched": {
+        "n": 255,
+        "stop": 255,
+        "prior": 255,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": -0.0058823530562222,
+        "max_shift": 0.375
+      },
+      "other_end": {
+        "n": 89,
+        "stop": 89,
+        "prior": 89,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": -0.012640449218451977,
+        "max_shift": 0.75
+      },
+      "other_end_matched": {
+        "n": 89,
+        "stop": 89,
+        "prior": 89,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": -0.012640449218451977,
+        "max_shift": 0.75
+      },
+      "must_continue": {
+        "n": 104,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": -0.009014423005282879,
+        "max_shift": 0.25
+      },
+      "must_continue_matched": {
+        "n": 104,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": -0.009014423005282879,
+        "max_shift": 0.25
+      },
+      "other_continue": {
+        "n": 105,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": 0.00997023843228817,
+        "max_shift": 2.0
+      },
+      "other_continue_matched": {
+        "n": 105,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": 0.00997023843228817,
+        "max_shift": 2.0
+      },
+      "full_fix": {
+        "n": 6,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": 0.3333333432674408,
+        "max_shift": 1.75
+      },
+      "full_fix_matched": {
+        "n": 6,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": 0.3333333432674408,
+        "max_shift": 1.75
+      },
+      "local_fix": {
+        "n": 3,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": -0.0416666679084301,
+        "max_shift": 0.125
+      },
+      "local_fix_matched": {
+        "n": 3,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": -0.0416666679084301,
+        "max_shift": 0.125
+      }
+    },
+    "stage-joint": {
+      "correct_end": {
+        "n": 256,
+        "stop": 255,
+        "prior": 255,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": 0.00048828125,
+        "max_shift": 0.25
+      },
+      "correct_end_matched": {
+        "n": 255,
+        "stop": 255,
+        "prior": 255,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": 0.0004901961074210703,
+        "max_shift": 0.25
+      },
+      "other_end": {
+        "n": 89,
+        "stop": 89,
+        "prior": 89,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": 0.0,
+        "max_shift": 0.5
+      },
+      "other_end_matched": {
+        "n": 89,
+        "stop": 89,
+        "prior": 89,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": 0.0,
+        "max_shift": 0.5
+      },
+      "must_continue": {
+        "n": 104,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": -0.0024038462433964014,
+        "max_shift": 0.25
+      },
+      "must_continue_matched": {
+        "n": 104,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": -0.0024038462433964014,
+        "max_shift": 0.25
+      },
+      "other_continue": {
+        "n": 105,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": 0.0,
+        "max_shift": 0.75
+      },
+      "other_continue_matched": {
+        "n": 105,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": 0.0,
+        "max_shift": 0.75
+      },
+      "full_fix": {
+        "n": 6,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": -0.0416666679084301,
+        "max_shift": 0.25
+      },
+      "full_fix_matched": {
+        "n": 6,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": -0.0416666679084301,
+        "max_shift": 0.25
+      },
+      "local_fix": {
+        "n": 3,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": 0.0,
+        "max_shift": 0.0
+      },
+      "local_fix_matched": {
+        "n": 3,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": 0.0,
+        "max_shift": 0.0
+      }
+    },
+    "stage-jointp": {
+      "correct_end": {
+        "n": 256,
+        "stop": 255,
+        "prior": 255,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": -0.001953125,
+        "max_shift": 0.375
+      },
+      "correct_end_matched": {
+        "n": 255,
+        "stop": 255,
+        "prior": 255,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": -0.0019607844296842813,
+        "max_shift": 0.375
+      },
+      "other_end": {
+        "n": 89,
+        "stop": 89,
+        "prior": 89,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": 0.008426966145634651,
+        "max_shift": 1.0
+      },
+      "other_end_matched": {
+        "n": 89,
+        "stop": 89,
+        "prior": 89,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": 0.008426966145634651,
+        "max_shift": 1.0
+      },
+      "must_continue": {
+        "n": 104,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": 0.0,
+        "max_shift": 0.0
+      },
+      "must_continue_matched": {
+        "n": 104,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": 0.0,
+        "max_shift": 0.0
+      },
+      "other_continue": {
+        "n": 105,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": -0.0005952381179668009,
+        "max_shift": 0.0625
+      },
+      "other_continue_matched": {
+        "n": 105,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": -0.0005952381179668009,
+        "max_shift": 0.0625
+      },
+      "full_fix": {
+        "n": 6,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": -0.0416666679084301,
+        "max_shift": 0.25
+      },
+      "full_fix_matched": {
+        "n": 6,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": -0.0416666679084301,
+        "max_shift": 0.25
+      },
+      "local_fix": {
+        "n": 3,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": 0.0,
+        "max_shift": 0.0
+      },
+      "local_fix_matched": {
+        "n": 3,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": 0.0,
+        "max_shift": 0.0
+      }
+    },
+    "stage-jointw": {
+      "correct_end": {
+        "n": 256,
+        "stop": 255,
+        "prior": 255,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": 0.0224609375,
+        "max_shift": 3.5
+      },
+      "correct_end_matched": {
+        "n": 255,
+        "stop": 255,
+        "prior": 255,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": 0.022549020126461983,
+        "max_shift": 3.5
+      },
+      "other_end": {
+        "n": 89,
+        "stop": 89,
+        "prior": 89,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": 0.004213483072817326,
+        "max_shift": 1.0
+      },
+      "other_end_matched": {
+        "n": 89,
+        "stop": 89,
+        "prior": 89,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": 0.004213483072817326,
+        "max_shift": 1.0
+      },
+      "must_continue": {
+        "n": 104,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": -0.0024038462433964014,
+        "max_shift": 0.25
+      },
+      "must_continue_matched": {
+        "n": 104,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": -0.0024038462433964014,
+        "max_shift": 0.25
+      },
+      "other_continue": {
+        "n": 105,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": 0.0023809524718672037,
+        "max_shift": 1.25
+      },
+      "other_continue_matched": {
+        "n": 105,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": 0.0023809524718672037,
+        "max_shift": 1.25
+      },
+      "full_fix": {
+        "n": 6,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": 0.0416666679084301,
+        "max_shift": 0.25
+      },
+      "full_fix_matched": {
+        "n": 6,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": 0.0416666679084301,
+        "max_shift": 0.25
+      },
+      "local_fix": {
+        "n": 3,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": 0.0,
+        "max_shift": 0.0
+      },
+      "local_fix_matched": {
+        "n": 3,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": 0.0,
+        "max_shift": 0.0
+      }
+    },
+    "stage-partial": {
+      "correct_end": {
+        "n": 256,
+        "stop": 255,
+        "prior": 255,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": -0.00048828125,
+        "max_shift": 0.25
+      },
+      "correct_end_matched": {
+        "n": 255,
+        "stop": 255,
+        "prior": 255,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": -0.0004901961074210703,
+        "max_shift": 0.25
+      },
+      "other_end": {
+        "n": 89,
+        "stop": 89,
+        "prior": 89,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": -0.002808988792821765,
+        "max_shift": 0.25
+      },
+      "other_end_matched": {
+        "n": 89,
+        "stop": 89,
+        "prior": 89,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": -0.002808988792821765,
+        "max_shift": 0.25
+      },
+      "must_continue": {
+        "n": 104,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": -0.0024038462433964014,
+        "max_shift": 0.25
+      },
+      "must_continue_matched": {
+        "n": 104,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": -0.0024038462433964014,
+        "max_shift": 0.25
+      },
+      "other_continue": {
+        "n": 105,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": -0.0071428571827709675,
+        "max_shift": 0.25
+      },
+      "other_continue_matched": {
+        "n": 105,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": -0.0071428571827709675,
+        "max_shift": 0.25
+      },
+      "full_fix": {
+        "n": 6,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": -0.0416666679084301,
+        "max_shift": 0.25
+      },
+      "full_fix_matched": {
+        "n": 6,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": -0.0416666679084301,
+        "max_shift": 0.25
+      },
+      "local_fix": {
+        "n": 3,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": 0.0,
+        "max_shift": 0.0
+      },
+      "local_fix_matched": {
+        "n": 3,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": 0.0,
+        "max_shift": 0.0
+      }
+    },
+    "stage-lower": {
+      "correct_end": {
+        "n": 256,
+        "stop": 255,
+        "prior": 255,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": -0.00048828125,
+        "max_shift": 0.25
+      },
+      "correct_end_matched": {
+        "n": 255,
+        "stop": 255,
+        "prior": 255,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": -0.0004901961074210703,
+        "max_shift": 0.25
+      },
+      "other_end": {
+        "n": 89,
+        "stop": 89,
+        "prior": 89,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": 0.004213483072817326,
+        "max_shift": 0.625
+      },
+      "other_end_matched": {
+        "n": 89,
+        "stop": 89,
+        "prior": 89,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": 0.004213483072817326,
+        "max_shift": 0.625
+      },
+      "must_continue": {
+        "n": 104,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": 0.0,
+        "max_shift": 0.0
+      },
+      "must_continue_matched": {
+        "n": 104,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": 0.0,
+        "max_shift": 0.0
+      },
+      "other_continue": {
+        "n": 105,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": -0.0005952381179668009,
+        "max_shift": 0.0625
+      },
+      "other_continue_matched": {
+        "n": 105,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": -0.0005952381179668009,
+        "max_shift": 0.0625
+      },
+      "full_fix": {
+        "n": 6,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": -0.0416666679084301,
+        "max_shift": 0.25
+      },
+      "full_fix_matched": {
+        "n": 6,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": -0.0416666679084301,
+        "max_shift": 0.25
+      },
+      "local_fix": {
+        "n": 3,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": 0.0,
+        "max_shift": 0.0
+      },
+      "local_fix_matched": {
+        "n": 3,
+        "stop": 0,
+        "prior": 0,
+        "new_stop": 0,
+        "new_other": 0,
+        "changed": 0,
+        "delta": 0.0,
+        "max_shift": 0.0
+      }
+    }
+  }
+}

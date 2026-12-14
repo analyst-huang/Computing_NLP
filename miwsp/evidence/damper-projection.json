@@ -1,0 +1,218 @@
+{
+  "shieldonedrop": {
+    "n": 4,
+    "relative_length": 1.011391282081604,
+    "ratio_change": 0.15136894583702087,
+    "Q_error": 6.730223933715251e-09,
+    "intermediate": 1.1456366023591026e-07,
+    "signed_fraction": -4.912531714751367e-09
+  },
+  "shieldoneflip": {
+    "n": 4,
+    "relative_length": 1.0448206663131714,
+    "ratio_change": 0.30273792147636414,
+    "Q_error": 1.2037511432083647e-08,
+    "intermediate": 0.9999998698152033,
+    "signed_fraction": -0.9999999403953552
+  },
+  "shieldoneflat": {
+    "n": 4,
+    "relative_length": 0.990212082862854,
+    "ratio_change": 0.1395702064037323,
+    "Q_error": 0.022434918209910393,
+    "intermediate": 1.0740553626770041e-07,
+    "signed_fraction": -8.057853051468555e-08
+  },
+  "shieldfourdrop": {
+    "n": 16,
+    "relative_length": 1.0228402614593506,
+    "ratio_change": 0.21494720876216888,
+    "Q_error": 6.433265031802193e-09,
+    "intermediate": 2.48540377399849e-07,
+    "signed_fraction": 6.304970434634072e-10
+  },
+  "shieldfourflip": {
+    "n": 16,
+    "relative_length": 1.0884894132614136,
+    "ratio_change": 0.42989444732666016,
+    "Q_error": 1.4678940729595524e-08,
+    "intermediate": 0.9999998254183239,
+    "signed_fraction": -0.9999998211860657
+  },
+  "shieldfourflat": {
+    "n": 16,
+    "relative_length": 0.9800242781639099,
+    "ratio_change": 0.19887761771678925,
+    "Q_error": 0.03585061430931091,
+    "intermediate": 2.8276337724418e-07,
+    "signed_fraction": -8.84880222429274e-08
+  },
+  "shieldsixteendrop": {
+    "n": 64,
+    "relative_length": 1.0774517059326172,
+    "ratio_change": 0.4011264145374298,
+    "Q_error": 1.3325351488902015e-08,
+    "intermediate": 2.7609212240316254e-07,
+    "signed_fraction": 3.187512831459571e-08
+  },
+  "shieldsixteenflip": {
+    "n": 64,
+    "relative_length": 1.2820334434509277,
+    "ratio_change": 0.8022528886795044,
+    "Q_error": 2.4724725378177936e-08,
+    "intermediate": 1.0,
+    "signed_fraction": -0.9999999403953552
+  },
+  "shieldsixteenflat": {
+    "n": 64,
+    "relative_length": 0.9385068416595459,
+    "ratio_change": 0.3452602028846741,
+    "Q_error": 0.11747696250677109,
+    "intermediate": 1.8901880521285301e-07,
+    "signed_fraction": 1.8458829131873244e-08
+  },
+  "shieldwidedrop": {
+    "n": 256,
+    "relative_length": 1.2311567068099976,
+    "ratio_change": 0.7181552648544312,
+    "Q_error": 2.7984141226511383e-08,
+    "intermediate": 2.4936195159112723e-07,
+    "signed_fraction": -4.776461182132152e-08
+  },
+  "shieldwideflip": {
+    "n": 256,
+    "relative_length": 1.7501393556594849,
+    "ratio_change": 1.4363106489181519,
+    "Q_error": 5.839176964173021e-08,
+    "intermediate": 1.0,
+    "signed_fraction": -1.0
+  },
+  "shieldwideflat": {
+    "n": 256,
+    "relative_length": 0.8389601707458496,
+    "ratio_change": 0.5441927909851074,
+    "Q_error": 0.292704313993454,
+    "intermediate": 1.8607761858255194e-07,
+    "signed_fraction": -8.379397620217333e-09
+  },
+  "shieldpositivedrop": {
+    "n": 64,
+    "relative_length": 1.1133205890655518,
+    "ratio_change": 0.4893696904182434,
+    "Q_error": 1.860660425734295e-08,
+    "intermediate": 1.6861703787706578e-07,
+    "signed_fraction": 4.16424494886769e-09
+  },
+  "shieldpositiveflip": {
+    "n": 64,
+    "relative_length": 1.3992607593536377,
+    "ratio_change": 0.9787393808364868,
+    "Q_error": 3.637412504531312e-08,
+    "intermediate": 1.0000000796651325,
+    "signed_fraction": -1.0000001192092896
+  },
+  "shieldpositiveflat": {
+    "n": 64,
+    "relative_length": 0.9134913682937622,
+    "ratio_change": 0.4068578779697418,
+    "Q_error": 0.1954849660396576,
+    "intermediate": 1.2411448453291232e-07,
+    "signed_fraction": -4.027507216619597e-09
+  },
+  "shieldrandomdrop": {
+    "n": 64,
+    "relative_length": 1.0415457487106323,
+    "ratio_change": 0.2912345826625824,
+    "Q_error": 1.1059698046267386e-08,
+    "intermediate": 2.862067176614654e-07,
+    "signed_fraction": 7.191195550149132e-08
+  },
+  "shieldrandomflip": {
+    "n": 64,
+    "relative_length": 1.1572684049606323,
+    "ratio_change": 0.5824691653251648,
+    "Q_error": 1.9647380611331755e-08,
+    "intermediate": 1.0,
+    "signed_fraction": -0.9999998807907104
+  },
+  "shieldrandomflat": {
+    "n": 64,
+    "relative_length": 0.9672517776489258,
+    "ratio_change": 0.2538180649280548,
+    "Q_error": 0.09071025997400284,
+    "intermediate": 2.4350995295293374e-07,
+    "signed_fraction": -8.987949051686428e-09
+  },
+  "shieldrandomwidedrop": {
+    "n": 256,
+    "relative_length": 1.1291388273239136,
+    "ratio_change": 0.5243610739707947,
+    "Q_error": 1.91260252080383e-08,
+    "intermediate": 2.7232333989298203e-07,
+    "signed_fraction": 2.1995083088199863e-08
+  },
+  "shieldrandomwideflip": {
+    "n": 256,
+    "relative_length": 1.4490749835968018,
+    "ratio_change": 1.0487221479415894,
+    "Q_error": 3.402787740469648e-08,
+    "intermediate": 0.999999887438281,
+    "signed_fraction": -0.9999998807907104
+  },
+  "shieldrandomwideflat": {
+    "n": 256,
+    "relative_length": 0.8997141122817993,
+    "ratio_change": 0.436479389667511,
+    "Q_error": 0.1931213140487671,
+    "intermediate": 1.9928733709761478e-07,
+    "signed_fraction": 2.560914369453826e-09
+  },
+  "shieldsingle17drop": {
+    "n": 32,
+    "relative_length": 1.0573660135269165,
+    "ratio_change": 0.3435449004173279,
+    "Q_error": 1.3378394392304926e-08,
+    "intermediate": 1.68392339344639e-07,
+    "signed_fraction": 1.6896285259804245e-08
+  },
+  "shieldsingle17flip": {
+    "n": 32,
+    "relative_length": 1.2132982015609741,
+    "ratio_change": 0.687089741230011,
+    "Q_error": 2.0726764304868084e-08,
+    "intermediate": 1.0,
+    "signed_fraction": -0.9999998807907104
+  },
+  "shieldsingle17flat": {
+    "n": 32,
+    "relative_length": 0.9540433287620544,
+    "ratio_change": 0.29966846108436584,
+    "Q_error": 0.09539032727479935,
+    "intermediate": 1.6852340273577547e-07,
+    "signed_fraction": 1.215268952137194e-08
+  },
+  "shieldsingle18drop": {
+    "n": 32,
+    "relative_length": 1.0217735767364502,
+    "ratio_change": 0.20981262624263763,
+    "Q_error": 7.550380765053433e-09,
+    "intermediate": 2.774581111311788e-07,
+    "signed_fraction": -6.358241932957753e-08
+  },
+  "shieldsingle18flip": {
+    "n": 32,
+    "relative_length": 1.0844746828079224,
+    "ratio_change": 0.41962525248527527,
+    "Q_error": 1.4913188906007235e-08,
+    "intermediate": 1.0000000859664129,
+    "signed_fraction": -1.0000001192092896
+  },
+  "shieldsingle18flat": {
+    "n": 32,
+    "relative_length": 0.9811593294143677,
+    "ratio_change": 0.19320052862167358,
+    "Q_error": 0.0403270348906517,
+    "intermediate": 2.657617874827286e-07,
+    "signed_fraction": -5.250939238976571e-08
+  }
+}

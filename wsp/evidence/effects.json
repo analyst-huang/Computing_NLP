@@ -1,0 +1,2190 @@
+{
+  "order": [
+    "base",
+    "opening",
+    "arguments",
+    "no_sequence",
+    "edited",
+    "random"
+  ],
+  "groups": {
+    "all": {
+      "n": 3641,
+      "correct": {
+        "base": 2786,
+        "opening": 2801,
+        "arguments": 2771,
+        "no_sequence": 2789,
+        "edited": 2782,
+        "random": 2777
+      },
+      "interaction": {
+        "counts": [
+          [
+            -1,
+            10
+          ],
+          [
+            0,
+            3618
+          ],
+          [
+            1,
+            13
+          ]
+        ],
+        "net": 3
+      },
+      "sequence_given_both": {
+        "n": 3641,
+        "base": 2789,
+        "edit": 2782,
+        "base_pct": 76.59983521010712,
+        "edit_pct": 76.40758033507278,
+        "net": -7,
+        "gains": 14,
+        "losses": 21,
+        "delta_pp": -0.19225487503433122,
+        "exact_mcnemar_p": 0.31050465907901525,
+        "paired_95_pp": [
+          -0.4943696786597089,
+          0.137324910738808
+        ],
+        "cluster_95_pp": [
+          -0.5063939515064977,
+          0.12003124055833371
+        ],
+        "clusters": 2226
+      },
+      "argument_given_opening": {
+        "n": 3641,
+        "base": 2801,
+        "edit": 2789,
+        "base_pct": 76.92941499588025,
+        "edit_pct": 76.59983521010712,
+        "net": -12,
+        "gains": 26,
+        "losses": 38,
+        "delta_pp": -0.32957978577313923,
+        "exact_mcnemar_p": 0.16864291143970336,
+        "paired_95_pp": [
+          -0.7690195001373249,
+          0.08239494644328481
+        ],
+        "cluster_95_pp": [
+          -0.7697810996044335,
+          0.08922366677535393
+        ],
+        "clusters": 2226
+      },
+      "opening_given_argument": {
+        "n": 3641,
+        "base": 2771,
+        "edit": 2789,
+        "base_pct": 76.10546553144741,
+        "edit_pct": 76.59983521010712,
+        "net": 18,
+        "gains": 50,
+        "losses": 32,
+        "delta_pp": 0.4943696786597089,
+        "exact_mcnemar_p": 0.05980833833431617,
+        "paired_95_pp": [
+          0.027464982147761604,
+          0.9612743751716561
+        ],
+        "cluster_95_pp": [
+          0.01148061305584716,
+          1.0195105508517588
+        ],
+        "clusters": 2226
+      },
+      "edited_vs_shuffled": {
+        "n": 3641,
+        "base": 2777,
+        "edit": 2782,
+        "base_pct": 76.27025542433397,
+        "edit_pct": 76.40758033507278,
+        "net": 5,
+        "gains": 74,
+        "losses": 69,
+        "delta_pp": 0.137324910738808,
+        "exact_mcnemar_p": 0.7381368030418516,
+        "paired_95_pp": [
+          -0.4943696786597089,
+          0.7690195001373249
+        ],
+        "cluster_95_pp": [
+          -0.5298139954015227,
+          0.8533879235952592
+        ],
+        "clusters": 2226
+      },
+      "paired_patterns": {
+        "000000": 764,
+        "000001": 11,
+        "000010": 2,
+        "000011": 1,
+        "000100": 3,
+        "000110": 1,
+        "001000": 3,
+        "001100": 2,
+        "001101": 1,
+        "001110": 14,
+        "001111": 3,
+        "010000": 3,
+        "010001": 1,
+        "010100": 6,
+        "010110": 39,
+        "011111": 1,
+        "100000": 2,
+        "100001": 2,
+        "100010": 1,
+        "100011": 1,
+        "101000": 1,
+        "101001": 22,
+        "101011": 4,
+        "101110": 1,
+        "101111": 1,
+        "110000": 3,
+        "110001": 25,
+        "110010": 1,
+        "110011": 3,
+        "110110": 1,
+        "111000": 1,
+        "111011": 1,
+        "111100": 2,
+        "111101": 7,
+        "111110": 14,
+        "111111": 2693
+      },
+      "where_observed": {
+        "losses_arguments_alone_also": 28,
+        "gains_arguments_alone_also": 17,
+        "losses_opening_alone_also": 23,
+        "losses_requires_sequence_in_combination": 9,
+        "losses_joint_only": 1,
+        "gains_opening_alone_also": 39,
+        "gains_requires_sequence_in_combination": 3,
+        "losses_either_component_alone": 4,
+        "gains_either_component_alone": 1,
+        "gains_joint_only": 1
+      }
+    },
+    "AST": {
+      "n": 2501,
+      "correct": {
+        "base": 1865,
+        "opening": 1836,
+        "arguments": 1855,
+        "no_sequence": 1826,
+        "edited": 1824,
+        "random": 1864
+      },
+      "interaction": {
+        "counts": [
+          [
+            -1,
+            7
+          ],
+          [
+            0,
+            2487
+          ],
+          [
+            1,
+            7
+          ]
+        ],
+        "net": 0
+      },
+      "sequence_given_both": {
+        "n": 2501,
+        "base": 1826,
+        "edit": 1824,
+        "base_pct": 73.0107956817273,
+        "edit_pct": 72.93082766893242,
+        "net": -2,
+        "gains": 12,
+        "losses": 14,
+        "delta_pp": -0.07996801279488205,
+        "exact_mcnemar_p": 0.8450189828872681,
+        "paired_95_pp": [
+          -0.47980807676929227,
+          0.3198720511795282
+        ],
+        "cluster_95_pp": [
+          -0.47018753810248143,
+          0.30982684400746374
+        ],
+        "clusters": 1601
+      },
+      "argument_given_opening": {
+        "n": 2501,
+        "base": 1836,
+        "edit": 1826,
+        "base_pct": 73.41063574570173,
+        "edit_pct": 73.0107956817273,
+        "net": -10,
+        "gains": 24,
+        "losses": 34,
+        "delta_pp": -0.39984006397441024,
+        "exact_mcnemar_p": 0.2370471147627195,
+        "paired_95_pp": [
+          -0.9996001599360256,
+          0.19992003198720512
+        ],
+        "cluster_95_pp": [
+          -1.0094074799898147,
+          0.20016454802481332
+        ],
+        "clusters": 1601
+      },
+      "opening_given_argument": {
+        "n": 2501,
+        "base": 1855,
+        "edit": 1826,
+        "base_pct": 74.1703318672531,
+        "edit_pct": 73.0107956817273,
+        "net": -29,
+        "gains": 3,
+        "losses": 32,
+        "delta_pp": -1.1595361855257897,
+        "exact_mcnemar_p": 4.176981747150421e-07,
+        "paired_95_pp": [
+          -1.639344262295082,
+          -0.7197121151539384
+        ],
+        "cluster_95_pp": [
+          -1.6292754997156087,
+          -0.7312661415213938
+        ],
+        "clusters": 1601
+      },
+      "edited_vs_shuffled": {
+        "n": 2501,
+        "base": 1864,
+        "edit": 1824,
+        "base_pct": 74.53018792483007,
+        "edit_pct": 72.93082766893242,
+        "net": -40,
+        "gains": 24,
+        "losses": 64,
+        "delta_pp": -1.599360255897641,
+        "exact_mcnemar_p": 2.3726590787439643e-05,
+        "paired_95_pp": [
+          -2.3590563774490203,
+          -0.8796481407437026
+        ],
+        "cluster_95_pp": [
+          -2.372057330546411,
+          -0.8713293266908688
+        ],
+        "clusters": 1601
+      },
+      "paired_patterns": {
+        "000000": 596,
+        "000001": 10,
+        "000010": 1,
+        "000011": 1,
+        "000100": 3,
+        "001000": 3,
+        "001100": 2,
+        "001101": 1,
+        "001110": 14,
+        "001111": 3,
+        "010000": 1,
+        "010001": 1,
+        "100000": 1,
+        "100001": 1,
+        "100010": 1,
+        "101000": 1,
+        "101001": 22,
+        "101011": 4,
+        "101111": 1,
+        "110000": 3,
+        "110001": 23,
+        "110010": 1,
+        "110011": 3,
+        "111000": 1,
+        "111011": 1,
+        "111100": 2,
+        "111101": 6,
+        "111110": 7,
+        "111111": 1787
+      },
+      "where_observed": {
+        "losses_arguments_alone_also": 26,
+        "gains_arguments_alone_also": 17,
+        "losses_opening_alone_also": 23,
+        "losses_requires_sequence_in_combination": 8,
+        "losses_joint_only": 1,
+        "gains_requires_sequence_in_combination": 2,
+        "losses_either_component_alone": 2
+      }
+    },
+    "irrelevance_both": {
+      "n": 1124,
+      "correct": {
+        "base": 908,
+        "opening": 953,
+        "arguments": 904,
+        "no_sequence": 951,
+        "edited": 946,
+        "random": 900
+      },
+      "interaction": {
+        "counts": [
+          [
+            -1,
+            3
+          ],
+          [
+            0,
+            1116
+          ],
+          [
+            1,
+            5
+          ]
+        ],
+        "net": 2
+      },
+      "sequence_given_both": {
+        "n": 1124,
+        "base": 951,
+        "edit": 946,
+        "base_pct": 84.60854092526691,
+        "edit_pct": 84.16370106761566,
+        "net": -5,
+        "gains": 2,
+        "losses": 7,
+        "delta_pp": -0.44483985765124556,
+        "exact_mcnemar_p": 0.1796875,
+        "paired_95_pp": [
+          -0.9786476868327402,
+          0.08896797153024912
+        ],
+        "cluster_95_pp": [
+          -0.9884496887088681,
+          0.06581704437361924
+        ],
+        "clusters": 609
+      },
+      "argument_given_opening": {
+        "n": 1124,
+        "base": 953,
+        "edit": 951,
+        "base_pct": 84.7864768683274,
+        "edit_pct": 84.60854092526691,
+        "net": -2,
+        "gains": 2,
+        "losses": 4,
+        "delta_pp": -0.17793594306049823,
+        "exact_mcnemar_p": 0.6875,
+        "paired_95_pp": [
+          -0.6227758007117438,
+          0.2669039145907473
+        ],
+        "cluster_95_pp": [
+          -0.4801446082584873,
+          0.0
+        ],
+        "clusters": 609
+      },
+      "opening_given_argument": {
+        "n": 1124,
+        "base": 904,
+        "edit": 951,
+        "base_pct": 80.42704626334519,
+        "edit_pct": 84.60854092526691,
+        "net": 47,
+        "gains": 47,
+        "losses": 0,
+        "delta_pp": 4.181494661921708,
+        "exact_mcnemar_p": 1.4210854715202004e-14,
+        "paired_95_pp": [
+          3.0249110320284696,
+          5.427046263345196
+        ],
+        "cluster_95_pp": [
+          2.9859074688353378,
+          5.583762995336674
+        ],
+        "clusters": 609
+      },
+      "edited_vs_shuffled": {
+        "n": 1124,
+        "base": 900,
+        "edit": 946,
+        "base_pct": 80.0711743772242,
+        "edit_pct": 84.16370106761566,
+        "net": 46,
+        "gains": 50,
+        "losses": 4,
+        "delta_pp": 4.092526690391459,
+        "exact_mcnemar_p": 3.8029690507812575e-11,
+        "paired_95_pp": [
+          2.8469750889679717,
+          5.338078291814947
+        ],
+        "cluster_95_pp": [
+          2.774671146098313,
+          5.658830801318945
+        ],
+        "clusters": 609
+      },
+      "paired_patterns": {
+        "000000": 165,
+        "000001": 1,
+        "000010": 1,
+        "000110": 1,
+        "010000": 2,
+        "010100": 6,
+        "010110": 39,
+        "011111": 1,
+        "100000": 1,
+        "100011": 1,
+        "101110": 1,
+        "110001": 2,
+        "110110": 1,
+        "111101": 1,
+        "111110": 7,
+        "111111": 894
+      },
+      "where_observed": {
+        "gains_opening_alone_also": 39,
+        "losses_arguments_alone_also": 2,
+        "gains_either_component_alone": 1,
+        "gains_joint_only": 1,
+        "losses_requires_sequence_in_combination": 1,
+        "losses_either_component_alone": 1,
+        "gains_requires_sequence_in_combination": 1
+      }
+    },
+    "parallel_all": {
+      "n": 440,
+      "correct": {
+        "base": 344,
+        "opening": 343,
+        "arguments": 339,
+        "no_sequence": 337,
+        "edited": 337,
+        "random": 338
+      },
+      "interaction": {
+        "counts": [
+          [
+            -1,
+            2
+          ],
+          [
+            0,
+            437
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "net": -1
+      },
+      "sequence_given_both": {
+        "n": 440,
+        "base": 337,
+        "edit": 337,
+        "base_pct": 76.5909090909091,
+        "edit_pct": 76.5909090909091,
+        "net": 0,
+        "gains": 4,
+        "losses": 4,
+        "delta_pp": 0.0,
+        "exact_mcnemar_p": 1.0,
+        "paired_95_pp": [
+          -1.1363636363636365,
+          1.1363636363636365
+        ],
+        "cluster_95_pp": [
+          -1.26271645021645,
+          1.2909306503772888
+        ],
+        "clusters": 433
+      },
+      "argument_given_opening": {
+        "n": 440,
+        "base": 343,
+        "edit": 337,
+        "base_pct": 77.95454545454545,
+        "edit_pct": 76.5909090909091,
+        "net": -6,
+        "gains": 4,
+        "losses": 10,
+        "delta_pp": -1.3636363636363635,
+        "exact_mcnemar_p": 0.1795654296875,
+        "paired_95_pp": [
+          -2.9545454545454546,
+          0.22727272727272727
+        ],
+        "cluster_95_pp": [
+          -3.126512798795407,
+          0.2470355731225296
+        ],
+        "clusters": 433
+      },
+      "opening_given_argument": {
+        "n": 440,
+        "base": 339,
+        "edit": 337,
+        "base_pct": 77.04545454545455,
+        "edit_pct": 76.5909090909091,
+        "net": -2,
+        "gains": 0,
+        "losses": 2,
+        "delta_pp": -0.45454545454545453,
+        "exact_mcnemar_p": 0.5,
+        "paired_95_pp": [
+          -1.1363636363636365,
+          0.0
+        ],
+        "cluster_95_pp": [
+          -1.1363636363636365,
+          0.0
+        ],
+        "clusters": 433
+      },
+      "edited_vs_shuffled": {
+        "n": 440,
+        "base": 338,
+        "edit": 337,
+        "base_pct": 76.81818181818181,
+        "edit_pct": 76.5909090909091,
+        "net": -1,
+        "gains": 6,
+        "losses": 7,
+        "delta_pp": -0.22727272727272727,
+        "exact_mcnemar_p": 1.0,
+        "paired_95_pp": [
+          -1.8181818181818181,
+          1.3636363636363635
+        ],
+        "cluster_95_pp": [
+          -1.8181818181818181,
+          1.3636363636363635
+        ],
+        "clusters": 433
+      },
+      "paired_patterns": {
+        "000000": 90,
+        "000001": 1,
+        "001100": 1,
+        "001110": 3,
+        "010000": 1,
+        "100010": 1,
+        "101001": 1,
+        "110000": 1,
+        "110001": 4,
+        "110010": 1,
+        "110011": 2,
+        "111000": 1,
+        "111100": 2,
+        "111101": 1,
+        "111110": 1,
+        "111111": 329
+      },
+      "where_observed": {
+        "losses_arguments_alone_also": 5,
+        "losses_joint_only": 1,
+        "losses_requires_sequence_in_combination": 3,
+        "losses_opening_alone_also": 1,
+        "gains_arguments_alone_also": 3
+      }
+    }
+  },
+  "categories": {
+    "irrelevance": {
+      "n": 240,
+      "correct": {
+        "base": 207,
+        "opening": 213,
+        "arguments": 206,
+        "no_sequence": 213,
+        "edited": 213,
+        "random": 208
+      },
+      "interaction": {
+        "counts": [
+          [
+            0,
+            239
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "net": 1
+      },
+      "sequence_given_both": {
+        "n": 240,
+        "base": 213,
+        "edit": 213,
+        "base_pct": 88.75,
+        "edit_pct": 88.75,
+        "net": 0,
+        "gains": 1,
+        "losses": 1,
+        "delta_pp": 0.0,
+        "exact_mcnemar_p": 1.0,
+        "paired_95_pp": [
+          -1.25,
+          1.25
+        ],
+        "cluster_95_pp": [
+          -1.25,
+          1.25
+        ],
+        "clusters": 240
+      },
+      "argument_given_opening": {
+        "n": 240,
+        "base": 213,
+        "edit": 213,
+        "base_pct": 88.75,
+        "edit_pct": 88.75,
+        "net": 0,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "exact_mcnemar_p": 1.0,
+        "paired_95_pp": [
+          0.0,
+          0.0
+        ],
+        "cluster_95_pp": [
+          0.0,
+          0.0
+        ],
+        "clusters": 240
+      },
+      "opening_given_argument": {
+        "n": 240,
+        "base": 206,
+        "edit": 213,
+        "base_pct": 85.83333333333333,
+        "edit_pct": 88.75,
+        "net": 7,
+        "gains": 7,
+        "losses": 0,
+        "delta_pp": 2.9166666666666665,
+        "exact_mcnemar_p": 0.015625,
+        "paired_95_pp": [
+          0.8333333333333334,
+          5.416666666666667
+        ],
+        "cluster_95_pp": [
+          0.8333333333333334,
+          5.416666666666667
+        ],
+        "clusters": 240
+      },
+      "edited_vs_shuffled": {
+        "n": 240,
+        "base": 208,
+        "edit": 213,
+        "base_pct": 86.66666666666667,
+        "edit_pct": 88.75,
+        "net": 5,
+        "gains": 6,
+        "losses": 1,
+        "delta_pp": 2.0833333333333335,
+        "exact_mcnemar_p": 0.125,
+        "paired_95_pp": [
+          0.0,
+          4.166666666666667
+        ],
+        "cluster_95_pp": [
+          0.0,
+          4.166666666666667
+        ],
+        "clusters": 240
+      },
+      "paired_patterns": {
+        "000000": 25,
+        "000001": 1,
+        "010100": 1,
+        "010110": 6,
+        "100011": 1,
+        "111111": 206
+      },
+      "where_observed": {
+        "gains_opening_alone_also": 6
+      }
+    },
+    "live_irrelevance": {
+      "n": 884,
+      "correct": {
+        "base": 701,
+        "opening": 740,
+        "arguments": 698,
+        "no_sequence": 738,
+        "edited": 733,
+        "random": 692
+      },
+      "interaction": {
+        "counts": [
+          [
+            -1,
+            3
+          ],
+          [
+            0,
+            877
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "net": 1
+      },
+      "sequence_given_both": {
+        "n": 884,
+        "base": 738,
+        "edit": 733,
+        "base_pct": 83.4841628959276,
+        "edit_pct": 82.91855203619909,
+        "net": -5,
+        "gains": 1,
+        "losses": 6,
+        "delta_pp": -0.5656108597285068,
+        "exact_mcnemar_p": 0.125,
+        "paired_95_pp": [
+          -1.1312217194570136,
+          0.0
+        ],
+        "cluster_95_pp": [
+          -1.1822757196584737,
+          0.0
+        ],
+        "clusters": 369
+      },
+      "argument_given_opening": {
+        "n": 884,
+        "base": 740,
+        "edit": 738,
+        "base_pct": 83.710407239819,
+        "edit_pct": 83.4841628959276,
+        "net": -2,
+        "gains": 2,
+        "losses": 4,
+        "delta_pp": -0.22624434389140272,
+        "exact_mcnemar_p": 0.6875,
+        "paired_95_pp": [
+          -0.7918552036199095,
+          0.3393665158371041
+        ],
+        "cluster_95_pp": [
+          -0.6105006105006106,
+          0.0
+        ],
+        "clusters": 369
+      },
+      "opening_given_argument": {
+        "n": 884,
+        "base": 698,
+        "edit": 738,
+        "base_pct": 78.95927601809954,
+        "edit_pct": 83.4841628959276,
+        "net": 40,
+        "gains": 40,
+        "losses": 0,
+        "delta_pp": 4.524886877828054,
+        "exact_mcnemar_p": 1.8189894035458565e-12,
+        "paired_95_pp": [
+          3.167420814479638,
+          5.882352941176471
+        ],
+        "cluster_95_pp": [
+          3.130875559726627,
+          6.185596001530733
+        ],
+        "clusters": 369
+      },
+      "edited_vs_shuffled": {
+        "n": 884,
+        "base": 692,
+        "edit": 733,
+        "base_pct": 78.28054298642535,
+        "edit_pct": 82.91855203619909,
+        "net": 41,
+        "gains": 44,
+        "losses": 3,
+        "delta_pp": 4.638009049773756,
+        "exact_mcnemar_p": 2.4647306418046355e-10,
+        "paired_95_pp": [
+          3.167420814479638,
+          6.221719457013575
+        ],
+        "cluster_95_pp": [
+          3.0841121495327104,
+          6.557431913446129
+        ],
+        "clusters": 369
+      },
+      "paired_patterns": {
+        "000000": 140,
+        "000010": 1,
+        "000110": 1,
+        "010000": 2,
+        "010100": 5,
+        "010110": 33,
+        "011111": 1,
+        "100000": 1,
+        "101110": 1,
+        "110001": 2,
+        "110110": 1,
+        "111101": 1,
+        "111110": 7,
+        "111111": 688
+      },
+      "where_observed": {
+        "gains_opening_alone_also": 33,
+        "losses_arguments_alone_also": 2,
+        "gains_either_component_alone": 1,
+        "gains_joint_only": 1,
+        "losses_requires_sequence_in_combination": 1,
+        "losses_either_component_alone": 1,
+        "gains_requires_sequence_in_combination": 1
+      }
+    },
+    "live_multiple": {
+      "n": 1053,
+      "correct": {
+        "base": 691,
+        "opening": 676,
+        "arguments": 682,
+        "no_sequence": 669,
+        "edited": 666,
+        "random": 696
+      },
+      "interaction": {
+        "counts": [
+          [
+            -1,
+            3
+          ],
+          [
+            0,
+            1045
+          ],
+          [
+            1,
+            5
+          ]
+        ],
+        "net": 2
+      },
+      "sequence_given_both": {
+        "n": 1053,
+        "base": 669,
+        "edit": 666,
+        "base_pct": 63.53276353276353,
+        "edit_pct": 63.24786324786325,
+        "net": -3,
+        "gains": 4,
+        "losses": 7,
+        "delta_pp": -0.2849002849002849,
+        "exact_mcnemar_p": 0.548828125,
+        "paired_95_pp": [
+          -0.949667616334283,
+          0.2849002849002849
+        ],
+        "cluster_95_pp": [
+          -0.8648648648648648,
+          0.26882323159265104
+        ],
+        "clusters": 280
+      },
+      "argument_given_opening": {
+        "n": 1053,
+        "base": 676,
+        "edit": 669,
+        "base_pct": 64.19753086419753,
+        "edit_pct": 63.53276353276353,
+        "net": -7,
+        "gains": 11,
+        "losses": 18,
+        "delta_pp": -0.6647673314339981,
+        "exact_mcnemar_p": 0.26493089646101,
+        "paired_95_pp": [
+          -1.7094017094017093,
+          0.2849002849002849
+        ],
+        "cluster_95_pp": [
+          -1.7278617710583155,
+          0.361345114355302
+        ],
+        "clusters": 280
+      },
+      "opening_given_argument": {
+        "n": 1053,
+        "base": 682,
+        "edit": 669,
+        "base_pct": 64.7673314339981,
+        "edit_pct": 63.53276353276353,
+        "net": -13,
+        "gains": 2,
+        "losses": 15,
+        "delta_pp": -1.2345679012345678,
+        "exact_mcnemar_p": 0.002349853515625,
+        "paired_95_pp": [
+          -1.9943019943019944,
+          -0.4748338081671415
+        ],
+        "cluster_95_pp": [
+          -1.9820075032539626,
+          -0.5741489566084527
+        ],
+        "clusters": 280
+      },
+      "edited_vs_shuffled": {
+        "n": 1053,
+        "base": 696,
+        "edit": 666,
+        "base_pct": 66.0968660968661,
+        "edit_pct": 63.24786324786325,
+        "net": -30,
+        "gains": 8,
+        "losses": 38,
+        "delta_pp": -2.849002849002849,
+        "exact_mcnemar_p": 9.24769992138863e-06,
+        "paired_95_pp": [
+          -4.083570750237417,
+          -1.6144349477682811
+        ],
+        "cluster_95_pp": [
+          -4.2065009560229445,
+          -1.6359918200408998
+        ],
+        "clusters": 280
+      },
+      "paired_patterns": {
+        "000000": 341,
+        "000001": 7,
+        "000010": 1,
+        "000100": 2,
+        "001000": 2,
+        "001100": 1,
+        "001101": 1,
+        "001110": 3,
+        "001111": 3,
+        "010001": 1,
+        "100000": 1,
+        "100001": 1,
+        "101001": 11,
+        "101011": 2,
+        "101111": 1,
+        "110000": 2,
+        "110001": 14,
+        "110011": 1,
+        "111101": 3,
+        "111110": 4,
+        "111111": 651
+      },
+      "where_observed": {
+        "gains_arguments_alone_also": 6,
+        "losses_opening_alone_also": 11,
+        "losses_arguments_alone_also": 16,
+        "losses_either_component_alone": 2,
+        "gains_requires_sequence_in_combination": 1,
+        "losses_requires_sequence_in_combination": 3
+      }
+    },
+    "live_parallel": {
+      "n": 16,
+      "correct": {
+        "base": 10,
+        "opening": 10,
+        "arguments": 9,
+        "no_sequence": 9,
+        "edited": 10,
+        "random": 10
+      },
+      "interaction": {
+        "counts": [
+          [
+            0,
+            16
+          ]
+        ],
+        "net": 0
+      },
+      "sequence_given_both": {
+        "n": 16,
+        "base": 9,
+        "edit": 10,
+        "base_pct": 56.25,
+        "edit_pct": 62.5,
+        "net": 1,
+        "gains": 1,
+        "losses": 0,
+        "delta_pp": 6.25,
+        "exact_mcnemar_p": 1.0,
+        "paired_95_pp": [
+          0.0,
+          18.75
+        ],
+        "cluster_95_pp": [
+          0.0,
+          23.076923076923077
+        ],
+        "clusters": 12
+      },
+      "argument_given_opening": {
+        "n": 16,
+        "base": 10,
+        "edit": 9,
+        "base_pct": 62.5,
+        "edit_pct": 56.25,
+        "net": -1,
+        "gains": 0,
+        "losses": 1,
+        "delta_pp": -6.25,
+        "exact_mcnemar_p": 1.0,
+        "paired_95_pp": [
+          -18.75,
+          0.0
+        ],
+        "cluster_95_pp": [
+          -23.076923076923077,
+          0.0
+        ],
+        "clusters": 12
+      },
+      "opening_given_argument": {
+        "n": 16,
+        "base": 9,
+        "edit": 9,
+        "base_pct": 56.25,
+        "edit_pct": 56.25,
+        "net": 0,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "exact_mcnemar_p": 1.0,
+        "paired_95_pp": [
+          0.0,
+          0.0
+        ],
+        "cluster_95_pp": [
+          0.0,
+          0.0
+        ],
+        "clusters": 12
+      },
+      "edited_vs_shuffled": {
+        "n": 16,
+        "base": 10,
+        "edit": 10,
+        "base_pct": 62.5,
+        "edit_pct": 62.5,
+        "net": 0,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "exact_mcnemar_p": 1.0,
+        "paired_95_pp": [
+          0.0,
+          0.0
+        ],
+        "cluster_95_pp": [
+          0.0,
+          0.0
+        ],
+        "clusters": 12
+      },
+      "paired_patterns": {
+        "000000": 6,
+        "110011": 1,
+        "111111": 9
+      },
+      "where_observed": {}
+    },
+    "live_parallel_multiple": {
+      "n": 24,
+      "correct": {
+        "base": 15,
+        "opening": 15,
+        "arguments": 16,
+        "no_sequence": 16,
+        "edited": 15,
+        "random": 15
+      },
+      "interaction": {
+        "counts": [
+          [
+            0,
+            24
+          ]
+        ],
+        "net": 0
+      },
+      "sequence_given_both": {
+        "n": 24,
+        "base": 16,
+        "edit": 15,
+        "base_pct": 66.66666666666667,
+        "edit_pct": 62.5,
+        "net": -1,
+        "gains": 0,
+        "losses": 1,
+        "delta_pp": -4.166666666666667,
+        "exact_mcnemar_p": 1.0,
+        "paired_95_pp": [
+          -12.5,
+          0.0
+        ],
+        "cluster_95_pp": [
+          -13.636363636363638,
+          0.0
+        ],
+        "clusters": 21
+      },
+      "argument_given_opening": {
+        "n": 24,
+        "base": 15,
+        "edit": 16,
+        "base_pct": 62.5,
+        "edit_pct": 66.66666666666667,
+        "net": 1,
+        "gains": 1,
+        "losses": 0,
+        "delta_pp": 4.166666666666667,
+        "exact_mcnemar_p": 1.0,
+        "paired_95_pp": [
+          0.0,
+          12.5
+        ],
+        "cluster_95_pp": [
+          0.0,
+          13.636363636363638
+        ],
+        "clusters": 21
+      },
+      "opening_given_argument": {
+        "n": 24,
+        "base": 16,
+        "edit": 16,
+        "base_pct": 66.66666666666667,
+        "edit_pct": 66.66666666666667,
+        "net": 0,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "exact_mcnemar_p": 1.0,
+        "paired_95_pp": [
+          0.0,
+          0.0
+        ],
+        "cluster_95_pp": [
+          0.0,
+          0.0
+        ],
+        "clusters": 21
+      },
+      "edited_vs_shuffled": {
+        "n": 24,
+        "base": 15,
+        "edit": 15,
+        "base_pct": 62.5,
+        "edit_pct": 62.5,
+        "net": 0,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "exact_mcnemar_p": 1.0,
+        "paired_95_pp": [
+          0.0,
+          0.0
+        ],
+        "cluster_95_pp": [
+          0.0,
+          0.0
+        ],
+        "clusters": 21
+      },
+      "paired_patterns": {
+        "000000": 8,
+        "001100": 1,
+        "111111": 15
+      },
+      "where_observed": {}
+    },
+    "live_relevance": {
+      "n": 16,
+      "correct": {
+        "base": 13,
+        "opening": 12,
+        "arguments": 12,
+        "no_sequence": 12,
+        "edited": 12,
+        "random": 13
+      },
+      "interaction": {
+        "counts": [
+          [
+            0,
+            15
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "net": 1
+      },
+      "sequence_given_both": {
+        "n": 16,
+        "base": 12,
+        "edit": 12,
+        "base_pct": 75.0,
+        "edit_pct": 75.0,
+        "net": 0,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "exact_mcnemar_p": 1.0,
+        "paired_95_pp": [
+          0.0,
+          0.0
+        ],
+        "cluster_95_pp": [
+          0.0,
+          0.0
+        ],
+        "clusters": 16
+      },
+      "argument_given_opening": {
+        "n": 16,
+        "base": 12,
+        "edit": 12,
+        "base_pct": 75.0,
+        "edit_pct": 75.0,
+        "net": 0,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "exact_mcnemar_p": 1.0,
+        "paired_95_pp": [
+          0.0,
+          0.0
+        ],
+        "cluster_95_pp": [
+          0.0,
+          0.0
+        ],
+        "clusters": 16
+      },
+      "opening_given_argument": {
+        "n": 16,
+        "base": 12,
+        "edit": 12,
+        "base_pct": 75.0,
+        "edit_pct": 75.0,
+        "net": 0,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "exact_mcnemar_p": 1.0,
+        "paired_95_pp": [
+          0.0,
+          0.0
+        ],
+        "cluster_95_pp": [
+          0.0,
+          0.0
+        ],
+        "clusters": 16
+      },
+      "edited_vs_shuffled": {
+        "n": 16,
+        "base": 13,
+        "edit": 12,
+        "base_pct": 81.25,
+        "edit_pct": 75.0,
+        "net": -1,
+        "gains": 0,
+        "losses": 1,
+        "delta_pp": -6.25,
+        "exact_mcnemar_p": 1.0,
+        "paired_95_pp": [
+          -18.75,
+          0.0
+        ],
+        "cluster_95_pp": [
+          -18.75,
+          0.0
+        ],
+        "clusters": 16
+      },
+      "paired_patterns": {
+        "000000": 3,
+        "100001": 1,
+        "111111": 12
+      },
+      "where_observed": {
+        "losses_either_component_alone": 1
+      }
+    },
+    "live_simple": {
+      "n": 258,
+      "correct": {
+        "base": 178,
+        "opening": 167,
+        "arguments": 180,
+        "no_sequence": 168,
+        "edited": 171,
+        "random": 178
+      },
+      "interaction": {
+        "counts": [
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            257
+          ]
+        ],
+        "net": -1
+      },
+      "sequence_given_both": {
+        "n": 258,
+        "base": 168,
+        "edit": 171,
+        "base_pct": 65.11627906976744,
+        "edit_pct": 66.27906976744185,
+        "net": 3,
+        "gains": 3,
+        "losses": 0,
+        "delta_pp": 1.1627906976744187,
+        "exact_mcnemar_p": 0.25,
+        "paired_95_pp": [
+          0.0,
+          2.7131782945736433
+        ],
+        "cluster_95_pp": [
+          0.0,
+          2.7906976744186047
+        ],
+        "clusters": 138
+      },
+      "argument_given_opening": {
+        "n": 258,
+        "base": 167,
+        "edit": 168,
+        "base_pct": 64.72868217054264,
+        "edit_pct": 65.11627906976744,
+        "net": 1,
+        "gains": 2,
+        "losses": 1,
+        "delta_pp": 0.3875968992248062,
+        "exact_mcnemar_p": 1.0,
+        "paired_95_pp": [
+          -0.7751937984496124,
+          1.550387596899225
+        ],
+        "cluster_95_pp": [
+          -0.9345794392523366,
+          1.6666666666666667
+        ],
+        "clusters": 138
+      },
+      "opening_given_argument": {
+        "n": 258,
+        "base": 180,
+        "edit": 168,
+        "base_pct": 69.76744186046511,
+        "edit_pct": 65.11627906976744,
+        "net": -12,
+        "gains": 0,
+        "losses": 12,
+        "delta_pp": -4.651162790697675,
+        "exact_mcnemar_p": 0.00048828125,
+        "paired_95_pp": [
+          -7.364341085271318,
+          -2.3255813953488373
+        ],
+        "cluster_95_pp": [
+          -7.482993197278912,
+          -2.272727272727273
+        ],
+        "clusters": 138
+      },
+      "edited_vs_shuffled": {
+        "n": 258,
+        "base": 178,
+        "edit": 171,
+        "base_pct": 68.9922480620155,
+        "edit_pct": 66.27906976744185,
+        "net": -7,
+        "gains": 3,
+        "losses": 10,
+        "delta_pp": -2.7131782945736433,
+        "exact_mcnemar_p": 0.09228515625,
+        "paired_95_pp": [
+          -5.426356589147287,
+          0.0
+        ],
+        "cluster_95_pp": [
+          -5.859375,
+          0.0
+        ],
+        "clusters": 138
+      },
+      "paired_patterns": {
+        "000000": 75,
+        "000001": 1,
+        "000011": 1,
+        "001000": 1,
+        "001110": 2,
+        "101000": 1,
+        "101001": 8,
+        "101011": 2,
+        "110001": 1,
+        "111110": 1,
+        "111111": 165
+      },
+      "where_observed": {
+        "gains_requires_sequence_in_combination": 1,
+        "losses_opening_alone_also": 9,
+        "gains_arguments_alone_also": 2,
+        "losses_arguments_alone_also": 1
+      }
+    },
+    "multiple": {
+      "n": 200,
+      "correct": {
+        "base": 186,
+        "opening": 186,
+        "arguments": 185,
+        "no_sequence": 186,
+        "edited": 184,
+        "random": 186
+      },
+      "interaction": {
+        "counts": [
+          [
+            0,
+            199
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "net": 1
+      },
+      "sequence_given_both": {
+        "n": 200,
+        "base": 186,
+        "edit": 184,
+        "base_pct": 93.0,
+        "edit_pct": 92.0,
+        "net": -2,
+        "gains": 0,
+        "losses": 2,
+        "delta_pp": -1.0,
+        "exact_mcnemar_p": 0.5,
+        "paired_95_pp": [
+          -2.5,
+          0.0
+        ],
+        "cluster_95_pp": [
+          -2.5,
+          0.0
+        ],
+        "clusters": 200
+      },
+      "argument_given_opening": {
+        "n": 200,
+        "base": 186,
+        "edit": 186,
+        "base_pct": 93.0,
+        "edit_pct": 93.0,
+        "net": 0,
+        "gains": 2,
+        "losses": 2,
+        "delta_pp": 0.0,
+        "exact_mcnemar_p": 1.0,
+        "paired_95_pp": [
+          -2.0,
+          2.0
+        ],
+        "cluster_95_pp": [
+          -2.0,
+          2.0
+        ],
+        "clusters": 200
+      },
+      "opening_given_argument": {
+        "n": 200,
+        "base": 185,
+        "edit": 186,
+        "base_pct": 92.5,
+        "edit_pct": 93.0,
+        "net": 1,
+        "gains": 1,
+        "losses": 0,
+        "delta_pp": 0.5,
+        "exact_mcnemar_p": 1.0,
+        "paired_95_pp": [
+          0.0,
+          1.5
+        ],
+        "cluster_95_pp": [
+          0.0,
+          1.5
+        ],
+        "clusters": 200
+      },
+      "edited_vs_shuffled": {
+        "n": 200,
+        "base": 186,
+        "edit": 184,
+        "base_pct": 93.0,
+        "edit_pct": 92.0,
+        "net": -2,
+        "gains": 1,
+        "losses": 3,
+        "delta_pp": -1.0,
+        "exact_mcnemar_p": 0.625,
+        "paired_95_pp": [
+          -3.0,
+          1.0
+        ],
+        "cluster_95_pp": [
+          -3.0,
+          1.0
+        ],
+        "clusters": 200
+      },
+      "paired_patterns": {
+        "000000": 12,
+        "000100": 1,
+        "001110": 1,
+        "110001": 2,
+        "111101": 1,
+        "111111": 183
+      },
+      "where_observed": {
+        "gains_arguments_alone_also": 1,
+        "losses_arguments_alone_also": 2,
+        "losses_requires_sequence_in_combination": 1
+      }
+    },
+    "parallel": {
+      "n": 200,
+      "correct": {
+        "base": 165,
+        "opening": 164,
+        "arguments": 162,
+        "no_sequence": 160,
+        "edited": 159,
+        "random": 161
+      },
+      "interaction": {
+        "counts": [
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            199
+          ]
+        ],
+        "net": -1
+      },
+      "sequence_given_both": {
+        "n": 200,
+        "base": 160,
+        "edit": 159,
+        "base_pct": 80.0,
+        "edit_pct": 79.5,
+        "net": -1,
+        "gains": 1,
+        "losses": 2,
+        "delta_pp": -0.5,
+        "exact_mcnemar_p": 1.0,
+        "paired_95_pp": [
+          -2.0,
+          1.0
+        ],
+        "cluster_95_pp": [
+          -2.0,
+          1.0
+        ],
+        "clusters": 200
+      },
+      "argument_given_opening": {
+        "n": 200,
+        "base": 164,
+        "edit": 160,
+        "base_pct": 82.0,
+        "edit_pct": 80.0,
+        "net": -4,
+        "gains": 1,
+        "losses": 5,
+        "delta_pp": -2.0,
+        "exact_mcnemar_p": 0.21875,
+        "paired_95_pp": [
+          -4.5,
+          0.0
+        ],
+        "cluster_95_pp": [
+          -4.5,
+          0.0
+        ],
+        "clusters": 200
+      },
+      "opening_given_argument": {
+        "n": 200,
+        "base": 162,
+        "edit": 160,
+        "base_pct": 81.0,
+        "edit_pct": 80.0,
+        "net": -2,
+        "gains": 0,
+        "losses": 2,
+        "delta_pp": -1.0,
+        "exact_mcnemar_p": 0.5,
+        "paired_95_pp": [
+          -2.5,
+          0.0
+        ],
+        "cluster_95_pp": [
+          -2.5,
+          0.0
+        ],
+        "clusters": 200
+      },
+      "edited_vs_shuffled": {
+        "n": 200,
+        "base": 161,
+        "edit": 159,
+        "base_pct": 80.5,
+        "edit_pct": 79.5,
+        "net": -2,
+        "gains": 1,
+        "losses": 3,
+        "delta_pp": -1.0,
+        "exact_mcnemar_p": 0.625,
+        "paired_95_pp": [
+          -3.0,
+          1.0
+        ],
+        "cluster_95_pp": [
+          -3.0,
+          1.0
+        ],
+        "clusters": 200
+      },
+      "paired_patterns": {
+        "000000": 34,
+        "001110": 1,
+        "101001": 1,
+        "110000": 1,
+        "110001": 2,
+        "110011": 1,
+        "111000": 1,
+        "111100": 2,
+        "111111": 157
+      },
+      "where_observed": {
+        "losses_arguments_alone_also": 3,
+        "losses_joint_only": 1,
+        "losses_requires_sequence_in_combination": 2,
+        "losses_opening_alone_also": 1,
+        "gains_arguments_alone_also": 1
+      }
+    },
+    "parallel_multiple": {
+      "n": 200,
+      "correct": {
+        "base": 154,
+        "opening": 154,
+        "arguments": 152,
+        "no_sequence": 152,
+        "edited": 153,
+        "random": 152
+      },
+      "interaction": {
+        "counts": [
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            198
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "net": 0
+      },
+      "sequence_given_both": {
+        "n": 200,
+        "base": 152,
+        "edit": 153,
+        "base_pct": 76.0,
+        "edit_pct": 76.5,
+        "net": 1,
+        "gains": 2,
+        "losses": 1,
+        "delta_pp": 0.5,
+        "exact_mcnemar_p": 1.0,
+        "paired_95_pp": [
+          -1.0,
+          2.0
+        ],
+        "cluster_95_pp": [
+          -1.0,
+          2.0
+        ],
+        "clusters": 200
+      },
+      "argument_given_opening": {
+        "n": 200,
+        "base": 154,
+        "edit": 152,
+        "base_pct": 77.0,
+        "edit_pct": 76.0,
+        "net": -2,
+        "gains": 2,
+        "losses": 4,
+        "delta_pp": -1.0,
+        "exact_mcnemar_p": 0.6875,
+        "paired_95_pp": [
+          -3.5,
+          1.5
+        ],
+        "cluster_95_pp": [
+          -3.5,
+          1.5
+        ],
+        "clusters": 200
+      },
+      "opening_given_argument": {
+        "n": 200,
+        "base": 152,
+        "edit": 152,
+        "base_pct": 76.0,
+        "edit_pct": 76.0,
+        "net": 0,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "exact_mcnemar_p": 1.0,
+        "paired_95_pp": [
+          0.0,
+          0.0
+        ],
+        "cluster_95_pp": [
+          0.0,
+          0.0
+        ],
+        "clusters": 200
+      },
+      "edited_vs_shuffled": {
+        "n": 200,
+        "base": 152,
+        "edit": 153,
+        "base_pct": 76.0,
+        "edit_pct": 76.5,
+        "net": 1,
+        "gains": 5,
+        "losses": 4,
+        "delta_pp": 0.5,
+        "exact_mcnemar_p": 1.0,
+        "paired_95_pp": [
+          -2.5,
+          3.5
+        ],
+        "cluster_95_pp": [
+          -2.5,
+          3.5
+        ],
+        "clusters": 200
+      },
+      "paired_patterns": {
+        "000000": 42,
+        "000001": 1,
+        "001110": 2,
+        "010000": 1,
+        "100010": 1,
+        "110001": 2,
+        "110010": 1,
+        "111101": 1,
+        "111110": 1,
+        "111111": 148
+      },
+      "where_observed": {
+        "gains_arguments_alone_also": 2,
+        "losses_arguments_alone_also": 2,
+        "losses_requires_sequence_in_combination": 1
+      }
+    },
+    "simple_java": {
+      "n": 100,
+      "correct": {
+        "base": 63,
+        "opening": 63,
+        "arguments": 63,
+        "no_sequence": 63,
+        "edited": 63,
+        "random": 63
+      },
+      "interaction": {
+        "counts": [
+          [
+            0,
+            100
+          ]
+        ],
+        "net": 0
+      },
+      "sequence_given_both": {
+        "n": 100,
+        "base": 63,
+        "edit": 63,
+        "base_pct": 63.0,
+        "edit_pct": 63.0,
+        "net": 0,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "exact_mcnemar_p": 1.0,
+        "paired_95_pp": [
+          0.0,
+          0.0
+        ],
+        "cluster_95_pp": [
+          0.0,
+          0.0
+        ],
+        "clusters": 100
+      },
+      "argument_given_opening": {
+        "n": 100,
+        "base": 63,
+        "edit": 63,
+        "base_pct": 63.0,
+        "edit_pct": 63.0,
+        "net": 0,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "exact_mcnemar_p": 1.0,
+        "paired_95_pp": [
+          0.0,
+          0.0
+        ],
+        "cluster_95_pp": [
+          0.0,
+          0.0
+        ],
+        "clusters": 100
+      },
+      "opening_given_argument": {
+        "n": 100,
+        "base": 63,
+        "edit": 63,
+        "base_pct": 63.0,
+        "edit_pct": 63.0,
+        "net": 0,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "exact_mcnemar_p": 1.0,
+        "paired_95_pp": [
+          0.0,
+          0.0
+        ],
+        "cluster_95_pp": [
+          0.0,
+          0.0
+        ],
+        "clusters": 100
+      },
+      "edited_vs_shuffled": {
+        "n": 100,
+        "base": 63,
+        "edit": 63,
+        "base_pct": 63.0,
+        "edit_pct": 63.0,
+        "net": 0,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "exact_mcnemar_p": 1.0,
+        "paired_95_pp": [
+          0.0,
+          0.0
+        ],
+        "cluster_95_pp": [
+          0.0,
+          0.0
+        ],
+        "clusters": 100
+      },
+      "paired_patterns": {
+        "000000": 37,
+        "111111": 63
+      },
+      "where_observed": {}
+    },
+    "simple_javascript": {
+      "n": 50,
+      "correct": {
+        "base": 33,
+        "opening": 32,
+        "arguments": 34,
+        "no_sequence": 33,
+        "edited": 33,
+        "random": 33
+      },
+      "interaction": {
+        "counts": [
+          [
+            0,
+            50
+          ]
+        ],
+        "net": 0
+      },
+      "sequence_given_both": {
+        "n": 50,
+        "base": 33,
+        "edit": 33,
+        "base_pct": 66.0,
+        "edit_pct": 66.0,
+        "net": 0,
+        "gains": 0,
+        "losses": 0,
+        "delta_pp": 0.0,
+        "exact_mcnemar_p": 1.0,
+        "paired_95_pp": [
+          0.0,
+          0.0
+        ],
+        "cluster_95_pp": [
+          0.0,
+          0.0
+        ],
+        "clusters": 50
+      },
+      "argument_given_opening": {
+        "n": 50,
+        "base": 32,
+        "edit": 33,
+        "base_pct": 64.0,
+        "edit_pct": 66.0,
+        "net": 1,
+        "gains": 1,
+        "losses": 0,
+        "delta_pp": 2.0,
+        "exact_mcnemar_p": 1.0,
+        "paired_95_pp": [
+          0.0,
+          6.0
+        ],
+        "cluster_95_pp": [
+          0.0,
+          6.0
+        ],
+        "clusters": 50
+      },
+      "opening_given_argument": {
+        "n": 50,
+        "base": 34,
+        "edit": 33,
+        "base_pct": 68.0,
+        "edit_pct": 66.0,
+        "net": -1,
+        "gains": 0,
+        "losses": 1,
+        "delta_pp": -2.0,
+        "exact_mcnemar_p": 1.0,
+        "paired_95_pp": [
+          -6.0,
+          0.0
+        ],
+        "cluster_95_pp": [
+          -6.0,
+          0.0
+        ],
+        "clusters": 50
+      },
+      "edited_vs_shuffled": {
+        "n": 50,
+        "base": 33,
+        "edit": 33,
+        "base_pct": 66.0,
+        "edit_pct": 66.0,
+        "net": 0,
+        "gains": 1,
+        "losses": 1,
+        "delta_pp": 0.0,
+        "exact_mcnemar_p": 1.0,
+        "paired_95_pp": [
+          -6.0,
+          6.0
+        ],
+        "cluster_95_pp": [
+          -6.0,
+          6.0
+        ],
+        "clusters": 50
+      },
+      "paired_patterns": {
+        "000000": 16,
+        "001110": 1,
+        "101001": 1,
+        "111111": 32
+      },
+      "where_observed": {
+        "gains_arguments_alone_also": 1,
+        "losses_opening_alone_also": 1
+      }
+    },
+    "simple_python": {
+      "n": 400,
+      "correct": {
+        "base": 370,
+        "opening": 369,
+        "arguments": 372,
+        "no_sequence": 370,
+        "edited": 370,
+        "random": 370
+      },
+      "interaction": {
+        "counts": [
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            399
+          ]
+        ],
+        "net": -1
+      },
+      "sequence_given_both": {
+        "n": 400,
+        "base": 370,
+        "edit": 370,
+        "base_pct": 92.5,
+        "edit_pct": 92.5,
+        "net": 0,
+        "gains": 1,
+        "losses": 1,
+        "delta_pp": 0.0,
+        "exact_mcnemar_p": 1.0,
+        "paired_95_pp": [
+          -0.75,
+          0.75
+        ],
+        "cluster_95_pp": [
+          -0.75,
+          0.75
+        ],
+        "clusters": 400
+      },
+      "argument_given_opening": {
+        "n": 400,
+        "base": 369,
+        "edit": 370,
+        "base_pct": 92.25,
+        "edit_pct": 92.5,
+        "net": 1,
+        "gains": 4,
+        "losses": 3,
+        "delta_pp": 0.25,
+        "exact_mcnemar_p": 1.0,
+        "paired_95_pp": [
+          -1.0,
+          1.5
+        ],
+        "cluster_95_pp": [
+          -1.0,
+          1.5
+        ],
+        "clusters": 400
+      },
+      "opening_given_argument": {
+        "n": 400,
+        "base": 372,
+        "edit": 370,
+        "base_pct": 93.0,
+        "edit_pct": 92.5,
+        "net": -2,
+        "gains": 0,
+        "losses": 2,
+        "delta_pp": -0.5,
+        "exact_mcnemar_p": 0.5,
+        "paired_95_pp": [
+          -1.25,
+          0.0
+        ],
+        "cluster_95_pp": [
+          -1.25,
+          0.0
+        ],
+        "clusters": 400
+      },
+      "edited_vs_shuffled": {
+        "n": 400,
+        "base": 370,
+        "edit": 370,
+        "base_pct": 92.5,
+        "edit_pct": 92.5,
+        "net": 0,
+        "gains": 5,
+        "losses": 5,
+        "delta_pp": 0.0,
+        "exact_mcnemar_p": 1.0,
+        "paired_95_pp": [
+          -1.5,
+          1.5
+        ],
+        "cluster_95_pp": [
+          -1.5,
+          1.5
+        ],
+        "clusters": 400
+      },
+      "paired_patterns": {
+        "000000": 25,
+        "000001": 1,
+        "001110": 4,
+        "101001": 1,
+        "110001": 2,
+        "111011": 1,
+        "111101": 1,
+        "111110": 1,
+        "111111": 364
+      },
+      "where_observed": {
+        "losses_arguments_alone_also": 2,
+        "gains_arguments_alone_also": 4,
+        "losses_opening_alone_also": 1,
+        "losses_requires_sequence_in_combination": 1
+      }
+    }
+  }
+}

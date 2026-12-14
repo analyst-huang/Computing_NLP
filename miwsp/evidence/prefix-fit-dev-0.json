@@ -1,0 +1,157 @@
+{
+  "tag": "fit-dev-0",
+  "positions": [
+    -8,
+    -5
+  ],
+  "token_ids": {
+    "-8": [
+      198
+    ],
+    "-5": [
+      198
+    ]
+  },
+  "checks": {
+    "0": {
+      "n": 48,
+      "positions": 2,
+      "kv_equal": true,
+      "value_equal": true,
+      "output_equal": true
+    },
+    "1": {
+      "n": 48,
+      "positions": 2,
+      "kv_equal": true,
+      "value_equal": true,
+      "output_equal": true
+    },
+    "2": {
+      "n": 48,
+      "positions": 2,
+      "kv_equal": true,
+      "value_equal": true,
+      "output_equal": true
+    },
+    "3": {
+      "n": 48,
+      "positions": 2,
+      "kv_equal": true,
+      "value_equal": true,
+      "output_equal": true
+    },
+    "4": {
+      "n": 48,
+      "positions": 2,
+      "kv_equal": true,
+      "value_equal": true,
+      "output_equal": true
+    },
+    "5": {
+      "n": 48,
+      "positions": 2,
+      "kv_equal": true,
+      "value_equal": true,
+      "output_equal": true
+    },
+    "6": {
+      "n": 48,
+      "positions": 2,
+      "kv_equal": true,
+      "value_equal": true,
+      "output_equal": true
+    },
+    "7": {
+      "n": 48,
+      "positions": 2,
+      "kv_equal": true,
+      "value_equal": true,
+      "output_equal": true
+    },
+    "8": {
+      "n": 48,
+      "positions": 2,
+      "kv_equal": true,
+      "value_equal": true,
+      "output_equal": true
+    },
+    "9": {
+      "n": 48,
+      "positions": 2,
+      "kv_equal": true,
+      "value_equal": true,
+      "output_equal": true
+    },
+    "10": {
+      "n": 48,
+      "positions": 2,
+      "kv_equal": true,
+      "value_equal": true,
+      "output_equal": true
+    },
+    "11": {
+      "n": 48,
+      "positions": 2,
+      "kv_equal": true,
+      "value_equal": true,
+      "output_equal": true
+    },
+    "12": {
+      "n": 48,
+      "positions": 2,
+      "kv_equal": true,
+      "value_equal": true,
+      "output_equal": true
+    },
+    "13": {
+      "n": 48,
+      "positions": 2,
+      "kv_equal": true,
+      "value_equal": true,
+      "output_equal": true
+    },
+    "14": {
+      "n": 48,
+      "positions": 2,
+      "kv_equal": true,
+      "value_equal": true,
+      "output_equal": true
+    },
+    "15": {
+      "n": 48,
+      "positions": 2,
+      "kv_equal": true,
+      "value_equal": true,
+      "output_equal": true
+    },
+    "16": {
+      "n": 48,
+      "positions": 2,
+      "kv_equal": true,
+      "value_equal": true,
+      "output_equal": true
+    },
+    "17": {
+      "n": 48,
+      "positions": 2,
+      "kv_equal": true,
+      "value_equal": true,
+      "output_equal": true
+    },
+    "18": {
+      "n": 48,
+      "positions": 2,
+      "kv_equal": true,
+      "value_equal": true,
+      "output_equal": true
+    },
+    "19": {
+      "n": 48,
+      "positions": 2,
+      "kv_equal": true,
+      "value_equal": true,
+      "output_equal": true
+    }
+  }
+}

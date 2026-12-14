@@ -1,0 +1,47 @@
+{
+  "primary": {
+    "filename": "Qwen3-1.7B-WSP-patch.zip",
+    "sha256": "13deb52d18230e7f0074c2bff1b85f75afa6bf2da280d1111eddb1dd5b24ba20",
+    "size": 59456,
+    "recipe_sha256": "f63f904cc265c8d88aceb94411a12bb597f286f02818178ea465bc2a4f6b0325",
+    "changed_entries": 677550,
+    "identical_files": 9,
+    "verified_tensors": 311
+  },
+  "opening": {
+    "filename": "Qwen3-1.7B-WSP-opening.zip",
+    "sha256": "6239684ba96402c9ce5e531b05b525ea04194acfc6b75b82e7e2e20fd1aefdb1",
+    "size": 19773,
+    "recipe_sha256": "50000edbe27f99c0ea3e7fc754cd0176869d803954487f5c642e001982350f90",
+    "changed_entries": 249700,
+    "identical_files": 9,
+    "verified_tensors": 311
+  },
+  "arguments": {
+    "filename": "Qwen3-1.7B-WSP-arguments.zip",
+    "sha256": "83344902e265bca950822df9278785b3d4b6672b5d42eac07490512273a4df57",
+    "size": 27424,
+    "recipe_sha256": "f1830570ae2b9aba941f4d11a54940a3b3bdc372fa5a15e57aca201c5f37654e",
+    "changed_entries": 423730,
+    "identical_files": 9,
+    "verified_tensors": 311
+  },
+  "no_sequence": {
+    "filename": "Qwen3-1.7B-WSP-no_sequence.zip",
+    "sha256": "baa216b6a0ee1993eb2d19a7fd99e688ad9bbbc787ec0ada2814d3e9578b335d",
+    "size": 36001,
+    "recipe_sha256": "c09d1aec1be33535e3a4978ec1cefbad912f450cc9cc032bf1317adaf5ba10d5",
+    "changed_entries": 673430,
+    "identical_files": 9,
+    "verified_tensors": 311
+  },
+  "random": {
+    "filename": "Qwen3-1.7B-WSP-random.zip",
+    "sha256": "eee117d77e841b2d7b7d4b6c802178f544df985de9cf1708bbbe0dfef76d402f",
+    "size": 59508,
+    "recipe_sha256": "ed0963fa18927177620eee80459cd10a2d1d6bfdc1301a5cade8181d9f55b9e9",
+    "changed_entries": 677226,
+    "identical_files": 9,
+    "verified_tensors": 311
+  }
+}

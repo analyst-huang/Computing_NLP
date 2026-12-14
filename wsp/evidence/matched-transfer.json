@@ -1,0 +1,23 @@
+{
+  "positive": 320,
+  "negative": 160,
+  "base": {
+    "true_calls": 310,
+    "false_calls": 24,
+    "prior_exact_openings_retained": 186
+  },
+  "edit": {
+    "true_calls": 305,
+    "false_calls": 18,
+    "prior_exact_openings_retained": 184
+  },
+  "baseline_auc": 0.9569042921066284,
+  "edited_auc": 0.9689648151397705,
+  "threshold": 4.25,
+  "matched": {
+    "true_calls": 300,
+    "false_calls": 17,
+    "prior_exact_openings_retained": 181
+  },
+  "note": "Counterfactual offset fixed on xLAM dev. Used only on cached margins."
+}

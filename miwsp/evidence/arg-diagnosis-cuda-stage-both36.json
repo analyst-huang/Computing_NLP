@@ -1,0 +1,74 @@
+{
+  "n": 576,
+  "raw_sha256": "6cc6e00ab080bd958a896a9b1ab022e942afbfc029659cd5077f40739859be77",
+  "status": {
+    "args": 91,
+    "ok": 448,
+    "too_few": 11,
+    "no_call": 7,
+    "name": 2,
+    "too_many": 1,
+    "spurious": 14,
+    "truncated": 1,
+    "malformed": 1
+  },
+  "errors": {
+    "added": 27,
+    "absent+added+value": 1,
+    "value": 50,
+    "absent+added": 2,
+    "absent+value": 2,
+    "added+value": 5,
+    "absent": 4
+  },
+  "only_added_all": {
+    "n": 27,
+    "optional": 16,
+    "declared": 22,
+    "exact_default": 13,
+    "text_default": 17,
+    "last": 15,
+    "after_another": 22,
+    "substring": 9,
+    "required": 10,
+    "empty": 1
+  },
+  "fields": {
+    "added": {
+      "n": 58,
+      "optional": 38,
+      "declared": 51,
+      "exact_default": 30,
+      "text_default": 38,
+      "last": 31,
+      "after_another": 52,
+      "substring": 20,
+      "required": 20,
+      "empty": 2
+    },
+    "value": {
+      "n": 84,
+      "required": 73,
+      "other_string": 44,
+      "declared": 67,
+      "exact_default": 12,
+      "text_default": 21,
+      "optional": 11,
+      "int": 14,
+      "substring": 25,
+      "punctuation": 8,
+      "case_or_type": 4,
+      "equal_in_python": 13,
+      "other_type": 1
+    },
+    "absent": {
+      "n": 15,
+      "optional": 7,
+      "declared": 15,
+      "substring": 4,
+      "exact_default": 3,
+      "text_default": 4,
+      "required": 8
+    }
+  }
+}

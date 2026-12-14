@@ -1,0 +1,1044 @@
+{
+  "tags": [
+    "condition",
+    "transmit",
+    "timing",
+    "eligibility",
+    "field",
+    "name",
+    "stop",
+    "advance",
+    "empty"
+  ],
+  "inputs": {
+    "cache-attribution-cuda.json": "576fa372eca0d5d0474b0db65e5b3a1fe012f1062bc828c19ae65eca1b45c506"
+  },
+  "rows": [
+    {
+      "uid": "xn6542",
+      "win": true,
+      "step": 0,
+      "recovery": false,
+      "insert": {
+        "holds": 416,
+        "all_supersets": 384,
+        "minimal": [
+          2,
+          8,
+          32
+        ],
+        "robust": [
+          2,
+          8
+        ],
+        "gain": [
+          0,
+          96,
+          0,
+          96,
+          0,
+          32,
+          0,
+          0,
+          0
+        ],
+        "reversal": [
+          32,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delete": {
+        "holds": 96,
+        "all_supersets": 64,
+        "minimal": [
+          10
+        ],
+        "robust": [
+          42
+        ],
+        "gain": [
+          0,
+          96,
+          0,
+          96,
+          0,
+          32,
+          0,
+          0,
+          0
+        ],
+        "reversal": [
+          32,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "other": 0,
+      "single_switch": null,
+      "control": null
+    },
+    {
+      "uid": "xp17721",
+      "win": false,
+      "step": 20,
+      "recovery": false,
+      "insert": {
+        "holds": 288,
+        "all_supersets": 96,
+        "minimal": [
+          1,
+          8
+        ],
+        "robust": [
+          35,
+          42
+        ],
+        "gain": [
+          128,
+          32,
+          0,
+          128,
+          0,
+          32,
+          0,
+          0,
+          0
+        ],
+        "reversal": [
+          96,
+          0,
+          0,
+          96,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delete": {
+        "holds": 224,
+        "all_supersets": 128,
+        "minimal": [
+          2,
+          9,
+          32
+        ],
+        "robust": [
+          9
+        ],
+        "gain": [
+          128,
+          32,
+          0,
+          128,
+          0,
+          32,
+          0,
+          0,
+          0
+        ],
+        "reversal": [
+          96,
+          0,
+          0,
+          96,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "other": 0,
+      "single_switch": null,
+      "control": null
+    },
+    {
+      "uid": "xp4674",
+      "win": false,
+      "step": 27,
+      "recovery": false,
+      "insert": {
+        "holds": 240,
+        "all_supersets": 224,
+        "minimal": [
+          4
+        ],
+        "robust": [
+          5,
+          6,
+          36
+        ],
+        "gain": [
+          16,
+          16,
+          240,
+          0,
+          0,
+          16,
+          0,
+          0,
+          0
+        ],
+        "reversal": [
+          0,
+          0,
+          0,
+          16,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delete": {
+        "holds": 272,
+        "all_supersets": 256,
+        "minimal": [
+          4,
+          35
+        ],
+        "robust": [
+          4
+        ],
+        "gain": [
+          16,
+          16,
+          240,
+          0,
+          0,
+          16,
+          0,
+          0,
+          0
+        ],
+        "reversal": [
+          0,
+          0,
+          0,
+          16,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "other": 0,
+      "single_switch": null,
+      "control": null
+    },
+    {
+      "uid": "xp13177",
+      "win": false,
+      "step": 88,
+      "recovery": false,
+      "insert": {
+        "holds": 448,
+        "all_supersets": 448,
+        "minimal": [
+          1,
+          2,
+          8
+        ],
+        "robust": [
+          1,
+          2,
+          8
+        ],
+        "gain": [
+          64,
+          64,
+          0,
+          64,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reversal": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delete": {
+        "holds": 64,
+        "all_supersets": 64,
+        "minimal": [
+          11
+        ],
+        "robust": [
+          11
+        ],
+        "gain": [
+          64,
+          64,
+          0,
+          64,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reversal": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "other": 0,
+      "single_switch": null,
+      "control": null
+    },
+    {
+      "uid": "xn4287",
+      "win": true,
+      "step": 0,
+      "recovery": false,
+      "insert": {
+        "holds": 256,
+        "all_supersets": 256,
+        "minimal": [
+          8
+        ],
+        "robust": [
+          8
+        ],
+        "gain": [
+          0,
+          0,
+          0,
+          256,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reversal": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delete": {
+        "holds": 256,
+        "all_supersets": 256,
+        "minimal": [
+          8
+        ],
+        "robust": [
+          8
+        ],
+        "gain": [
+          0,
+          0,
+          0,
+          256,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reversal": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "other": 0,
+      "single_switch": 3,
+      "control": null
+    },
+    {
+      "uid": "xn164",
+      "win": true,
+      "step": 0,
+      "recovery": false,
+      "insert": {
+        "holds": 224,
+        "all_supersets": 192,
+        "minimal": [
+          8
+        ],
+        "robust": [
+          10,
+          40
+        ],
+        "gain": [
+          0,
+          32,
+          0,
+          224,
+          0,
+          32,
+          0,
+          0,
+          0
+        ],
+        "reversal": [
+          32,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delete": {
+        "holds": 256,
+        "all_supersets": 256,
+        "minimal": [
+          8
+        ],
+        "robust": [
+          8
+        ],
+        "gain": [
+          0,
+          0,
+          0,
+          256,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reversal": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "other": 32,
+      "single_switch": null,
+      "control": null
+    },
+    {
+      "uid": "xn7242",
+      "win": true,
+      "step": 0,
+      "recovery": false,
+      "insert": {
+        "holds": 256,
+        "all_supersets": 256,
+        "minimal": [
+          8
+        ],
+        "robust": [
+          8
+        ],
+        "gain": [
+          0,
+          0,
+          0,
+          256,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reversal": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delete": {
+        "holds": 256,
+        "all_supersets": 256,
+        "minimal": [
+          8
+        ],
+        "robust": [
+          8
+        ],
+        "gain": [
+          0,
+          0,
+          0,
+          256,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reversal": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "other": 0,
+      "single_switch": 3,
+      "control": null
+    },
+    {
+      "uid": "xp28126",
+      "win": true,
+      "step": 6,
+      "recovery": false,
+      "insert": {
+        "holds": 192,
+        "all_supersets": 192,
+        "minimal": [
+          34,
+          40
+        ],
+        "robust": [
+          34,
+          40
+        ],
+        "gain": [
+          0,
+          64,
+          0,
+          64,
+          0,
+          192,
+          0,
+          0,
+          0
+        ],
+        "reversal": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delete": {
+        "holds": 320,
+        "all_supersets": 320,
+        "minimal": [
+          10,
+          32
+        ],
+        "robust": [
+          10,
+          32
+        ],
+        "gain": [
+          0,
+          64,
+          0,
+          64,
+          0,
+          192,
+          0,
+          0,
+          0
+        ],
+        "reversal": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "other": 0,
+      "single_switch": null,
+      "control": null
+    },
+    {
+      "uid": "xp295",
+      "win": true,
+      "step": 14,
+      "recovery": false,
+      "insert": {
+        "holds": 256,
+        "all_supersets": 256,
+        "minimal": [
+          256
+        ],
+        "robust": [
+          256
+        ],
+        "gain": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          256
+        ],
+        "reversal": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delete": {
+        "holds": 256,
+        "all_supersets": 256,
+        "minimal": [
+          256
+        ],
+        "robust": [
+          256
+        ],
+        "gain": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          256
+        ],
+        "reversal": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "other": 0,
+      "single_switch": 8,
+      "control": null
+    },
+    {
+      "uid": "xp46713",
+      "win": true,
+      "step": 15,
+      "recovery": false,
+      "insert": {
+        "holds": 256,
+        "all_supersets": 256,
+        "minimal": [
+          256
+        ],
+        "robust": [
+          256
+        ],
+        "gain": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          256
+        ],
+        "reversal": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delete": {
+        "holds": 256,
+        "all_supersets": 256,
+        "minimal": [
+          256
+        ],
+        "robust": [
+          256
+        ],
+        "gain": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          256
+        ],
+        "reversal": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "other": 0,
+      "single_switch": 8,
+      "control": null
+    },
+    {
+      "uid": "xp25206",
+      "win": false,
+      "step": 40,
+      "recovery": false,
+      "insert": {
+        "holds": 256,
+        "all_supersets": 256,
+        "minimal": [
+          4
+        ],
+        "robust": [
+          4
+        ],
+        "gain": [
+          0,
+          0,
+          256,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reversal": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delete": {
+        "holds": 256,
+        "all_supersets": 256,
+        "minimal": [
+          4
+        ],
+        "robust": [
+          4
+        ],
+        "gain": [
+          0,
+          0,
+          256,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reversal": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "other": 0,
+      "single_switch": 2,
+      "control": null
+    },
+    {
+      "uid": "xp28819",
+      "win": true,
+      "step": 44,
+      "recovery": false,
+      "insert": {
+        "holds": 256,
+        "all_supersets": 256,
+        "minimal": [
+          2
+        ],
+        "robust": [
+          2
+        ],
+        "gain": [
+          0,
+          256,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reversal": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delete": {
+        "holds": 256,
+        "all_supersets": 256,
+        "minimal": [
+          2
+        ],
+        "robust": [
+          2
+        ],
+        "gain": [
+          0,
+          256,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reversal": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "other": 0,
+      "single_switch": 1,
+      "control": null
+    },
+    {
+      "uid": "xp24238",
+      "win": true,
+      "step": 60,
+      "recovery": false,
+      "insert": {
+        "holds": 256,
+        "all_supersets": 256,
+        "minimal": [
+          256
+        ],
+        "robust": [
+          256
+        ],
+        "gain": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          256
+        ],
+        "reversal": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "delete": {
+        "holds": 256,
+        "all_supersets": 256,
+        "minimal": [
+          256
+        ],
+        "robust": [
+          256
+        ],
+        "gain": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          256
+        ],
+        "reversal": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "other": 0,
+      "single_switch": 8,
+      "control": null
+    }
+  ],
+  "summary": {
+    "all": {
+      "n": 13,
+      "recovered": 0,
+      "third": 1,
+      "insert_antagonism": 4,
+      "insert_multiple": 4,
+      "insert_no_single": 1,
+      "insert_no_single_robust": 4,
+      "insert_lost_sufficiency": 4,
+      "delete_antagonism": 3,
+      "delete_multiple": 3,
+      "delete_no_single": 2,
+      "delete_no_single_robust": 3,
+      "delete_lost_sufficiency": 3,
+      "switch": 7,
+      "switch_eligibility": 2,
+      "switch_empty": 3,
+      "switch_timing": 1,
+      "switch_transmit": 1
+    },
+    "win": {
+      "n": 9,
+      "recovered": 0,
+      "third": 1,
+      "insert_antagonism": 2,
+      "insert_multiple": 2,
+      "insert_no_single": 1,
+      "insert_no_single_robust": 2,
+      "insert_lost_sufficiency": 2,
+      "delete_antagonism": 1,
+      "delete_multiple": 1,
+      "delete_no_single": 1,
+      "delete_no_single_robust": 1,
+      "delete_lost_sufficiency": 1,
+      "switch": 6,
+      "switch_eligibility": 2,
+      "switch_empty": 3,
+      "switch_transmit": 1
+    },
+    "loss": {
+      "n": 4,
+      "recovered": 0,
+      "third": 0,
+      "insert_antagonism": 2,
+      "insert_multiple": 2,
+      "insert_no_single": 0,
+      "insert_no_single_robust": 2,
+      "insert_lost_sufficiency": 2,
+      "delete_antagonism": 2,
+      "delete_multiple": 2,
+      "delete_no_single": 1,
+      "delete_no_single_robust": 2,
+      "delete_lost_sufficiency": 2,
+      "switch": 1,
+      "switch_timing": 1
+    }
+  }
+}

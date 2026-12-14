@@ -1,0 +1,47 @@
+{
+  "guard_mismatch.16.c128": {
+    "original": {
+      "name_separator": -0.02726277895271778,
+      "name_separator_optional": 0.026956863701343536,
+      "optional_requests": 0.17050078511238098,
+      "explicit_filter": 0.16320765018463135,
+      "some_inputs_optional": 0.027788231149315834
+    },
+    "protected": {
+      "name_separator": 5.587935447692871e-09,
+      "name_separator_optional": 3.725290298461914e-09,
+      "optional_requests": 2.2351741790771484e-08,
+      "explicit_filter": -3.725290298461914e-09,
+      "some_inputs_optional": -2.1420419216156006e-08
+    },
+    "original_norm": 3.058556318283081,
+    "protected_norm": 3.284369945526123,
+    "direction_cosine": 0.9312460422515869
+  },
+  "guard_omit.20.c128": {
+    "original": {
+      "name_separator": -0.29423537850379944,
+      "name_separator_optional": -0.12983860075473785
+    },
+    "protected": {
+      "name_separator": 7.450580596923828e-09,
+      "name_separator_optional": -7.450580596923828e-09
+    },
+    "original_norm": 4.016564846038818,
+    "protected_norm": 4.750748634338379,
+    "direction_cosine": 0.8454593420028687
+  },
+  "guard_empty.20.c128": {
+    "original": {
+      "name_separator": -0.0021465420722961426,
+      "name_separator_optional": -0.012071922421455383
+    },
+    "protected": {
+      "name_separator": -1.862645149230957e-09,
+      "name_separator_optional": -3.725290298461914e-09
+    },
+    "original_norm": 3.649360418319702,
+    "protected_norm": 3.6519694328308105,
+    "direction_cosine": 0.9992855787277222
+  }
+}

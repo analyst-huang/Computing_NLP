@@ -1,0 +1,104 @@
+{
+  "info": {
+    "weights": "673484c43cac0d41ee30919a9d1e906637150524bdf5c8bbae187e2276077b6b",
+    "cases": "70a1bb4d9c99d378f6b2a874957c646593d113bbccf95db25ae5fc145ef9ec61",
+    "source": "Qwen3-1.7B",
+    "dtype": "torch.bfloat16",
+    "device": "cuda",
+    "batch": 4
+  },
+  "output_sha256": "104ae425b98cdf370fdc6231399ae0f24fd13a2fa07ff29277f5824293599ce6",
+  "counts": {
+    "all": {
+      "n": 240,
+      "ok": 193,
+      "tokens": 7722,
+      "spurious": 26,
+      "name": 4,
+      "no_call": 16,
+      "args": 1
+    },
+    "no_call": {
+      "n": 140,
+      "ok": 114,
+      "tokens": 4583,
+      "spurious": 26
+    },
+    "control_unavailable": {
+      "n": 20,
+      "ok": 20,
+      "tokens": 794
+    },
+    "control_missing": {
+      "n": 20,
+      "ok": 20,
+      "tokens": 460
+    },
+    "control_advice": {
+      "n": 20,
+      "ok": 20,
+      "tokens": 1631
+    },
+    "call": {
+      "n": 100,
+      "ok": 79,
+      "tokens": 3139,
+      "name": 4,
+      "no_call": 16,
+      "args": 1
+    },
+    "control_lookup": {
+      "n": 20,
+      "ok": 20,
+      "tokens": 516
+    },
+    "control_mark": {
+      "n": 20,
+      "ok": 20,
+      "tokens": 525
+    },
+    "control_literal": {
+      "n": 20,
+      "ok": 19,
+      "tokens": 661,
+      "args": 1
+    },
+    "control_exhausted": {
+      "n": 20,
+      "ok": 20,
+      "tokens": 301
+    },
+    "control_success": {
+      "n": 20,
+      "spurious": 18,
+      "tokens": 498,
+      "ok": 2
+    },
+    "control_explain": {
+      "n": 20,
+      "ok": 20,
+      "tokens": 390
+    },
+    "control_copy_reply": {
+      "n": 20,
+      "name": 3,
+      "tokens": 705,
+      "ok": 15,
+      "no_call": 2
+    },
+    "control_follow": {
+      "n": 20,
+      "no_call": 14,
+      "tokens": 732,
+      "name": 1,
+      "ok": 5
+    },
+    "control_complete": {
+      "n": 20,
+      "spurious": 8,
+      "tokens": 509,
+      "ok": 12
+    }
+  },
+  "tokens_sha256": "df854a8f471042b3f0cfa8bcf8dc88aa13bb492de00bf2ea4aab986acc35e782"
+}

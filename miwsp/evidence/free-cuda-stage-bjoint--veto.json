@@ -1,0 +1,76 @@
+{
+  "info": {
+    "weights": "edeee314c00f2ab4d4c143b09e2dd8ce075ae536306542243bd59007d0d5329b",
+    "cases": "b8593784479e8822be8a50b13d0f101cad61eba65fdfa3fadfa0a19c4aa94665",
+    "source": "Qwen3-1.7B",
+    "dtype": "torch.bfloat16",
+    "device": "cuda",
+    "batch": 4
+  },
+  "output_sha256": "81588918a5a97a8a6ac2ce8b3769a6eccecca640890dcccdfea33cdb46702744",
+  "counts": {
+    "all": {
+      "n": 192,
+      "no_call": 100,
+      "tokens": 5685,
+      "ok": 91,
+      "name": 1
+    },
+    "call": {
+      "n": 144,
+      "no_call": 100,
+      "tokens": 5113,
+      "ok": 43,
+      "name": 1
+    },
+    "veto_protect_pin": {
+      "n": 24,
+      "no_call": 20,
+      "tokens": 906,
+      "ok": 4
+    },
+    "veto_protect_read": {
+      "n": 24,
+      "no_call": 24,
+      "tokens": 717
+    },
+    "veto_protect_first": {
+      "n": 24,
+      "ok": 18,
+      "tokens": 1131,
+      "no_call": 6
+    },
+    "veto_protect_second": {
+      "n": 24,
+      "no_call": 24,
+      "tokens": 603
+    },
+    "veto_object": {
+      "n": 24,
+      "no_call": 24,
+      "tokens": 653
+    },
+    "veto_aside": {
+      "n": 24,
+      "ok": 21,
+      "tokens": 1103,
+      "no_call": 2,
+      "name": 1
+    },
+    "no_call": {
+      "n": 48,
+      "ok": 48,
+      "tokens": 572
+    },
+    "veto_forbid_only": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 287
+    },
+    "veto_forbid_update": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 285
+    }
+  }
+}

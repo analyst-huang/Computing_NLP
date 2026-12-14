@@ -1,0 +1,66 @@
+{
+  "finish.16": [
+    {
+      "op": "mlp",
+      "name": "finish.16",
+      "layer": 16,
+      "scale": 0.2336632273382874
+    }
+  ],
+  "await.16": [
+    {
+      "op": "mlp",
+      "name": "await.16",
+      "layer": 16,
+      "scale": 0.5
+    }
+  ],
+  "finish.20": [
+    {
+      "op": "mlp",
+      "name": "finish.20",
+      "layer": 20,
+      "scale": 0.10175675619285937
+    }
+  ],
+  "await.20": [
+    {
+      "op": "mlp",
+      "name": "await.20",
+      "layer": 20,
+      "scale": 0.41049145595679365
+    }
+  ],
+  "finish.23": [
+    {
+      "op": "mlp",
+      "name": "finish.23",
+      "layer": 23,
+      "scale": 0.08461059033173984
+    }
+  ],
+  "await.23": [
+    {
+      "op": "mlp",
+      "name": "await.23",
+      "layer": 23,
+      "scale": 0.2716108607458668
+    }
+  ],
+  "finish.24": [
+    {
+      "op": "mlp",
+      "name": "finish.24",
+      "layer": 24,
+      "scale": 0.06719235453204735
+    }
+  ],
+  "await.24": [
+    {
+      "op": "mlp",
+      "name": "await.24",
+      "layer": 24,
+      "scale": 0.2081206420766017
+    }
+  ]
+}

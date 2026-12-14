@@ -1,0 +1,65 @@
+{
+  "ordinary": {
+    "direct": 12,
+    "reverse": 12,
+    "swap_tool": 11,
+    "swap_query": 11,
+    "change": 7,
+    "missing": 11,
+    "unrelated": 12
+  },
+  "explicit": {
+    "direct": 10,
+    "reverse": 10,
+    "swap_tool": 12,
+    "swap_query": 12,
+    "change": 12,
+    "missing": 12,
+    "unrelated": 12
+  },
+  "explain.16": {
+    "cosine": 0.6067428588867188,
+    "original_norm": 74.77306365966797,
+    "normalized_norm": 46.85710144042969
+  },
+  "audit.16": {
+    "cosine": 0.8019948601722717,
+    "original_norm": 39.97831344604492,
+    "normalized_norm": 46.85710525512695
+  },
+  "style.16": {
+    "cosine": -0.0601915642619133,
+    "original_norm": 49.997840881347656,
+    "normalized_norm": 46.85710525512695
+  },
+  "explain.20": {
+    "cosine": 0.8526483774185181,
+    "original_norm": 471.585205078125,
+    "normalized_norm": 375.0105895996094
+  },
+  "audit.20": {
+    "cosine": 0.8213753700256348,
+    "original_norm": 337.61846923828125,
+    "normalized_norm": 375.0105895996094
+  },
+  "style.20": {
+    "cosine": 0.11415687948465347,
+    "original_norm": 182.42262268066406,
+    "normalized_norm": 375.01055908203125
+  },
+  "explain.23": {
+    "cosine": 0.8961758613586426,
+    "original_norm": 902.0958251953125,
+    "normalized_norm": 723.6296997070312
+  },
+  "audit.23": {
+    "cosine": 0.8529736995697021,
+    "original_norm": 661.3529663085938,
+    "normalized_norm": 723.6296997070312
+  },
+  "style.23": {
+    "cosine": 0.20949384570121765,
+    "original_norm": 296.3530578613281,
+    "normalized_norm": 723.6297607421875
+  }
+}

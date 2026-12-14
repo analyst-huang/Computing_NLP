@@ -1,0 +1,237 @@
+{
+  "sources": {
+    "positive-train.jsonl": "dba98533c24a86aaf13467405ef68298bb9cdf138a5419729f6393b7a6a9ed7a",
+    "negative-validation.jsonl": "20ee89d02dd574d324b94ade743c29bfb325d5ca76a8ff4dbc7e6772fda9eb5f",
+    "sources.json": "cf53d82d720204a0d5cbcef5c33dfea881f7998fd3249368baee1f60dbece979",
+    "positive-validation.jsonl": "8ce8c756c398f1d11f4c9654967a5fcc7575857e9fe18334d5dfe67ceaa24d3e",
+    "negative-train.jsonl": "fe69ae2c7d63ce90f83dd99c751cac3376ee71068420627e13442431fd08e357"
+  },
+  "xnew": {
+    "n": 244,
+    "groups": {
+      "reused_test_names_xmulti": 73,
+      "reused_test_names_xpositive": 52,
+      "unseen_names_xmulti": 23,
+      "unseen_names_xpositive": 15,
+      "reused_test_names_xnegative": 48,
+      "unseen_names_xnegative": 33
+    },
+    "calls": {
+      "2": 79,
+      "1": 67,
+      "4": 7,
+      "3": 9,
+      "5": 1,
+      "0": 81
+    },
+    "unique_queries": 244,
+    "tool_names": 516,
+    "shared_dev_names": 0,
+    "shared_previous_names": 233,
+    "source_order": "3f3f5b104a4664e56aed3126e967c690bb5d7e811759190bee16c7e5017a95ee"
+  },
+  "xfamiliar": {
+    "n": 480,
+    "groups": {
+      "xpositive": 149,
+      "xmulti": 171,
+      "xnegative": 160
+    },
+    "calls": {
+      "1": 149,
+      "2": 145,
+      "3": 21,
+      "4": 5,
+      "0": 160
+    },
+    "unique_queries": 480,
+    "tool_names": 778,
+    "shared_dev_names": 418,
+    "shared_previous_names": 126,
+    "source_order": "e682f3ea2955f6152d68587361b5aecf3bfc020a08c4658d80cce0bb16653f7b"
+  },
+  "hold_fields": {
+    "n": 160,
+    "groups": {
+      "transfer_field_implicit": 20,
+      "transfer_field_alone": 20,
+      "transfer_field_explicit": 20,
+      "transfer_field_default": 20,
+      "transfer_field_withdrawn": 20,
+      "transfer_field_quoted": 20,
+      "transfer_field_required": 20,
+      "transfer_field_foreign": 20
+    },
+    "calls": {
+      "1": 160
+    },
+    "unique_queries": 160,
+    "tool_names": 90,
+    "shared_dev_names": 0,
+    "shared_previous_names": 0,
+    "source_order": "ed0c263e93da29af1c056d3e4d31f7a7d271471a341a1c17b851204c8de78f67"
+  },
+  "hold_role": {
+    "n": 320,
+    "groups": {
+      "hold_value_same_eq_go": 40,
+      "hold_value_conflict_eq_stop": 40,
+      "hold_value_same_eq_stop": 40,
+      "hold_value_conflict_eq_go": 40,
+      "hold_value_same_ne_stop": 40,
+      "hold_value_conflict_ne_go": 40,
+      "hold_value_same_ne_go": 40,
+      "hold_value_conflict_ne_stop": 40
+    },
+    "calls": {
+      "1": 160,
+      "0": 160
+    },
+    "unique_queries": 160,
+    "tool_names": 70,
+    "shared_dev_names": 0,
+    "shared_previous_names": 0,
+    "source_order": "15176623eaaae8c982308d10d0d696dee1f4b451d3ab0c3a7795ad3bb24ef13d"
+  },
+  "hold_name": {
+    "n": 240,
+    "groups": {
+      "hold_target_initial_read": 20,
+      "hold_target_follow_read": 20,
+      "hold_target_match_read": 20,
+      "hold_target_negative_read": 20,
+      "hold_target_initial_mark": 20,
+      "hold_target_follow_mark": 20,
+      "hold_target_match_mark": 20,
+      "hold_target_negative_mark": 20,
+      "hold_target_initial_write": 20,
+      "hold_target_follow_write": 20,
+      "hold_target_match_write": 20,
+      "hold_target_negative_write": 20
+    },
+    "calls": {
+      "1": 240
+    },
+    "unique_queries": 240,
+    "tool_names": 70,
+    "shared_dev_names": 0,
+    "shared_previous_names": 0,
+    "source_order": "c3fe0615c1578119e17cc73a1019de9ba1d0b7ca1ee2c44d0131e09de5cceed2"
+  },
+  "hold_follow": {
+    "n": 480,
+    "groups": {
+      "hold_follow_order_read": 40,
+      "hold_follow_veto_read": 40,
+      "hold_follow_permit_read": 40,
+      "hold_follow_defer_read": 40,
+      "hold_follow_order_mark": 40,
+      "hold_follow_veto_mark": 40,
+      "hold_follow_permit_mark": 40,
+      "hold_follow_defer_mark": 40,
+      "hold_follow_order_write": 40,
+      "hold_follow_veto_write": 40,
+      "hold_follow_permit_write": 40,
+      "hold_follow_defer_write": 40
+    },
+    "calls": {
+      "1": 240,
+      "0": 240
+    },
+    "unique_queries": 240,
+    "tool_names": 70,
+    "shared_dev_names": 0,
+    "shared_previous_names": 0,
+    "source_order": "231d9d767c1251ad1b65836a2204c123943615affc496ccba15cdd095c147f68"
+  },
+  "hold_blank": {
+    "n": 240,
+    "groups": {
+      "hold_blank_implicit": 20,
+      "hold_blank_empty": 20,
+      "hold_blank_obsolete": 20,
+      "hold_blank_quoted": 20,
+      "hold_blank_default": 20,
+      "hold_blank_value": 20,
+      "hold_blank_restore": 20,
+      "hold_blank_confirm": 20,
+      "hold_blank_required": 20,
+      "hold_blank_required_omit": 20,
+      "hold_blank_required_explicit": 20,
+      "hold_blank_required_default": 20
+    },
+    "calls": {
+      "1": 240
+    },
+    "unique_queries": 240,
+    "tool_names": 90,
+    "shared_dev_names": 0,
+    "shared_previous_names": 0,
+    "source_order": "7ad5bd2c671d54c815a8fb5d5e064ae79fafbbd7e4858b0d8e9d6fa7daba9e78"
+  },
+  "hold_scope": {
+    "n": 480,
+    "groups": {
+      "hold_scope_0_0_0": 20,
+      "hold_scope_0_0_1": 20,
+      "hold_scope_0_0_2": 20,
+      "hold_scope_0_0_3": 20,
+      "hold_scope_0_1_0": 20,
+      "hold_scope_0_1_1": 20,
+      "hold_scope_0_1_2": 20,
+      "hold_scope_0_1_3": 20,
+      "hold_scope_1_0_0": 20,
+      "hold_scope_1_0_1": 20,
+      "hold_scope_1_0_2": 20,
+      "hold_scope_1_0_3": 20,
+      "hold_scope_1_1_0": 20,
+      "hold_scope_1_1_1": 20,
+      "hold_scope_1_1_2": 20,
+      "hold_scope_1_1_3": 20,
+      "hold_scope_2_0_0": 20,
+      "hold_scope_2_0_1": 20,
+      "hold_scope_2_0_2": 20,
+      "hold_scope_2_0_3": 20,
+      "hold_scope_2_1_0": 20,
+      "hold_scope_2_1_1": 20,
+      "hold_scope_2_1_2": 20,
+      "hold_scope_2_1_3": 20
+    },
+    "calls": {
+      "0": 120,
+      "1": 240,
+      "2": 120
+    },
+    "unique_queries": 480,
+    "tool_names": 70,
+    "shared_dev_names": 0,
+    "shared_previous_names": 0,
+    "source_order": "d6a6f5ff2c3442a2c72e20e337ddc9cc933ba860f907c353067ccaa8a89cc020"
+  },
+  "hold_batch": {
+    "n": 240,
+    "groups": {
+      "hold_batch_item_2_text": 20,
+      "hold_batch_item_2_rows": 20,
+      "hold_batch_item_3_text": 20,
+      "hold_batch_item_3_rows": 20,
+      "hold_batch_revision_2_text": 20,
+      "hold_batch_revision_2_rows": 20,
+      "hold_batch_revision_3_text": 20,
+      "hold_batch_revision_3_rows": 20,
+      "hold_batch_function_2_text": 20,
+      "hold_batch_function_2_rows": 20,
+      "hold_batch_function_3_text": 20,
+      "hold_batch_function_3_rows": 20
+    },
+    "calls": {
+      "2": 120,
+      "3": 120
+    },
+    "unique_queries": 240,
+    "tool_names": 60,
+    "shared_dev_names": 0,
+    "shared_previous_names": 0,
+    "source_order": "83c36b7d3351d9da488813ab3fe70cb154f37768afc088735a39ac391841a60e"
+  }
+}

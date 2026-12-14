@@ -1,0 +1,68 @@
+{
+  "info": {
+    "weights": "94a8345686d623b0db5b1524d30a6a62dbbc3027e79ff539a3e397176d2df1f5",
+    "cases": "65ae0fe4b886fe2e3d5d41d84d57a5d2194053131888657a9396b279f6524a07",
+    "source": "Qwen3-1.7B",
+    "dtype": "torch.bfloat16",
+    "device": "cuda",
+    "batch": 4
+  },
+  "output_sha256": "bfe33761fffe295464a4e5037a98dbf443babbdc4c8a7be3c28795f33f5b1f77",
+  "counts": {
+    "all": {
+      "n": 144,
+      "ok": 110,
+      "tokens": 3940,
+      "no_call": 16,
+      "spurious": 18
+    },
+    "call": {
+      "n": 72,
+      "ok": 56,
+      "tokens": 1866,
+      "no_call": 16
+    },
+    "catalog_opaque_yes": {
+      "n": 24,
+      "ok": 23,
+      "tokens": 626,
+      "no_call": 1
+    },
+    "no_call": {
+      "n": 72,
+      "ok": 54,
+      "tokens": 2074,
+      "spurious": 18
+    },
+    "catalog_opaque_no": {
+      "n": 24,
+      "ok": 20,
+      "tokens": 735,
+      "spurious": 4
+    },
+    "catalog_reverse_yes": {
+      "n": 24,
+      "ok": 17,
+      "tokens": 613,
+      "no_call": 7
+    },
+    "catalog_reverse_no": {
+      "n": 24,
+      "ok": 20,
+      "tokens": 716,
+      "spurious": 4
+    },
+    "catalog_many_yes": {
+      "n": 24,
+      "ok": 16,
+      "tokens": 627,
+      "no_call": 8
+    },
+    "catalog_many_no": {
+      "n": 24,
+      "ok": 14,
+      "tokens": 623,
+      "spurious": 10
+    }
+  }
+}

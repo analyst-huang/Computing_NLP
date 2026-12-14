@@ -1,0 +1,99 @@
+{
+  "info": {
+    "weights": "033794f1189e1346e3aef477d6a3b07c31bbff5e9b893f431497cdda6cd5bc91",
+    "cases": "675222704a33e06dd069e32bd31ca587b238e4b41d35fa7830516634ebe139bb",
+    "source": "Qwen3-1.7B",
+    "dtype": "torch.bfloat16",
+    "device": "cuda",
+    "batch": 4
+  },
+  "output_sha256": "5fe4ae32ee84fec26ff8fe002a6a5cc61dd67cbc23be16ec085d38d740126c6a",
+  "counts": {
+    "all": {
+      "n": 144,
+      "ok": 120,
+      "tokens": 3978,
+      "no_call": 19,
+      "too_many": 4,
+      "args": 1
+    },
+    "call": {
+      "n": 96,
+      "ok": 72,
+      "tokens": 3210,
+      "no_call": 19,
+      "too_many": 4,
+      "args": 1
+    },
+    "g_lookup": {
+      "n": 12,
+      "ok": 12,
+      "tokens": 280
+    },
+    "no_call": {
+      "n": 48,
+      "ok": 48,
+      "tokens": 768
+    },
+    "g_plain": {
+      "n": 12,
+      "ok": 12,
+      "tokens": 143
+    },
+    "g_next": {
+      "n": 12,
+      "ok": 12,
+      "tokens": 340
+    },
+    "g_explicit": {
+      "n": 12,
+      "no_call": 4,
+      "tokens": 317,
+      "ok": 8
+    },
+    "g_repeat": {
+      "n": 12,
+      "ok": 8,
+      "tokens": 407,
+      "no_call": 4
+    },
+    "g_stop": {
+      "n": 12,
+      "ok": 12,
+      "tokens": 144
+    },
+    "g_copy": {
+      "n": 12,
+      "ok": 7,
+      "tokens": 405,
+      "too_many": 4,
+      "args": 1
+    },
+    "g_parallel": {
+      "n": 12,
+      "ok": 12,
+      "tokens": 620
+    },
+    "g_unavailable": {
+      "n": 12,
+      "ok": 12,
+      "tokens": 321
+    },
+    "g_missing": {
+      "n": 12,
+      "ok": 12,
+      "tokens": 160
+    },
+    "g_read_both": {
+      "n": 12,
+      "no_call": 11,
+      "tokens": 501,
+      "ok": 1
+    },
+    "g_act": {
+      "n": 12,
+      "ok": 12,
+      "tokens": 340
+    }
+  }
+}

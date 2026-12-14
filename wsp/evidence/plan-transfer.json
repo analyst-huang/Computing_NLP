@@ -1,0 +1,58 @@
+{
+  "lookup.16": [
+    {
+      "op": "mlp",
+      "name": "lookup.16",
+      "layer": 16,
+      "scale": 0.30119152324363635
+    }
+  ],
+  "lookup.20": [
+    {
+      "op": "mlp",
+      "name": "lookup.20",
+      "layer": 20,
+      "scale": 0.2728819383857204
+    }
+  ],
+  "lookup.23": [
+    {
+      "op": "mlp",
+      "name": "lookup.23",
+      "layer": 23,
+      "scale": 0.22061900764830766
+    }
+  ],
+  "protect": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "lookup_protect.16",
+      "scale": 0.2987750327941312
+    }
+  ],
+  "protect_half": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "lookup_protect.16",
+      "scale": 0.1493875163970656
+    }
+  ],
+  "instruct": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "lookup_instruct.16",
+      "scale": 0.37616145107080756
+    }
+  ],
+  "instruct_half": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "lookup_instruct.16",
+      "scale": 0.18808072553540378
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "info": {
+    "weights": "edeee314c00f2ab4d4c143b09e2dd8ce075ae536306542243bd59007d0d5329b",
+    "cases": "e4d00a7eb7ee5c081125a6dbfefc1d330c45a594b764cfa89b6a4f06ab341c7b",
+    "source": "Qwen3-1.7B",
+    "dtype": "torch.bfloat16",
+    "device": "cuda",
+    "batch": 4
+  },
+  "output_sha256": "73c3ecadf64ae60465cc27f9f2780bb9e2e4d8205db93d8a004567757badeb10",
+  "counts": {
+    "all": {
+      "n": 240,
+      "no_call": 12,
+      "tokens": 5944,
+      "ok": 182,
+      "args": 46
+    },
+    "call": {
+      "n": 240,
+      "no_call": 12,
+      "tokens": 5944,
+      "ok": 182,
+      "args": 46
+    },
+    "blank_question_off": {
+      "n": 24,
+      "no_call": 8,
+      "tokens": 894,
+      "ok": 13,
+      "args": 3
+    },
+    "blank_question_on": {
+      "n": 24,
+      "ok": 20,
+      "tokens": 574,
+      "args": 4
+    },
+    "blank_decision_off": {
+      "n": 24,
+      "ok": 22,
+      "tokens": 430,
+      "args": 2
+    },
+    "blank_decision_on": {
+      "n": 24,
+      "ok": 19,
+      "tokens": 550,
+      "args": 5
+    },
+    "blank_bare_off": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 422
+    },
+    "blank_bare_on": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 522
+    },
+    "blank_literal_off": {
+      "n": 24,
+      "no_call": 2,
+      "tokens": 416,
+      "ok": 22
+    },
+    "blank_literal_on": {
+      "n": 24,
+      "ok": 16,
+      "tokens": 598,
+      "args": 6,
+      "no_call": 2
+    },
+    "blank_required_off": {
+      "n": 24,
+      "ok": 5,
+      "tokens": 753,
+      "args": 19
+    },
+    "blank_required_on": {
+      "n": 24,
+      "ok": 17,
+      "tokens": 785,
+      "args": 7
+    }
+  }
+}

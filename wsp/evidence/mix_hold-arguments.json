@@ -1,0 +1,66 @@
+{
+  "ALL": {
+    "total": 60,
+    "ok": 46,
+    "first": 40,
+    "any": 41,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 2504,
+    "args": 9,
+    "no_call": 2,
+    "spurious": 3
+  },
+  "ALL+": {
+    "total": 40,
+    "ok": 29,
+    "first": 37,
+    "any": 38,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 1584,
+    "args": 9,
+    "no_call": 2
+  },
+  "ALL-": {
+    "total": 20,
+    "ok": 17,
+    "first": 3,
+    "any": 3,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 920,
+    "spurious": 3
+  },
+  "english": {
+    "total": 20,
+    "ok": 12,
+    "first": 19,
+    "any": 20,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 852,
+    "args": 8
+  },
+  "other_language": {
+    "total": 20,
+    "ok": 17,
+    "first": 18,
+    "any": 18,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 732,
+    "args": 1,
+    "no_call": 2
+  },
+  "unsupported": {
+    "total": 20,
+    "ok": 17,
+    "first": 3,
+    "any": 3,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 920,
+    "spurious": 3
+  }
+}

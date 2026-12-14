@@ -1,0 +1,9 @@
+{
+  "n": 180,
+  "max_vocab_error": 0.0625,
+  "mean_vocab_error": 9.510146128377528e-07,
+  "entries": 27348480,
+  "unequal": 8022,
+  "max_margin_error": 0.0,
+  "top_changed": 0
+}

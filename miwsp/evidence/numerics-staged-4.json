@@ -1,0 +1,143 @@
+{
+  "adapt": {
+    "name": "adapt19cr512pt60x4",
+    "fp32": 4096,
+    "max_source": 0.000214308500289917,
+    "bf16": 297,
+    "by_operation": [
+      151,
+      0,
+      0,
+      146,
+      0,
+      0
+    ],
+    "max_bf16": 0.00390625
+  },
+  "less": {
+    "name": "reply19allx4",
+    "fp32": 4096,
+    "max_source": 0.000214308500289917,
+    "bf16": 297,
+    "by_operation": [
+      151,
+      0,
+      0,
+      146,
+      0,
+      0
+    ],
+    "max_bf16": 0.00390625
+  },
+  "all": {
+    "name": "reply19allx6",
+    "fp32": 4096,
+    "max_source": 0.000214308500289917,
+    "bf16": 297,
+    "by_operation": [
+      151,
+      0,
+      0,
+      146,
+      0,
+      0
+    ],
+    "max_bf16": 0.00390625
+  },
+  "timing": {
+    "name": "round6weakb512g2s24",
+    "fp32": 788,
+    "max_source": 3.725290298461914e-08,
+    "bf16": 0,
+    "by_operation": [
+      0,
+      0,
+      0
+    ],
+    "max_bf16": 0.0
+  },
+  "field": {
+    "name": "argxtr512t50dx8",
+    "fp32": 774,
+    "max_source": 1.4901161193847656e-08,
+    "bf16": 0,
+    "by_operation": [
+      0,
+      0,
+      0
+    ],
+    "max_bf16": 0.0
+  },
+  "early": {
+    "name": "early15drec1t60ex4",
+    "fp32": 5,
+    "max_source": 1.1175870895385742e-08,
+    "bf16": 0,
+    "by_operation": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_bf16": 0.0
+  },
+  "fenceh": {
+    "name": "fence17hab200x4",
+    "fp32": 537,
+    "max_source": 5.960464477539063e-08,
+    "bf16": 0,
+    "by_operation": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_bf16": 0.0
+  },
+  "fence": {
+    "name": "fence17wab200x4",
+    "fp32": 590,
+    "max_source": 5.960464477539063e-08,
+    "bf16": 0,
+    "by_operation": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_bf16": 0.0
+  },
+  "inv": {
+    "name": "joininverseallx6",
+    "fp32": 4096,
+    "max_source": 0.00020736455917358398,
+    "bf16": 333,
+    "by_operation": [
+      164,
+      0,
+      0,
+      169,
+      0,
+      0
+    ],
+    "max_bf16": 0.00390625
+  }
+}

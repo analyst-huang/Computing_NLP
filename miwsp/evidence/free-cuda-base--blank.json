@@ -1,0 +1,87 @@
+{
+  "info": {
+    "weights": "94a8345686d623b0db5b1524d30a6a62dbbc3027e79ff539a3e397176d2df1f5",
+    "cases": "e4d00a7eb7ee5c081125a6dbfefc1d330c45a594b764cfa89b6a4f06ab341c7b",
+    "source": "Qwen3-1.7B",
+    "dtype": "torch.bfloat16",
+    "device": "cuda",
+    "batch": 4
+  },
+  "output_sha256": "cf95d02381e33614df3d42cfeadc38068e0537a0598adf42c2d6902810d949ef",
+  "counts": {
+    "all": {
+      "n": 240,
+      "no_call": 13,
+      "tokens": 6440,
+      "ok": 123,
+      "args": 104
+    },
+    "call": {
+      "n": 240,
+      "no_call": 13,
+      "tokens": 6440,
+      "ok": 123,
+      "args": 104
+    },
+    "blank_question_off": {
+      "n": 24,
+      "no_call": 10,
+      "tokens": 931,
+      "args": 14
+    },
+    "blank_question_on": {
+      "n": 24,
+      "ok": 21,
+      "tokens": 562,
+      "args": 3
+    },
+    "blank_decision_off": {
+      "n": 24,
+      "args": 18,
+      "tokens": 561,
+      "ok": 6
+    },
+    "blank_decision_on": {
+      "n": 24,
+      "ok": 19,
+      "tokens": 550,
+      "args": 5
+    },
+    "blank_bare_off": {
+      "n": 24,
+      "args": 20,
+      "tokens": 599,
+      "ok": 4
+    },
+    "blank_bare_on": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 522
+    },
+    "blank_literal_off": {
+      "n": 24,
+      "ok": 16,
+      "tokens": 535,
+      "args": 7,
+      "no_call": 1
+    },
+    "blank_literal_on": {
+      "n": 24,
+      "ok": 16,
+      "tokens": 592,
+      "args": 6,
+      "no_call": 2
+    },
+    "blank_required_off": {
+      "n": 24,
+      "args": 24,
+      "tokens": 797
+    },
+    "blank_required_on": {
+      "n": 24,
+      "ok": 17,
+      "tokens": 791,
+      "args": 7
+    }
+  }
+}

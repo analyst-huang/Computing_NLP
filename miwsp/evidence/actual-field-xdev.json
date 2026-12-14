@@ -1,0 +1,40 @@
+{
+  "n": 563,
+  "hash": "88674e8dcb9409440c359a091eb73acc07896907766d69cfc061c3baa4848a38",
+  "model_device": "cpu",
+  "greedy_matches": 562,
+  "replay_exact": false,
+  "replay_top_equal": 563,
+  "by_group": {
+    "correct_end": {
+      "n": 256,
+      "matched": 255,
+      "cases": 171
+    },
+    "full_fix": {
+      "n": 6,
+      "matched": 6,
+      "cases": 6
+    },
+    "local_fix": {
+      "n": 3,
+      "matched": 3,
+      "cases": 2
+    },
+    "must_continue": {
+      "n": 104,
+      "matched": 104,
+      "cases": 75
+    },
+    "other_continue": {
+      "n": 105,
+      "matched": 105,
+      "cases": 57
+    },
+    "other_end": {
+      "n": 89,
+      "matched": 89,
+      "cases": 65
+    }
+  }
+}

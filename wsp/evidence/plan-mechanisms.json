@@ -1,0 +1,108 @@
+{
+  "far_32": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "far.16.c32",
+      "scale": 0.5
+    }
+  ],
+  "pair_32": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "pair.16.c32",
+      "scale": 0.5
+    }
+  ],
+  "unsuitable_32": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "unsuitable.16.c32",
+      "scale": 0.5
+    }
+  ],
+  "far_128": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "far.16.c128",
+      "scale": 0.5
+    }
+  ],
+  "pair_128": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "pair.16.c128",
+      "scale": 0.5
+    }
+  ],
+  "unsuitable_128": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "unsuitable.16.c128",
+      "scale": 0.5
+    }
+  ],
+  "omit_64_25": [
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "omit.20.c64",
+      "scale": 0.25
+    }
+  ],
+  "omit_256_25": [
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "omit.20.c256",
+      "scale": 0.25
+    }
+  ],
+  "omit_64_50": [
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "omit.20.c64",
+      "scale": 0.5
+    }
+  ],
+  "omit_256_50": [
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "omit.20.c256",
+      "scale": 0.5
+    }
+  ],
+  "omit_dense_25": [
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "omit.20",
+      "scale": 0.25
+    }
+  ],
+  "after_dense_25": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "next.16",
+      "scale": 0.25
+    }
+  ],
+  "copy_down": [
+    {
+      "op": "head",
+      "layer": 19,
+      "heads": [
+        5
+      ],
+      "scale": 0.65
+    }
+  ]
+}

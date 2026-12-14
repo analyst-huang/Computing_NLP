@@ -1,0 +1,112 @@
+{
+  "exclude": {
+    "positive": 384,
+    "negative": 192,
+    "base": {
+      "true_calls": 377,
+      "false_calls": 20,
+      "prior_exact_openings_retained": 271
+    },
+    "edit": {
+      "true_calls": 375,
+      "false_calls": 12,
+      "prior_exact_openings_retained": 270
+    },
+    "baseline_auc": 0.9820759892463684,
+    "edited_auc": 0.9865519404411316,
+    "threshold": 4.5625,
+    "matched": {
+      "true_calls": 363,
+      "false_calls": 12,
+      "prior_exact_openings_retained": 261
+    }
+  },
+  "medium_pause": {
+    "positive": 384,
+    "negative": 192,
+    "base": {
+      "true_calls": 377,
+      "false_calls": 20,
+      "prior_exact_openings_retained": 271
+    },
+    "edit": {
+      "true_calls": 376,
+      "false_calls": 13,
+      "prior_exact_openings_retained": 271
+    },
+    "baseline_auc": 0.9820759892463684,
+    "edited_auc": 0.9868299961090088,
+    "threshold": 4.25,
+    "matched": {
+      "true_calls": 366,
+      "false_calls": 13,
+      "prior_exact_openings_retained": 263
+    }
+  },
+  "move": {
+    "positive": 384,
+    "negative": 192,
+    "base": {
+      "true_calls": 377,
+      "false_calls": 20,
+      "prior_exact_openings_retained": 271
+    },
+    "edit": {
+      "true_calls": 376,
+      "false_calls": 13,
+      "prior_exact_openings_retained": 271
+    },
+    "baseline_auc": 0.9820759892463684,
+    "edited_auc": 0.9853176474571228,
+    "threshold": 4.25,
+    "matched": {
+      "true_calls": 366,
+      "false_calls": 13,
+      "prior_exact_openings_retained": 263
+    }
+  },
+  "move_remove": {
+    "positive": 384,
+    "negative": 192,
+    "base": {
+      "true_calls": 377,
+      "false_calls": 20,
+      "prior_exact_openings_retained": 271
+    },
+    "edit": {
+      "true_calls": 376,
+      "false_calls": 13,
+      "prior_exact_openings_retained": 271
+    },
+    "baseline_auc": 0.9820759892463684,
+    "edited_auc": 0.9852091670036316,
+    "threshold": 4.25,
+    "matched": {
+      "true_calls": 366,
+      "false_calls": 13,
+      "prior_exact_openings_retained": 263
+    }
+  },
+  "remove": {
+    "positive": 384,
+    "negative": 192,
+    "base": {
+      "true_calls": 377,
+      "false_calls": 20,
+      "prior_exact_openings_retained": 271
+    },
+    "edit": {
+      "true_calls": 376,
+      "false_calls": 13,
+      "prior_exact_openings_retained": 271
+    },
+    "baseline_auc": 0.9820759892463684,
+    "edited_auc": 0.9871419072151184,
+    "threshold": 4.25,
+    "matched": {
+      "true_calls": 366,
+      "false_calls": 13,
+      "prior_exact_openings_retained": 263
+    }
+  }
+}

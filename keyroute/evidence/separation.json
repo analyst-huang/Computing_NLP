@@ -1,0 +1,114 @@
+{
+  "source": {
+    "n": 256,
+    "tasks": "864fba87336f29cbcd62692131986d24bd4c7a183c5210943a2dfd01eba5d4c8",
+    "prompts": "e7d230fbe8456eeaa98512823c6dceeca2334f34a23ca84c7c55fb0b41c0d6bc",
+    "groups": {
+      "side": 64,
+      "number": 64,
+      "age": 64,
+      "card": 64
+    },
+    "cubes": 32,
+    "length": [
+      192,
+      213
+    ],
+    "aligned": "0d93d2cc95867020e11aab379f084e26efb1f07359efe4c9951d688d9cf5985d"
+  },
+  "dev": {
+    "n": 576,
+    "tasks": "34d2375a2cb999a6ee753b1abf6b157bcaecefa21558cfd4cb337204f52e0990",
+    "prompts": "bd96141e2e28863b4c986fad5b739e520fee5aafd64a41fdb216f96f8c7839b0",
+    "groups": {
+      "side": 96,
+      "number": 96,
+      "age": 96,
+      "card": 96,
+      "level": 96,
+      "reverse": 96
+    },
+    "cubes": 72,
+    "length": [
+      196,
+      217
+    ],
+    "aligned": "37dba7ef305e86921426887f2f32d1bac58a2a5cde21a7eb5bfcb9cda3adbbe8"
+  },
+  "near_dev": {
+    "n": 192,
+    "tasks": "c809b574d73114765c57e514c41605960105a61299dc6173124b8dfbc31e4b57",
+    "prompts": "d515e5f8d16d1838a9add36be1177fd04c4bb88203c2792d9708a70409dfecc1",
+    "groups": {
+      "one": 24,
+      "late": 24,
+      "early": 24,
+      "cancel": 24,
+      "miss": 24,
+      "quoted": 24,
+      "description": 24,
+      "unavailable": 24
+    }
+  },
+  "test": {
+    "n": 1280,
+    "tasks": "64ddcbe9f8906a74fe6456a008af2ecc6f61b96b41989c945b7c5af8a7a91458",
+    "prompts": "f8c820e93a45df56e88b302e1dc5dcf7fda31c3c8f675c7032e47eb68ebd30da",
+    "groups": {
+      "side": 160,
+      "number": 160,
+      "age": 160,
+      "card": 160,
+      "level": 160,
+      "reverse": 160,
+      "speaker": 160,
+      "order": 160
+    },
+    "cubes": 160,
+    "length": [
+      196,
+      218
+    ],
+    "aligned": "208cd25974398e21b72b25b0cd295bd7fbece1568462977af9ca8c45fc879490"
+  },
+  "near_test": {
+    "n": 320,
+    "tasks": "a93f1c8461abe2d0e7644596f551283e9b61047746957a05498b5970fe4e68a6",
+    "prompts": "fa8074151d94137c2f7a7844feb0822d727248e927612c0608bcb2be0db8f454",
+    "groups": {
+      "one": 40,
+      "late": 40,
+      "early": 40,
+      "cancel": 40,
+      "miss": 40,
+      "quoted": 40,
+      "description": 40,
+      "unavailable": 40
+    }
+  },
+  "xdev": {
+    "n": 576,
+    "tasks": "7c5565cf535afa8ed9ba6d908aa5473f3f50fc0d35cdc63ec730bb4193253633",
+    "prompts": "e91fb19e7c91e24b19127c68956e6b7dd6c5d7f33b291f7048e8949f8e7f22bb",
+    "groups": {
+      "xmulti": 203,
+      "xpositive": 181,
+      "xnegative": 192
+    }
+  },
+  "extra": {
+    "n": 1024,
+    "tasks": "7aa0fafeb87aa24a40ef3f77110d62083def35ac3a5dac6086709e2523b2c268",
+    "prompts": "315f0c178a8e03f34e48c9631307435e280577a29f2bb3493a7629af00d7b190",
+    "groups": {
+      "xpositive": 337,
+      "xmulti": 431,
+      "xnegative": 256
+    },
+    "shared_with_development": 1024
+  },
+  "inputs": {
+    "negative-train.jsonl": "fe69ae2c7d63ce90f83dd99c751cac3376ee71068420627e13442431fd08e357",
+    "positive-train.jsonl": "dba98533c24a86aaf13467405ef68298bb9cdf138a5419729f6393b7a6a9ed7a"
+  }
+}

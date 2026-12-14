@@ -1,0 +1,63 @@
+{
+  "eligible": 593,
+  "inspected": 593,
+  "sha": "699db654ca5693f2b0bd78be891ec5d037c4a3ac8d0ff5955434343a45ddba48",
+  "cache_sha": "c14bd6fc854975adad15da7462b01ef1405da2a554b549c5f3057d0cb4857b05",
+  "model": "3971e2808121b560834287a7d20f9abccfcec18407917bdd17af4822d5e89739",
+  "groups": [
+    {
+      "kind": "risk",
+      "mandatory": true,
+      "replay_same": true,
+      "n": 419
+    },
+    {
+      "kind": "other",
+      "mandatory": true,
+      "replay_same": true,
+      "n": 127
+    },
+    {
+      "kind": "risk",
+      "mandatory": false,
+      "replay_same": true,
+      "n": 26
+    },
+    {
+      "kind": "other",
+      "mandatory": false,
+      "replay_same": true,
+      "n": 8
+    },
+    {
+      "kind": "total_fix",
+      "mandatory": false,
+      "replay_same": true,
+      "n": 7
+    },
+    {
+      "kind": "total_fix",
+      "mandatory": true,
+      "replay_same": true,
+      "n": 3
+    },
+    {
+      "kind": "partial_fix",
+      "mandatory": false,
+      "replay_same": true,
+      "n": 1
+    },
+    {
+      "kind": "already_empty",
+      "mandatory": false,
+      "replay_same": true,
+      "n": 1
+    },
+    {
+      "kind": "partial_fix",
+      "mandatory": true,
+      "replay_same": true,
+      "n": 1
+    }
+  ]
+}

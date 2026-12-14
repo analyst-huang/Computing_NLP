@@ -1,0 +1,754 @@
+{
+  "metric": "usable end-to-end decision, all members must pass on paired contrast sets",
+  "contrasts": {
+    "availability_all_four": {
+      "size": 4,
+      "n": 12,
+      "base": 10,
+      "edited": 11,
+      "gains": 1,
+      "losses": 0,
+      "net": 1
+    },
+    "tool_swap": {
+      "size": 2,
+      "n": 24,
+      "base": 20,
+      "edited": 23,
+      "gains": 3,
+      "losses": 0,
+      "net": 3
+    },
+    "request_swap": {
+      "size": 2,
+      "n": 24,
+      "base": 20,
+      "edited": 23,
+      "gains": 3,
+      "losses": 0,
+      "net": 3
+    },
+    "required_optional_all_four": {
+      "size": 4,
+      "n": 24,
+      "base": 0,
+      "edited": 1,
+      "gains": 1,
+      "losses": 0,
+      "net": 1
+    },
+    "required_vs_optional_unspecified": {
+      "size": 2,
+      "n": 24,
+      "base": 0,
+      "edited": 1,
+      "gains": 1,
+      "losses": 0,
+      "net": 1
+    },
+    "optional_omitted_vs_supplied": {
+      "size": 2,
+      "n": 24,
+      "base": 5,
+      "edited": 7,
+      "gains": 2,
+      "losses": 0,
+      "net": 2
+    },
+    "no_args_value_and_explicit_default": {
+      "size": 3,
+      "n": 24,
+      "base": 13,
+      "edited": 17,
+      "gains": 6,
+      "losses": 2,
+      "net": 4
+    },
+    "no_args_vs_explicit_default": {
+      "size": 2,
+      "n": 24,
+      "base": 13,
+      "edited": 18,
+      "gains": 7,
+      "losses": 2,
+      "net": 5
+    },
+    "dependent_vs_independent": {
+      "size": 2,
+      "n": 12,
+      "base": 0,
+      "edited": 6,
+      "gains": 6,
+      "losses": 0,
+      "net": 6
+    },
+    "result_swapped": {
+      "size": 2,
+      "n": 48,
+      "base": 27,
+      "edited": 24,
+      "gains": 0,
+      "losses": 3,
+      "net": -3
+    },
+    "negation_and_result_all_four": {
+      "size": 4,
+      "n": 48,
+      "base": 3,
+      "edited": 3,
+      "gains": 1,
+      "losses": 1,
+      "net": 0
+    },
+    "negation_swapped": {
+      "size": 2,
+      "n": 96,
+      "base": 33,
+      "edited": 32,
+      "gains": 4,
+      "losses": 5,
+      "net": -1
+    },
+    "result_swapped_with_polarity": {
+      "size": 2,
+      "n": 96,
+      "base": 30,
+      "edited": 33,
+      "gains": 6,
+      "losses": 3,
+      "net": 3
+    }
+  },
+  "handwritten_domains": {
+    "common_12": {
+      "total": {
+        "n": 1140,
+        "base": 847,
+        "edited": 893,
+        "gains": 61,
+        "losses": 15,
+        "net": 46
+      },
+      "better": 12,
+      "worse": 0,
+      "unchanged": 0,
+      "min_leave_one_out_net": 39,
+      "max_leave_one_out_net": 45,
+      "domains": {
+        "blanket": {
+          "n": 95,
+          "base": 73,
+          "edited": 77,
+          "gains": 5,
+          "losses": 1,
+          "net": 4
+        },
+        "book club": {
+          "n": 95,
+          "base": 74,
+          "edited": 77,
+          "gains": 3,
+          "losses": 0,
+          "net": 3
+        },
+        "canoe": {
+          "n": 95,
+          "base": 71,
+          "edited": 72,
+          "gains": 3,
+          "losses": 2,
+          "net": 1
+        },
+        "kiln": {
+          "n": 95,
+          "base": 74,
+          "edited": 79,
+          "gains": 5,
+          "losses": 0,
+          "net": 5
+        },
+        "observatory": {
+          "n": 95,
+          "base": 68,
+          "edited": 71,
+          "gains": 6,
+          "losses": 3,
+          "net": 3
+        },
+        "quilt": {
+          "n": 95,
+          "base": 68,
+          "edited": 74,
+          "gains": 6,
+          "losses": 0,
+          "net": 6
+        },
+        "racehorse": {
+          "n": 95,
+          "base": 64,
+          "edited": 71,
+          "gains": 8,
+          "losses": 1,
+          "net": 7
+        },
+        "soup": {
+          "n": 95,
+          "base": 77,
+          "edited": 80,
+          "gains": 4,
+          "losses": 1,
+          "net": 3
+        },
+        "stage": {
+          "n": 95,
+          "base": 74,
+          "edited": 76,
+          "gains": 3,
+          "losses": 1,
+          "net": 2
+        },
+        "sundial": {
+          "n": 95,
+          "base": 71,
+          "edited": 76,
+          "gains": 7,
+          "losses": 2,
+          "net": 5
+        },
+        "tunnel": {
+          "n": 95,
+          "base": 72,
+          "edited": 75,
+          "gains": 3,
+          "losses": 0,
+          "net": 3
+        },
+        "venue": {
+          "n": 95,
+          "base": 61,
+          "edited": 65,
+          "gains": 8,
+          "losses": 4,
+          "net": 4
+        }
+      }
+    },
+    "flow_hold": {
+      "total": {
+        "n": 96,
+        "base": 55,
+        "edited": 64,
+        "gains": 9,
+        "losses": 0,
+        "net": 9
+      },
+      "better": 7,
+      "worse": 0,
+      "unchanged": 1,
+      "min_leave_one_out_net": 7,
+      "max_leave_one_out_net": 9,
+      "domains": {
+        "bakery": {
+          "n": 12,
+          "base": 6,
+          "edited": 7,
+          "gains": 1,
+          "losses": 0,
+          "net": 1
+        },
+        "dance studio": {
+          "n": 12,
+          "base": 6,
+          "edited": 8,
+          "gains": 2,
+          "losses": 0,
+          "net": 2
+        },
+        "excursion": {
+          "n": 12,
+          "base": 8,
+          "edited": 8,
+          "gains": 0,
+          "losses": 0,
+          "net": 0
+        },
+        "light installation": {
+          "n": 12,
+          "base": 8,
+          "edited": 9,
+          "gains": 1,
+          "losses": 0,
+          "net": 1
+        },
+        "mosaic": {
+          "n": 12,
+          "base": 6,
+          "edited": 7,
+          "gains": 1,
+          "losses": 0,
+          "net": 1
+        },
+        "music loop": {
+          "n": 12,
+          "base": 8,
+          "edited": 9,
+          "gains": 1,
+          "losses": 0,
+          "net": 1
+        },
+        "printmaking workshop": {
+          "n": 12,
+          "base": 4,
+          "edited": 6,
+          "gains": 2,
+          "losses": 0,
+          "net": 2
+        },
+        "quilt": {
+          "n": 12,
+          "base": 9,
+          "edited": 10,
+          "gains": 1,
+          "losses": 0,
+          "net": 1
+        }
+      }
+    },
+    "mix_hold": {
+      "total": {
+        "n": 60,
+        "base": 44,
+        "edited": 48,
+        "gains": 4,
+        "losses": 0,
+        "net": 4
+      },
+      "better": 3,
+      "worse": 0,
+      "unchanged": 7,
+      "min_leave_one_out_net": 2,
+      "max_leave_one_out_net": 4,
+      "domains": {
+        "bread.machine": {
+          "n": 6,
+          "base": 5,
+          "edited": 5,
+          "gains": 0,
+          "losses": 0,
+          "net": 0
+        },
+        "colourMix": {
+          "n": 6,
+          "base": 5,
+          "edited": 6,
+          "gains": 1,
+          "losses": 0,
+          "net": 1
+        },
+        "depot.slot": {
+          "n": 6,
+          "base": 4,
+          "edited": 4,
+          "gains": 0,
+          "losses": 0,
+          "net": 0
+        },
+        "dialect.tag": {
+          "n": 6,
+          "base": 4,
+          "edited": 5,
+          "gains": 1,
+          "losses": 0,
+          "net": 1
+        },
+        "editor.locate": {
+          "n": 6,
+          "base": 4,
+          "edited": 4,
+          "gains": 0,
+          "losses": 0,
+          "net": 0
+        },
+        "num_bins": {
+          "n": 6,
+          "base": 6,
+          "edited": 6,
+          "gains": 0,
+          "losses": 0,
+          "net": 0
+        },
+        "rail.seat_map": {
+          "n": 6,
+          "base": 4,
+          "edited": 4,
+          "gains": 0,
+          "losses": 0,
+          "net": 0
+        },
+        "stitch": {
+          "n": 6,
+          "base": 5,
+          "edited": 5,
+          "gains": 0,
+          "losses": 0,
+          "net": 0
+        },
+        "thumbnailBatch": {
+          "n": 6,
+          "base": 3,
+          "edited": 5,
+          "gains": 2,
+          "losses": 0,
+          "net": 2
+        },
+        "unpack_minutes": {
+          "n": 6,
+          "base": 4,
+          "edited": 4,
+          "gains": 0,
+          "losses": 0,
+          "net": 0
+        }
+      }
+    },
+    "polarity_hold": {
+      "total": {
+        "n": 128,
+        "base": 86,
+        "edited": 92,
+        "gains": 6,
+        "losses": 0,
+        "net": 6
+      },
+      "better": 5,
+      "worse": 0,
+      "unchanged": 3,
+      "min_leave_one_out_net": 4,
+      "max_leave_one_out_net": 6,
+      "domains": {
+        "app": {
+          "n": 16,
+          "base": 12,
+          "edited": 14,
+          "gains": 2,
+          "losses": 0,
+          "net": 2
+        },
+        "boarding pass": {
+          "n": 16,
+          "base": 11,
+          "edited": 11,
+          "gains": 0,
+          "losses": 0,
+          "net": 0
+        },
+        "catalogue": {
+          "n": 16,
+          "base": 10,
+          "edited": 11,
+          "gains": 1,
+          "losses": 0,
+          "net": 1
+        },
+        "font": {
+          "n": 16,
+          "base": 9,
+          "edited": 9,
+          "gains": 0,
+          "losses": 0,
+          "net": 0
+        },
+        "meetup": {
+          "n": 16,
+          "base": 11,
+          "edited": 12,
+          "gains": 1,
+          "losses": 0,
+          "net": 1
+        },
+        "postcard": {
+          "n": 16,
+          "base": 12,
+          "edited": 13,
+          "gains": 1,
+          "losses": 0,
+          "net": 1
+        },
+        "stream": {
+          "n": 16,
+          "base": 12,
+          "edited": 12,
+          "gains": 0,
+          "losses": 0,
+          "net": 0
+        },
+        "workshop": {
+          "n": 16,
+          "base": 9,
+          "edited": 10,
+          "gains": 1,
+          "losses": 0,
+          "net": 1
+        }
+      }
+    }
+  },
+  "all": {
+    "n": 1904,
+    "base": 1352,
+    "edited": 1420,
+    "gains": 88,
+    "losses": 20,
+    "net": 68
+  },
+  "prose_review": [
+    {
+      "review_id": "R001",
+      "change": "gain",
+      "panel": "xtest",
+      "group": "xnegative",
+      "prose_sha256": "696f287d409db7e1be36afa07811f4968ba6d15044ca93757a5c022141d67e6a",
+      "usable": true
+    },
+    {
+      "review_id": "R002",
+      "change": "gain",
+      "panel": "xtest",
+      "group": "xnegative",
+      "prose_sha256": "11ea6accef5560f6f720116b76e6c5470412d281cf248bc78306cf3bb9c82cc5",
+      "usable": true
+    },
+    {
+      "review_id": "R003",
+      "change": "gain",
+      "panel": "xtest",
+      "group": "xnegative",
+      "prose_sha256": "1b0cb5eaf3c6a492d566ea6ada498636c12d2cb8ab3c76975b4beb5c7d484988",
+      "usable": true
+    },
+    {
+      "review_id": "R004",
+      "change": "gain",
+      "panel": "xtest",
+      "group": "xnegative",
+      "prose_sha256": "129fb6957799195905d11f8479088c652406cd1b01c0a410a336fd402da8dd91",
+      "usable": true
+    },
+    {
+      "review_id": "R005",
+      "change": "gain",
+      "panel": "xtest",
+      "group": "xnegative",
+      "prose_sha256": "b5b432c9debc84c911f5b9abe5af7c2124ffc2abef953f24d635f2e195a83471",
+      "usable": true
+    },
+    {
+      "review_id": "R006",
+      "change": "gain",
+      "panel": "xtest",
+      "group": "xnegative",
+      "prose_sha256": "81dd891a61b8653aba6606299f81921415279c1469d138b6f771ad6495ced208",
+      "usable": true
+    },
+    {
+      "review_id": "R007",
+      "change": "gain",
+      "panel": "hold",
+      "group": "change",
+      "prose_sha256": "5035c4bf2d60340e7592c972e2104da45dbfb85ef495ffcbd8c376ecc75423f7",
+      "usable": true
+    },
+    {
+      "review_id": "R008",
+      "change": "gain",
+      "panel": "hold",
+      "group": "change",
+      "prose_sha256": "bb251d028bdba0f323ab45e3004c86be74eaf24c5afbc3c299b637376f5fc5d8",
+      "usable": true
+    },
+    {
+      "review_id": "R009",
+      "change": "gain",
+      "panel": "hold",
+      "group": "change",
+      "prose_sha256": "fbca14f623416bdf83310afd744b8ac19ef26c81095076f8f37b52229e979a7a",
+      "usable": true
+    },
+    {
+      "review_id": "R010",
+      "change": "gain",
+      "panel": "hold",
+      "group": "missing",
+      "prose_sha256": "dec6659d306b7ef52e23f6548137a844536a36c31fefdd53ebb7dfb6b16309a8",
+      "usable": true
+    },
+    {
+      "review_id": "R011",
+      "change": "gain",
+      "panel": "hold",
+      "group": "swap_query",
+      "prose_sha256": "76fd901be7592821f4c0ffca23d32ff447ed8ce216fc53c26471cb8c73a7f6ff",
+      "usable": true
+    },
+    {
+      "review_id": "R012",
+      "change": "gain",
+      "panel": "hold",
+      "group": "swap_query",
+      "prose_sha256": "28e985c81fc92e309e1b39c6faffce7ab8766c3c560a8e22e2983946e11fa6e5",
+      "usable": true
+    },
+    {
+      "review_id": "R013",
+      "change": "gain",
+      "panel": "hold",
+      "group": "swap_tool",
+      "prose_sha256": "0a24b4c053ead9fbc20d9bf2c8f35b7433335f501ddbd4d4d3c0907d23326cfa",
+      "usable": true
+    },
+    {
+      "review_id": "R014",
+      "change": "gain",
+      "panel": "flow_hold",
+      "group": "direction",
+      "prose_sha256": "429bcb3e108f1d469e1f0e08de1134f9da8d5b98e398e7c01acf527338dd1049",
+      "usable": true
+    },
+    {
+      "review_id": "R015",
+      "change": "gain",
+      "panel": "flow_hold",
+      "group": "no_action",
+      "prose_sha256": "f73a9555f81f1b61ce95cd65fc19254078ae4211fe2eed5bdbe78c6e6310df53",
+      "usable": true
+    },
+    {
+      "review_id": "R016",
+      "change": "gain",
+      "panel": "flow_hold",
+      "group": "unspecified",
+      "prose_sha256": "ac44782e0ecf157f5f1bf7502cef506eabc248f450ca9c18e78a1d3c01324a37",
+      "usable": true
+    },
+    {
+      "review_id": "R017",
+      "change": "gain",
+      "panel": "mix_hold",
+      "group": "unsupported",
+      "prose_sha256": "65b8f4e936600b22c5ed5c4c3495d51e7970c3b8865807d5095ce88de3fcf1d5",
+      "usable": true
+    },
+    {
+      "review_id": "R018",
+      "change": "gain",
+      "panel": "slot_hold",
+      "group": "missing_field",
+      "prose_sha256": "e81e0dccf78ecc7ec4f50db54e971419115a0a2c557a6d908aa68f2f022b6d7a",
+      "usable": true
+    },
+    {
+      "review_id": "R019",
+      "change": "loss",
+      "panel": "slot_hold",
+      "group": "inverse",
+      "prose_sha256": "d21e4697ac4145b73d3d325dbd4426c871cae258952c1a8990ad8a105ab1b968",
+      "usable": true
+    },
+    {
+      "review_id": "R020",
+      "change": "gain",
+      "panel": "slot_hold",
+      "group": "inverse",
+      "prose_sha256": "6a94cffd25c448edb0a2ed20557b6951d5a0d92317ebff784f59e4be404de3db",
+      "usable": true
+    },
+    {
+      "review_id": "R021",
+      "change": "gain",
+      "panel": "wait_hold",
+      "group": "no_action",
+      "prose_sha256": "0595320bd038a4a76a598ad06a89a769bc832a5f6a20e6630c92dfc19e26f805",
+      "usable": true
+    },
+    {
+      "review_id": "R022",
+      "change": "gain",
+      "panel": "if_hold",
+      "group": "different1",
+      "prose_sha256": "63c0c53caddb81d36dc66763f892262add1575531c6172063c6d27c14182e6d1",
+      "usable": true
+    },
+    {
+      "review_id": "R023",
+      "change": "gain",
+      "panel": "polarity_hold",
+      "group": "when_skip",
+      "prose_sha256": "17b79afa290e358d870f16247c2c916ab41392fccae26e4b053327a1eeff30ff",
+      "usable": true
+    },
+    {
+      "review_id": "R024",
+      "change": "gain",
+      "panel": "prod_hold",
+      "group": "neg_same",
+      "prose_sha256": "baf011477834260a2ab9d49287a579d67419dc64b1662a6e5a382013f2638782",
+      "usable": true
+    },
+    {
+      "review_id": "R025",
+      "change": "loss",
+      "panel": "prod_hold",
+      "group": "neg_same",
+      "prose_sha256": "28ce9a95352ff54b61de8c73812d607ab1f6d961a5d77a37e53d29ddd6bbe9e6",
+      "usable": true
+    },
+    {
+      "review_id": "R026",
+      "change": "loss",
+      "panel": "prod_hold",
+      "group": "neg_same",
+      "prose_sha256": "9a93312813a40eb85c6154cb3dff211b4be3b7cfe4eb10ccadf762034c59884e",
+      "usable": true
+    },
+    {
+      "review_id": "R027",
+      "change": "loss",
+      "panel": "prod_hold",
+      "group": "pos_diff",
+      "prose_sha256": "a926289856b69c481cb2333d96005cbaad79b3e36e89cda864a27f9cc92689ac",
+      "usable": true
+    },
+    {
+      "review_id": "R028",
+      "change": "loss",
+      "panel": "prod_hold",
+      "group": "pos_diff",
+      "prose_sha256": "9c44f5b9b770ecde71c05939a0efd4d683a5ba4f7433e9e4dd5bf86c32225eb8",
+      "usable": true
+    },
+    {
+      "review_id": "R029",
+      "change": "loss",
+      "panel": "prod_hold",
+      "group": "pos_diff",
+      "prose_sha256": "bc4a667967389ba4051d0a6a727a91255ab2362eb5a66e6bd5c79f82b5c6e28c",
+      "usable": true
+    },
+    {
+      "review_id": "R030",
+      "change": "loss",
+      "panel": "prod_hold",
+      "group": "pos_diff",
+      "prose_sha256": "0935f77c59f630d13d9ce9f0c0fba370cdb121107e2a8fe3eaffaab3da5ac873",
+      "usable": true
+    },
+    {
+      "review_id": "R031",
+      "change": "gain",
+      "panel": "prod_hold",
+      "group": "pos_diff",
+      "prose_sha256": "0c70b7b5ea1f217a3ba78284020b2b9c53d089a37a8c57ed1f30f883ae50a927",
+      "usable": true
+    }
+  ]
+}

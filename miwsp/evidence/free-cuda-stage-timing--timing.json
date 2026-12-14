@@ -1,0 +1,57 @@
+{
+  "info": {
+    "weights": "5c53655b5c9a6983955fd28dd49585b033d6fafd0fe4ad369ac03719e77201ee",
+    "cases": "8c1d3aae2fd761701ccfb667e96f6308b40c1bc5966fbc33532e94c2f4fb8dba",
+    "source": "Qwen3-1.7B",
+    "dtype": "torch.bfloat16",
+    "device": "cuda",
+    "batch": 4
+  },
+  "output_sha256": "2858466fefd2f0299e1968823f723c8ab6e83e3c243d1878a3a8efef2a83de35",
+  "counts": {
+    "all": {
+      "n": 144,
+      "ok": 118,
+      "tokens": 5772,
+      "too_many": 26
+    },
+    "call": {
+      "n": 144,
+      "ok": 118,
+      "tokens": 5772,
+      "too_many": 26
+    },
+    "wait": {
+      "n": 36,
+      "ok": 33,
+      "tokens": 927,
+      "too_many": 3
+    },
+    "parallel": {
+      "n": 36,
+      "ok": 36,
+      "tokens": 1860
+    },
+    "skip": {
+      "n": 24,
+      "too_many": 23,
+      "tokens": 1097,
+      "ok": 1
+    },
+    "do": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 1120
+    },
+    "one": {
+      "n": 12,
+      "ok": 12,
+      "tokens": 256
+    },
+    "both": {
+      "n": 12,
+      "ok": 12,
+      "tokens": 512
+    }
+  }
+}

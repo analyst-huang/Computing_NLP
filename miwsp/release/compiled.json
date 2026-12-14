@@ -1,0 +1,106 @@
+{
+  "original": "94a8345686d623b0db5b1524d30a6a62dbbc3027e79ff539a3e397176d2df1f5",
+  "compiler_threads": 5,
+  "isolated_compiler_threads": {
+    "veto": 4
+  },
+  "variants": {
+    "condition": {
+      "sha256": "d7f10df736515575dae81f248e95665fc4fe5a2817a899d40f79285536d2f1e2",
+      "recipe": "ea3811033500f609d45dc9f087197fb8f4f2aaa9cd8365994c2f3fdcbf3c5241",
+      "operations": 24
+    },
+    "transmit": {
+      "sha256": "d67e4076207354e1118aa287926782243e49a5a5a370fecef1be709a8ba576e1",
+      "recipe": "82a8b6557f9bd3c831cc49bad5937bb86914deb5917c532f9a653a2ae676abab",
+      "operations": 1
+    },
+    "timing": {
+      "sha256": "5c53655b5c9a6983955fd28dd49585b033d6fafd0fe4ad369ac03719e77201ee",
+      "recipe": "8ad541cfffa171d35a5bde12e150ff55a1f779e402186e4d07c676476ceb92d0",
+      "operations": 3
+    },
+    "eligibility": {
+      "sha256": "2555874c56f34219896a9919b994d0a4ddaaf2047ac0a362d1c112e01a4c3db0",
+      "recipe": "2f3c8b9a128d84d9410f45e94d2980c423c99e04738c137746b63db3e03696f4",
+      "operations": 12
+    },
+    "field": {
+      "sha256": "228064193eadea16e6753e861e6c8282fc65c9eaad03098f4131513551462748",
+      "recipe": "2a0afff7e7cc1875ce182bf9a130fe1142a7f426e9db18f8760d9b6c809feb2d",
+      "operations": 3
+    },
+    "name": {
+      "sha256": "a116160693ad660a87257dd48e910eb914a5a85b4a62e2e3b915e34057215d14",
+      "recipe": "bf30f23aaf80ab20f98d0c0513092e6472314ce4cbbb2a0e04a799ab3071fffd",
+      "operations": 4
+    },
+    "stop": {
+      "sha256": "4aa8f93125e051e7f41444803e03429e11c66f60a9fe622e37496caaf1c26b80",
+      "recipe": "911fb35a7a9e75f671bccb1e1001bd5e946382e99d6271e963e13eaf839d806d",
+      "operations": 6
+    },
+    "advance": {
+      "sha256": "12bbe97b0c8e41aaa732d03243fde73319e5a12d107653bf2ea13a899775769b",
+      "recipe": "3f07b2547119c5a544b523e84b481754e8733ff8d472c9393cd40520ec9ad5ff",
+      "operations": 6
+    },
+    "empty": {
+      "sha256": "3329bc0ebd4ce0b5b7cf98ed70b54724eb3bf78c010e9ac9fb43fb950aba2c05",
+      "recipe": "96acd65dae3cc36fc2798f99416976e85a3985e72ceac439d568b9c655e6818b",
+      "operations": 6
+    },
+    "veto": {
+      "sha256": "ba14b752d9db8cd965a1b7691f36ddc08159aa2f1ed33ba3833e7aa74581dcac",
+      "recipe": "7d5bf82f9769d605ea0f316d62fcb75e8c4594ac41ba95053f8e72c3e293cf71",
+      "operations": 6
+    },
+    "mi": {
+      "sha256": "673484c43cac0d41ee30919a9d1e906637150524bdf5c8bbae187e2276077b6b",
+      "recipe": "041a25dbf07b990732f8fb6f10c1ad61f13bf054b1d8c22fc00f00971cd0525e",
+      "operations": 71,
+      "verified": 311,
+      "changed": 904389
+    },
+    "shuffled": {
+      "sha256": "b99a684ee517c5b445b1c8a390bcc043732612b84a610e8890911fa4716ca6da",
+      "recipe": "a0c25b04da095e0db96e9ae2bd9889bc9b77e53f2428b0812ff29daee66907a8",
+      "operations": 71
+    },
+    "ct": {
+      "sha256": "159a33677087f7edb8a307e4b786c62a3470a5ab1f219eb4edc9b3cc0631a2f8",
+      "recipe": "4109613b6b09ca722a5d95944ef580a027a318fa2de170b7f1c553ea780a70ba",
+      "operations": 25
+    },
+    "cs": {
+      "sha256": "26d8ca3557787a877a127ed8be596633d0f2622146a998f0fe973922038df2ff",
+      "recipe": "fbec5abbd2e643a9162fc8b802d10de7197c1cf0c58fd3be5bd976191d7cf5d5",
+      "operations": 30
+    },
+    "ts": {
+      "sha256": "334ae673cdf63396889ce9ae4f99a0959b65b94c934d291f30348abb4f0478a9",
+      "recipe": "e0bd8a02628c1938c2c4c241a4fb1227c2c504a2a3f2f42a18b317591abe2806",
+      "operations": 7
+    },
+    "cts": {
+      "sha256": "f8c34f3224b2484aa32197695935e6f4da47371902e38be54af6ca8a3f49d2d5",
+      "recipe": "77346f16164d14467259bb89a7963611be1d43836c421a13fa4bd177470142d7",
+      "operations": 31
+    },
+    "noveto": {
+      "sha256": "d09c2b21fc34afa5fa567712c0aa1c2fc484a49615a7e30273a2c0ce0e77e8ff",
+      "recipe": "6f14b949d6470538a0642c53a170d2752d521a6185b493d99176bb7b3ad3f0a1",
+      "operations": 65
+    },
+    "noadvance": {
+      "sha256": "4cd609056f906a7484d93817e246b48431781793c2f740a477240073cae25aaf",
+      "recipe": "020dea273131b721f4fa18563a1bb81610786c284b83e279cad51381410a9936",
+      "operations": 65
+    },
+    "notiming": {
+      "sha256": "af75a8f427712c75a250adbea9df94663df0686c151421d373cbedb50ba982db",
+      "recipe": "aaf9c3e7067216ad38d2f4a7b8618bb3cd002a92c79701033a979522bc32c69b",
+      "operations": 68
+    }
+  }
+}

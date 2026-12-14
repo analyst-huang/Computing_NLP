@@ -1,0 +1,47 @@
+{
+  "info": {
+    "weights": "2ad3d5a4cfb6923426a8d75b5c0510b178df42b59c9002e69c38eece3f6444cc",
+    "cases": "b381da15d9aa5a79f76a28e48f9e1c247c012e8846b501bc1a55fbb60b7e03d3",
+    "source": "Qwen3-1.7B",
+    "dtype": "torch.bfloat16",
+    "device": "cuda",
+    "batch": 4
+  },
+  "output_sha256": "437204e467ae5f6a34e83f657306c9c7249ab8b8bf4214df2e44b9fa5201892d",
+  "counts": {
+    "all": {
+      "n": 96,
+      "ok": 87,
+      "tokens": 2197,
+      "no_call": 9
+    },
+    "call": {
+      "n": 96,
+      "ok": 87,
+      "tokens": 2197,
+      "no_call": 9
+    },
+    "verb_yes": {
+      "n": 24,
+      "ok": 19,
+      "tokens": 551,
+      "no_call": 5
+    },
+    "verb_no": {
+      "n": 24,
+      "ok": 20,
+      "tokens": 542,
+      "no_call": 4
+    },
+    "object_yes": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 552
+    },
+    "object_no": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 552
+    }
+  }
+}

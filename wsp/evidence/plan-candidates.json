@@ -1,0 +1,130 @@
+{
+  "guard_soft": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "guard_mismatch.16.c128",
+      "scale": 0.5
+    },
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "guard_omit.20.c128",
+      "scale": 0.25
+    },
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "guard_empty.20.c128",
+      "scale": 0.375
+    }
+  ],
+  "guard_open": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "guard_mismatch.16.c128",
+      "scale": 0.5
+    }
+  ],
+  "soft_args": [
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "guard_omit.20.c128",
+      "scale": 0.25
+    },
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "guard_empty.20.c128",
+      "scale": 0.375
+    }
+  ],
+  "soft_random": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "guard_mismatch.16.c128.random",
+      "scale": 0.5
+    },
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "guard_omit.20.c128.random",
+      "scale": 0.25
+    },
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "guard_empty.20.c128.random",
+      "scale": 0.375
+    }
+  ],
+  "guard_next": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "guard_mismatch.16.c128",
+      "scale": 0.5
+    },
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "guard_omit.20.c128",
+      "scale": 0.25
+    },
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "guard_empty.20.c128",
+      "scale": 0.375
+    },
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "next.16.c64",
+      "scale": 0.25
+    }
+  ],
+  "prior_open": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "mismatch.16.c128",
+      "scale": 0.5
+    },
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "guard_omit.20.c128",
+      "scale": 0.25
+    },
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "guard_empty.20.c128",
+      "scale": 0.375
+    }
+  ],
+  "guard": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "guard_mismatch.16.c128",
+      "scale": 0.5
+    },
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "guard_omit.20.c128",
+      "scale": 0.5
+    },
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "guard_empty.20.c128",
+      "scale": 0.375
+    }
+  ]
+}

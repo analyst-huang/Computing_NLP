@@ -25,7 +25,8 @@ REVISION = '70d244cc86ccca08cf5af4e1e306ecf908b1ad5e'
 MODEL_DIR = ROOT / 'models/Qwen3-1.7B'
 MANIFEST = ROOT / 'config/test_case_ids.json'
 DATA = ROOT / 'third_party/bfcl/bfcl_eval/data'
-RESULT = ROOT / 'outputs/result/Qwen_Qwen3-1.7B-FC'
+OUTPUT = Path(os.environ['BFCL_PROJECT_ROOT']).resolve()
+RESULT = OUTPUT / 'result/Qwen_Qwen3-1.7B-FC'
 
 
 def read_jsonl(path):
@@ -36,17 +37,25 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--batch-size', type=int, default=4)
     ap.add_argument('--max-new-tokens', type=int, default=512)
+    ap.add_argument('--adapter', type=Path)
     args = ap.parse_args()
+    if args.adapter and OUTPUT == ROOT/'outputs':
+        ap.error('Set BFCL_PROJECT_ROOT to a separate directory for adapter inference.')
     manifest = json.loads(MANIFEST.read_text())
     config = {'model': MODEL, 'revision': REVISION, 'bfcl_commit': (ROOT/'third_party/bfcl/UPSTREAM_COMMIT').read_text().strip(), 'manifest_sha256': hashlib.sha256(MANIFEST.read_bytes()).hexdigest(), 'thinking': False, 'dtype': 'bfloat16', 'decoding': 'greedy', 'max_new_tokens': args.max_new_tokens, 'batch_size': args.batch_size, 'torch': torch.__version__}
+    if args.adapter:
+        config['adapter_sha256'] = hashlib.sha256((args.adapter/'adapter_model.safetensors').read_bytes()).hexdigest()
     RESULT.mkdir(parents=True, exist_ok=True)
-    config_path = ROOT/'outputs/run_config.json'
+    config_path = OUTPUT/'run_config.json'
     if config_path.exists() and json.loads(config_path.read_text()) != config:
         raise RuntimeError('Existing run configuration differs; use a fresh output directory.')
     config_path.write_text(json.dumps(config, indent=2, ensure_ascii=False)+'\n')
     handler = QwenFCHandler(MODEL, 0, MODEL+'-FC', True)
     tokenizer = AutoTokenizer.from_pretrained(MODEL_DIR, local_files_only=True, padding_side='left')
     model = AutoModelForCausalLM.from_pretrained(MODEL_DIR, local_files_only=True, dtype=torch.bfloat16, device_map='cuda').eval()
+    if args.adapter:
+        from peft import PeftModel
+        model = PeftModel.from_pretrained(model, args.adapter).merge_and_unload().eval()
     if tokenizer.pad_token_id is None:
         tokenizer.pad_token = tokenizer.eos_token
     for category, wanted_ids in manifest.items():

@@ -1,0 +1,26 @@
+{
+  "patch": {
+    "name": "Qwen3-1.7B-MI-WSP-patch.zip",
+    "bytes": 550267,
+    "sha256": "a1b13288143cbe2eeb9b2d564b8bac3fb180d705da4f4a426a7ff7d3bc1ed68d",
+    "entries": 13,
+    "extracted": {
+      "rebuild": 311,
+      "verify": 311,
+      "numpy_verified": 311,
+      "verified_files": 9
+    }
+  },
+  "controls": {
+    "name": "Qwen3-1.7B-MI-WSP-controls.zip",
+    "bytes": 3795078,
+    "sha256": "4a9118a5c125abff7ba060029c07705557bc311ac9592b092958baf8e23774ed",
+    "entries": 55,
+    "extracted": {
+      "rebuild": 311,
+      "verify": 311,
+      "numpy_verified": 311,
+      "verified_files": 9
+    }
+  }
+}

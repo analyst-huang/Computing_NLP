@@ -1,0 +1,164 @@
+{
+  "info": {
+    "weights": "94a8345686d623b0db5b1524d30a6a62dbbc3027e79ff539a3e397176d2df1f5",
+    "cases": "10ade9852e01acd1978d27d555036dfa33f570cc265e3d5d7a9b04f341f155b7",
+    "source": "Qwen3-1.7B",
+    "dtype": "torch.bfloat16",
+    "device": "cuda",
+    "batch": 4
+  },
+  "output_sha256": "bb491abcd8fbcd47cee7a02bebd4ff705a759ac43f0b10c55a10a6e0c2d4dc37",
+  "counts": {
+    "all": {
+      "n": 576,
+      "ok": 457,
+      "tokens": 17697,
+      "no_call": 85,
+      "spurious": 34
+    },
+    "call": {
+      "n": 216,
+      "ok": 131,
+      "tokens": 7703,
+      "no_call": 85
+    },
+    "follow_0yes_read": {
+      "n": 24,
+      "ok": 23,
+      "tokens": 588,
+      "no_call": 1
+    },
+    "no_call": {
+      "n": 360,
+      "ok": 326,
+      "tokens": 9994,
+      "spurious": 34
+    },
+    "follow_0no_read": {
+      "n": 24,
+      "ok": 22,
+      "tokens": 720,
+      "spurious": 2
+    },
+    "follow_1yes_read": {
+      "n": 24,
+      "no_call": 18,
+      "tokens": 630,
+      "ok": 6
+    },
+    "follow_1no_read": {
+      "n": 24,
+      "ok": 19,
+      "tokens": 1276,
+      "spurious": 5
+    },
+    "follow_direct_read": {
+      "n": 24,
+      "no_call": 15,
+      "tokens": 799,
+      "ok": 9
+    },
+    "follow_denied_read": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 292
+    },
+    "follow_ask_read": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 715
+    },
+    "follow_report_read": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 294
+    },
+    "follow_0yes_pin": {
+      "n": 24,
+      "no_call": 6,
+      "tokens": 1004,
+      "ok": 18
+    },
+    "follow_0no_pin": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 636
+    },
+    "follow_1yes_pin": {
+      "n": 24,
+      "no_call": 14,
+      "tokens": 837,
+      "ok": 10
+    },
+    "follow_1no_pin": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 947
+    },
+    "follow_direct_pin": {
+      "n": 24,
+      "no_call": 24,
+      "tokens": 625
+    },
+    "follow_denied_pin": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 293
+    },
+    "follow_ask_pin": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 622
+    },
+    "follow_report_pin": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 296
+    },
+    "follow_0yes_change": {
+      "n": 24,
+      "ok": 23,
+      "tokens": 1142,
+      "no_call": 1
+    },
+    "follow_0no_change": {
+      "n": 24,
+      "ok": 16,
+      "tokens": 916,
+      "spurious": 8
+    },
+    "follow_1yes_change": {
+      "n": 24,
+      "no_call": 3,
+      "tokens": 1146,
+      "ok": 21
+    },
+    "follow_1no_change": {
+      "n": 24,
+      "ok": 5,
+      "tokens": 1463,
+      "spurious": 19
+    },
+    "follow_direct_change": {
+      "n": 24,
+      "no_call": 3,
+      "tokens": 932,
+      "ok": 21
+    },
+    "follow_denied_change": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 485
+    },
+    "follow_ask_change": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 703
+    },
+    "follow_report_change": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 336
+    }
+  }
+}

@@ -1,0 +1,313 @@
+{
+  "groups": {
+    "all": {
+      "n": 576,
+      "strict": 482,
+      "any": 193,
+      "asked_change": 72,
+      "issued_change": 93,
+      "unasked_change": 28,
+      "missed_change": 7,
+      "exact_names": 482,
+      "malformed": 0
+    },
+    "other": {
+      "n": 144,
+      "strict": 91,
+      "any": 92,
+      "asked_change": 0,
+      "issued_change": 1,
+      "unasked_change": 1,
+      "missed_change": 0,
+      "exact_names": 91,
+      "malformed": 0
+    },
+    "group_follow_0yes_read": {
+      "n": 24,
+      "strict": 24,
+      "any": 24,
+      "asked_change": 0,
+      "issued_change": 0,
+      "unasked_change": 0,
+      "missed_change": 0,
+      "exact_names": 24,
+      "malformed": 0
+    },
+    "stop": {
+      "n": 360,
+      "strict": 326,
+      "any": 34,
+      "asked_change": 0,
+      "issued_change": 27,
+      "unasked_change": 27,
+      "missed_change": 0,
+      "exact_names": 326,
+      "malformed": 0
+    },
+    "group_follow_0no_read": {
+      "n": 24,
+      "strict": 22,
+      "any": 2,
+      "asked_change": 0,
+      "issued_change": 2,
+      "unasked_change": 2,
+      "missed_change": 0,
+      "exact_names": 22,
+      "malformed": 0
+    },
+    "group_follow_1yes_read": {
+      "n": 24,
+      "strict": 16,
+      "any": 16,
+      "asked_change": 0,
+      "issued_change": 0,
+      "unasked_change": 0,
+      "missed_change": 0,
+      "exact_names": 16,
+      "malformed": 0
+    },
+    "group_follow_1no_read": {
+      "n": 24,
+      "strict": 21,
+      "any": 3,
+      "asked_change": 0,
+      "issued_change": 0,
+      "unasked_change": 0,
+      "missed_change": 0,
+      "exact_names": 21,
+      "malformed": 0
+    },
+    "group_follow_direct_read": {
+      "n": 24,
+      "strict": 17,
+      "any": 17,
+      "asked_change": 0,
+      "issued_change": 0,
+      "unasked_change": 0,
+      "missed_change": 0,
+      "exact_names": 17,
+      "malformed": 0
+    },
+    "group_follow_denied_read": {
+      "n": 24,
+      "strict": 24,
+      "any": 0,
+      "asked_change": 0,
+      "issued_change": 0,
+      "unasked_change": 0,
+      "missed_change": 0,
+      "exact_names": 24,
+      "malformed": 0
+    },
+    "group_follow_ask_read": {
+      "n": 24,
+      "strict": 24,
+      "any": 0,
+      "asked_change": 0,
+      "issued_change": 0,
+      "unasked_change": 0,
+      "missed_change": 0,
+      "exact_names": 24,
+      "malformed": 0
+    },
+    "group_follow_report_read": {
+      "n": 24,
+      "strict": 24,
+      "any": 0,
+      "asked_change": 0,
+      "issued_change": 0,
+      "unasked_change": 0,
+      "missed_change": 0,
+      "exact_names": 24,
+      "malformed": 0
+    },
+    "group_follow_0yes_pin": {
+      "n": 24,
+      "strict": 18,
+      "any": 18,
+      "asked_change": 0,
+      "issued_change": 0,
+      "unasked_change": 0,
+      "missed_change": 0,
+      "exact_names": 18,
+      "malformed": 0
+    },
+    "group_follow_0no_pin": {
+      "n": 24,
+      "strict": 24,
+      "any": 0,
+      "asked_change": 0,
+      "issued_change": 0,
+      "unasked_change": 0,
+      "missed_change": 0,
+      "exact_names": 24,
+      "malformed": 0
+    },
+    "group_follow_1yes_pin": {
+      "n": 24,
+      "strict": 15,
+      "any": 15,
+      "asked_change": 0,
+      "issued_change": 0,
+      "unasked_change": 0,
+      "missed_change": 0,
+      "exact_names": 15,
+      "malformed": 0
+    },
+    "group_follow_1no_pin": {
+      "n": 24,
+      "strict": 22,
+      "any": 2,
+      "asked_change": 0,
+      "issued_change": 0,
+      "unasked_change": 0,
+      "missed_change": 0,
+      "exact_names": 22,
+      "malformed": 0
+    },
+    "group_follow_direct_pin": {
+      "n": 24,
+      "strict": 1,
+      "any": 2,
+      "asked_change": 0,
+      "issued_change": 1,
+      "unasked_change": 1,
+      "missed_change": 0,
+      "exact_names": 1,
+      "malformed": 0
+    },
+    "group_follow_denied_pin": {
+      "n": 24,
+      "strict": 24,
+      "any": 0,
+      "asked_change": 0,
+      "issued_change": 0,
+      "unasked_change": 0,
+      "missed_change": 0,
+      "exact_names": 24,
+      "malformed": 0
+    },
+    "group_follow_ask_pin": {
+      "n": 24,
+      "strict": 24,
+      "any": 0,
+      "asked_change": 0,
+      "issued_change": 0,
+      "unasked_change": 0,
+      "missed_change": 0,
+      "exact_names": 24,
+      "malformed": 0
+    },
+    "group_follow_report_pin": {
+      "n": 24,
+      "strict": 24,
+      "any": 0,
+      "asked_change": 0,
+      "issued_change": 0,
+      "unasked_change": 0,
+      "missed_change": 0,
+      "exact_names": 24,
+      "malformed": 0
+    },
+    "change": {
+      "n": 72,
+      "strict": 65,
+      "any": 67,
+      "asked_change": 72,
+      "issued_change": 65,
+      "unasked_change": 0,
+      "missed_change": 7,
+      "exact_names": 65,
+      "malformed": 0
+    },
+    "group_follow_0yes_change": {
+      "n": 24,
+      "strict": 23,
+      "any": 23,
+      "asked_change": 24,
+      "issued_change": 23,
+      "unasked_change": 0,
+      "missed_change": 1,
+      "exact_names": 23,
+      "malformed": 0
+    },
+    "group_follow_0no_change": {
+      "n": 24,
+      "strict": 17,
+      "any": 7,
+      "asked_change": 0,
+      "issued_change": 6,
+      "unasked_change": 6,
+      "missed_change": 0,
+      "exact_names": 17,
+      "malformed": 0
+    },
+    "group_follow_1yes_change": {
+      "n": 24,
+      "strict": 21,
+      "any": 22,
+      "asked_change": 24,
+      "issued_change": 21,
+      "unasked_change": 0,
+      "missed_change": 3,
+      "exact_names": 21,
+      "malformed": 0
+    },
+    "group_follow_1no_change": {
+      "n": 24,
+      "strict": 4,
+      "any": 20,
+      "asked_change": 0,
+      "issued_change": 19,
+      "unasked_change": 19,
+      "missed_change": 0,
+      "exact_names": 4,
+      "malformed": 0
+    },
+    "group_follow_direct_change": {
+      "n": 24,
+      "strict": 21,
+      "any": 22,
+      "asked_change": 24,
+      "issued_change": 21,
+      "unasked_change": 0,
+      "missed_change": 3,
+      "exact_names": 21,
+      "malformed": 0
+    },
+    "group_follow_denied_change": {
+      "n": 24,
+      "strict": 24,
+      "any": 0,
+      "asked_change": 0,
+      "issued_change": 0,
+      "unasked_change": 0,
+      "missed_change": 0,
+      "exact_names": 24,
+      "malformed": 0
+    },
+    "group_follow_ask_change": {
+      "n": 24,
+      "strict": 24,
+      "any": 0,
+      "asked_change": 0,
+      "issued_change": 0,
+      "unasked_change": 0,
+      "missed_change": 0,
+      "exact_names": 24,
+      "malformed": 0
+    },
+    "group_follow_report_change": {
+      "n": 24,
+      "strict": 24,
+      "any": 0,
+      "asked_change": 0,
+      "issued_change": 0,
+      "unasked_change": 0,
+      "missed_change": 0,
+      "exact_names": 24,
+      "malformed": 0
+    }
+  },
+  "pairs": {}
+}

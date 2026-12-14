@@ -1,0 +1,242 @@
+[
+  {
+    "start": 0,
+    "positions": {
+      "cue": 293,
+      "tested": 299,
+      "observed": 354,
+      "proposed": 310
+    },
+    "length": 366
+  },
+  {
+    "start": 16,
+    "positions": {
+      "cue": 293,
+      "tested": 299,
+      "observed": 353,
+      "proposed": 310
+    },
+    "length": 365
+  },
+  {
+    "start": 32,
+    "positions": {
+      "cue": 296,
+      "tested": 302,
+      "observed": 357,
+      "proposed": 313
+    },
+    "length": 369
+  },
+  {
+    "start": 48,
+    "positions": {
+      "cue": 293,
+      "tested": 299,
+      "observed": 353,
+      "proposed": 310
+    },
+    "length": 365
+  },
+  {
+    "start": 64,
+    "positions": {
+      "cue": 290,
+      "tested": 296,
+      "observed": 350,
+      "proposed": 307
+    },
+    "length": 362
+  },
+  {
+    "start": 80,
+    "positions": {
+      "cue": 293,
+      "tested": 299,
+      "observed": 353,
+      "proposed": 310
+    },
+    "length": 365
+  },
+  {
+    "start": 96,
+    "positions": {
+      "cue": 296,
+      "tested": 302,
+      "observed": 357,
+      "proposed": 313
+    },
+    "length": 369
+  },
+  {
+    "start": 112,
+    "positions": {
+      "cue": 293,
+      "tested": 299,
+      "observed": 353,
+      "proposed": 310
+    },
+    "length": 365
+  },
+  {
+    "start": 128,
+    "positions": {
+      "cue": 290,
+      "tested": 296,
+      "observed": 350,
+      "proposed": 307
+    },
+    "length": 362
+  },
+  {
+    "start": 144,
+    "positions": {
+      "cue": 293,
+      "tested": 299,
+      "observed": 353,
+      "proposed": 310
+    },
+    "length": 365
+  },
+  {
+    "start": 160,
+    "positions": {
+      "cue": 296,
+      "tested": 302,
+      "observed": 357,
+      "proposed": 313
+    },
+    "length": 369
+  },
+  {
+    "start": 176,
+    "positions": {
+      "cue": 293,
+      "tested": 299,
+      "observed": 353,
+      "proposed": 310
+    },
+    "length": 365
+  },
+  {
+    "start": 192,
+    "positions": {
+      "cue": 303,
+      "tested": 309,
+      "observed": 353,
+      "proposed": 302
+    },
+    "length": 365
+  },
+  {
+    "start": 208,
+    "positions": {
+      "cue": 303,
+      "tested": 309,
+      "observed": 352,
+      "proposed": 302
+    },
+    "length": 364
+  },
+  {
+    "start": 224,
+    "positions": {
+      "cue": 306,
+      "tested": 312,
+      "observed": 356,
+      "proposed": 305
+    },
+    "length": 368
+  },
+  {
+    "start": 240,
+    "positions": {
+      "cue": 303,
+      "tested": 309,
+      "observed": 352,
+      "proposed": 302
+    },
+    "length": 364
+  },
+  {
+    "start": 256,
+    "positions": {
+      "cue": 300,
+      "tested": 306,
+      "observed": 349,
+      "proposed": 299
+    },
+    "length": 361
+  },
+  {
+    "start": 272,
+    "positions": {
+      "cue": 303,
+      "tested": 309,
+      "observed": 352,
+      "proposed": 302
+    },
+    "length": 364
+  },
+  {
+    "start": 288,
+    "positions": {
+      "cue": 306,
+      "tested": 312,
+      "observed": 356,
+      "proposed": 305
+    },
+    "length": 368
+  },
+  {
+    "start": 304,
+    "positions": {
+      "cue": 303,
+      "tested": 309,
+      "observed": 352,
+      "proposed": 302
+    },
+    "length": 364
+  },
+  {
+    "start": 320,
+    "positions": {
+      "cue": 300,
+      "tested": 306,
+      "observed": 349,
+      "proposed": 299
+    },
+    "length": 361
+  },
+  {
+    "start": 336,
+    "positions": {
+      "cue": 303,
+      "tested": 309,
+      "observed": 352,
+      "proposed": 302
+    },
+    "length": 364
+  },
+  {
+    "start": 352,
+    "positions": {
+      "cue": 306,
+      "tested": 312,
+      "observed": 356,
+      "proposed": 305
+    },
+    "length": 368
+  },
+  {
+    "start": 368,
+    "positions": {
+      "cue": 303,
+      "tested": 309,
+      "observed": 352,
+      "proposed": 302
+    },
+    "length": 364
+  }
+]

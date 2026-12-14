@@ -1,0 +1,101 @@
+{
+  "sha256": "e51a44265c89da2f834d442d74df930a168fac6380d88423cc8417a1c417343e",
+  "results": {
+    "basic_end": {
+      "n": 12,
+      "end": 12,
+      "comma": 0,
+      "mean": 15.927083333333334
+    },
+    "basic_more": {
+      "n": 12,
+      "end": 0,
+      "comma": 12,
+      "mean": -29.427083333333332
+    },
+    "explicit_end": {
+      "n": 12,
+      "end": 12,
+      "comma": 0,
+      "mean": 13.9375
+    },
+    "explicit_more": {
+      "n": 12,
+      "end": 0,
+      "comma": 12,
+      "mean": -31.791666666666668
+    },
+    "literal_end": {
+      "n": 12,
+      "end": 12,
+      "comma": 0,
+      "mean": 8.59375
+    },
+    "literal_more": {
+      "n": 12,
+      "end": 0,
+      "comma": 12,
+      "mean": -31.510416666666668
+    },
+    "plain_end": {
+      "n": 12,
+      "end": 12,
+      "comma": 0,
+      "mean": 14.739583333333334
+    },
+    "plain_more": {
+      "n": 12,
+      "end": 0,
+      "comma": 12,
+      "mean": -34.484375
+    },
+    "notes_end": {
+      "n": 12,
+      "end": 12,
+      "comma": 0,
+      "mean": 14.916666666666666
+    },
+    "notes_more": {
+      "n": 12,
+      "end": 0,
+      "comma": 12,
+      "mean": -31.572916666666668
+    },
+    "count_end": {
+      "n": 12,
+      "end": 12,
+      "comma": 0,
+      "mean": 10.302083333333334
+    },
+    "count_more": {
+      "n": 12,
+      "end": 0,
+      "comma": 12,
+      "mean": -31.520833333333332
+    },
+    "mention_end": {
+      "n": 12,
+      "end": 7,
+      "comma": 5,
+      "mean": 1.6145833333333333
+    },
+    "mention_more": {
+      "n": 12,
+      "end": 0,
+      "comma": 12,
+      "mean": -36.078125
+    },
+    "required_end": {
+      "n": 12,
+      "end": 8,
+      "comma": 4,
+      "mean": 0.9375
+    },
+    "required_more": {
+      "n": 12,
+      "end": 0,
+      "comma": 12,
+      "mean": -35.171875
+    }
+  }
+}

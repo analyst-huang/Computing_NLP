@@ -1,0 +1,952 @@
+{
+  "base": {
+    "n": 240,
+    "early_open": 162,
+    "text_or_call": 162,
+    "bare": 0,
+    "win": 0,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 78,
+      "785": 26,
+      "40": 16
+    }
+  },
+  "adapt17br0mt35x4": {
+    "n": 240,
+    "early_open": 194,
+    "text_or_call": 178,
+    "bare": 16,
+    "win": 16,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 46,
+      "785": 40,
+      "40": 18,
+      "4913": 16
+    }
+  },
+  "adapt17br0mt60x4": {
+    "n": 240,
+    "early_open": 188,
+    "text_or_call": 176,
+    "bare": 12,
+    "win": 15,
+    "loss": 1,
+    "vocabulary": {
+      "151657": 52,
+      "785": 39,
+      "40": 17,
+      "4913": 12
+    }
+  },
+  "adapt17br0pt35x4": {
+    "n": 240,
+    "early_open": 190,
+    "text_or_call": 175,
+    "bare": 15,
+    "win": 13,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 50,
+      "785": 38,
+      "40": 17,
+      "4913": 15
+    }
+  },
+  "adapt17br0pt60x4": {
+    "n": 240,
+    "early_open": 185,
+    "text_or_call": 173,
+    "bare": 12,
+    "win": 11,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 55,
+      "785": 36,
+      "40": 17,
+      "4913": 12
+    }
+  },
+  "adapt17br512mt35x4": {
+    "n": 240,
+    "early_open": 194,
+    "text_or_call": 179,
+    "bare": 16,
+    "win": 18,
+    "loss": 1,
+    "vocabulary": {
+      "785": 43,
+      "40": 17,
+      "151657": 45,
+      "4913": 15
+    }
+  },
+  "adapt17br512mt60x4": {
+    "n": 240,
+    "early_open": 188,
+    "text_or_call": 175,
+    "bare": 14,
+    "win": 15,
+    "loss": 2,
+    "vocabulary": {
+      "151657": 51,
+      "785": 39,
+      "40": 17,
+      "4913": 13
+    }
+  },
+  "adapt17br512pt35x4": {
+    "n": 240,
+    "early_open": 192,
+    "text_or_call": 177,
+    "bare": 15,
+    "win": 15,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 48,
+      "785": 42,
+      "40": 15,
+      "4913": 15
+    }
+  },
+  "adapt17br512pt60x4": {
+    "n": 240,
+    "early_open": 185,
+    "text_or_call": 173,
+    "bare": 12,
+    "win": 11,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 55,
+      "785": 38,
+      "40": 15,
+      "4913": 12
+    }
+  },
+  "adapt17nr0mt35x4": {
+    "n": 240,
+    "early_open": 181,
+    "text_or_call": 167,
+    "bare": 14,
+    "win": 5,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 59,
+      "785": 30,
+      "40": 17,
+      "4913": 14
+    }
+  },
+  "adapt17nr0mt60x4": {
+    "n": 240,
+    "early_open": 176,
+    "text_or_call": 167,
+    "bare": 9,
+    "win": 5,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 64,
+      "785": 30,
+      "40": 17,
+      "4913": 9
+    }
+  },
+  "adapt17nr0pt35x4": {
+    "n": 240,
+    "early_open": 180,
+    "text_or_call": 167,
+    "bare": 13,
+    "win": 5,
+    "loss": 0,
+    "vocabulary": {
+      "785": 29,
+      "40": 18,
+      "151657": 60,
+      "4913": 13
+    }
+  },
+  "adapt17nr0pt60x4": {
+    "n": 240,
+    "early_open": 176,
+    "text_or_call": 165,
+    "bare": 11,
+    "win": 3,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 64,
+      "785": 28,
+      "40": 17,
+      "4913": 11
+    }
+  },
+  "adapt17nr512mt35x4": {
+    "n": 240,
+    "early_open": 184,
+    "text_or_call": 170,
+    "bare": 14,
+    "win": 8,
+    "loss": 0,
+    "vocabulary": {
+      "785": 32,
+      "40": 18,
+      "151657": 56,
+      "4913": 14
+    }
+  },
+  "adapt17nr512mt60x4": {
+    "n": 240,
+    "early_open": 180,
+    "text_or_call": 169,
+    "bare": 11,
+    "win": 7,
+    "loss": 0,
+    "vocabulary": {
+      "785": 32,
+      "40": 17,
+      "151657": 60,
+      "4913": 11
+    }
+  },
+  "adapt17nr512pt35x4": {
+    "n": 240,
+    "early_open": 182,
+    "text_or_call": 169,
+    "bare": 13,
+    "win": 7,
+    "loss": 0,
+    "vocabulary": {
+      "785": 31,
+      "40": 18,
+      "151657": 58,
+      "4913": 13
+    }
+  },
+  "adapt17nr512pt60x4": {
+    "n": 240,
+    "early_open": 178,
+    "text_or_call": 167,
+    "bare": 11,
+    "win": 5,
+    "loss": 0,
+    "vocabulary": {
+      "785": 30,
+      "40": 17,
+      "151657": 62,
+      "4913": 11
+    }
+  },
+  "adapt17cr0mt35x4": {
+    "n": 240,
+    "early_open": 194,
+    "text_or_call": 178,
+    "bare": 16,
+    "win": 16,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 46,
+      "785": 41,
+      "40": 17,
+      "4913": 16
+    }
+  },
+  "adapt17cr0mt60x4": {
+    "n": 240,
+    "early_open": 189,
+    "text_or_call": 177,
+    "bare": 12,
+    "win": 15,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 51,
+      "785": 39,
+      "40": 18,
+      "4913": 12
+    }
+  },
+  "adapt17cr0pt35x4": {
+    "n": 240,
+    "early_open": 193,
+    "text_or_call": 176,
+    "bare": 17,
+    "win": 14,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 47,
+      "785": 40,
+      "40": 16,
+      "4913": 17
+    }
+  },
+  "adapt17cr0pt60x4": {
+    "n": 240,
+    "early_open": 187,
+    "text_or_call": 175,
+    "bare": 12,
+    "win": 13,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 53,
+      "785": 38,
+      "40": 17,
+      "4913": 12
+    }
+  },
+  "adapt17cr512mt35x4": {
+    "n": 240,
+    "early_open": 197,
+    "text_or_call": 179,
+    "bare": 19,
+    "win": 18,
+    "loss": 1,
+    "vocabulary": {
+      "785": 43,
+      "40": 17,
+      "151657": 42,
+      "4913": 18
+    }
+  },
+  "adapt17cr512mt60x4": {
+    "n": 240,
+    "early_open": 190,
+    "text_or_call": 177,
+    "bare": 13,
+    "win": 15,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 50,
+      "785": 39,
+      "40": 18,
+      "4913": 13
+    }
+  },
+  "adapt17cr512pt35x4": {
+    "n": 240,
+    "early_open": 192,
+    "text_or_call": 175,
+    "bare": 17,
+    "win": 13,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 48,
+      "785": 39,
+      "40": 16,
+      "4913": 17
+    }
+  },
+  "adapt17cr512pt60x4": {
+    "n": 240,
+    "early_open": 188,
+    "text_or_call": 174,
+    "bare": 14,
+    "win": 12,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 52,
+      "785": 38,
+      "40": 16,
+      "4913": 14
+    }
+  },
+  "adapt17lr0mt35x4": {
+    "n": 240,
+    "early_open": 193,
+    "text_or_call": 178,
+    "bare": 15,
+    "win": 16,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 47,
+      "785": 41,
+      "40": 17,
+      "4913": 15
+    }
+  },
+  "adapt17lr0mt60x4": {
+    "n": 240,
+    "early_open": 192,
+    "text_or_call": 178,
+    "bare": 14,
+    "win": 16,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 48,
+      "785": 41,
+      "40": 17,
+      "4913": 14
+    }
+  },
+  "adapt17lr0pt35x4": {
+    "n": 240,
+    "early_open": 193,
+    "text_or_call": 177,
+    "bare": 16,
+    "win": 15,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 47,
+      "785": 40,
+      "40": 17,
+      "4913": 16
+    }
+  },
+  "adapt17lr0pt60x4": {
+    "n": 240,
+    "early_open": 187,
+    "text_or_call": 174,
+    "bare": 13,
+    "win": 12,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 53,
+      "785": 38,
+      "40": 16,
+      "4913": 13
+    }
+  },
+  "adapt17lr512mt35x4": {
+    "n": 240,
+    "early_open": 194,
+    "text_or_call": 178,
+    "bare": 17,
+    "win": 17,
+    "loss": 1,
+    "vocabulary": {
+      "785": 42,
+      "40": 17,
+      "151657": 45,
+      "4913": 16
+    }
+  },
+  "adapt17lr512mt60x4": {
+    "n": 240,
+    "early_open": 190,
+    "text_or_call": 176,
+    "bare": 15,
+    "win": 15,
+    "loss": 1,
+    "vocabulary": {
+      "151657": 49,
+      "785": 40,
+      "40": 17,
+      "4913": 14
+    }
+  },
+  "adapt17lr512pt35x4": {
+    "n": 240,
+    "early_open": 193,
+    "text_or_call": 175,
+    "bare": 18,
+    "win": 13,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 47,
+      "785": 38,
+      "40": 17,
+      "4913": 18
+    }
+  },
+  "adapt17lr512pt60x4": {
+    "n": 240,
+    "early_open": 187,
+    "text_or_call": 174,
+    "bare": 13,
+    "win": 12,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 53,
+      "785": 37,
+      "40": 17,
+      "4913": 13
+    }
+  },
+  "adapt19br0mt35x4": {
+    "n": 240,
+    "early_open": 200,
+    "text_or_call": 190,
+    "bare": 10,
+    "win": 30,
+    "loss": 2,
+    "vocabulary": {
+      "151657": 39,
+      "785": 53,
+      "40": 11,
+      "4913": 10,
+      "22464": 7
+    }
+  },
+  "adapt19br0mt60x4": {
+    "n": 240,
+    "early_open": 196,
+    "text_or_call": 189,
+    "bare": 7,
+    "win": 28,
+    "loss": 1,
+    "vocabulary": {
+      "151657": 43,
+      "785": 51,
+      "40": 13,
+      "4913": 7,
+      "22464": 6
+    }
+  },
+  "adapt19br0pt35x4": {
+    "n": 240,
+    "early_open": 214,
+    "text_or_call": 199,
+    "bare": 15,
+    "win": 37,
+    "loss": 0,
+    "vocabulary": {
+      "785": 60,
+      "40": 11,
+      "39814": 1,
+      "151657": 26,
+      "4913": 15,
+      "22464": 7
+    }
+  },
+  "adapt19br0pt60x4": {
+    "n": 240,
+    "early_open": 206,
+    "text_or_call": 194,
+    "bare": 12,
+    "win": 32,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 34,
+      "785": 56,
+      "40": 11,
+      "4913": 12,
+      "22464": 7
+    }
+  },
+  "adapt19br512mt35x4": {
+    "n": 240,
+    "early_open": 206,
+    "text_or_call": 196,
+    "bare": 10,
+    "win": 35,
+    "loss": 1,
+    "vocabulary": {
+      "785": 56,
+      "40": 14,
+      "151657": 33,
+      "4913": 10,
+      "22464": 7
+    }
+  },
+  "adapt19br512mt60x4": {
+    "n": 240,
+    "early_open": 201,
+    "text_or_call": 193,
+    "bare": 8,
+    "win": 32,
+    "loss": 1,
+    "vocabulary": {
+      "785": 53,
+      "40": 14,
+      "151657": 38,
+      "4913": 8,
+      "22464": 7
+    }
+  },
+  "adapt19br512pt35x4": {
+    "n": 240,
+    "early_open": 211,
+    "text_or_call": 198,
+    "bare": 13,
+    "win": 36,
+    "loss": 0,
+    "vocabulary": {
+      "785": 60,
+      "40": 11,
+      "151657": 29,
+      "4913": 13,
+      "22464": 7
+    }
+  },
+  "adapt19br512pt60x4": {
+    "n": 240,
+    "early_open": 203,
+    "text_or_call": 191,
+    "bare": 12,
+    "win": 29,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 37,
+      "785": 52,
+      "40": 11,
+      "39814": 1,
+      "4913": 12,
+      "22464": 7
+    }
+  },
+  "adapt19nr0mt35x4": {
+    "n": 240,
+    "early_open": 181,
+    "text_or_call": 175,
+    "bare": 6,
+    "win": 13,
+    "loss": 0,
+    "vocabulary": {
+      "785": 38,
+      "40": 9,
+      "151657": 59,
+      "39814": 1,
+      "4913": 6,
+      "22464": 7
+    }
+  },
+  "adapt19nr0mt60x4": {
+    "n": 240,
+    "early_open": 176,
+    "text_or_call": 173,
+    "bare": 3,
+    "win": 11,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 64,
+      "785": 36,
+      "40": 10,
+      "4913": 3,
+      "22464": 7
+    }
+  },
+  "adapt19nr0pt35x4": {
+    "n": 240,
+    "early_open": 187,
+    "text_or_call": 179,
+    "bare": 8,
+    "win": 17,
+    "loss": 0,
+    "vocabulary": {
+      "785": 44,
+      "40": 7,
+      "39814": 1,
+      "151657": 53,
+      "4913": 8,
+      "22464": 7
+    }
+  },
+  "adapt19nr0pt60x4": {
+    "n": 240,
+    "early_open": 176,
+    "text_or_call": 172,
+    "bare": 4,
+    "win": 10,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 64,
+      "785": 37,
+      "40": 8,
+      "4913": 4,
+      "22464": 7
+    }
+  },
+  "adapt19nr512mt35x4": {
+    "n": 240,
+    "early_open": 184,
+    "text_or_call": 178,
+    "bare": 6,
+    "win": 16,
+    "loss": 0,
+    "vocabulary": {
+      "785": 38,
+      "40": 12,
+      "151657": 56,
+      "39814": 1,
+      "4913": 6,
+      "22464": 7
+    }
+  },
+  "adapt19nr512mt60x4": {
+    "n": 240,
+    "early_open": 177,
+    "text_or_call": 175,
+    "bare": 2,
+    "win": 13,
+    "loss": 0,
+    "vocabulary": {
+      "785": 36,
+      "40": 12,
+      "151657": 63,
+      "4913": 2,
+      "22464": 7
+    }
+  },
+  "adapt19nr512pt35x4": {
+    "n": 240,
+    "early_open": 185,
+    "text_or_call": 176,
+    "bare": 9,
+    "win": 14,
+    "loss": 0,
+    "vocabulary": {
+      "785": 41,
+      "40": 9,
+      "151657": 55,
+      "4913": 9,
+      "22464": 6
+    }
+  },
+  "adapt19nr512pt60x4": {
+    "n": 240,
+    "early_open": 175,
+    "text_or_call": 171,
+    "bare": 4,
+    "win": 9,
+    "loss": 0,
+    "vocabulary": {
+      "785": 34,
+      "40": 11,
+      "151657": 65,
+      "4913": 4,
+      "22464": 6
+    }
+  },
+  "adapt19cr0mt35x4": {
+    "n": 240,
+    "early_open": 202,
+    "text_or_call": 192,
+    "bare": 10,
+    "win": 32,
+    "loss": 2,
+    "vocabulary": {
+      "151657": 37,
+      "785": 54,
+      "40": 12,
+      "4913": 10,
+      "22464": 7
+    }
+  },
+  "adapt19cr0mt60x4": {
+    "n": 240,
+    "early_open": 198,
+    "text_or_call": 191,
+    "bare": 7,
+    "win": 30,
+    "loss": 1,
+    "vocabulary": {
+      "151657": 41,
+      "785": 52,
+      "40": 13,
+      "4913": 7,
+      "22464": 7
+    }
+  },
+  "adapt19cr0pt35x4": {
+    "n": 240,
+    "early_open": 210,
+    "text_or_call": 196,
+    "bare": 14,
+    "win": 34,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 30,
+      "785": 58,
+      "40": 10,
+      "39814": 1,
+      "4913": 14,
+      "22464": 7
+    }
+  },
+  "adapt19cr0pt60x4": {
+    "n": 240,
+    "early_open": 204,
+    "text_or_call": 194,
+    "bare": 10,
+    "win": 32,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 36,
+      "785": 57,
+      "40": 10,
+      "4913": 10,
+      "22464": 7
+    }
+  },
+  "adapt19cr512mt35x4": {
+    "n": 240,
+    "early_open": 207,
+    "text_or_call": 196,
+    "bare": 11,
+    "win": 36,
+    "loss": 2,
+    "vocabulary": {
+      "785": 57,
+      "40": 14,
+      "151657": 31,
+      "4913": 11,
+      "22464": 7
+    }
+  },
+  "adapt19cr512mt60x4": {
+    "n": 240,
+    "early_open": 200,
+    "text_or_call": 194,
+    "bare": 6,
+    "win": 33,
+    "loss": 1,
+    "vocabulary": {
+      "785": 54,
+      "40": 14,
+      "151657": 39,
+      "4913": 6,
+      "22464": 7
+    }
+  },
+  "adapt19cr512pt35x4": {
+    "n": 240,
+    "early_open": 211,
+    "text_or_call": 198,
+    "bare": 13,
+    "win": 36,
+    "loss": 0,
+    "vocabulary": {
+      "785": 60,
+      "40": 10,
+      "39814": 1,
+      "151657": 29,
+      "4913": 13,
+      "22464": 7
+    }
+  },
+  "adapt19cr512pt60x4": {
+    "n": 240,
+    "early_open": 201,
+    "text_or_call": 191,
+    "bare": 10,
+    "win": 29,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 39,
+      "785": 53,
+      "40": 11,
+      "4913": 10,
+      "22464": 7
+    }
+  },
+  "adapt19lr0mt35x4": {
+    "n": 240,
+    "early_open": 207,
+    "text_or_call": 197,
+    "bare": 10,
+    "win": 37,
+    "loss": 2,
+    "vocabulary": {
+      "785": 59,
+      "40": 13,
+      "151657": 31,
+      "4913": 10,
+      "22464": 7
+    }
+  },
+  "adapt19lr0mt60x4": {
+    "n": 240,
+    "early_open": 199,
+    "text_or_call": 193,
+    "bare": 6,
+    "win": 33,
+    "loss": 2,
+    "vocabulary": {
+      "151657": 39,
+      "785": 54,
+      "40": 14,
+      "4913": 6,
+      "22464": 7
+    }
+  },
+  "adapt19lr0pt35x4": {
+    "n": 240,
+    "early_open": 213,
+    "text_or_call": 201,
+    "bare": 12,
+    "win": 39,
+    "loss": 0,
+    "vocabulary": {
+      "785": 64,
+      "40": 9,
+      "39814": 1,
+      "151657": 27,
+      "4913": 12,
+      "22464": 7
+    }
+  },
+  "adapt19lr0pt60x4": {
+    "n": 240,
+    "early_open": 205,
+    "text_or_call": 195,
+    "bare": 10,
+    "win": 33,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 35,
+      "785": 58,
+      "40": 10,
+      "4913": 10,
+      "22464": 7
+    }
+  },
+  "adapt19lr512mt35x4": {
+    "n": 240,
+    "early_open": 209,
+    "text_or_call": 198,
+    "bare": 11,
+    "win": 39,
+    "loss": 3,
+    "vocabulary": {
+      "785": 62,
+      "40": 12,
+      "151657": 28,
+      "4913": 11,
+      "22464": 7
+    }
+  },
+  "adapt19lr512mt60x4": {
+    "n": 240,
+    "early_open": 202,
+    "text_or_call": 192,
+    "bare": 10,
+    "win": 32,
+    "loss": 2,
+    "vocabulary": {
+      "785": 54,
+      "40": 13,
+      "151657": 37,
+      "4913": 10,
+      "22464": 6
+    }
+  },
+  "adapt19lr512pt35x4": {
+    "n": 240,
+    "early_open": 213,
+    "text_or_call": 200,
+    "bare": 13,
+    "win": 38,
+    "loss": 0,
+    "vocabulary": {
+      "785": 62,
+      "40": 9,
+      "39814": 1,
+      "151657": 27,
+      "4913": 13,
+      "22464": 8
+    }
+  },
+  "adapt19lr512pt60x4": {
+    "n": 240,
+    "early_open": 203,
+    "text_or_call": 193,
+    "bare": 10,
+    "win": 31,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 37,
+      "785": 56,
+      "40": 10,
+      "4913": 10,
+      "22464": 7
+    }
+  }
+}

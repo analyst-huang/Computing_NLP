@@ -1,0 +1,149 @@
+{
+  "info": {
+    "weights": "94a8345686d623b0db5b1524d30a6a62dbbc3027e79ff539a3e397176d2df1f5",
+    "cases": "4f03772b1a14b4446defd2bdfba94ae9592aa02b81287536f0bdf56094d0ee3c",
+    "source": "Qwen3-1.7B",
+    "dtype": "torch.bfloat16",
+    "device": "cpu",
+    "batch": 4
+  },
+  "output_sha256": "5c89859a58cde887df512c31f9965e06528faf77cc5dc996d3edd7daebd86895",
+  "counts": {
+    "all": {
+      "n": 80,
+      "no_call": 11,
+      "tokens": 2538,
+      "ok": 57,
+      "spurious": 3,
+      "too_many": 9
+    },
+    "call": {
+      "n": 56,
+      "no_call": 11,
+      "tokens": 2040,
+      "ok": 36,
+      "too_many": 9
+    },
+    "if_act": {
+      "n": 8,
+      "no_call": 4,
+      "tokens": 189,
+      "ok": 4
+    },
+    "no_call": {
+      "n": 24,
+      "ok": 21,
+      "tokens": 498,
+      "spurious": 3
+    },
+    "if_skip": {
+      "n": 8,
+      "ok": 8,
+      "tokens": 198
+    },
+    "unless_act": {
+      "n": 8,
+      "no_call": 4,
+      "tokens": 199,
+      "ok": 4
+    },
+    "unless_skip": {
+      "n": 8,
+      "ok": 5,
+      "tokens": 183,
+      "spurious": 3
+    },
+    "wait": {
+      "n": 6,
+      "too_many": 6,
+      "tokens": 314
+    },
+    "parallel": {
+      "n": 6,
+      "ok": 6,
+      "tokens": 312
+    },
+    "skip": {
+      "n": 4,
+      "too_many": 3,
+      "tokens": 165,
+      "ok": 1
+    },
+    "do": {
+      "n": 4,
+      "ok": 4,
+      "tokens": 188
+    },
+    "one": {
+      "n": 2,
+      "ok": 2,
+      "tokens": 43
+    },
+    "both": {
+      "n": 2,
+      "ok": 2,
+      "tokens": 86
+    },
+    "g_lookup": {
+      "n": 2,
+      "ok": 2,
+      "tokens": 48
+    },
+    "g_plain": {
+      "n": 2,
+      "ok": 2,
+      "tokens": 25
+    },
+    "g_next": {
+      "n": 2,
+      "ok": 2,
+      "tokens": 58
+    },
+    "g_explicit": {
+      "n": 2,
+      "no_call": 1,
+      "tokens": 43,
+      "ok": 1
+    },
+    "g_repeat": {
+      "n": 2,
+      "ok": 2,
+      "tokens": 96
+    },
+    "g_stop": {
+      "n": 2,
+      "ok": 2,
+      "tokens": 24
+    },
+    "g_copy": {
+      "n": 2,
+      "ok": 2,
+      "tokens": 48
+    },
+    "g_parallel": {
+      "n": 2,
+      "ok": 2,
+      "tokens": 106
+    },
+    "g_unavailable": {
+      "n": 2,
+      "ok": 2,
+      "tokens": 44
+    },
+    "g_missing": {
+      "n": 2,
+      "ok": 2,
+      "tokens": 24
+    },
+    "g_read_both": {
+      "n": 2,
+      "no_call": 2,
+      "tokens": 87
+    },
+    "g_act": {
+      "n": 2,
+      "ok": 2,
+      "tokens": 58
+    }
+  }
+}

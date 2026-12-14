@@ -1,0 +1,2380 @@
+{
+  "28": {
+    "self": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03385353088379,
+      "delta": 0.0,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query": {
+      "n": 96,
+      "correct": 0,
+      "foil": 96,
+      "mean": -29.03385353088379,
+      "delta": -58.06770706176758,
+      "changed": 96,
+      "gains": 0,
+      "loss": 96
+    },
+    "names": {
+      "n": 96,
+      "correct": 0,
+      "foil": 96,
+      "mean": -29.03385353088379,
+      "delta": -58.06770706176758,
+      "changed": 96,
+      "gains": 0,
+      "loss": 96
+    },
+    "descriptions": {
+      "n": 96,
+      "correct": 0,
+      "foil": 96,
+      "mean": -29.03385353088379,
+      "delta": -58.06770706176758,
+      "changed": 96,
+      "gains": 0,
+      "loss": 96
+    },
+    "order": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03385353088379,
+      "delta": 0.0,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_descriptions": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03385353088379,
+      "delta": 0.0,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_names": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03385353088379,
+      "delta": 0.0,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "all": {
+      "n": 96,
+      "correct": 0,
+      "foil": 96,
+      "mean": -29.03385353088379,
+      "delta": -58.06770706176758,
+      "changed": 96,
+      "gains": 0,
+      "loss": 96
+    }
+  },
+  "27": {
+    "self": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03385353088379,
+      "delta": 0.0,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query": {
+      "n": 96,
+      "correct": 0,
+      "foil": 96,
+      "mean": -28.80078125,
+      "delta": -57.83463668823242,
+      "changed": 96,
+      "gains": 0,
+      "loss": 96
+    },
+    "names": {
+      "n": 96,
+      "correct": 0,
+      "foil": 96,
+      "mean": -28.79427146911621,
+      "delta": -57.828125,
+      "changed": 96,
+      "gains": 0,
+      "loss": 96
+    },
+    "descriptions": {
+      "n": 96,
+      "correct": 0,
+      "foil": 96,
+      "mean": -28.79036521911621,
+      "delta": -57.82421875,
+      "changed": 96,
+      "gains": 0,
+      "loss": 96
+    },
+    "order": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.015625,
+      "delta": -0.01822916604578495,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_descriptions": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03775978088379,
+      "delta": 0.00390625,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_names": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03775978088379,
+      "delta": 0.00390625,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "all": {
+      "n": 96,
+      "correct": 0,
+      "foil": 96,
+      "mean": -28.77734375,
+      "delta": -57.81119918823242,
+      "changed": 96,
+      "gains": 0,
+      "loss": 96
+    }
+  },
+  "26": {
+    "self": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03385353088379,
+      "delta": 0.0,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query": {
+      "n": 96,
+      "correct": 0,
+      "foil": 96,
+      "mean": -28.76822853088379,
+      "delta": -57.80208206176758,
+      "changed": 96,
+      "gains": 0,
+      "loss": 96
+    },
+    "names": {
+      "n": 96,
+      "correct": 0,
+      "foil": 96,
+      "mean": -25.47265625,
+      "delta": -54.50651168823242,
+      "changed": 96,
+      "gains": 0,
+      "loss": 96
+    },
+    "descriptions": {
+      "n": 96,
+      "correct": 0,
+      "foil": 96,
+      "mean": -28.76041603088379,
+      "delta": -57.79426956176758,
+      "changed": 96,
+      "gains": 0,
+      "loss": 96
+    },
+    "order": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 25.7109375,
+      "delta": -3.3229167461395264,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_descriptions": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.02083396911621,
+      "delta": -0.013020833022892475,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_names": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 25.70182228088379,
+      "delta": -3.33203125,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "all": {
+      "n": 96,
+      "correct": 0,
+      "foil": 96,
+      "mean": -25.46224021911621,
+      "delta": -54.49609375,
+      "changed": 96,
+      "gains": 0,
+      "loss": 96
+    }
+  },
+  "25": {
+    "self": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03385353088379,
+      "delta": 0.0,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query": {
+      "n": 96,
+      "correct": 0,
+      "foil": 96,
+      "mean": -28.75650978088379,
+      "delta": -57.79036331176758,
+      "changed": 96,
+      "gains": 0,
+      "loss": 96
+    },
+    "names": {
+      "n": 96,
+      "correct": 0,
+      "foil": 96,
+      "mean": -22.54427146911621,
+      "delta": -51.578125,
+      "changed": 96,
+      "gains": 0,
+      "loss": 96
+    },
+    "descriptions": {
+      "n": 96,
+      "correct": 0,
+      "foil": 96,
+      "mean": -28.72916603088379,
+      "delta": -57.76301956176758,
+      "changed": 96,
+      "gains": 0,
+      "loss": 96
+    },
+    "order": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 22.83333396911621,
+      "delta": -6.200520992279053,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_descriptions": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.01432228088379,
+      "delta": -0.01953125,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_names": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 22.80989646911621,
+      "delta": -6.223958492279053,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "all": {
+      "n": 96,
+      "correct": 0,
+      "foil": 96,
+      "mean": -22.5703125,
+      "delta": -51.60416793823242,
+      "changed": 96,
+      "gains": 0,
+      "loss": 96
+    }
+  },
+  "24": {
+    "self": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03385353088379,
+      "delta": 0.0,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query": {
+      "n": 96,
+      "correct": 0,
+      "foil": 96,
+      "mean": -28.77864646911621,
+      "delta": -57.8125,
+      "changed": 96,
+      "gains": 0,
+      "loss": 96
+    },
+    "names": {
+      "n": 96,
+      "correct": 0,
+      "foil": 96,
+      "mean": -20.52083396911621,
+      "delta": -49.5546875,
+      "changed": 96,
+      "gains": 0,
+      "loss": 96
+    },
+    "descriptions": {
+      "n": 96,
+      "correct": 0,
+      "foil": 96,
+      "mean": -28.69661521911621,
+      "delta": -57.73046875,
+      "changed": 96,
+      "gains": 0,
+      "loss": 96
+    },
+    "order": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 20.77213478088379,
+      "delta": -8.26171875,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_descriptions": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.01302146911621,
+      "delta": -0.02083333395421505,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_names": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 20.79296875,
+      "delta": -8.240885734558105,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "all": {
+      "n": 96,
+      "correct": 0,
+      "foil": 96,
+      "mean": -20.54817771911621,
+      "delta": -49.58203125,
+      "changed": 96,
+      "gains": 0,
+      "loss": 96
+    }
+  },
+  "23": {
+    "self": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03385353088379,
+      "delta": 0.0,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query": {
+      "n": 96,
+      "correct": 0,
+      "foil": 96,
+      "mean": -27.09635353088379,
+      "delta": -56.13020706176758,
+      "changed": 96,
+      "gains": 0,
+      "loss": 96
+    },
+    "names": {
+      "n": 96,
+      "correct": 0,
+      "foil": 96,
+      "mean": -18.47265625,
+      "delta": -47.50651168823242,
+      "changed": 96,
+      "gains": 0,
+      "loss": 96
+    },
+    "descriptions": {
+      "n": 96,
+      "correct": 0,
+      "foil": 96,
+      "mean": -27.05338478088379,
+      "delta": -56.08723831176758,
+      "changed": 96,
+      "gains": 0,
+      "loss": 96
+    },
+    "order": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 21.0078125,
+      "delta": -8.026041984558105,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_descriptions": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.02994728088379,
+      "delta": -0.00390625,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_names": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 21.01171875,
+      "delta": -8.022135734558105,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "all": {
+      "n": 96,
+      "correct": 0,
+      "foil": 96,
+      "mean": -18.53125,
+      "delta": -47.56510543823242,
+      "changed": 96,
+      "gains": 0,
+      "loss": 96
+    }
+  },
+  "22": {
+    "self": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03385353088379,
+      "delta": 0.0,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query": {
+      "n": 96,
+      "correct": 0,
+      "foil": 96,
+      "mean": -27.1171875,
+      "delta": -56.15104293823242,
+      "changed": 96,
+      "gains": 0,
+      "loss": 96
+    },
+    "names": {
+      "n": 96,
+      "correct": 0,
+      "foil": 96,
+      "mean": -18.09505271911621,
+      "delta": -47.12890625,
+      "changed": 96,
+      "gains": 0,
+      "loss": 96
+    },
+    "descriptions": {
+      "n": 96,
+      "correct": 0,
+      "foil": 96,
+      "mean": -27.05338478088379,
+      "delta": -56.08723831176758,
+      "changed": 96,
+      "gains": 0,
+      "loss": 96
+    },
+    "order": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 20.56119728088379,
+      "delta": -8.47265625,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_descriptions": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.13671875,
+      "delta": 0.1028645858168602,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_names": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 20.71484375,
+      "delta": -8.319010734558105,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "all": {
+      "n": 96,
+      "correct": 0,
+      "foil": 96,
+      "mean": -18.13802146911621,
+      "delta": -47.171875,
+      "changed": 96,
+      "gains": 0,
+      "loss": 96
+    }
+  },
+  "21": {
+    "self": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03385353088379,
+      "delta": 0.0,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query": {
+      "n": 96,
+      "correct": 0,
+      "foil": 96,
+      "mean": -27.0234375,
+      "delta": -56.05729293823242,
+      "changed": 96,
+      "gains": 0,
+      "loss": 96
+    },
+    "names": {
+      "n": 96,
+      "correct": 92,
+      "foil": 4,
+      "mean": 14.00390625,
+      "delta": -15.029948234558105,
+      "changed": 4,
+      "gains": 0,
+      "loss": 4
+    },
+    "descriptions": {
+      "n": 96,
+      "correct": 1,
+      "foil": 95,
+      "mean": -19.63671875,
+      "delta": -48.67057418823242,
+      "changed": 95,
+      "gains": 0,
+      "loss": 95
+    },
+    "order": {
+      "n": 96,
+      "correct": 50,
+      "foil": 46,
+      "mean": 1.6380208730697632,
+      "delta": -27.39583396911621,
+      "changed": 46,
+      "gains": 0,
+      "loss": 46
+    },
+    "query_descriptions": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 22.11458396911621,
+      "delta": -6.919270992279053,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_names": {
+      "n": 96,
+      "correct": 8,
+      "foil": 88,
+      "mean": -11.39453125,
+      "delta": -40.42838668823242,
+      "changed": 88,
+      "gains": 0,
+      "loss": 88
+    },
+    "all": {
+      "n": 96,
+      "correct": 57,
+      "foil": 39,
+      "mean": 1.2890625,
+      "delta": -27.74479103088379,
+      "changed": 39,
+      "gains": 0,
+      "loss": 39
+    }
+  },
+  "20": {
+    "self": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03385353088379,
+      "delta": 0.0,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query": {
+      "n": 96,
+      "correct": 0,
+      "foil": 96,
+      "mean": -25.18489646911621,
+      "delta": -54.21875,
+      "changed": 96,
+      "gains": 0,
+      "loss": 96
+    },
+    "names": {
+      "n": 96,
+      "correct": 93,
+      "foil": 3,
+      "mean": 20.2578125,
+      "delta": -8.776041984558105,
+      "changed": 3,
+      "gains": 0,
+      "loss": 3
+    },
+    "descriptions": {
+      "n": 96,
+      "correct": 4,
+      "foil": 92,
+      "mean": -16.75390625,
+      "delta": -45.78776168823242,
+      "changed": 92,
+      "gains": 0,
+      "loss": 92
+    },
+    "order": {
+      "n": 96,
+      "correct": 34,
+      "foil": 62,
+      "mean": -2.7825520038604736,
+      "delta": -31.81640625,
+      "changed": 62,
+      "gains": 0,
+      "loss": 62
+    },
+    "query_descriptions": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 22.09895896911621,
+      "delta": -6.934895992279053,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_names": {
+      "n": 96,
+      "correct": 9,
+      "foil": 87,
+      "mean": -14.963541984558105,
+      "delta": -43.99739456176758,
+      "changed": 87,
+      "gains": 0,
+      "loss": 87
+    },
+    "all": {
+      "n": 96,
+      "correct": 78,
+      "foil": 18,
+      "mean": 8.9140625,
+      "delta": -20.11979103088379,
+      "changed": 18,
+      "gains": 0,
+      "loss": 18
+    }
+  },
+  "19": {
+    "self": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03385353088379,
+      "delta": 0.0,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query": {
+      "n": 96,
+      "correct": 0,
+      "foil": 96,
+      "mean": -22.67838478088379,
+      "delta": -51.71223831176758,
+      "changed": 96,
+      "gains": 0,
+      "loss": 96
+    },
+    "names": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 25.19140625,
+      "delta": -3.8424479961395264,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "descriptions": {
+      "n": 96,
+      "correct": 6,
+      "foil": 90,
+      "mean": -12.453125,
+      "delta": -41.48698043823242,
+      "changed": 90,
+      "gains": 0,
+      "loss": 90
+    },
+    "order": {
+      "n": 96,
+      "correct": 30,
+      "foil": 66,
+      "mean": -5.408854007720947,
+      "delta": -34.44270706176758,
+      "changed": 66,
+      "gains": 0,
+      "loss": 66
+    },
+    "query_descriptions": {
+      "n": 96,
+      "correct": 95,
+      "foil": 1,
+      "mean": 22.171875,
+      "delta": -6.861979007720947,
+      "changed": 1,
+      "gains": 0,
+      "loss": 1
+    },
+    "query_names": {
+      "n": 96,
+      "correct": 5,
+      "foil": 91,
+      "mean": -17.64453125,
+      "delta": -46.67838668823242,
+      "changed": 91,
+      "gains": 0,
+      "loss": 91
+    },
+    "all": {
+      "n": 96,
+      "correct": 86,
+      "foil": 10,
+      "mean": 15.888020515441895,
+      "delta": -13.145833015441895,
+      "changed": 10,
+      "gains": 0,
+      "loss": 10
+    }
+  },
+  "18": {
+    "self": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03385353088379,
+      "delta": 0.0,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query": {
+      "n": 96,
+      "correct": 1,
+      "foil": 95,
+      "mean": -13.575520515441895,
+      "delta": -42.609375,
+      "changed": 95,
+      "gains": 0,
+      "loss": 95
+    },
+    "names": {
+      "n": 96,
+      "correct": 94,
+      "foil": 2,
+      "mean": 24.66666603088379,
+      "delta": -4.3671875,
+      "changed": 2,
+      "gains": 0,
+      "loss": 2
+    },
+    "descriptions": {
+      "n": 96,
+      "correct": 42,
+      "foil": 54,
+      "mean": -0.83203125,
+      "delta": -29.86588478088379,
+      "changed": 54,
+      "gains": 0,
+      "loss": 54
+    },
+    "order": {
+      "n": 96,
+      "correct": 65,
+      "foil": 31,
+      "mean": 6.71875,
+      "delta": -22.31510353088379,
+      "changed": 31,
+      "gains": 0,
+      "loss": 31
+    },
+    "query_descriptions": {
+      "n": 96,
+      "correct": 95,
+      "foil": 1,
+      "mean": 23.13932228088379,
+      "delta": -5.89453125,
+      "changed": 1,
+      "gains": 0,
+      "loss": 1
+    },
+    "query_names": {
+      "n": 96,
+      "correct": 27,
+      "foil": 69,
+      "mean": -5.936197757720947,
+      "delta": -34.97005081176758,
+      "changed": 69,
+      "gains": 0,
+      "loss": 69
+    },
+    "all": {
+      "n": 96,
+      "correct": 85,
+      "foil": 11,
+      "mean": 16.98307228088379,
+      "delta": -12.05078125,
+      "changed": 11,
+      "gains": 0,
+      "loss": 11
+    }
+  },
+  "17": {
+    "self": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03385353088379,
+      "delta": 0.0,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query": {
+      "n": 96,
+      "correct": 29,
+      "foil": 67,
+      "mean": -4.359375,
+      "delta": -33.39323043823242,
+      "changed": 67,
+      "gains": 0,
+      "loss": 67
+    },
+    "names": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 27.28385353088379,
+      "delta": -1.75,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "descriptions": {
+      "n": 96,
+      "correct": 73,
+      "foil": 23,
+      "mean": 7.834635257720947,
+      "delta": -21.19921875,
+      "changed": 23,
+      "gains": 0,
+      "loss": 23
+    },
+    "order": {
+      "n": 96,
+      "correct": 82,
+      "foil": 14,
+      "mean": 14.25390625,
+      "delta": -14.779948234558105,
+      "changed": 14,
+      "gains": 0,
+      "loss": 14
+    },
+    "query_descriptions": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 27.33463478088379,
+      "delta": -1.69921875,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_names": {
+      "n": 96,
+      "correct": 56,
+      "foil": 40,
+      "mean": 2.6484375,
+      "delta": -26.38541603088379,
+      "changed": 40,
+      "gains": 0,
+      "loss": 40
+    },
+    "all": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 24.67578125,
+      "delta": -4.358072757720947,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    }
+  },
+  "16": {
+    "self": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03385353088379,
+      "delta": 0.0,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query": {
+      "n": 96,
+      "correct": 93,
+      "foil": 3,
+      "mean": 21.77474021911621,
+      "delta": -7.259114742279053,
+      "changed": 3,
+      "gains": 0,
+      "loss": 3
+    },
+    "names": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 28.24088478088379,
+      "delta": -0.79296875,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "descriptions": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 25.88736915588379,
+      "delta": -3.146484375,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "order": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 26.76041603088379,
+      "delta": -2.2734375,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_descriptions": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 28.08463478088379,
+      "delta": -0.94921875,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_names": {
+      "n": 96,
+      "correct": 93,
+      "foil": 3,
+      "mean": 23.25,
+      "delta": -5.783854007720947,
+      "changed": 3,
+      "gains": 0,
+      "loss": 3
+    },
+    "all": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 27.10546875,
+      "delta": -1.9283853769302368,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    }
+  },
+  "15": {
+    "self": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03385353088379,
+      "delta": 0.0,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 28.94921875,
+      "delta": -0.0846354141831398,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "names": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 28.9296875,
+      "delta": -0.1041666641831398,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "descriptions": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 28.95572853088379,
+      "delta": -0.078125,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "order": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 28.83724021911621,
+      "delta": -0.1966145783662796,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_descriptions": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 28.96744728088379,
+      "delta": -0.06640625,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_names": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 28.89192771911621,
+      "delta": -0.1419270783662796,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "all": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 28.89322853088379,
+      "delta": -0.140625,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    }
+  },
+  "14": {
+    "self": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03385353088379,
+      "delta": 0.0,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.02604103088379,
+      "delta": -0.0078125,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "names": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.00650978088379,
+      "delta": -0.02734375,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "descriptions": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.01302146911621,
+      "delta": -0.02083333395421505,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "order": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 28.95833396911621,
+      "delta": -0.0755208358168602,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_descriptions": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.12760353088379,
+      "delta": 0.09375,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_names": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03775978088379,
+      "delta": 0.00390625,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "all": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.05989646911621,
+      "delta": 0.02604166604578495,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    }
+  },
+  "13": {
+    "self": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03385353088379,
+      "delta": 0.0,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.10546875,
+      "delta": 0.0716145858168602,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "names": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.08203125,
+      "delta": 0.0481770820915699,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "descriptions": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.02474021911621,
+      "delta": -0.009114583022892475,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "order": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.02864646911621,
+      "delta": -0.0052083334885537624,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_descriptions": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.18880271911621,
+      "delta": 0.1549479216337204,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_names": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.09375,
+      "delta": 0.0598958320915699,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "all": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.18229103088379,
+      "delta": 0.1484375,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    }
+  },
+  "12": {
+    "self": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03385353088379,
+      "delta": 0.0,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.04817771911621,
+      "delta": 0.014322916977107525,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "names": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.06380271911621,
+      "delta": 0.02994791604578495,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "descriptions": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.00520896911621,
+      "delta": -0.02864583395421505,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "order": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.02604103088379,
+      "delta": -0.0078125,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_descriptions": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.09895896911621,
+      "delta": 0.0651041641831398,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_names": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.0390625,
+      "delta": 0.0052083334885537624,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "all": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.10807228088379,
+      "delta": 0.07421875,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    }
+  },
+  "11": {
+    "self": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03385353088379,
+      "delta": 0.0,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.0625,
+      "delta": 0.02864583395421505,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "names": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.04947853088379,
+      "delta": 0.015625,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "descriptions": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.0625,
+      "delta": 0.02864583395421505,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "order": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.04166603088379,
+      "delta": 0.0078125,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_descriptions": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.07682228088379,
+      "delta": 0.04296875,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_names": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03125,
+      "delta": -0.0026041667442768812,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "all": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.08203125,
+      "delta": 0.0481770820915699,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    }
+  },
+  "10": {
+    "self": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03385353088379,
+      "delta": 0.0,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.06770896911621,
+      "delta": 0.0338541679084301,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "names": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03385353088379,
+      "delta": 0.0,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "descriptions": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.04427146911621,
+      "delta": 0.010416666977107525,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "order": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.05989646911621,
+      "delta": 0.02604166604578495,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_descriptions": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.05338478088379,
+      "delta": 0.01953125,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_names": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.01822853088379,
+      "delta": -0.015625,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "all": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03385353088379,
+      "delta": 0.0,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    }
+  },
+  "9": {
+    "self": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03385353088379,
+      "delta": 0.0,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.0390625,
+      "delta": 0.0052083334885537624,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "names": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.04427146911621,
+      "delta": 0.010416666977107525,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "descriptions": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.0234375,
+      "delta": -0.010416666977107525,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "order": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.02474021911621,
+      "delta": -0.009114583022892475,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_descriptions": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.04817771911621,
+      "delta": 0.014322916977107525,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_names": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.05599021911621,
+      "delta": 0.02213541604578495,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "all": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.02474021911621,
+      "delta": -0.009114583022892475,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    }
+  },
+  "8": {
+    "self": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03385353088379,
+      "delta": 0.0,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.0390625,
+      "delta": 0.0052083334885537624,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "names": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.06119728088379,
+      "delta": 0.02734375,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "descriptions": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.05078125,
+      "delta": 0.01692708395421505,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "order": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.01432228088379,
+      "delta": -0.01953125,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_descriptions": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.06900978088379,
+      "delta": 0.03515625,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_names": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.05078125,
+      "delta": 0.01692708395421505,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "all": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.04296875,
+      "delta": 0.009114583022892475,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    }
+  },
+  "7": {
+    "self": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03385353088379,
+      "delta": 0.0,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.01953125,
+      "delta": -0.014322916977107525,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "names": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03255271911621,
+      "delta": -0.0013020833721384406,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "descriptions": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03775978088379,
+      "delta": 0.00390625,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "order": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.02474021911621,
+      "delta": -0.009114583022892475,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_descriptions": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.015625,
+      "delta": -0.01822916604578495,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_names": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.01302146911621,
+      "delta": -0.02083333395421505,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "all": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.02994728088379,
+      "delta": -0.00390625,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    }
+  },
+  "6": {
+    "self": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03385353088379,
+      "delta": 0.0,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03515625,
+      "delta": 0.0013020833721384406,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "names": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.01432228088379,
+      "delta": -0.01953125,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "descriptions": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.04036521911621,
+      "delta": 0.0065104165114462376,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "order": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.02994728088379,
+      "delta": -0.00390625,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_descriptions": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.02994728088379,
+      "delta": -0.00390625,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_names": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03385353088379,
+      "delta": 0.0,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "all": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.05859375,
+      "delta": 0.02473958395421505,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    }
+  },
+  "5": {
+    "self": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03385353088379,
+      "delta": 0.0,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03645896911621,
+      "delta": 0.0026041667442768812,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "names": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03255271911621,
+      "delta": -0.0013020833721384406,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "descriptions": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.04817771911621,
+      "delta": 0.014322916977107525,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "order": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.04296875,
+      "delta": 0.009114583022892475,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_descriptions": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.04036521911621,
+      "delta": 0.0065104165114462376,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_names": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.05078125,
+      "delta": 0.01692708395421505,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "all": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.04296875,
+      "delta": 0.009114583022892475,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    }
+  },
+  "4": {
+    "self": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03385353088379,
+      "delta": 0.0,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.0625,
+      "delta": 0.02864583395421505,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "names": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 28.99609375,
+      "delta": -0.0377604179084301,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "descriptions": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.04557228088379,
+      "delta": 0.01171875,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "order": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.02213478088379,
+      "delta": -0.01171875,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_descriptions": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03125,
+      "delta": -0.0026041667442768812,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_names": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.05208396911621,
+      "delta": 0.01822916604578495,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "all": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03125,
+      "delta": -0.0026041667442768812,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    }
+  },
+  "3": {
+    "self": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03385353088379,
+      "delta": 0.0,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.04817771911621,
+      "delta": 0.014322916977107525,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "names": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.02604103088379,
+      "delta": -0.0078125,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "descriptions": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03645896911621,
+      "delta": 0.0026041667442768812,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "order": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.02083396911621,
+      "delta": -0.013020833022892475,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_descriptions": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.04557228088379,
+      "delta": 0.01171875,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_names": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.01432228088379,
+      "delta": -0.01953125,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "all": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.015625,
+      "delta": -0.01822916604578495,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    }
+  },
+  "2": {
+    "self": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03385353088379,
+      "delta": 0.0,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.02213478088379,
+      "delta": -0.01171875,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "names": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.00911521911621,
+      "delta": -0.02473958395421505,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "descriptions": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.05208396911621,
+      "delta": 0.01822916604578495,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "order": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.02604103088379,
+      "delta": -0.0078125,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_descriptions": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.04166603088379,
+      "delta": 0.0078125,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_names": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.05599021911621,
+      "delta": 0.02213541604578495,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "all": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03645896911621,
+      "delta": 0.0026041667442768812,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    }
+  },
+  "1": {
+    "self": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03385353088379,
+      "delta": 0.0,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.0234375,
+      "delta": -0.010416666977107525,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "names": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.06380271911621,
+      "delta": 0.02994791604578495,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "descriptions": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03645896911621,
+      "delta": 0.0026041667442768812,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "order": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03385353088379,
+      "delta": 0.0,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_descriptions": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.04036521911621,
+      "delta": 0.0065104165114462376,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_names": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.04166603088379,
+      "delta": 0.0078125,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "all": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.02213478088379,
+      "delta": -0.01171875,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    }
+  },
+  "0": {
+    "self": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03385353088379,
+      "delta": 0.0,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03385353088379,
+      "delta": 0.0,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "names": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03385353088379,
+      "delta": 0.0,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "descriptions": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03385353088379,
+      "delta": 0.0,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "order": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03385353088379,
+      "delta": 0.0,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_descriptions": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03385353088379,
+      "delta": 0.0,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "query_names": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03385353088379,
+      "delta": 0.0,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    },
+    "all": {
+      "n": 96,
+      "correct": 96,
+      "foil": 0,
+      "mean": 29.03385353088379,
+      "delta": 0.0,
+      "changed": 0,
+      "gains": 0,
+      "loss": 0
+    }
+  }
+}

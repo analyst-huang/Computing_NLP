@@ -1,0 +1,9 @@
+{
+  "programs": 538,
+  "distinct_matrix_programs": 546,
+  "matrix_entries_compared": 5807013888,
+  "operations": 14704,
+  "manifest": "9c4490d455e1e5ec935a89ed3bcfaa526c53e6773080ec1ce8a00db5ca41b078",
+  "registry": "55b800464c9dc33f05c05633d0219a42a7e0512b3c283f25b4dee2c949732328",
+  "mismatches": 0
+}

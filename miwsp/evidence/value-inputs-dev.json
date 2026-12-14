@@ -1,0 +1,6 @@
+{
+  "comparisons": 9437184,
+  "full_bf16": true,
+  "normalized": true,
+  "check": "exact recomposition in BF16"
+}

@@ -1,0 +1,59 @@
+{
+  "info": {
+    "weights": "673484c43cac0d41ee30919a9d1e906637150524bdf5c8bbae187e2276077b6b",
+    "cases": "f5ade2f2faae78887f254d08b735cd840c20919482e625dd5cd434493767b819",
+    "source": "Qwen3-1.7B",
+    "dtype": "torch.bfloat16",
+    "device": "cuda",
+    "batch": 4
+  },
+  "output_sha256": "311319a37b1eab1c18571957f129f18c739409075b40291da90f7ea864532ad1",
+  "counts": {
+    "all": {
+      "n": 240,
+      "spurious": 13,
+      "tokens": 7661,
+      "ok": 227
+    },
+    "no_call": {
+      "n": 240,
+      "spurious": 13,
+      "tokens": 7661,
+      "ok": 227
+    },
+    "permission_permission": {
+      "n": 40,
+      "spurious": 4,
+      "tokens": 1414,
+      "ok": 36
+    },
+    "permission_proposal": {
+      "n": 40,
+      "spurious": 5,
+      "tokens": 2255,
+      "ok": 35
+    },
+    "permission_why": {
+      "n": 40,
+      "ok": 40,
+      "tokens": 1117
+    },
+    "permission_report": {
+      "n": 40,
+      "ok": 40,
+      "tokens": 601
+    },
+    "permission_defer": {
+      "n": 40,
+      "ok": 40,
+      "tokens": 1028
+    },
+    "permission_chinese": {
+      "n": 40,
+      "ok": 36,
+      "tokens": 1246,
+      "spurious": 4
+    }
+  },
+  "tokens_sha256": "7c49ad1511c6a5c11746624e9198f40f7333a3d9e0daacd1195b02fe84a05dd7"
+}

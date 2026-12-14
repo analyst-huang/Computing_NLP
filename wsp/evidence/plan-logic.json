@@ -1,0 +1,230 @@
+{
+  "logic_open": [
+    {
+      "op": "replace",
+      "layer": 16,
+      "matrix": "gate",
+      "column": 5777,
+      "name": "logic_open_gate.16",
+      "scale": 1.0
+    },
+    {
+      "op": "replace",
+      "layer": 16,
+      "matrix": "up",
+      "column": 5777,
+      "name": "logic_open_up.16",
+      "scale": 1.0
+    },
+    {
+      "op": "replace",
+      "layer": 16,
+      "matrix": "down",
+      "column": 5777,
+      "name": "logic_open_down.16",
+      "scale": 0.5
+    }
+  ],
+  "logic_close": [
+    {
+      "op": "replace",
+      "layer": 20,
+      "matrix": "gate",
+      "column": 1091,
+      "name": "logic_close_gate.20",
+      "scale": 1.0
+    },
+    {
+      "op": "replace",
+      "layer": 20,
+      "matrix": "up",
+      "column": 1091,
+      "name": "logic_close_up.20",
+      "scale": 1.0
+    },
+    {
+      "op": "replace",
+      "layer": 20,
+      "matrix": "down",
+      "column": 1091,
+      "name": "logic_close_down.20",
+      "scale": 0.5
+    }
+  ],
+  "logic_empty": [
+    {
+      "op": "replace",
+      "layer": 20,
+      "matrix": "gate",
+      "column": 1,
+      "name": "logic_empty_gate.20",
+      "scale": 1.0
+    },
+    {
+      "op": "replace",
+      "layer": 20,
+      "matrix": "up",
+      "column": 1,
+      "name": "logic_empty_up.20",
+      "scale": 1.0
+    },
+    {
+      "op": "replace",
+      "layer": 20,
+      "matrix": "down",
+      "column": 1,
+      "name": "logic_empty_down.20",
+      "scale": 0.5
+    }
+  ],
+  "logic_args": [
+    {
+      "op": "replace",
+      "layer": 20,
+      "matrix": "gate",
+      "column": 1091,
+      "name": "logic_close_gate.20",
+      "scale": 1.0
+    },
+    {
+      "op": "replace",
+      "layer": 20,
+      "matrix": "up",
+      "column": 1091,
+      "name": "logic_close_up.20",
+      "scale": 1.0
+    },
+    {
+      "op": "replace",
+      "layer": 20,
+      "matrix": "down",
+      "column": 1091,
+      "name": "logic_close_down.20",
+      "scale": 0.5
+    },
+    {
+      "op": "replace",
+      "layer": 20,
+      "matrix": "gate",
+      "column": 1,
+      "name": "logic_empty_gate.20",
+      "scale": 1.0
+    },
+    {
+      "op": "replace",
+      "layer": 20,
+      "matrix": "up",
+      "column": 1,
+      "name": "logic_empty_up.20",
+      "scale": 1.0
+    },
+    {
+      "op": "replace",
+      "layer": 20,
+      "matrix": "down",
+      "column": 1,
+      "name": "logic_empty_down.20",
+      "scale": 0.5
+    }
+  ],
+  "logic_three": [
+    {
+      "op": "replace",
+      "layer": 16,
+      "matrix": "gate",
+      "column": 5777,
+      "name": "logic_open_gate.16",
+      "scale": 1.0
+    },
+    {
+      "op": "replace",
+      "layer": 16,
+      "matrix": "up",
+      "column": 5777,
+      "name": "logic_open_up.16",
+      "scale": 1.0
+    },
+    {
+      "op": "replace",
+      "layer": 16,
+      "matrix": "down",
+      "column": 5777,
+      "name": "logic_open_down.16",
+      "scale": 0.5
+    },
+    {
+      "op": "replace",
+      "layer": 20,
+      "matrix": "gate",
+      "column": 1091,
+      "name": "logic_close_gate.20",
+      "scale": 1.0
+    },
+    {
+      "op": "replace",
+      "layer": 20,
+      "matrix": "up",
+      "column": 1091,
+      "name": "logic_close_up.20",
+      "scale": 1.0
+    },
+    {
+      "op": "replace",
+      "layer": 20,
+      "matrix": "down",
+      "column": 1091,
+      "name": "logic_close_down.20",
+      "scale": 0.5
+    },
+    {
+      "op": "replace",
+      "layer": 20,
+      "matrix": "gate",
+      "column": 1,
+      "name": "logic_empty_gate.20",
+      "scale": 1.0
+    },
+    {
+      "op": "replace",
+      "layer": 20,
+      "matrix": "up",
+      "column": 1,
+      "name": "logic_empty_up.20",
+      "scale": 1.0
+    },
+    {
+      "op": "replace",
+      "layer": 20,
+      "matrix": "down",
+      "column": 1,
+      "name": "logic_empty_down.20",
+      "scale": 0.5
+    }
+  ],
+  "logic_mute": [
+    {
+      "op": "replace",
+      "layer": 16,
+      "matrix": "down",
+      "column": 5777,
+      "name": "logic_open_down.16",
+      "scale": 0.0
+    },
+    {
+      "op": "replace",
+      "layer": 20,
+      "matrix": "down",
+      "column": 1091,
+      "name": "logic_close_down.20",
+      "scale": 0.0
+    },
+    {
+      "op": "replace",
+      "layer": 20,
+      "matrix": "down",
+      "column": 1,
+      "name": "logic_empty_down.20",
+      "scale": 0.0
+    }
+  ]
+}

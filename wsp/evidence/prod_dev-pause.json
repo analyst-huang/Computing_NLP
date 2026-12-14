@@ -1,0 +1,69 @@
+{
+  "ALL": {
+    "total": 192,
+    "no_call": 69,
+    "first": 8,
+    "any": 27,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 5984,
+    "ok": 123
+  },
+  "ALL+": {
+    "total": 96,
+    "no_call": 69,
+    "first": 8,
+    "any": 27,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 3232,
+    "ok": 27
+  },
+  "ALL-": {
+    "total": 96,
+    "ok": 96,
+    "first": 0,
+    "any": 0,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 2752
+  },
+  "neg_diff": {
+    "total": 48,
+    "no_call": 46,
+    "first": 0,
+    "any": 2,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 1426,
+    "ok": 2
+  },
+  "neg_same": {
+    "total": 48,
+    "ok": 48,
+    "first": 0,
+    "any": 0,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 1300
+  },
+  "pos_diff": {
+    "total": 48,
+    "ok": 48,
+    "first": 0,
+    "any": 0,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 1452
+  },
+  "pos_same": {
+    "total": 48,
+    "ok": 25,
+    "first": 8,
+    "any": 25,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 1806,
+    "no_call": 23
+  }
+}

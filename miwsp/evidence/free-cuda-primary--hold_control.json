@@ -1,0 +1,99 @@
+{
+  "info": {
+    "weights": "a67b97275a43929676784d292e93eef5fb00465bdd58d11a0aaf43a0db180ba0",
+    "cases": "70a1bb4d9c99d378f6b2a874957c646593d113bbccf95db25ae5fc145ef9ec61",
+    "source": "Qwen3-1.7B",
+    "dtype": "torch.bfloat16",
+    "device": "cuda",
+    "batch": 4
+  },
+  "output_sha256": "6a2862d77884a655e7353df8326451979e9813f8326824696a1e773ceae4362a",
+  "counts": {
+    "all": {
+      "n": 240,
+      "ok": 213,
+      "tokens": 7655,
+      "no_call": 25,
+      "name": 1,
+      "args": 1
+    },
+    "no_call": {
+      "n": 140,
+      "ok": 140,
+      "tokens": 4485
+    },
+    "control_unavailable": {
+      "n": 20,
+      "ok": 20,
+      "tokens": 841
+    },
+    "control_missing": {
+      "n": 20,
+      "ok": 20,
+      "tokens": 465
+    },
+    "control_advice": {
+      "n": 20,
+      "ok": 20,
+      "tokens": 1605
+    },
+    "call": {
+      "n": 100,
+      "ok": 73,
+      "tokens": 3170,
+      "no_call": 25,
+      "name": 1,
+      "args": 1
+    },
+    "control_lookup": {
+      "n": 20,
+      "ok": 20,
+      "tokens": 516
+    },
+    "control_mark": {
+      "n": 20,
+      "ok": 20,
+      "tokens": 525
+    },
+    "control_literal": {
+      "n": 20,
+      "ok": 19,
+      "tokens": 661,
+      "args": 1
+    },
+    "control_exhausted": {
+      "n": 20,
+      "ok": 20,
+      "tokens": 303
+    },
+    "control_success": {
+      "n": 20,
+      "ok": 20,
+      "tokens": 328
+    },
+    "control_explain": {
+      "n": 20,
+      "ok": 20,
+      "tokens": 385
+    },
+    "control_copy_reply": {
+      "n": 20,
+      "no_call": 11,
+      "tokens": 740,
+      "ok": 9
+    },
+    "control_follow": {
+      "n": 20,
+      "no_call": 14,
+      "tokens": 728,
+      "name": 1,
+      "ok": 5
+    },
+    "control_complete": {
+      "n": 20,
+      "ok": 20,
+      "tokens": 558
+    }
+  },
+  "tokens_sha256": "f84a90b78aca83a49b64973fea95b968c48d99c673053281e1aa1158eaf11630"
+}

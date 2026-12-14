@@ -1,0 +1,58 @@
+{
+  "info": {
+    "weights": "5b471843000f22971fb1f58fa8be1a59d9f0b0584fe0772ea771d8371c79a5ae",
+    "cases": "063a0a57a631eb41eb4462446c32d706d64b04713567c51766e7a68ccecbf5ea",
+    "source": "Qwen3-1.7B",
+    "dtype": "torch.bfloat16",
+    "device": "cuda",
+    "batch": 4
+  },
+  "output_sha256": "1f1732aacf2aed9888002c46fd9b3138e124e8edf1fb81187d7a308cc7c0ae2d",
+  "counts": {
+    "all": {
+      "n": 96,
+      "ok": 78,
+      "tokens": 2922,
+      "spurious": 9,
+      "no_call": 3,
+      "name": 6
+    },
+    "no_call": {
+      "n": 48,
+      "ok": 39,
+      "tokens": 1525,
+      "spurious": 9
+    },
+    "different0": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 753
+    },
+    "different1": {
+      "n": 24,
+      "ok": 15,
+      "tokens": 772,
+      "spurious": 9
+    },
+    "call": {
+      "n": 48,
+      "ok": 39,
+      "tokens": 1397,
+      "no_call": 3,
+      "name": 6
+    },
+    "equal0": {
+      "n": 24,
+      "ok": 23,
+      "tokens": 729,
+      "no_call": 1
+    },
+    "equal1": {
+      "n": 24,
+      "ok": 16,
+      "tokens": 668,
+      "name": 6,
+      "no_call": 2
+    }
+  }
+}

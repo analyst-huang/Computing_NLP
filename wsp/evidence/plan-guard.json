@@ -1,0 +1,166 @@
+{
+  "three128": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "mismatch.16.c128",
+      "scale": 0.5
+    },
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "omit.20.c128",
+      "scale": 0.5
+    },
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "empty.20.c128",
+      "scale": 0.375
+    }
+  ],
+  "args128": [
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "omit.20.c128",
+      "scale": 0.5
+    },
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "empty.20.c128",
+      "scale": 0.375
+    }
+  ],
+  "gate128": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "mismatch.16.c128",
+      "scale": 0.5
+    }
+  ],
+  "guard_open": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "guard_mismatch.16.c128",
+      "scale": 0.5
+    }
+  ],
+  "guard_end": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "mismatch.16.c128",
+      "scale": 0.5
+    },
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "guard_omit.20.c128",
+      "scale": 0.5
+    },
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "guard_empty.20.c128",
+      "scale": 0.375
+    }
+  ],
+  "guard_args": [
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "guard_omit.20.c128",
+      "scale": 0.5
+    },
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "guard_empty.20.c128",
+      "scale": 0.375
+    }
+  ],
+  "guard": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "guard_mismatch.16.c128",
+      "scale": 0.5
+    },
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "guard_omit.20.c128",
+      "scale": 0.5
+    },
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "guard_empty.20.c128",
+      "scale": 0.375
+    }
+  ],
+  "guard_soft": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "guard_mismatch.16.c128",
+      "scale": 0.5
+    },
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "guard_omit.20.c128",
+      "scale": 0.25
+    },
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "guard_empty.20.c128",
+      "scale": 0.375
+    }
+  ],
+  "guard_32": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "mismatch.16.c32",
+      "scale": 0.5
+    },
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "guard_omit.20.c128",
+      "scale": 0.5
+    },
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "guard_empty.20.c128",
+      "scale": 0.375
+    }
+  ],
+  "guard_random": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "guard_mismatch.16.c128.random",
+      "scale": 0.5
+    },
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "guard_omit.20.c128.random",
+      "scale": 0.5
+    },
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "guard_empty.20.c128.random",
+      "scale": 0.375
+    }
+  ]
+}

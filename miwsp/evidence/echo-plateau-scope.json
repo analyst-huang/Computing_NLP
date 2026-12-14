@@ -1,0 +1,296 @@
+{
+  "plain_reply": {
+    "boundstoprawbalanced": {
+      "peak": 1.979154440334696e-08,
+      "mean": 4.3462827087337175e-11,
+      "over1": 0
+    },
+    "boundstoprawsharp": {
+      "peak": 0.0,
+      "mean": 0.0,
+      "over1": 0
+    },
+    "boundstoprawwide": {
+      "peak": 6.529485822807783e-16,
+      "mean": 1.4076575025442588e-18,
+      "over1": 0
+    },
+    "boundstoprawhigh": {
+      "peak": 0.0,
+      "mean": 0.0,
+      "over1": 0
+    },
+    "boundstoprawshort": {
+      "peak": 2.0135656985769147e-20,
+      "mean": 4.339581268694686e-23,
+      "over1": 0
+    },
+    "boundstoprawlocal": {
+      "peak": 0.0,
+      "mean": 0.0,
+      "over1": 0
+    },
+    "boundstoprawcenter": {
+      "peak": 8.927144101728476e-19,
+      "mean": 1.923953442345152e-21,
+      "over1": 0
+    },
+    "boundstoprawswap": {
+      "peak": 0.0,
+      "mean": 0.0,
+      "over1": 0
+    }
+  },
+  "plain_prompt": {
+    "boundstoprawbalanced": {
+      "peak": 9.601064734909848e-12,
+      "mean": 4.487577166421494e-14,
+      "over1": 0
+    },
+    "boundstoprawsharp": {
+      "peak": 0.0,
+      "mean": 0.0,
+      "over1": 0
+    },
+    "boundstoprawwide": {
+      "peak": 4.952042146999969e-22,
+      "mean": 1.5154120541213316e-24,
+      "over1": 0
+    },
+    "boundstoprawhigh": {
+      "peak": 0.0,
+      "mean": 0.0,
+      "over1": 0
+    },
+    "boundstoprawshort": {
+      "peak": 0.0,
+      "mean": 0.0,
+      "over1": 0
+    },
+    "boundstoprawlocal": {
+      "peak": 0.0,
+      "mean": 0.0,
+      "over1": 0
+    },
+    "boundstoprawcenter": {
+      "peak": 0.0,
+      "mean": 0.0,
+      "over1": 0
+    },
+    "boundstoprawswap": {
+      "peak": 0.0,
+      "mean": 0.0,
+      "over1": 0
+    }
+  },
+  "tool_prompt": {
+    "boundstoprawbalanced": {
+      "peak": 115.3767318725586,
+      "mean": 0.012223946861922741,
+      "over1": 3
+    },
+    "boundstoprawsharp": {
+      "peak": 104.97492980957031,
+      "mean": 0.00770734203979373,
+      "over1": 3
+    },
+    "boundstoprawwide": {
+      "peak": 399.580322265625,
+      "mean": 0.0734136626124382,
+      "over1": 3
+    },
+    "boundstoprawhigh": {
+      "peak": 0.9660729169845581,
+      "mean": 6.461892917286605e-05,
+      "over1": 0
+    },
+    "boundstoprawshort": {
+      "peak": 84.0295181274414,
+      "mean": 0.0064172870479524136,
+      "over1": 3
+    },
+    "boundstoprawlocal": {
+      "peak": 0.0,
+      "mean": 0.0,
+      "over1": 0
+    },
+    "boundstoprawcenter": {
+      "peak": 0.8032233715057373,
+      "mean": 6.191129796206951e-05,
+      "over1": 0
+    },
+    "boundstoprawswap": {
+      "peak": 2.797639975195607e-16,
+      "mean": 3.1437936220615475e-20,
+      "over1": 0
+    }
+  },
+  "tool_reply": {
+    "boundstoprawbalanced": {
+      "peak": 7.975859556141884e-11,
+      "mean": 1.9581596543902235e-13,
+      "over1": 0
+    },
+    "boundstoprawsharp": {
+      "peak": 0.0,
+      "mean": 0.0,
+      "over1": 0
+    },
+    "boundstoprawwide": {
+      "peak": 7.85674369625736e-20,
+      "mean": 9.891500384839852e-23,
+      "over1": 0
+    },
+    "boundstoprawhigh": {
+      "peak": 0.0,
+      "mean": 0.0,
+      "over1": 0
+    },
+    "boundstoprawshort": {
+      "peak": 0.0,
+      "mean": 0.0,
+      "over1": 0
+    },
+    "boundstoprawlocal": {
+      "peak": 0.0,
+      "mean": 0.0,
+      "over1": 0
+    },
+    "boundstoprawcenter": {
+      "peak": 0.0,
+      "mean": 0.0,
+      "over1": 0
+    },
+    "boundstoprawswap": {
+      "peak": 0.0,
+      "mean": 0.0,
+      "over1": 0
+    }
+  },
+  "pre": {
+    "boundstoprawbalanced": {
+      "peak": 1.5769303180965255e-13,
+      "mean": 5.448726839252867e-16,
+      "over1": 0
+    },
+    "boundstoprawsharp": {
+      "peak": 0.0,
+      "mean": 0.0,
+      "over1": 0
+    },
+    "boundstoprawwide": {
+      "peak": 0.0,
+      "mean": 0.0,
+      "over1": 0
+    },
+    "boundstoprawhigh": {
+      "peak": 0.0,
+      "mean": 0.0,
+      "over1": 0
+    },
+    "boundstoprawshort": {
+      "peak": 0.0,
+      "mean": 0.0,
+      "over1": 0
+    },
+    "boundstoprawlocal": {
+      "peak": 0.0,
+      "mean": 0.0,
+      "over1": 0
+    },
+    "boundstoprawcenter": {
+      "peak": 0.0,
+      "mean": 0.0,
+      "over1": 0
+    },
+    "boundstoprawswap": {
+      "peak": 0.0,
+      "mean": 0.0,
+      "over1": 0
+    }
+  },
+  "call": {
+    "boundstoprawbalanced": {
+      "peak": 7.615056155096944e-12,
+      "mean": 6.084701834182735e-15,
+      "over1": 0
+    },
+    "boundstoprawsharp": {
+      "peak": 0.0,
+      "mean": 0.0,
+      "over1": 0
+    },
+    "boundstoprawwide": {
+      "peak": 1.7558065918158153e-22,
+      "mean": 1.0791376827366382e-25,
+      "over1": 0
+    },
+    "boundstoprawhigh": {
+      "peak": 0.0,
+      "mean": 0.0,
+      "over1": 0
+    },
+    "boundstoprawshort": {
+      "peak": 0.0,
+      "mean": 0.0,
+      "over1": 0
+    },
+    "boundstoprawlocal": {
+      "peak": 0.0,
+      "mean": 0.0,
+      "over1": 0
+    },
+    "boundstoprawcenter": {
+      "peak": 0.0,
+      "mean": 0.0,
+      "over1": 0
+    },
+    "boundstoprawswap": {
+      "peak": 0.0,
+      "mean": 0.0,
+      "over1": 0
+    }
+  },
+  "end": {
+    "boundstoprawbalanced": {
+      "peak": 2.5572999350659156e-16,
+      "mean": 2.358064658515383e-18,
+      "over1": 0
+    },
+    "boundstoprawsharp": {
+      "peak": 0.0,
+      "mean": 0.0,
+      "over1": 0
+    },
+    "boundstoprawwide": {
+      "peak": 0.0,
+      "mean": 0.0,
+      "over1": 0
+    },
+    "boundstoprawhigh": {
+      "peak": 0.0,
+      "mean": 0.0,
+      "over1": 0
+    },
+    "boundstoprawshort": {
+      "peak": 0.0,
+      "mean": 0.0,
+      "over1": 0
+    },
+    "boundstoprawlocal": {
+      "peak": 0.0,
+      "mean": 0.0,
+      "over1": 0
+    },
+    "boundstoprawcenter": {
+      "peak": 0.0,
+      "mean": 0.0,
+      "over1": 0
+    },
+    "boundstoprawswap": {
+      "peak": 0.0,
+      "mean": 0.0,
+      "over1": 0
+    }
+  }
+}

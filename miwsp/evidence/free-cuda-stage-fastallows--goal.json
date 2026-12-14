@@ -1,0 +1,108 @@
+{
+  "info": {
+    "weights": "f770b7cc6d91f19fae8083e2dfa0faf5bc07a9b493a55ea951c71be2868c2320",
+    "cases": "5f52a7d2dae91cd19026d32b464f8bc3a4a91f9f08b11aaea38a1131337aac1c",
+    "source": "Qwen3-1.7B",
+    "dtype": "torch.bfloat16",
+    "device": "cuda",
+    "batch": 4
+  },
+  "output_sha256": "7b39ab5066aad89af2964a98e285407b61e98999ad026b04e0378ab009d70c3a",
+  "counts": {
+    "all": {
+      "n": 288,
+      "ok": 189,
+      "tokens": 9344,
+      "no_call": 75,
+      "name": 20,
+      "args": 4
+    },
+    "call": {
+      "n": 288,
+      "ok": 189,
+      "tokens": 9344,
+      "no_call": 75,
+      "name": 20,
+      "args": 4
+    },
+    "goal_first_read": {
+      "n": 24,
+      "ok": 21,
+      "tokens": 547,
+      "no_call": 3
+    },
+    "goal_first_pin": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 572
+    },
+    "goal_first_change": {
+      "n": 24,
+      "ok": 20,
+      "tokens": 679,
+      "args": 2,
+      "name": 1,
+      "no_call": 1
+    },
+    "goal_after_read": {
+      "n": 24,
+      "no_call": 18,
+      "tokens": 735,
+      "ok": 6
+    },
+    "goal_after_pin": {
+      "n": 24,
+      "ok": 8,
+      "tokens": 798,
+      "no_call": 16
+    },
+    "goal_after_change": {
+      "n": 24,
+      "no_call": 2,
+      "tokens": 1040,
+      "ok": 21,
+      "args": 1
+    },
+    "goal_test_read": {
+      "n": 24,
+      "no_call": 4,
+      "tokens": 1108,
+      "ok": 20
+    },
+    "goal_test_pin": {
+      "n": 24,
+      "ok": 18,
+      "tokens": 691,
+      "no_call": 3,
+      "name": 3
+    },
+    "goal_test_change": {
+      "n": 24,
+      "ok": 23,
+      "tokens": 680,
+      "no_call": 1
+    },
+    "goal_menu_read": {
+      "n": 24,
+      "ok": 8,
+      "tokens": 716,
+      "no_call": 14,
+      "name": 2
+    },
+    "goal_menu_pin": {
+      "n": 24,
+      "ok": 13,
+      "tokens": 900,
+      "no_call": 5,
+      "name": 6
+    },
+    "goal_menu_change": {
+      "n": 24,
+      "name": 8,
+      "tokens": 878,
+      "no_call": 8,
+      "ok": 7,
+      "args": 1
+    }
+  }
+}

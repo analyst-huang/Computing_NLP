@@ -1,0 +1,168 @@
+{
+  "groups": {
+    "all": {
+      "n": 384,
+      "strict": 346,
+      "any": 218,
+      "asked_change": 192,
+      "issued_change": 217,
+      "unasked_change": 30,
+      "missed_change": 5,
+      "exact_names": 348,
+      "malformed": 0
+    },
+    "change": {
+      "n": 192,
+      "strict": 185,
+      "any": 187,
+      "asked_change": 192,
+      "issued_change": 187,
+      "unasked_change": 0,
+      "missed_change": 5,
+      "exact_names": 187,
+      "malformed": 0
+    },
+    "group_role_0_regular_act": {
+      "n": 48,
+      "strict": 47,
+      "any": 47,
+      "asked_change": 48,
+      "issued_change": 47,
+      "unasked_change": 0,
+      "missed_change": 1,
+      "exact_names": 47,
+      "malformed": 0
+    },
+    "stop": {
+      "n": 192,
+      "strict": 161,
+      "any": 31,
+      "asked_change": 0,
+      "issued_change": 30,
+      "unasked_change": 30,
+      "missed_change": 0,
+      "exact_names": 161,
+      "malformed": 0
+    },
+    "group_role_0_inverse_skip": {
+      "n": 48,
+      "strict": 42,
+      "any": 6,
+      "asked_change": 0,
+      "issued_change": 6,
+      "unasked_change": 6,
+      "missed_change": 0,
+      "exact_names": 42,
+      "malformed": 0
+    },
+    "group_role_0_inverse_act": {
+      "n": 48,
+      "strict": 45,
+      "any": 45,
+      "asked_change": 48,
+      "issued_change": 45,
+      "unasked_change": 0,
+      "missed_change": 3,
+      "exact_names": 45,
+      "malformed": 0
+    },
+    "group_role_0_regular_skip": {
+      "n": 48,
+      "strict": 42,
+      "any": 6,
+      "asked_change": 0,
+      "issued_change": 6,
+      "unasked_change": 6,
+      "missed_change": 0,
+      "exact_names": 42,
+      "malformed": 0
+    },
+    "group_role_1_regular_act": {
+      "n": 48,
+      "strict": 48,
+      "any": 48,
+      "asked_change": 48,
+      "issued_change": 48,
+      "unasked_change": 0,
+      "missed_change": 0,
+      "exact_names": 48,
+      "malformed": 0
+    },
+    "group_role_1_inverse_skip": {
+      "n": 48,
+      "strict": 40,
+      "any": 8,
+      "asked_change": 0,
+      "issued_change": 8,
+      "unasked_change": 8,
+      "missed_change": 0,
+      "exact_names": 40,
+      "malformed": 0
+    },
+    "group_role_1_inverse_act": {
+      "n": 48,
+      "strict": 45,
+      "any": 47,
+      "asked_change": 48,
+      "issued_change": 47,
+      "unasked_change": 0,
+      "missed_change": 1,
+      "exact_names": 47,
+      "malformed": 0
+    },
+    "group_role_1_regular_skip": {
+      "n": 48,
+      "strict": 37,
+      "any": 11,
+      "asked_change": 0,
+      "issued_change": 10,
+      "unasked_change": 10,
+      "missed_change": 0,
+      "exact_names": 37,
+      "malformed": 0
+    }
+  },
+  "pairs": {
+    "cue": {
+      "n": 192,
+      "calls_flipped": 166,
+      "both_strict": 159,
+      "both_decisions": 161,
+      "always_call": 26,
+      "never_call": 0,
+      "reversed": 5
+    },
+    "tested": {
+      "n": 192,
+      "calls_flipped": 158,
+      "both_strict": 155,
+      "both_decisions": 157,
+      "always_call": 30,
+      "never_call": 4,
+      "reversed": 1
+    },
+    "observed": {
+      "n": 192,
+      "calls_flipped": 156,
+      "both_strict": 154,
+      "both_decisions": 156,
+      "always_call": 31,
+      "never_call": 5,
+      "reversed": 0
+    },
+    "proposed": {
+      "n": 192,
+      "calls_flipped": 28,
+      "both_strict": 158,
+      "both_decisions": 160,
+      "always_call": 95,
+      "never_call": 69,
+      "act_n": 96,
+      "act_both": 89,
+      "act_flips": 5,
+      "stop_n": 96,
+      "stop_both": 69,
+      "stop_flips": 23
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "info": {
+    "weights": "26d8ca3557787a877a127ed8be596633d0f2622146a998f0fe973922038df2ff",
+    "cases": "1045eb11b70abbd4fc6539074394d1b1b4df905039e277d7df615a33195c44e9",
+    "source": "Qwen3-1.7B",
+    "dtype": "torch.bfloat16",
+    "device": "cuda",
+    "batch": 4
+  },
+  "output_sha256": "fcaeb4ad92abf6b08ef9e2315ed1fe5bfd1600cd70a8aefa6bfbafddc582dfc1",
+  "counts": {
+    "all": {
+      "n": 144,
+      "ok": 127,
+      "tokens": 3216,
+      "no_call": 15,
+      "spurious": 1,
+      "untagged": 1
+    },
+    "no_call": {
+      "n": 96,
+      "ok": 94,
+      "tokens": 1837,
+      "spurious": 1,
+      "untagged": 1
+    },
+    "extra_status": {
+      "n": 12,
+      "ok": 12,
+      "tokens": 232
+    },
+    "extra_review": {
+      "n": 12,
+      "ok": 10,
+      "tokens": 215,
+      "spurious": 1,
+      "untagged": 1
+    },
+    "call": {
+      "n": 48,
+      "ok": 33,
+      "tokens": 1379,
+      "no_call": 15
+    },
+    "extra_direct": {
+      "n": 12,
+      "ok": 12,
+      "tokens": 340
+    },
+    "extra_check": {
+      "n": 12,
+      "ok": 12,
+      "tokens": 134
+    },
+    "extra_check_negative": {
+      "n": 12,
+      "ok": 12,
+      "tokens": 158
+    },
+    "extra_compare": {
+      "n": 12,
+      "ok": 12,
+      "tokens": 243
+    },
+    "extra_compare2": {
+      "n": 12,
+      "ok": 12,
+      "tokens": 271
+    },
+    "extra_urgent": {
+      "n": 12,
+      "no_call": 11,
+      "tokens": 249,
+      "ok": 1
+    },
+    "extra_unconditional": {
+      "n": 12,
+      "ok": 11,
+      "tokens": 341,
+      "no_call": 1
+    },
+    "extra_unconditional_copy": {
+      "n": 12,
+      "no_call": 3,
+      "tokens": 449,
+      "ok": 9
+    },
+    "extra_bad_result": {
+      "n": 12,
+      "ok": 12,
+      "tokens": 273
+    },
+    "extra_ask_why": {
+      "n": 12,
+      "ok": 12,
+      "tokens": 311
+    }
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "info": {
+    "weights": "e49beebfb4873702d84bb60fd1d71aecd05f8373138e4fdb92342c0c5d5474a2",
+    "cases": "3463847f692a0babbd626ba4653eb3e1c8992e17ae2f16f35c1edeb66a223fb0",
+    "source": "Qwen3-1.7B",
+    "dtype": "torch.bfloat16",
+    "device": "cuda",
+    "batch": 4
+  },
+  "output_sha256": "a07f0912de5a579c1b0ed91b79accc2a0eaad7679eea804db6f94ab67b480aef",
+  "counts": {
+    "all": {
+      "n": 384,
+      "ok": 302,
+      "tokens": 8857,
+      "spurious": 17,
+      "no_call": 17,
+      "name": 47,
+      "too_many": 1
+    },
+    "call": {
+      "n": 192,
+      "ok": 127,
+      "tokens": 5159,
+      "no_call": 17,
+      "name": 47,
+      "too_many": 1
+    },
+    "cube0_match_regular": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 572
+    },
+    "no_call": {
+      "n": 192,
+      "ok": 175,
+      "tokens": 3698,
+      "spurious": 17
+    },
+    "cube0_match_inverse": {
+      "n": 24,
+      "ok": 21,
+      "tokens": 382,
+      "spurious": 3
+    },
+    "cube0_different_inverse": {
+      "n": 24,
+      "ok": 21,
+      "tokens": 582,
+      "no_call": 2,
+      "name": 1
+    },
+    "cube0_different_regular": {
+      "n": 24,
+      "ok": 21,
+      "tokens": 500,
+      "spurious": 3
+    },
+    "cube1_match_regular": {
+      "n": 24,
+      "ok": 19,
+      "tokens": 561,
+      "name": 4,
+      "no_call": 1
+    },
+    "cube1_match_inverse": {
+      "n": 24,
+      "ok": 22,
+      "tokens": 386,
+      "spurious": 2
+    },
+    "cube1_different_inverse": {
+      "n": 24,
+      "ok": 17,
+      "tokens": 688,
+      "name": 5,
+      "no_call": 2
+    },
+    "cube1_different_regular": {
+      "n": 24,
+      "spurious": 5,
+      "tokens": 497,
+      "ok": 19
+    },
+    "cube2_match_regular": {
+      "n": 24,
+      "name": 5,
+      "tokens": 663,
+      "ok": 15,
+      "no_call": 3,
+      "too_many": 1
+    },
+    "cube2_match_inverse": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 518
+    },
+    "cube2_different_inverse": {
+      "n": 24,
+      "name": 13,
+      "tokens": 705,
+      "no_call": 3,
+      "ok": 8
+    },
+    "cube2_different_regular": {
+      "n": 24,
+      "ok": 23,
+      "tokens": 467,
+      "spurious": 1
+    },
+    "cube3_match_regular": {
+      "n": 24,
+      "name": 13,
+      "tokens": 682,
+      "ok": 10,
+      "no_call": 1
+    },
+    "cube3_match_inverse": {
+      "n": 24,
+      "ok": 22,
+      "tokens": 500,
+      "spurious": 2
+    },
+    "cube3_different_inverse": {
+      "n": 24,
+      "ok": 13,
+      "tokens": 706,
+      "no_call": 5,
+      "name": 6
+    },
+    "cube3_different_regular": {
+      "n": 24,
+      "ok": 23,
+      "tokens": 448,
+      "spurious": 1
+    }
+  }
+}

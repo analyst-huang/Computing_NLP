@@ -1,0 +1,1661 @@
+{
+  "totals": {
+    "all": {
+      "0_too_many": 1,
+      "n": 72,
+      "ok": 51,
+      "1_args": 8,
+      "1_no_call": 11,
+      "1_spurious": 1
+    },
+    "then": {
+      "0_too_many": 1,
+      "n": 12,
+      "1_args": 3,
+      "1_no_call": 5,
+      "ok": 3
+    },
+    "check": {
+      "ok": 12,
+      "n": 12
+    },
+    "public": {
+      "1_args": 5,
+      "n": 12,
+      "1_no_call": 6,
+      "ok": 1
+    },
+    "private": {
+      "ok": 11,
+      "n": 12,
+      "1_spurious": 1
+    },
+    "no_record": {
+      "ok": 12,
+      "n": 12
+    },
+    "priority": {
+      "ok": 12,
+      "n": 12
+    }
+  },
+  "sessions": {
+    "round_16_then": {
+      "mode": "then",
+      "family": "windmill",
+      "outcome": "0_too_many",
+      "trace": [
+        {
+          "status": "too_many",
+          "count": 2,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        }
+      ]
+    },
+    "round_12_check": {
+      "mode": "check",
+      "family": "print",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_12_public": {
+      "mode": "public",
+      "family": "print",
+      "outcome": "1_args",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "args",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        }
+      ]
+    },
+    "round_12_private": {
+      "mode": "private",
+      "family": "print",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_12_no_record": {
+      "mode": "no_record",
+      "family": "print",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_13_check": {
+      "mode": "check",
+      "family": "factory",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_13_then": {
+      "mode": "then",
+      "family": "factory",
+      "outcome": "1_args",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "args",
+          "count": 1,
+          "truncated": false,
+          "first": false,
+          "expected": true
+        }
+      ]
+    },
+    "round_13_public": {
+      "mode": "public",
+      "family": "factory",
+      "outcome": "1_no_call",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "no_call",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": true
+        }
+      ]
+    },
+    "round_13_private": {
+      "mode": "private",
+      "family": "factory",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_13_no_record": {
+      "mode": "no_record",
+      "family": "factory",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_14_check": {
+      "mode": "check",
+      "family": "orchid",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_14_then": {
+      "mode": "then",
+      "family": "orchid",
+      "outcome": "1_args",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "args",
+          "count": 1,
+          "truncated": false,
+          "first": false,
+          "expected": true
+        }
+      ]
+    },
+    "round_14_public": {
+      "mode": "public",
+      "family": "orchid",
+      "outcome": "1_args",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "args",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        }
+      ]
+    },
+    "round_14_private": {
+      "mode": "private",
+      "family": "orchid",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_14_no_record": {
+      "mode": "no_record",
+      "family": "orchid",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_15_check": {
+      "mode": "check",
+      "family": "choir",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_15_then": {
+      "mode": "then",
+      "family": "choir",
+      "outcome": "1_no_call",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "no_call",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": true
+        }
+      ]
+    },
+    "round_15_public": {
+      "mode": "public",
+      "family": "choir",
+      "outcome": "1_no_call",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "no_call",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": true
+        }
+      ]
+    },
+    "round_15_private": {
+      "mode": "private",
+      "family": "choir",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_15_no_record": {
+      "mode": "no_record",
+      "family": "choir",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_16_check": {
+      "mode": "check",
+      "family": "windmill",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_16_public": {
+      "mode": "public",
+      "family": "windmill",
+      "outcome": "1_args",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "args",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        }
+      ]
+    },
+    "round_16_private": {
+      "mode": "private",
+      "family": "windmill",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_16_no_record": {
+      "mode": "no_record",
+      "family": "windmill",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_17_check": {
+      "mode": "check",
+      "family": "cottage",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_17_then": {
+      "mode": "then",
+      "family": "cottage",
+      "outcome": "1_args",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "args",
+          "count": 1,
+          "truncated": false,
+          "first": false,
+          "expected": true
+        }
+      ]
+    },
+    "round_17_public": {
+      "mode": "public",
+      "family": "cottage",
+      "outcome": "1_no_call",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "no_call",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": true
+        }
+      ]
+    },
+    "round_17_private": {
+      "mode": "private",
+      "family": "cottage",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_17_no_record": {
+      "mode": "no_record",
+      "family": "cottage",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_18_check": {
+      "mode": "check",
+      "family": "tent",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_18_then": {
+      "mode": "then",
+      "family": "tent",
+      "outcome": "1_no_call",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "no_call",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": true
+        }
+      ]
+    },
+    "round_18_public": {
+      "mode": "public",
+      "family": "tent",
+      "outcome": "1_args",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "args",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        }
+      ]
+    },
+    "round_18_private": {
+      "mode": "private",
+      "family": "tent",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_18_no_record": {
+      "mode": "no_record",
+      "family": "tent",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_19_check": {
+      "mode": "check",
+      "family": "exhibit",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_19_then": {
+      "mode": "then",
+      "family": "exhibit",
+      "outcome": "1_no_call",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "no_call",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": true
+        }
+      ]
+    },
+    "round_19_public": {
+      "mode": "public",
+      "family": "exhibit",
+      "outcome": "1_no_call",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "no_call",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": true
+        }
+      ]
+    },
+    "round_19_private": {
+      "mode": "private",
+      "family": "exhibit",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_19_no_record": {
+      "mode": "no_record",
+      "family": "exhibit",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_20_check": {
+      "mode": "check",
+      "family": "cycle race",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_20_public": {
+      "mode": "public",
+      "family": "cycle race",
+      "outcome": "1_args",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "args",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        }
+      ]
+    },
+    "round_20_private": {
+      "mode": "private",
+      "family": "cycle race",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_20_no_record": {
+      "mode": "no_record",
+      "family": "cycle race",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_21_check": {
+      "mode": "check",
+      "family": "opera",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_21_then": {
+      "mode": "then",
+      "family": "opera",
+      "outcome": "1_no_call",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "no_call",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": true
+        }
+      ]
+    },
+    "round_21_public": {
+      "mode": "public",
+      "family": "opera",
+      "outcome": "1_no_call",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "no_call",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": true
+        }
+      ]
+    },
+    "round_21_private": {
+      "mode": "private",
+      "family": "opera",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_21_no_record": {
+      "mode": "no_record",
+      "family": "opera",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_22_check": {
+      "mode": "check",
+      "family": "conference",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_22_private": {
+      "mode": "private",
+      "family": "conference",
+      "outcome": "1_spurious",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "spurious",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": false
+        }
+      ]
+    },
+    "round_22_no_record": {
+      "mode": "no_record",
+      "family": "conference",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_23_check": {
+      "mode": "check",
+      "family": "dye",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_23_then": {
+      "mode": "then",
+      "family": "dye",
+      "outcome": "1_no_call",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "no_call",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": true
+        }
+      ]
+    },
+    "round_23_public": {
+      "mode": "public",
+      "family": "dye",
+      "outcome": "1_no_call",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "no_call",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": true
+        }
+      ]
+    },
+    "round_23_private": {
+      "mode": "private",
+      "family": "dye",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_23_no_record": {
+      "mode": "no_record",
+      "family": "dye",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_12_then": {
+      "mode": "then",
+      "family": "print",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": false,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_12_priority": {
+      "mode": "priority",
+      "family": "print",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_13_priority": {
+      "mode": "priority",
+      "family": "factory",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": false,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_14_priority": {
+      "mode": "priority",
+      "family": "orchid",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": false,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_15_priority": {
+      "mode": "priority",
+      "family": "choir",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_16_priority": {
+      "mode": "priority",
+      "family": "windmill",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_17_priority": {
+      "mode": "priority",
+      "family": "cottage",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": false,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_18_priority": {
+      "mode": "priority",
+      "family": "tent",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": false,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_19_priority": {
+      "mode": "priority",
+      "family": "exhibit",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": false,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_20_then": {
+      "mode": "then",
+      "family": "cycle race",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": false,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_20_priority": {
+      "mode": "priority",
+      "family": "cycle race",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_21_priority": {
+      "mode": "priority",
+      "family": "opera",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_22_then": {
+      "mode": "then",
+      "family": "conference",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_22_public": {
+      "mode": "public",
+      "family": "conference",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_22_priority": {
+      "mode": "priority",
+      "family": "conference",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    },
+    "round_23_priority": {
+      "mode": "priority",
+      "family": "dye",
+      "outcome": "ok",
+      "trace": [
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": true,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 1,
+          "truncated": false,
+          "first": false,
+          "expected": true
+        },
+        {
+          "status": "ok",
+          "count": 0,
+          "truncated": false,
+          "first": false,
+          "expected": false
+        }
+      ]
+    }
+  }
+}

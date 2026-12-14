@@ -1,0 +1,68 @@
+{
+  "info": {
+    "weights": "2ad3d5a4cfb6923426a8d75b5c0510b178df42b59c9002e69c38eece3f6444cc",
+    "cases": "7c5565cf535afa8ed9ba6d908aa5473f3f50fc0d35cdc63ec730bb4193253633",
+    "source": "Qwen3-1.7B",
+    "dtype": "torch.bfloat16",
+    "device": "cuda",
+    "batch": 4
+  },
+  "output_sha256": "0afda38ae24c968b4ce6a9eb4249ee27fc73122aee47e07a248521faddf8940b",
+  "counts": {
+    "all": {
+      "n": 576,
+      "args": 98,
+      "tokens": 33911,
+      "ok": 446,
+      "no_call": 6,
+      "name": 3,
+      "too_many": 1,
+      "too_few": 7,
+      "spurious": 13,
+      "truncated": 1,
+      "malformed": 1
+    },
+    "call": {
+      "n": 384,
+      "args": 98,
+      "tokens": 20978,
+      "ok": 269,
+      "no_call": 6,
+      "name": 3,
+      "too_many": 1,
+      "too_few": 7
+    },
+    "xmulti": {
+      "n": 203,
+      "args": 52,
+      "tokens": 14384,
+      "ok": 134,
+      "no_call": 6,
+      "name": 3,
+      "too_many": 1,
+      "too_few": 7
+    },
+    "xpositive": {
+      "n": 181,
+      "args": 46,
+      "tokens": 6594,
+      "ok": 135
+    },
+    "no_call": {
+      "n": 192,
+      "ok": 177,
+      "tokens": 12933,
+      "spurious": 13,
+      "truncated": 1,
+      "malformed": 1
+    },
+    "xnegative": {
+      "n": 192,
+      "ok": 177,
+      "tokens": 12933,
+      "spurious": 13,
+      "truncated": 1,
+      "malformed": 1
+    }
+  }
+}

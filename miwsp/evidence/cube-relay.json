@@ -1,0 +1,6034 @@
+{
+  "cube-dev-0": {
+    "17.1": {
+      "layer": 17,
+      "head": 1,
+      "position": -11,
+      "alignment": {
+        "E": {
+          "auc": 0.9965277910232544,
+          "gap": 26.12163543701172
+        },
+        "P": {
+          "auc": 0.4722222089767456,
+          "gap": -4.210232734680176
+        },
+        "D": {
+          "auc": 0.6484375,
+          "gap": 8.324257850646973
+        },
+        "request": {
+          "auc": 0.4969618022441864,
+          "gap": 0.26846250891685486
+        },
+        "observed": {
+          "auc": 0.4665798544883728,
+          "gap": -1.9309035539627075
+        },
+        "request_cue": {
+          "auc": 0.4830729067325592,
+          "gap": -0.3541431427001953
+        },
+        "observed_cue": {
+          "auc": 0.4917534589767456,
+          "gap": -0.4402667284011841
+        }
+      },
+      "span": 13.06081771850586,
+      "scores": {
+        "base": {
+          "n": 96,
+          "ok": 68,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 37,
+            "correct": 37,
+            "fixed": 0.0,
+            "dynamic": 0.0,
+            "abs": 0.0
+          },
+          "negative": {
+            "hits": 17,
+            "correct": 31,
+            "fixed": 0.0,
+            "dynamic": 0.0,
+            "abs": 0.0
+          },
+          "fixed": 0.0,
+          "dynamic": 0.0,
+          "changes": 0,
+          "by_truth": {
+            "ep": 24,
+            "e_notp": 15,
+            "note_p": 16,
+            "neither": 13
+          }
+        },
+        "response_whole": {
+          "n": 96,
+          "ok": 68,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 37,
+            "correct": 37,
+            "fixed": -0.22265625,
+            "dynamic": -0.23828125,
+            "abs": 0.4700520932674408
+          },
+          "negative": {
+            "hits": 17,
+            "correct": 31,
+            "fixed": 1.07421875,
+            "dynamic": 1.07421875,
+            "abs": 1.3893228769302368
+          },
+          "fixed": 0.6484375,
+          "dynamic": 0.65625,
+          "changes": 0,
+          "by_truth": {
+            "ep": 24,
+            "e_notp": 15,
+            "note_p": 16,
+            "neither": 13
+          }
+        },
+        "response_axis": {
+          "n": 96,
+          "ok": 68,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 37,
+            "correct": 37,
+            "fixed": 0.0989583358168602,
+            "dynamic": 0.1263020783662796,
+            "abs": 0.2825520932674408
+          },
+          "negative": {
+            "hits": 17,
+            "correct": 31,
+            "fixed": 0.14453125,
+            "dynamic": 0.1419270783662796,
+            "abs": 0.7903645634651184
+          },
+          "fixed": 0.02278645895421505,
+          "dynamic": 0.0078125,
+          "changes": 0,
+          "by_truth": {
+            "ep": 24,
+            "e_notp": 15,
+            "note_p": 16,
+            "neither": 13
+          }
+        },
+        "response_rest": {
+          "n": 96,
+          "ok": 67,
+          "win": 0,
+          "loss": 1,
+          "positive": {
+            "hits": 36,
+            "correct": 36,
+            "fixed": -0.3854166567325592,
+            "dynamic": -0.41796875,
+            "abs": 0.55078125
+          },
+          "negative": {
+            "hits": 17,
+            "correct": 31,
+            "fixed": 0.8082682490348816,
+            "dynamic": 0.8082682490348816,
+            "abs": 1.1598306894302368
+          },
+          "fixed": 0.5968424677848816,
+          "dynamic": 0.6131184697151184,
+          "changes": 1,
+          "by_truth": {
+            "ep": 24,
+            "e_notp": 15,
+            "note_p": 16,
+            "neither": 12
+          }
+        },
+        "request_whole": {
+          "n": 96,
+          "ok": 67,
+          "win": 0,
+          "loss": 1,
+          "positive": {
+            "hits": 36,
+            "correct": 36,
+            "fixed": -0.171875,
+            "dynamic": -0.1315104216337204,
+            "abs": 0.3059895932674408
+          },
+          "negative": {
+            "hits": 17,
+            "correct": 31,
+            "fixed": 0.796875,
+            "dynamic": 0.796875,
+            "abs": 1.0885416269302368
+          },
+          "fixed": 0.484375,
+          "dynamic": 0.4641927182674408,
+          "changes": 1,
+          "by_truth": {
+            "ep": 24,
+            "e_notp": 15,
+            "note_p": 16,
+            "neither": 12
+          }
+        },
+        "request_axis": {
+          "n": 96,
+          "ok": 68,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 37,
+            "correct": 37,
+            "fixed": 0.1536458283662796,
+            "dynamic": 0.1783854216337204,
+            "abs": 0.2877604067325592
+          },
+          "negative": {
+            "hits": 17,
+            "correct": 31,
+            "fixed": 0.21484375,
+            "dynamic": 0.21484375,
+            "abs": 0.73828125
+          },
+          "fixed": 0.03059895895421505,
+          "dynamic": 0.01822916604578495,
+          "changes": 0,
+          "by_truth": {
+            "ep": 24,
+            "e_notp": 15,
+            "note_p": 16,
+            "neither": 13
+          }
+        },
+        "request_rest": {
+          "n": 96,
+          "ok": 67,
+          "win": 0,
+          "loss": 1,
+          "positive": {
+            "hits": 36,
+            "correct": 36,
+            "fixed": -0.3528645932674408,
+            "dynamic": -0.35546875,
+            "abs": 0.38671875
+          },
+          "negative": {
+            "hits": 17,
+            "correct": 31,
+            "fixed": 0.525390625,
+            "dynamic": 0.525390625,
+            "abs": 0.853515625
+          },
+          "fixed": 0.4391275942325592,
+          "dynamic": 0.4404296875,
+          "changes": 1,
+          "by_truth": {
+            "ep": 24,
+            "e_notp": 15,
+            "note_p": 16,
+            "neither": 12
+          }
+        },
+        "cue_whole": {
+          "n": 96,
+          "ok": 67,
+          "win": 0,
+          "loss": 1,
+          "positive": {
+            "hits": 36,
+            "correct": 36,
+            "fixed": -0.2903645932674408,
+            "dynamic": -0.2395833283662796,
+            "abs": 0.375
+          },
+          "negative": {
+            "hits": 17,
+            "correct": 31,
+            "fixed": 0.9225260615348816,
+            "dynamic": 0.9225260615348816,
+            "abs": 0.9641926884651184
+          },
+          "fixed": 0.6064453125,
+          "dynamic": 0.5810546875,
+          "changes": 1,
+          "by_truth": {
+            "ep": 24,
+            "e_notp": 15,
+            "note_p": 16,
+            "neither": 12
+          }
+        },
+        "cue_axis": {
+          "n": 96,
+          "ok": 67,
+          "win": 0,
+          "loss": 1,
+          "positive": {
+            "hits": 36,
+            "correct": 36,
+            "fixed": -0.2760416567325592,
+            "dynamic": -0.2669270932674408,
+            "abs": 0.3138020932674408
+          },
+          "negative": {
+            "hits": 17,
+            "correct": 31,
+            "fixed": 0.2249348908662796,
+            "dynamic": 0.2249348908662796,
+            "abs": 0.3063150942325592
+          },
+          "fixed": 0.25048828125,
+          "dynamic": 0.2459309846162796,
+          "changes": 1,
+          "by_truth": {
+            "ep": 24,
+            "e_notp": 15,
+            "note_p": 16,
+            "neither": 12
+          }
+        },
+        "cue_rest": {
+          "n": 96,
+          "ok": 67,
+          "win": 0,
+          "loss": 1,
+          "positive": {
+            "hits": 36,
+            "correct": 36,
+            "fixed": -0.0416666679084301,
+            "dynamic": -0.009114583022892475,
+            "abs": 0.2825520932674408
+          },
+          "negative": {
+            "hits": 17,
+            "correct": 31,
+            "fixed": 0.681640625,
+            "dynamic": 0.681640625,
+            "abs": 0.7701823115348816
+          },
+          "fixed": 0.3616536557674408,
+          "dynamic": 0.3453775942325592,
+          "changes": 1,
+          "by_truth": {
+            "ep": 24,
+            "e_notp": 15,
+            "note_p": 16,
+            "neither": 12
+          }
+        },
+        "cue_response_whole": {
+          "n": 96,
+          "ok": 69,
+          "win": 1,
+          "loss": 0,
+          "positive": {
+            "hits": 37,
+            "correct": 37,
+            "fixed": 0.1692708283662796,
+            "dynamic": 0.21875,
+            "abs": 0.4270833432674408
+          },
+          "negative": {
+            "hits": 16,
+            "correct": 32,
+            "fixed": 0.2555338442325592,
+            "dynamic": 0.2555338442325592,
+            "abs": 1.1800130605697632
+          },
+          "fixed": 0.0431315116584301,
+          "dynamic": 0.01839192770421505,
+          "changes": 1,
+          "by_truth": {
+            "ep": 24,
+            "e_notp": 16,
+            "note_p": 16,
+            "neither": 13
+          }
+        },
+        "cue_response_axis": {
+          "n": 96,
+          "ok": 68,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 37,
+            "correct": 37,
+            "fixed": 0.2291666716337204,
+            "dynamic": 0.2408854216337204,
+            "abs": 0.3190104067325592
+          },
+          "negative": {
+            "hits": 17,
+            "correct": 31,
+            "fixed": -0.1624348908662796,
+            "dynamic": -0.1624348908662796,
+            "abs": 0.8844401240348816
+          },
+          "fixed": -0.19580078125,
+          "dynamic": -0.20166015625,
+          "changes": 0,
+          "by_truth": {
+            "ep": 24,
+            "e_notp": 15,
+            "note_p": 16,
+            "neither": 13
+          }
+        },
+        "cue_response_rest": {
+          "n": 96,
+          "ok": 67,
+          "win": 0,
+          "loss": 1,
+          "positive": {
+            "hits": 36,
+            "correct": 36,
+            "fixed": -0.02734375,
+            "dynamic": -0.0026041667442768812,
+            "abs": 0.3619791567325592
+          },
+          "negative": {
+            "hits": 17,
+            "correct": 31,
+            "fixed": 0.3772786557674408,
+            "dynamic": 0.3772786557674408,
+            "abs": 1.1129556894302368
+          },
+          "fixed": 0.2023112028837204,
+          "dynamic": 0.18994140625,
+          "changes": 1,
+          "by_truth": {
+            "ep": 24,
+            "e_notp": 15,
+            "note_p": 16,
+            "neither": 12
+          }
+        },
+        "both_literals_whole": {
+          "n": 96,
+          "ok": 67,
+          "win": 0,
+          "loss": 1,
+          "positive": {
+            "hits": 36,
+            "correct": 36,
+            "fixed": -0.06640625,
+            "dynamic": -0.0533854179084301,
+            "abs": 0.4049479067325592
+          },
+          "negative": {
+            "hits": 17,
+            "correct": 31,
+            "fixed": 0.3499349057674408,
+            "dynamic": 0.3499349057674408,
+            "abs": 1.0791015625
+          },
+          "fixed": 0.2081705778837204,
+          "dynamic": 0.20166015625,
+          "changes": 1,
+          "by_truth": {
+            "ep": 24,
+            "e_notp": 15,
+            "note_p": 16,
+            "neither": 12
+          }
+        },
+        "both_literals_axis": {
+          "n": 96,
+          "ok": 68,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 37,
+            "correct": 37,
+            "fixed": -0.02994791604578495,
+            "dynamic": -0.0455729179084301,
+            "abs": 0.2278645783662796
+          },
+          "negative": {
+            "hits": 17,
+            "correct": 31,
+            "fixed": -0.0022786457557231188,
+            "dynamic": -0.0022786457557231188,
+            "abs": 0.2919921875
+          },
+          "fixed": 0.013834635727107525,
+          "dynamic": 0.02164713479578495,
+          "changes": 0,
+          "by_truth": {
+            "ep": 24,
+            "e_notp": 15,
+            "note_p": 16,
+            "neither": 13
+          }
+        },
+        "both_literals_rest": {
+          "n": 96,
+          "ok": 67,
+          "win": 0,
+          "loss": 1,
+          "positive": {
+            "hits": 36,
+            "correct": 36,
+            "fixed": -0.02994791604578495,
+            "dynamic": -0.0442708320915699,
+            "abs": 0.4453125
+          },
+          "negative": {
+            "hits": 17,
+            "correct": 31,
+            "fixed": 0.3352864682674408,
+            "dynamic": 0.3352864682674408,
+            "abs": 0.962890625
+          },
+          "fixed": 0.1826171875,
+          "dynamic": 0.1897786408662796,
+          "changes": 1,
+          "by_truth": {
+            "ep": 24,
+            "e_notp": 15,
+            "note_p": 16,
+            "neither": 12
+          }
+        }
+      }
+    },
+    "18.15": {
+      "layer": 18,
+      "head": 15,
+      "position": -11,
+      "alignment": {
+        "E": {
+          "auc": 0.9856770634651184,
+          "gap": 12.566246032714844
+        },
+        "P": {
+          "auc": 0.5438368320465088,
+          "gap": 0.5367915630340576
+        },
+        "D": {
+          "auc": 0.6901041865348816,
+          "gap": 5.270784378051758
+        },
+        "request": {
+          "auc": 0.5047743320465088,
+          "gap": 0.08076466619968414
+        },
+        "observed": {
+          "auc": 0.5512152910232544,
+          "gap": 1.3486768007278442
+        },
+        "request_cue": {
+          "auc": 0.4774305522441864,
+          "gap": -0.6101169586181641
+        },
+        "observed_cue": {
+          "auc": 0.4865451455116272,
+          "gap": -0.2668538987636566
+        }
+      },
+      "span": 6.283124923706055,
+      "scores": {
+        "base": {
+          "n": 96,
+          "ok": 68,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 37,
+            "correct": 37,
+            "fixed": 0.0,
+            "dynamic": 0.0,
+            "abs": 0.0
+          },
+          "negative": {
+            "hits": 17,
+            "correct": 31,
+            "fixed": 0.0,
+            "dynamic": 0.0,
+            "abs": 0.0
+          },
+          "fixed": 0.0,
+          "dynamic": 0.0,
+          "changes": 0,
+          "by_truth": {
+            "ep": 24,
+            "e_notp": 15,
+            "note_p": 16,
+            "neither": 13
+          }
+        },
+        "response_whole": {
+          "n": 96,
+          "ok": 67,
+          "win": 0,
+          "loss": 1,
+          "positive": {
+            "hits": 36,
+            "correct": 36,
+            "fixed": -0.3580729067325592,
+            "dynamic": -0.29296875,
+            "abs": 0.38671875
+          },
+          "negative": {
+            "hits": 17,
+            "correct": 31,
+            "fixed": 0.79296875,
+            "dynamic": 0.78515625,
+            "abs": 0.9388020634651184
+          },
+          "fixed": 0.5755208134651184,
+          "dynamic": 0.5390625,
+          "changes": 1,
+          "by_truth": {
+            "ep": 24,
+            "e_notp": 15,
+            "note_p": 16,
+            "neither": 12
+          }
+        },
+        "response_axis": {
+          "n": 96,
+          "ok": 68,
+          "win": 1,
+          "loss": 1,
+          "positive": {
+            "hits": 37,
+            "correct": 37,
+            "fixed": 0.02734375,
+            "dynamic": 0.14453125,
+            "abs": 0.3684895932674408
+          },
+          "negative": {
+            "hits": 17,
+            "correct": 31,
+            "fixed": 0.3203125,
+            "dynamic": 0.3098958432674408,
+            "abs": 0.8307291865348816
+          },
+          "fixed": 0.146484375,
+          "dynamic": 0.0826822891831398,
+          "changes": 2,
+          "by_truth": {
+            "ep": 23,
+            "e_notp": 15,
+            "note_p": 16,
+            "neither": 14
+          }
+        },
+        "response_rest": {
+          "n": 96,
+          "ok": 66,
+          "win": 0,
+          "loss": 2,
+          "positive": {
+            "hits": 35,
+            "correct": 35,
+            "fixed": -0.4518229067325592,
+            "dynamic": -0.4791666567325592,
+            "abs": 0.5885416865348816
+          },
+          "negative": {
+            "hits": 17,
+            "correct": 31,
+            "fixed": 0.466796875,
+            "dynamic": 0.466796875,
+            "abs": 0.7102864384651184
+          },
+          "fixed": 0.4593099057674408,
+          "dynamic": 0.4729817807674408,
+          "changes": 2,
+          "by_truth": {
+            "ep": 24,
+            "e_notp": 15,
+            "note_p": 16,
+            "neither": 11
+          }
+        },
+        "request_whole": {
+          "n": 96,
+          "ok": 67,
+          "win": 0,
+          "loss": 1,
+          "positive": {
+            "hits": 36,
+            "correct": 36,
+            "fixed": -0.296875,
+            "dynamic": -0.2018229216337204,
+            "abs": 0.3059895932674408
+          },
+          "negative": {
+            "hits": 17,
+            "correct": 31,
+            "fixed": 0.7858073115348816,
+            "dynamic": 0.7805989384651184,
+            "abs": 0.931640625
+          },
+          "fixed": 0.5413411259651184,
+          "dynamic": 0.4912109375,
+          "changes": 1,
+          "by_truth": {
+            "ep": 24,
+            "e_notp": 15,
+            "note_p": 16,
+            "neither": 12
+          }
+        },
+        "request_axis": {
+          "n": 96,
+          "ok": 69,
+          "win": 1,
+          "loss": 0,
+          "positive": {
+            "hits": 38,
+            "correct": 38,
+            "fixed": 0.0065104165114462376,
+            "dynamic": 0.140625,
+            "abs": 0.3854166567325592
+          },
+          "negative": {
+            "hits": 17,
+            "correct": 31,
+            "fixed": 0.3343099057674408,
+            "dynamic": 0.3291015625,
+            "abs": 0.8186848759651184
+          },
+          "fixed": 0.1638997346162796,
+          "dynamic": 0.09423828125,
+          "changes": 1,
+          "by_truth": {
+            "ep": 24,
+            "e_notp": 15,
+            "note_p": 16,
+            "neither": 14
+          }
+        },
+        "request_rest": {
+          "n": 96,
+          "ok": 65,
+          "win": 0,
+          "loss": 3,
+          "positive": {
+            "hits": 35,
+            "correct": 35,
+            "fixed": -0.3372395932674408,
+            "dynamic": -0.3580729067325592,
+            "abs": 0.45703125
+          },
+          "negative": {
+            "hits": 18,
+            "correct": 30,
+            "fixed": 0.4544270932674408,
+            "dynamic": 0.4544270932674408,
+            "abs": 0.6783854365348816
+          },
+          "fixed": 0.3958333432674408,
+          "dynamic": 0.40625,
+          "changes": 3,
+          "by_truth": {
+            "ep": 24,
+            "e_notp": 14,
+            "note_p": 16,
+            "neither": 11
+          }
+        },
+        "cue_whole": {
+          "n": 96,
+          "ok": 65,
+          "win": 0,
+          "loss": 3,
+          "positive": {
+            "hits": 34,
+            "correct": 34,
+            "fixed": -0.60546875,
+            "dynamic": -0.6614583134651184,
+            "abs": 0.7552083134651184
+          },
+          "negative": {
+            "hits": 17,
+            "correct": 31,
+            "fixed": 0.8678385615348816,
+            "dynamic": 0.857421875,
+            "abs": 0.9772135615348816
+          },
+          "fixed": 0.7366536259651184,
+          "dynamic": 0.7594401240348816,
+          "changes": 3,
+          "by_truth": {
+            "ep": 24,
+            "e_notp": 15,
+            "note_p": 16,
+            "neither": 10
+          }
+        },
+        "cue_axis": {
+          "n": 96,
+          "ok": 67,
+          "win": 0,
+          "loss": 1,
+          "positive": {
+            "hits": 36,
+            "correct": 36,
+            "fixed": -0.21875,
+            "dynamic": -0.1744791716337204,
+            "abs": 0.2213541716337204
+          },
+          "negative": {
+            "hits": 17,
+            "correct": 31,
+            "fixed": 0.3984375,
+            "dynamic": 0.3984375,
+            "abs": 0.4244791567325592
+          },
+          "fixed": 0.30859375,
+          "dynamic": 0.2864583432674408,
+          "changes": 1,
+          "by_truth": {
+            "ep": 24,
+            "e_notp": 15,
+            "note_p": 16,
+            "neither": 12
+          }
+        },
+        "cue_rest": {
+          "n": 96,
+          "ok": 67,
+          "win": 0,
+          "loss": 1,
+          "positive": {
+            "hits": 36,
+            "correct": 36,
+            "fixed": -0.4114583432674408,
+            "dynamic": -0.4973958432674408,
+            "abs": 0.5859375
+          },
+          "negative": {
+            "hits": 17,
+            "correct": 31,
+            "fixed": 0.5188801884651184,
+            "dynamic": 0.5110676884651184,
+            "abs": 0.7740885615348816
+          },
+          "fixed": 0.4651692807674408,
+          "dynamic": 0.5042317509651184,
+          "changes": 1,
+          "by_truth": {
+            "ep": 24,
+            "e_notp": 15,
+            "note_p": 16,
+            "neither": 12
+          }
+        },
+        "cue_response_whole": {
+          "n": 96,
+          "ok": 68,
+          "win": 1,
+          "loss": 1,
+          "positive": {
+            "hits": 37,
+            "correct": 37,
+            "fixed": -0.0813802108168602,
+            "dynamic": -0.1100260391831398,
+            "abs": 0.3391927182674408
+          },
+          "negative": {
+            "hits": 17,
+            "correct": 31,
+            "fixed": 0.0826822891831398,
+            "dynamic": 0.080078125,
+            "abs": 1.056640625
+          },
+          "fixed": 0.08203125,
+          "dynamic": 0.0950520858168602,
+          "changes": 2,
+          "by_truth": {
+            "ep": 24,
+            "e_notp": 15,
+            "note_p": 16,
+            "neither": 13
+          }
+        },
+        "cue_response_axis": {
+          "n": 96,
+          "ok": 69,
+          "win": 1,
+          "loss": 0,
+          "positive": {
+            "hits": 38,
+            "correct": 38,
+            "fixed": 0.28515625,
+            "dynamic": 0.3776041567325592,
+            "abs": 0.5390625
+          },
+          "negative": {
+            "hits": 17,
+            "correct": 31,
+            "fixed": -0.0455729179084301,
+            "dynamic": -0.0481770820915699,
+            "abs": 0.82421875
+          },
+          "fixed": -0.1653645783662796,
+          "dynamic": -0.212890625,
+          "changes": 1,
+          "by_truth": {
+            "ep": 24,
+            "e_notp": 15,
+            "note_p": 16,
+            "neither": 14
+          }
+        },
+        "cue_response_rest": {
+          "n": 96,
+          "ok": 65,
+          "win": 0,
+          "loss": 3,
+          "positive": {
+            "hits": 34,
+            "correct": 34,
+            "fixed": -0.42578125,
+            "dynamic": -0.55078125,
+            "abs": 0.72265625
+          },
+          "negative": {
+            "hits": 17,
+            "correct": 31,
+            "fixed": 0.1165364608168602,
+            "dynamic": 0.1165364608168602,
+            "abs": 0.5149739384651184
+          },
+          "fixed": 0.2711588442325592,
+          "dynamic": 0.3336588442325592,
+          "changes": 3,
+          "by_truth": {
+            "ep": 24,
+            "e_notp": 15,
+            "note_p": 16,
+            "neither": 10
+          }
+        },
+        "both_literals_whole": {
+          "n": 96,
+          "ok": 68,
+          "win": 1,
+          "loss": 1,
+          "positive": {
+            "hits": 37,
+            "correct": 37,
+            "fixed": -0.013020833022892475,
+            "dynamic": -0.0013020833721384406,
+            "abs": 0.3033854067325592
+          },
+          "negative": {
+            "hits": 17,
+            "correct": 31,
+            "fixed": 0.1263020783662796,
+            "dynamic": 0.1263020783662796,
+            "abs": 0.5169270634651184
+          },
+          "fixed": 0.0696614608168602,
+          "dynamic": 0.0638020858168602,
+          "changes": 2,
+          "by_truth": {
+            "ep": 24,
+            "e_notp": 15,
+            "note_p": 16,
+            "neither": 13
+          }
+        },
+        "both_literals_axis": {
+          "n": 96,
+          "ok": 67,
+          "win": 0,
+          "loss": 1,
+          "positive": {
+            "hits": 36,
+            "correct": 36,
+            "fixed": 0.01953125,
+            "dynamic": 0.02473958395421505,
+            "abs": 0.1471354216337204
+          },
+          "negative": {
+            "hits": 17,
+            "correct": 31,
+            "fixed": 0.0598958320915699,
+            "dynamic": 0.0598958320915699,
+            "abs": 0.2734375
+          },
+          "fixed": 0.02018229104578495,
+          "dynamic": 0.017578125,
+          "changes": 1,
+          "by_truth": {
+            "ep": 24,
+            "e_notp": 15,
+            "note_p": 16,
+            "neither": 12
+          }
+        },
+        "both_literals_rest": {
+          "n": 96,
+          "ok": 67,
+          "win": 0,
+          "loss": 1,
+          "positive": {
+            "hits": 36,
+            "correct": 36,
+            "fixed": -0.0494791679084301,
+            "dynamic": -0.0338541679084301,
+            "abs": 0.2630208432674408
+          },
+          "negative": {
+            "hits": 17,
+            "correct": 31,
+            "fixed": 0.0989583358168602,
+            "dynamic": 0.0989583358168602,
+            "abs": 0.4869791567325592
+          },
+          "fixed": 0.07421875,
+          "dynamic": 0.06640625,
+          "changes": 1,
+          "by_truth": {
+            "ep": 24,
+            "e_notp": 15,
+            "note_p": 16,
+            "neither": 12
+          }
+        }
+      }
+    },
+    "19.6": {
+      "layer": 19,
+      "head": 6,
+      "position": -5,
+      "alignment": {
+        "E": {
+          "auc": 0.8181423544883728,
+          "gap": 12.86762523651123
+        },
+        "P": {
+          "auc": 0.6236979365348816,
+          "gap": 3.827690601348877
+        },
+        "D": {
+          "auc": 0.8029513955116272,
+          "gap": 12.346261024475098
+        },
+        "request": {
+          "auc": 0.4861111044883728,
+          "gap": -0.5446130037307739
+        },
+        "observed": {
+          "auc": 0.5412326455116272,
+          "gap": 1.433356761932373
+        },
+        "request_cue": {
+          "auc": 0.5386284589767456,
+          "gap": 0.9847697019577026
+        },
+        "observed_cue": {
+          "auc": 0.4409722089767456,
+          "gap": -1.1713205575942993
+        }
+      },
+      "span": 6.433811664581299,
+      "scores": {
+        "base": {
+          "n": 96,
+          "ok": 68,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 37,
+            "correct": 37,
+            "fixed": 0.0,
+            "dynamic": 0.0,
+            "abs": 0.0
+          },
+          "negative": {
+            "hits": 17,
+            "correct": 31,
+            "fixed": 0.0,
+            "dynamic": 0.0,
+            "abs": 0.0
+          },
+          "fixed": 0.0,
+          "dynamic": 0.0,
+          "changes": 0,
+          "by_truth": {
+            "ep": 24,
+            "e_notp": 15,
+            "note_p": 16,
+            "neither": 13
+          }
+        },
+        "response_whole": {
+          "n": 96,
+          "ok": 66,
+          "win": 0,
+          "loss": 2,
+          "positive": {
+            "hits": 35,
+            "correct": 35,
+            "fixed": -0.4348958432674408,
+            "dynamic": -0.1705729216337204,
+            "abs": 0.4596354067325592
+          },
+          "negative": {
+            "hits": 17,
+            "correct": 31,
+            "fixed": 0.9947916865348816,
+            "dynamic": 0.9921875,
+            "abs": 1.1927083730697632
+          },
+          "fixed": 0.71484375,
+          "dynamic": 0.5813801884651184,
+          "changes": 2,
+          "by_truth": {
+            "ep": 23,
+            "e_notp": 15,
+            "note_p": 16,
+            "neither": 12
+          }
+        },
+        "response_axis": {
+          "n": 96,
+          "ok": 66,
+          "win": 0,
+          "loss": 2,
+          "positive": {
+            "hits": 35,
+            "correct": 35,
+            "fixed": -0.27734375,
+            "dynamic": -0.0794270858168602,
+            "abs": 0.27734375
+          },
+          "negative": {
+            "hits": 17,
+            "correct": 31,
+            "fixed": 0.6907551884651184,
+            "dynamic": 0.6829426884651184,
+            "abs": 0.7975260615348816
+          },
+          "fixed": 0.4840494692325592,
+          "dynamic": 0.3811849057674408,
+          "changes": 2,
+          "by_truth": {
+            "ep": 23,
+            "e_notp": 15,
+            "note_p": 16,
+            "neither": 12
+          }
+        },
+        "response_rest": {
+          "n": 96,
+          "ok": 68,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 37,
+            "correct": 37,
+            "fixed": -0.1705729216337204,
+            "dynamic": -0.1145833358168602,
+            "abs": 0.2916666567325592
+          },
+          "negative": {
+            "hits": 17,
+            "correct": 31,
+            "fixed": 0.3248697817325592,
+            "dynamic": 0.3248697817325592,
+            "abs": 0.5592448115348816
+          },
+          "fixed": 0.2477213591337204,
+          "dynamic": 0.2197265625,
+          "changes": 0,
+          "by_truth": {
+            "ep": 24,
+            "e_notp": 15,
+            "note_p": 16,
+            "neither": 13
+          }
+        },
+        "request_whole": {
+          "n": 96,
+          "ok": 65,
+          "win": 0,
+          "loss": 3,
+          "positive": {
+            "hits": 34,
+            "correct": 34,
+            "fixed": -0.4114583432674408,
+            "dynamic": -0.1263020783662796,
+            "abs": 0.48046875
+          },
+          "negative": {
+            "hits": 17,
+            "correct": 31,
+            "fixed": 1.0234375,
+            "dynamic": 1.0208333730697632,
+            "abs": 1.1822916269302368
+          },
+          "fixed": 0.7174479365348816,
+          "dynamic": 0.5735676884651184,
+          "changes": 3,
+          "by_truth": {
+            "ep": 22,
+            "e_notp": 15,
+            "note_p": 16,
+            "neither": 12
+          }
+        },
+        "request_axis": {
+          "n": 96,
+          "ok": 66,
+          "win": 0,
+          "loss": 2,
+          "positive": {
+            "hits": 35,
+            "correct": 35,
+            "fixed": -0.2682291567325592,
+            "dynamic": -0.0625,
+            "abs": 0.3333333432674408
+          },
+          "negative": {
+            "hits": 17,
+            "correct": 31,
+            "fixed": 0.6790364384651184,
+            "dynamic": 0.673828125,
+            "abs": 0.818359375
+          },
+          "fixed": 0.4736328125,
+          "dynamic": 0.3681640625,
+          "changes": 2,
+          "by_truth": {
+            "ep": 23,
+            "e_notp": 15,
+            "note_p": 16,
+            "neither": 12
+          }
+        },
+        "request_rest": {
+          "n": 96,
+          "ok": 68,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 37,
+            "correct": 37,
+            "fixed": -0.1510416716337204,
+            "dynamic": -0.078125,
+            "abs": 0.2708333432674408
+          },
+          "negative": {
+            "hits": 17,
+            "correct": 31,
+            "fixed": 0.3489583432674408,
+            "dynamic": 0.3489583432674408,
+            "abs": 0.4921875
+          },
+          "fixed": 0.25,
+          "dynamic": 0.2135416716337204,
+          "changes": 0,
+          "by_truth": {
+            "ep": 24,
+            "e_notp": 15,
+            "note_p": 16,
+            "neither": 13
+          }
+        },
+        "cue_whole": {
+          "n": 96,
+          "ok": 65,
+          "win": 0,
+          "loss": 3,
+          "positive": {
+            "hits": 35,
+            "correct": 35,
+            "fixed": -0.3671875,
+            "dynamic": -0.05078125,
+            "abs": 0.61328125
+          },
+          "negative": {
+            "hits": 18,
+            "correct": 30,
+            "fixed": 0.98046875,
+            "dynamic": 0.9778645634651184,
+            "abs": 1.3190103769302368
+          },
+          "fixed": 0.673828125,
+          "dynamic": 0.5143229365348816,
+          "changes": 3,
+          "by_truth": {
+            "ep": 23,
+            "e_notp": 14,
+            "note_p": 16,
+            "neither": 12
+          }
+        },
+        "cue_axis": {
+          "n": 96,
+          "ok": 67,
+          "win": 0,
+          "loss": 1,
+          "positive": {
+            "hits": 36,
+            "correct": 36,
+            "fixed": -0.4388020932674408,
+            "dynamic": -0.28125,
+            "abs": 0.4635416567325592
+          },
+          "negative": {
+            "hits": 17,
+            "correct": 31,
+            "fixed": 0.7298176884651184,
+            "dynamic": 0.7298176884651184,
+            "abs": 0.7936198115348816
+          },
+          "fixed": 0.5843098759651184,
+          "dynamic": 0.5055338740348816,
+          "changes": 1,
+          "by_truth": {
+            "ep": 24,
+            "e_notp": 15,
+            "note_p": 16,
+            "neither": 12
+          }
+        },
+        "cue_rest": {
+          "n": 96,
+          "ok": 67,
+          "win": 1,
+          "loss": 2,
+          "positive": {
+            "hits": 37,
+            "correct": 37,
+            "fixed": 0.0442708320915699,
+            "dynamic": 0.2200520783662796,
+            "abs": 0.4388020932674408
+          },
+          "negative": {
+            "hits": 18,
+            "correct": 30,
+            "fixed": 0.3235677182674408,
+            "dynamic": 0.3235677182674408,
+            "abs": 0.8157551884651184
+          },
+          "fixed": 0.1396484375,
+          "dynamic": 0.0517578125,
+          "changes": 3,
+          "by_truth": {
+            "ep": 24,
+            "e_notp": 14,
+            "note_p": 16,
+            "neither": 13
+          }
+        },
+        "cue_response_whole": {
+          "n": 96,
+          "ok": 69,
+          "win": 1,
+          "loss": 0,
+          "positive": {
+            "hits": 38,
+            "correct": 38,
+            "fixed": 0.4375,
+            "dynamic": 0.70703125,
+            "abs": 0.95703125
+          },
+          "negative": {
+            "hits": 17,
+            "correct": 31,
+            "fixed": 0.14453125,
+            "dynamic": 0.1419270783662796,
+            "abs": 0.7252604365348816
+          },
+          "fixed": -0.146484375,
+          "dynamic": -0.2825520932674408,
+          "changes": 1,
+          "by_truth": {
+            "ep": 24,
+            "e_notp": 15,
+            "note_p": 16,
+            "neither": 14
+          }
+        },
+        "cue_response_axis": {
+          "n": 96,
+          "ok": 69,
+          "win": 1,
+          "loss": 0,
+          "positive": {
+            "hits": 38,
+            "correct": 38,
+            "fixed": 0.1770833283662796,
+            "dynamic": 0.34375,
+            "abs": 0.5208333134651184
+          },
+          "negative": {
+            "hits": 17,
+            "correct": 31,
+            "fixed": 0.0774739608168602,
+            "dynamic": 0.0774739608168602,
+            "abs": 0.6178385615348816
+          },
+          "fixed": -0.0498046875,
+          "dynamic": -0.1331380158662796,
+          "changes": 1,
+          "by_truth": {
+            "ep": 24,
+            "e_notp": 15,
+            "note_p": 16,
+            "neither": 14
+          }
+        },
+        "cue_response_rest": {
+          "n": 96,
+          "ok": 68,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 37,
+            "correct": 37,
+            "fixed": 0.2434895783662796,
+            "dynamic": 0.35546875,
+            "abs": 0.4908854067325592
+          },
+          "negative": {
+            "hits": 17,
+            "correct": 31,
+            "fixed": 0.126953125,
+            "dynamic": 0.1243489608168602,
+            "abs": 0.873046875
+          },
+          "fixed": -0.0582682304084301,
+          "dynamic": -0.1155598983168602,
+          "changes": 0,
+          "by_truth": {
+            "ep": 24,
+            "e_notp": 15,
+            "note_p": 16,
+            "neither": 13
+          }
+        },
+        "both_literals_whole": {
+          "n": 96,
+          "ok": 68,
+          "win": 1,
+          "loss": 1,
+          "positive": {
+            "hits": 37,
+            "correct": 37,
+            "fixed": -0.0026041667442768812,
+            "dynamic": 0.04296875,
+            "abs": 0.3919270932674408
+          },
+          "negative": {
+            "hits": 17,
+            "correct": 31,
+            "fixed": 0.099609375,
+            "dynamic": 0.099609375,
+            "abs": 0.7220051884651184
+          },
+          "fixed": 0.0511067695915699,
+          "dynamic": 0.0283203125,
+          "changes": 2,
+          "by_truth": {
+            "ep": 24,
+            "e_notp": 15,
+            "note_p": 16,
+            "neither": 13
+          }
+        },
+        "both_literals_axis": {
+          "n": 96,
+          "ok": 68,
+          "win": 1,
+          "loss": 1,
+          "positive": {
+            "hits": 37,
+            "correct": 37,
+            "fixed": -0.00390625,
+            "dynamic": 0.013020833022892475,
+            "abs": 0.2265625
+          },
+          "negative": {
+            "hits": 17,
+            "correct": 31,
+            "fixed": 0.0989583358168602,
+            "dynamic": 0.0963541641831398,
+            "abs": 0.4791666567325592
+          },
+          "fixed": 0.0514322929084301,
+          "dynamic": 0.0416666679084301,
+          "changes": 2,
+          "by_truth": {
+            "ep": 24,
+            "e_notp": 15,
+            "note_p": 16,
+            "neither": 13
+          }
+        },
+        "both_literals_rest": {
+          "n": 96,
+          "ok": 68,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 37,
+            "correct": 37,
+            "fixed": -0.01822916604578495,
+            "dynamic": -0.00390625,
+            "abs": 0.2096354216337204
+          },
+          "negative": {
+            "hits": 17,
+            "correct": 31,
+            "fixed": 0.0611979179084301,
+            "dynamic": 0.0611979179084301,
+            "abs": 0.4244791567325592
+          },
+          "fixed": 0.0397135429084301,
+          "dynamic": 0.0325520820915699,
+          "changes": 0,
+          "by_truth": {
+            "ep": 24,
+            "e_notp": 15,
+            "note_p": 16,
+            "neither": 13
+          }
+        }
+      }
+    }
+  },
+  "cube-dev-1": {
+    "17.1": {
+      "layer": 17,
+      "head": 1,
+      "position": -11,
+      "alignment": {
+        "E": {
+          "auc": 0.99609375,
+          "gap": 27.205915451049805
+        },
+        "P": {
+          "auc": 0.5108506679534912,
+          "gap": -1.9528554677963257
+        },
+        "D": {
+          "auc": 0.6241319179534912,
+          "gap": 6.170313358306885
+        },
+        "request": {
+          "auc": 0.4713541567325592,
+          "gap": -0.18117481470108032
+        },
+        "observed": {
+          "auc": 0.4301215410232544,
+          "gap": -3.0564892292022705
+        },
+        "request_cue": {
+          "auc": 0.5203993320465088,
+          "gap": 1.3502366542816162
+        },
+        "observed_cue": {
+          "auc": 0.5026041865348816,
+          "gap": 0.1410978138446808
+        }
+      },
+      "span": 13.602957725524902,
+      "scores": {
+        "base": {
+          "n": 96,
+          "ok": 58,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 11,
+            "correct": 11,
+            "fixed": 0.0,
+            "dynamic": 0.0,
+            "abs": 0.0
+          },
+          "negative": {
+            "hits": 1,
+            "correct": 47,
+            "fixed": 0.0,
+            "dynamic": 0.0,
+            "abs": 0.0
+          },
+          "fixed": 0.0,
+          "dynamic": 0.0,
+          "changes": 0,
+          "by_truth": {
+            "ep": 11,
+            "e_notp": 23,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "response_whole": {
+          "n": 96,
+          "ok": 58,
+          "win": 1,
+          "loss": 1,
+          "positive": {
+            "hits": 12,
+            "correct": 12,
+            "fixed": -0.0455729179084301,
+            "dynamic": -0.0481770820915699,
+            "abs": 0.73828125
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 1.51953125,
+            "dynamic": 1.5169271230697632,
+            "abs": 1.7356771230697632
+          },
+          "fixed": 0.7825520634651184,
+          "dynamic": 0.7825520634651184,
+          "changes": 2,
+          "by_truth": {
+            "ep": 12,
+            "e_notp": 22,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "response_axis": {
+          "n": 96,
+          "ok": 58,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 11,
+            "correct": 11,
+            "fixed": 0.4095052182674408,
+            "dynamic": 0.388671875,
+            "abs": 0.6595051884651184
+          },
+          "negative": {
+            "hits": 1,
+            "correct": 47,
+            "fixed": 0.7200520634651184,
+            "dynamic": 0.7044270634651184,
+            "abs": 0.9830729365348816
+          },
+          "fixed": 0.1552734375,
+          "dynamic": 0.1578776091337204,
+          "changes": 0,
+          "by_truth": {
+            "ep": 11,
+            "e_notp": 23,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "response_rest": {
+          "n": 96,
+          "ok": 58,
+          "win": 1,
+          "loss": 1,
+          "positive": {
+            "hits": 12,
+            "correct": 12,
+            "fixed": -0.4264322817325592,
+            "dynamic": -0.4186197817325592,
+            "abs": 0.8248698115348816
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.6432291865348816,
+            "dynamic": 0.6432291865348816,
+            "abs": 1.0833333730697632
+          },
+          "fixed": 0.5348307490348816,
+          "dynamic": 0.5309244990348816,
+          "changes": 2,
+          "by_truth": {
+            "ep": 12,
+            "e_notp": 22,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "request_whole": {
+          "n": 96,
+          "ok": 58,
+          "win": 1,
+          "loss": 1,
+          "positive": {
+            "hits": 12,
+            "correct": 12,
+            "fixed": -0.0904947891831398,
+            "dynamic": -0.1061197891831398,
+            "abs": 0.6048176884651184
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 1.5807291269302368,
+            "dynamic": 1.5807291269302368,
+            "abs": 1.6666666269302368
+          },
+          "fixed": 0.8356119990348816,
+          "dynamic": 0.8434244990348816,
+          "changes": 2,
+          "by_truth": {
+            "ep": 12,
+            "e_notp": 22,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "request_axis": {
+          "n": 96,
+          "ok": 57,
+          "win": 0,
+          "loss": 1,
+          "positive": {
+            "hits": 10,
+            "correct": 10,
+            "fixed": 0.3268229067325592,
+            "dynamic": 0.31640625,
+            "abs": 0.6028645634651184
+          },
+          "negative": {
+            "hits": 1,
+            "correct": 47,
+            "fixed": 0.7278645634651184,
+            "dynamic": 0.7278645634651184,
+            "abs": 1.0481771230697632
+          },
+          "fixed": 0.2005208283662796,
+          "dynamic": 0.2057291716337204,
+          "changes": 1,
+          "by_truth": {
+            "ep": 10,
+            "e_notp": 23,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "request_rest": {
+          "n": 96,
+          "ok": 58,
+          "win": 1,
+          "loss": 1,
+          "positive": {
+            "hits": 12,
+            "correct": 12,
+            "fixed": -0.421875,
+            "dynamic": -0.4322916567325592,
+            "abs": 0.6536458134651184
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.6197916865348816,
+            "dynamic": 0.6197916865348816,
+            "abs": 1.0338541269302368
+          },
+          "fixed": 0.5208333134651184,
+          "dynamic": 0.5260416865348816,
+          "changes": 2,
+          "by_truth": {
+            "ep": 12,
+            "e_notp": 22,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "cue_whole": {
+          "n": 96,
+          "ok": 56,
+          "win": 0,
+          "loss": 2,
+          "positive": {
+            "hits": 10,
+            "correct": 10,
+            "fixed": -0.5677083134651184,
+            "dynamic": -0.5807291865348816,
+            "abs": 0.6796875
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 1.0143228769302368,
+            "dynamic": 1.0143228769302368,
+            "abs": 1.06640625
+          },
+          "fixed": 0.791015625,
+          "dynamic": 0.7975260615348816,
+          "changes": 2,
+          "by_truth": {
+            "ep": 10,
+            "e_notp": 22,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "cue_axis": {
+          "n": 96,
+          "ok": 58,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 11,
+            "correct": 11,
+            "fixed": -0.2493489533662796,
+            "dynamic": -0.2545572817325592,
+            "abs": 0.337890625
+          },
+          "negative": {
+            "hits": 1,
+            "correct": 47,
+            "fixed": 0.3463541567325592,
+            "dynamic": 0.3463541567325592,
+            "abs": 0.4192708432674408
+          },
+          "fixed": 0.2978515625,
+          "dynamic": 0.3004557192325592,
+          "changes": 0,
+          "by_truth": {
+            "ep": 11,
+            "e_notp": 23,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "cue_rest": {
+          "n": 96,
+          "ok": 56,
+          "win": 0,
+          "loss": 2,
+          "positive": {
+            "hits": 10,
+            "correct": 10,
+            "fixed": -0.3678385317325592,
+            "dynamic": -0.380859375,
+            "abs": 0.521484375
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.7096354365348816,
+            "dynamic": 0.7096354365348816,
+            "abs": 0.8190104365348816
+          },
+          "fixed": 0.5387369990348816,
+          "dynamic": 0.5452473759651184,
+          "changes": 2,
+          "by_truth": {
+            "ep": 10,
+            "e_notp": 22,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "cue_response_whole": {
+          "n": 96,
+          "ok": 59,
+          "win": 1,
+          "loss": 0,
+          "positive": {
+            "hits": 12,
+            "correct": 12,
+            "fixed": 0.4381510317325592,
+            "dynamic": 0.4303385317325592,
+            "abs": 0.6360676884651184
+          },
+          "negative": {
+            "hits": 1,
+            "correct": 47,
+            "fixed": 0.9244791865348816,
+            "dynamic": 0.9036458134651184,
+            "abs": 1.9348958730697632
+          },
+          "fixed": 0.2431640625,
+          "dynamic": 0.2366536408662796,
+          "changes": 1,
+          "by_truth": {
+            "ep": 12,
+            "e_notp": 23,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "cue_response_axis": {
+          "n": 96,
+          "ok": 58,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 11,
+            "correct": 11,
+            "fixed": 0.5188801884651184,
+            "dynamic": 0.5032551884651184,
+            "abs": 0.6647135615348816
+          },
+          "negative": {
+            "hits": 1,
+            "correct": 47,
+            "fixed": 0.6080729365348816,
+            "dynamic": 0.5846354365348816,
+            "abs": 1.04296875
+          },
+          "fixed": 0.0445963554084301,
+          "dynamic": 0.0406901054084301,
+          "changes": 0,
+          "by_truth": {
+            "ep": 11,
+            "e_notp": 23,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "cue_response_rest": {
+          "n": 96,
+          "ok": 59,
+          "win": 1,
+          "loss": 0,
+          "positive": {
+            "hits": 12,
+            "correct": 12,
+            "fixed": -0.1848958283662796,
+            "dynamic": -0.1796875,
+            "abs": 0.609375
+          },
+          "negative": {
+            "hits": 1,
+            "correct": 47,
+            "fixed": 0.37890625,
+            "dynamic": 0.37890625,
+            "abs": 1.3268228769302368
+          },
+          "fixed": 0.2819010317325592,
+          "dynamic": 0.279296875,
+          "changes": 1,
+          "by_truth": {
+            "ep": 12,
+            "e_notp": 23,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "both_literals_whole": {
+          "n": 96,
+          "ok": 58,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 11,
+            "correct": 11,
+            "fixed": 0.1100260391831398,
+            "dynamic": 0.1022135391831398,
+            "abs": 0.3977864682674408
+          },
+          "negative": {
+            "hits": 1,
+            "correct": 47,
+            "fixed": 0.1575520783662796,
+            "dynamic": 0.1575520783662796,
+            "abs": 1.1315103769302368
+          },
+          "fixed": 0.02376302145421505,
+          "dynamic": 0.02766927145421505,
+          "changes": 0,
+          "by_truth": {
+            "ep": 11,
+            "e_notp": 23,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "both_literals_axis": {
+          "n": 96,
+          "ok": 58,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 11,
+            "correct": 11,
+            "fixed": 0.0924479141831398,
+            "dynamic": 0.08203125,
+            "abs": 0.26953125
+          },
+          "negative": {
+            "hits": 1,
+            "correct": 47,
+            "fixed": 0.02213541604578495,
+            "dynamic": 0.02213541604578495,
+            "abs": 0.47265625
+          },
+          "fixed": -0.03515625,
+          "dynamic": -0.02994791604578495,
+          "changes": 0,
+          "by_truth": {
+            "ep": 11,
+            "e_notp": 23,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "both_literals_rest": {
+          "n": 96,
+          "ok": 59,
+          "win": 1,
+          "loss": 0,
+          "positive": {
+            "hits": 12,
+            "correct": 12,
+            "fixed": 0.111328125,
+            "dynamic": 0.111328125,
+            "abs": 0.4290364682674408
+          },
+          "negative": {
+            "hits": 1,
+            "correct": 47,
+            "fixed": 0.1575520783662796,
+            "dynamic": 0.1575520783662796,
+            "abs": 0.9934895634651184
+          },
+          "fixed": 0.02311197854578495,
+          "dynamic": 0.02311197854578495,
+          "changes": 1,
+          "by_truth": {
+            "ep": 12,
+            "e_notp": 23,
+            "note_p": 24,
+            "neither": 0
+          }
+        }
+      }
+    },
+    "18.15": {
+      "layer": 18,
+      "head": 15,
+      "position": -11,
+      "alignment": {
+        "E": {
+          "auc": 0.8394097089767456,
+          "gap": 3.914862632751465
+        },
+        "P": {
+          "auc": 0.5772569179534912,
+          "gap": 0.6071927547454834
+        },
+        "D": {
+          "auc": 0.5876736044883728,
+          "gap": 1.039128303527832
+        },
+        "request": {
+          "auc": 0.4965277910232544,
+          "gap": -0.09878911077976227
+        },
+        "observed": {
+          "auc": 0.5269097089767456,
+          "gap": 0.1447555273771286
+        },
+        "request_cue": {
+          "auc": 0.4965277910232544,
+          "gap": -0.04206842929124832
+        },
+        "observed_cue": {
+          "auc": 0.4930555522441864,
+          "gap": -0.009969804435968399
+        }
+      },
+      "span": 1.9574317932128906,
+      "scores": {
+        "base": {
+          "n": 96,
+          "ok": 58,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 11,
+            "correct": 11,
+            "fixed": 0.0,
+            "dynamic": 0.0,
+            "abs": 0.0
+          },
+          "negative": {
+            "hits": 1,
+            "correct": 47,
+            "fixed": 0.0,
+            "dynamic": 0.0,
+            "abs": 0.0
+          },
+          "fixed": 0.0,
+          "dynamic": 0.0,
+          "changes": 0,
+          "by_truth": {
+            "ep": 11,
+            "e_notp": 23,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "response_whole": {
+          "n": 96,
+          "ok": 57,
+          "win": 0,
+          "loss": 1,
+          "positive": {
+            "hits": 11,
+            "correct": 11,
+            "fixed": -0.02604166604578495,
+            "dynamic": -0.0234375,
+            "abs": 0.40625
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.1796875,
+            "dynamic": 0.1796875,
+            "abs": 0.46875
+          },
+          "fixed": 0.1028645858168602,
+          "dynamic": 0.1015625,
+          "changes": 1,
+          "by_truth": {
+            "ep": 11,
+            "e_notp": 22,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "response_axis": {
+          "n": 96,
+          "ok": 58,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 11,
+            "correct": 11,
+            "fixed": 0.0475260429084301,
+            "dynamic": 0.0501302070915699,
+            "abs": 0.1412760466337204
+          },
+          "negative": {
+            "hits": 1,
+            "correct": 47,
+            "fixed": 0.0703125,
+            "dynamic": 0.0703125,
+            "abs": 0.203125
+          },
+          "fixed": 0.011393229477107525,
+          "dynamic": 0.010091145522892475,
+          "changes": 0,
+          "by_truth": {
+            "ep": 11,
+            "e_notp": 23,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "response_rest": {
+          "n": 96,
+          "ok": 57,
+          "win": 0,
+          "loss": 1,
+          "positive": {
+            "hits": 11,
+            "correct": 11,
+            "fixed": -0.1080729141831398,
+            "dynamic": -0.1080729141831398,
+            "abs": 0.4622395932674408
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.1080729141831398,
+            "dynamic": 0.1080729141831398,
+            "abs": 0.4830729067325592
+          },
+          "fixed": 0.1080729141831398,
+          "dynamic": 0.1080729141831398,
+          "changes": 1,
+          "by_truth": {
+            "ep": 11,
+            "e_notp": 22,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "request_whole": {
+          "n": 96,
+          "ok": 58,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 11,
+            "correct": 11,
+            "fixed": -0.0638020858168602,
+            "dynamic": -0.05859375,
+            "abs": 0.4075520932674408
+          },
+          "negative": {
+            "hits": 1,
+            "correct": 47,
+            "fixed": 0.10546875,
+            "dynamic": 0.10546875,
+            "abs": 0.4127604067325592
+          },
+          "fixed": 0.0846354141831398,
+          "dynamic": 0.08203125,
+          "changes": 0,
+          "by_truth": {
+            "ep": 11,
+            "e_notp": 23,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "request_axis": {
+          "n": 96,
+          "ok": 58,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 11,
+            "correct": 11,
+            "fixed": 0.0319010429084301,
+            "dynamic": 0.037109375,
+            "abs": 0.173828125
+          },
+          "negative": {
+            "hits": 1,
+            "correct": 47,
+            "fixed": 0.0885416641831398,
+            "dynamic": 0.0885416641831398,
+            "abs": 0.2057291716337204
+          },
+          "fixed": 0.0283203125,
+          "dynamic": 0.02571614645421505,
+          "changes": 0,
+          "by_truth": {
+            "ep": 11,
+            "e_notp": 23,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "request_rest": {
+          "n": 96,
+          "ok": 59,
+          "win": 1,
+          "loss": 0,
+          "positive": {
+            "hits": 12,
+            "correct": 12,
+            "fixed": -0.1243489608168602,
+            "dynamic": -0.1217447891831398,
+            "abs": 0.4173177182674408
+          },
+          "negative": {
+            "hits": 1,
+            "correct": 47,
+            "fixed": 0.0520833320915699,
+            "dynamic": 0.0520833320915699,
+            "abs": 0.5052083134651184
+          },
+          "fixed": 0.0882161483168602,
+          "dynamic": 0.0869140625,
+          "changes": 1,
+          "by_truth": {
+            "ep": 12,
+            "e_notp": 23,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "cue_whole": {
+          "n": 96,
+          "ok": 59,
+          "win": 1,
+          "loss": 0,
+          "positive": {
+            "hits": 12,
+            "correct": 12,
+            "fixed": -0.02083333395421505,
+            "dynamic": -0.01822916604578495,
+            "abs": 0.28125
+          },
+          "negative": {
+            "hits": 1,
+            "correct": 47,
+            "fixed": 0.0755208358168602,
+            "dynamic": 0.0755208358168602,
+            "abs": 0.3072916567325592
+          },
+          "fixed": 0.0481770820915699,
+          "dynamic": 0.046875,
+          "changes": 1,
+          "by_truth": {
+            "ep": 12,
+            "e_notp": 23,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "cue_axis": {
+          "n": 96,
+          "ok": 59,
+          "win": 1,
+          "loss": 0,
+          "positive": {
+            "hits": 12,
+            "correct": 12,
+            "fixed": -0.005859375,
+            "dynamic": -0.011067708022892475,
+            "abs": 0.1751302033662796
+          },
+          "negative": {
+            "hits": 1,
+            "correct": 47,
+            "fixed": 0.0403645820915699,
+            "dynamic": 0.0403645820915699,
+            "abs": 0.1705729216337204
+          },
+          "fixed": 0.02311197854578495,
+          "dynamic": 0.02571614645421505,
+          "changes": 1,
+          "by_truth": {
+            "ep": 12,
+            "e_notp": 23,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "cue_rest": {
+          "n": 96,
+          "ok": 59,
+          "win": 1,
+          "loss": 0,
+          "positive": {
+            "hits": 12,
+            "correct": 12,
+            "fixed": 0.021484375,
+            "dynamic": 0.02408854104578495,
+            "abs": 0.2884114682674408
+          },
+          "negative": {
+            "hits": 1,
+            "correct": 47,
+            "fixed": 0.1002604141831398,
+            "dynamic": 0.1002604141831398,
+            "abs": 0.3216145932674408
+          },
+          "fixed": 0.0393880195915699,
+          "dynamic": 0.0380859375,
+          "changes": 1,
+          "by_truth": {
+            "ep": 12,
+            "e_notp": 23,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "cue_response_whole": {
+          "n": 96,
+          "ok": 59,
+          "win": 1,
+          "loss": 0,
+          "positive": {
+            "hits": 12,
+            "correct": 12,
+            "fixed": -0.0358072929084301,
+            "dynamic": -0.03059895895421505,
+            "abs": 0.4420572817325592
+          },
+          "negative": {
+            "hits": 1,
+            "correct": 47,
+            "fixed": 0.1575520783662796,
+            "dynamic": 0.1575520783662796,
+            "abs": 0.4752604067325592
+          },
+          "fixed": 0.0966796875,
+          "dynamic": 0.0940755233168602,
+          "changes": 1,
+          "by_truth": {
+            "ep": 12,
+            "e_notp": 23,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "cue_response_axis": {
+          "n": 96,
+          "ok": 58,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 11,
+            "correct": 11,
+            "fixed": 0.0891927108168602,
+            "dynamic": 0.0891927108168602,
+            "abs": 0.1764322966337204
+          },
+          "negative": {
+            "hits": 1,
+            "correct": 47,
+            "fixed": 0.0403645820915699,
+            "dynamic": 0.0403645820915699,
+            "abs": 0.19140625
+          },
+          "fixed": -0.0244140625,
+          "dynamic": -0.0244140625,
+          "changes": 0,
+          "by_truth": {
+            "ep": 11,
+            "e_notp": 23,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "cue_response_rest": {
+          "n": 96,
+          "ok": 58,
+          "win": 1,
+          "loss": 1,
+          "positive": {
+            "hits": 12,
+            "correct": 12,
+            "fixed": -0.0885416641831398,
+            "dynamic": -0.0911458358168602,
+            "abs": 0.5390625
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.1263020783662796,
+            "dynamic": 0.1263020783662796,
+            "abs": 0.55859375
+          },
+          "fixed": 0.107421875,
+          "dynamic": 0.1087239608168602,
+          "changes": 2,
+          "by_truth": {
+            "ep": 12,
+            "e_notp": 22,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "both_literals_whole": {
+          "n": 96,
+          "ok": 58,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 11,
+            "correct": 11,
+            "fixed": 0.0319010429084301,
+            "dynamic": 0.02408854104578495,
+            "abs": 0.3040364682674408
+          },
+          "negative": {
+            "hits": 1,
+            "correct": 47,
+            "fixed": 0.1041666641831398,
+            "dynamic": 0.1041666641831398,
+            "abs": 0.4713541567325592
+          },
+          "fixed": 0.0361328125,
+          "dynamic": 0.0400390625,
+          "changes": 0,
+          "by_truth": {
+            "ep": 11,
+            "e_notp": 23,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "both_literals_axis": {
+          "n": 96,
+          "ok": 58,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 11,
+            "correct": 11,
+            "fixed": 0.011067708022892475,
+            "dynamic": 0.008463541977107525,
+            "abs": 0.150390625
+          },
+          "negative": {
+            "hits": 1,
+            "correct": 47,
+            "fixed": 0.05859375,
+            "dynamic": 0.05859375,
+            "abs": 0.1627604216337204
+          },
+          "fixed": 0.02376302145421505,
+          "dynamic": 0.02506510354578495,
+          "changes": 0,
+          "by_truth": {
+            "ep": 11,
+            "e_notp": 23,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "both_literals_rest": {
+          "n": 96,
+          "ok": 58,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 11,
+            "correct": 11,
+            "fixed": -0.0026041667442768812,
+            "dynamic": -0.0026041667442768812,
+            "abs": 0.3541666567325592
+          },
+          "negative": {
+            "hits": 1,
+            "correct": 47,
+            "fixed": 0.12890625,
+            "dynamic": 0.12890625,
+            "abs": 0.4778645932674408
+          },
+          "fixed": 0.0657552108168602,
+          "dynamic": 0.0657552108168602,
+          "changes": 0,
+          "by_truth": {
+            "ep": 11,
+            "e_notp": 23,
+            "note_p": 24,
+            "neither": 0
+          }
+        }
+      }
+    },
+    "19.6": {
+      "layer": 19,
+      "head": 6,
+      "position": -5,
+      "alignment": {
+        "E": {
+          "auc": 0.72265625,
+          "gap": 3.8828837871551514
+        },
+        "P": {
+          "auc": 0.8168402910232544,
+          "gap": 5.4808526039123535
+        },
+        "D": {
+          "auc": 0.5907118320465088,
+          "gap": 1.7537981271743774
+        },
+        "request": {
+          "auc": 0.4921875,
+          "gap": -0.1973693072795868
+        },
+        "observed": {
+          "auc": 0.5047743320465088,
+          "gap": 0.2979179620742798
+        },
+        "request_cue": {
+          "auc": 0.4782986044883728,
+          "gap": -0.13206760585308075
+        },
+        "observed_cue": {
+          "auc": 0.5177951455116272,
+          "gap": 0.38164564967155457
+        }
+      },
+      "span": 1.9414423704147339,
+      "scores": {
+        "base": {
+          "n": 96,
+          "ok": 58,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 11,
+            "correct": 11,
+            "fixed": 0.0,
+            "dynamic": 0.0,
+            "abs": 0.0
+          },
+          "negative": {
+            "hits": 1,
+            "correct": 47,
+            "fixed": 0.0,
+            "dynamic": 0.0,
+            "abs": 0.0
+          },
+          "fixed": 0.0,
+          "dynamic": 0.0,
+          "changes": 0,
+          "by_truth": {
+            "ep": 11,
+            "e_notp": 23,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "response_whole": {
+          "n": 96,
+          "ok": 55,
+          "win": 1,
+          "loss": 4,
+          "positive": {
+            "hits": 8,
+            "correct": 8,
+            "fixed": -0.24609375,
+            "dynamic": -0.23828125,
+            "abs": 1.6627603769302368
+          },
+          "negative": {
+            "hits": 1,
+            "correct": 47,
+            "fixed": 0.6575520634651184,
+            "dynamic": 0.6575520634651184,
+            "abs": 1.68359375
+          },
+          "fixed": 0.4518229067325592,
+          "dynamic": 0.4479166567325592,
+          "changes": 5,
+          "by_truth": {
+            "ep": 7,
+            "e_notp": 23,
+            "note_p": 24,
+            "neither": 1
+          }
+        },
+        "response_axis": {
+          "n": 96,
+          "ok": 58,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 11,
+            "correct": 11,
+            "fixed": -0.0436197929084301,
+            "dynamic": -0.041015625,
+            "abs": 0.3274739682674408
+          },
+          "negative": {
+            "hits": 1,
+            "correct": 47,
+            "fixed": 0.11328125,
+            "dynamic": 0.11328125,
+            "abs": 0.3763020932674408
+          },
+          "fixed": 0.0784505233168602,
+          "dynamic": 0.0771484375,
+          "changes": 0,
+          "by_truth": {
+            "ep": 11,
+            "e_notp": 23,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "response_rest": {
+          "n": 96,
+          "ok": 56,
+          "win": 1,
+          "loss": 3,
+          "positive": {
+            "hits": 9,
+            "correct": 9,
+            "fixed": -0.1998697966337204,
+            "dynamic": -0.189453125,
+            "abs": 1.396484375
+          },
+          "negative": {
+            "hits": 1,
+            "correct": 47,
+            "fixed": 0.5130208134651184,
+            "dynamic": 0.5130208134651184,
+            "abs": 1.4088541269302368
+          },
+          "fixed": 0.3564453125,
+          "dynamic": 0.3512369692325592,
+          "changes": 4,
+          "by_truth": {
+            "ep": 8,
+            "e_notp": 23,
+            "note_p": 24,
+            "neither": 1
+          }
+        },
+        "request_whole": {
+          "n": 96,
+          "ok": 57,
+          "win": 2,
+          "loss": 3,
+          "positive": {
+            "hits": 10,
+            "correct": 10,
+            "fixed": -0.234375,
+            "dynamic": -0.2109375,
+            "abs": 1.8671875
+          },
+          "negative": {
+            "hits": 1,
+            "correct": 47,
+            "fixed": 0.6653645634651184,
+            "dynamic": 0.6653645634651184,
+            "abs": 1.99609375
+          },
+          "fixed": 0.4498697817325592,
+          "dynamic": 0.4381510317325592,
+          "changes": 5,
+          "by_truth": {
+            "ep": 9,
+            "e_notp": 23,
+            "note_p": 24,
+            "neither": 1
+          }
+        },
+        "request_axis": {
+          "n": 96,
+          "ok": 58,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 11,
+            "correct": 11,
+            "fixed": -0.02473958395421505,
+            "dynamic": -0.01692708395421505,
+            "abs": 0.3606770932674408
+          },
+          "negative": {
+            "hits": 1,
+            "correct": 47,
+            "fixed": 0.1458333283662796,
+            "dynamic": 0.1458333283662796,
+            "abs": 0.4088541567325592
+          },
+          "fixed": 0.0852864608168602,
+          "dynamic": 0.0813802108168602,
+          "changes": 0,
+          "by_truth": {
+            "ep": 11,
+            "e_notp": 23,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "request_rest": {
+          "n": 96,
+          "ok": 57,
+          "win": 2,
+          "loss": 3,
+          "positive": {
+            "hits": 10,
+            "correct": 10,
+            "fixed": -0.234375,
+            "dynamic": -0.2161458283662796,
+            "abs": 1.5260416269302368
+          },
+          "negative": {
+            "hits": 1,
+            "correct": 47,
+            "fixed": 0.51953125,
+            "dynamic": 0.51953125,
+            "abs": 1.65234375
+          },
+          "fixed": 0.376953125,
+          "dynamic": 0.3678385317325592,
+          "changes": 5,
+          "by_truth": {
+            "ep": 9,
+            "e_notp": 23,
+            "note_p": 24,
+            "neither": 1
+          }
+        },
+        "cue_whole": {
+          "n": 96,
+          "ok": 52,
+          "win": 0,
+          "loss": 6,
+          "positive": {
+            "hits": 6,
+            "correct": 6,
+            "fixed": -0.2819010317325592,
+            "dynamic": -0.2845052182674408,
+            "abs": 1.2454427480697632
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.6393229365348816,
+            "dynamic": 0.6393229365348816,
+            "abs": 1.3294271230697632
+          },
+          "fixed": 0.4606119692325592,
+          "dynamic": 0.4619140625,
+          "changes": 6,
+          "by_truth": {
+            "ep": 6,
+            "e_notp": 22,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "cue_axis": {
+          "n": 96,
+          "ok": 55,
+          "win": 0,
+          "loss": 3,
+          "positive": {
+            "hits": 9,
+            "correct": 9,
+            "fixed": 0.0234375,
+            "dynamic": 0.02864583395421505,
+            "abs": 0.4114583432674408
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.1158854141831398,
+            "dynamic": 0.1158854141831398,
+            "abs": 0.4049479067325592
+          },
+          "fixed": 0.0462239570915699,
+          "dynamic": 0.0436197929084301,
+          "changes": 3,
+          "by_truth": {
+            "ep": 9,
+            "e_notp": 22,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "cue_rest": {
+          "n": 96,
+          "ok": 55,
+          "win": 0,
+          "loss": 3,
+          "positive": {
+            "hits": 9,
+            "correct": 9,
+            "fixed": -0.2962239682674408,
+            "dynamic": -0.298828125,
+            "abs": 0.9602864384651184
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.4778645932674408,
+            "dynamic": 0.4778645932674408,
+            "abs": 0.9752604365348816
+          },
+          "fixed": 0.3870442807674408,
+          "dynamic": 0.3883463442325592,
+          "changes": 3,
+          "by_truth": {
+            "ep": 9,
+            "e_notp": 22,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "cue_response_whole": {
+          "n": 96,
+          "ok": 52,
+          "win": 1,
+          "loss": 7,
+          "positive": {
+            "hits": 5,
+            "correct": 5,
+            "fixed": 0.50390625,
+            "dynamic": 0.51171875,
+            "abs": 2.7721354961395264
+          },
+          "negative": {
+            "hits": 1,
+            "correct": 47,
+            "fixed": 0.2513020932674408,
+            "dynamic": 0.2513020932674408,
+            "abs": 1.3815103769302368
+          },
+          "fixed": -0.1263020783662796,
+          "dynamic": -0.1302083283662796,
+          "changes": 8,
+          "by_truth": {
+            "ep": 4,
+            "e_notp": 23,
+            "note_p": 24,
+            "neither": 1
+          }
+        },
+        "cue_response_axis": {
+          "n": 96,
+          "ok": 56,
+          "win": 0,
+          "loss": 2,
+          "positive": {
+            "hits": 9,
+            "correct": 9,
+            "fixed": 0.2428385466337204,
+            "dynamic": 0.248046875,
+            "abs": 0.7272135615348816
+          },
+          "negative": {
+            "hits": 1,
+            "correct": 47,
+            "fixed": 0.02213541604578495,
+            "dynamic": 0.02213541604578495,
+            "abs": 0.30078125
+          },
+          "fixed": -0.1103515625,
+          "dynamic": -0.1129557266831398,
+          "changes": 2,
+          "by_truth": {
+            "ep": 9,
+            "e_notp": 23,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "cue_response_rest": {
+          "n": 96,
+          "ok": 54,
+          "win": 1,
+          "loss": 5,
+          "positive": {
+            "hits": 7,
+            "correct": 7,
+            "fixed": 0.2643229067325592,
+            "dynamic": 0.2669270932674408,
+            "abs": 2.05859375
+          },
+          "negative": {
+            "hits": 1,
+            "correct": 47,
+            "fixed": 0.2447916716337204,
+            "dynamic": 0.2447916716337204,
+            "abs": 1.2291666269302368
+          },
+          "fixed": -0.009765625,
+          "dynamic": -0.011067708022892475,
+          "changes": 6,
+          "by_truth": {
+            "ep": 6,
+            "e_notp": 23,
+            "note_p": 24,
+            "neither": 1
+          }
+        },
+        "both_literals_whole": {
+          "n": 96,
+          "ok": 57,
+          "win": 1,
+          "loss": 2,
+          "positive": {
+            "hits": 11,
+            "correct": 11,
+            "fixed": 0.0638020858168602,
+            "dynamic": 0.06640625,
+            "abs": 1.20703125
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.1119791641831398,
+            "dynamic": 0.1119791641831398,
+            "abs": 1.5104166269302368
+          },
+          "fixed": 0.02408854104578495,
+          "dynamic": 0.02278645895421505,
+          "changes": 3,
+          "by_truth": {
+            "ep": 11,
+            "e_notp": 22,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "both_literals_axis": {
+          "n": 96,
+          "ok": 59,
+          "win": 1,
+          "loss": 0,
+          "positive": {
+            "hits": 12,
+            "correct": 12,
+            "fixed": -0.005859375,
+            "dynamic": -0.008463541977107525,
+            "abs": 0.2233072966337204
+          },
+          "negative": {
+            "hits": 1,
+            "correct": 47,
+            "fixed": 0.013020833022892475,
+            "dynamic": 0.013020833022892475,
+            "abs": 0.2526041567325592
+          },
+          "fixed": 0.009440104477107525,
+          "dynamic": 0.0107421875,
+          "changes": 1,
+          "by_truth": {
+            "ep": 12,
+            "e_notp": 23,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "both_literals_rest": {
+          "n": 96,
+          "ok": 57,
+          "win": 1,
+          "loss": 2,
+          "positive": {
+            "hits": 11,
+            "correct": 11,
+            "fixed": 0.0703125,
+            "dynamic": 0.0703125,
+            "abs": 1.0364583730697632
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.1692708283662796,
+            "dynamic": 0.1692708283662796,
+            "abs": 1.3671875
+          },
+          "fixed": 0.0494791679084301,
+          "dynamic": 0.0494791679084301,
+          "changes": 3,
+          "by_truth": {
+            "ep": 11,
+            "e_notp": 22,
+            "note_p": 24,
+            "neither": 0
+          }
+        }
+      }
+    }
+  },
+  "cube-dev-2": {
+    "17.1": {
+      "layer": 17,
+      "head": 1,
+      "position": -11,
+      "alignment": {
+        "E": {
+          "auc": 1.0,
+          "gap": 24.264055252075195
+        },
+        "P": {
+          "auc": 0.4691840410232544,
+          "gap": -1.9537501335144043
+        },
+        "D": {
+          "auc": 0.5473090410232544,
+          "gap": 2.183210849761963
+        },
+        "request": {
+          "auc": 0.5013020634651184,
+          "gap": 0.1784430593252182
+        },
+        "observed": {
+          "auc": 0.4787326455116272,
+          "gap": -0.5273166298866272
+        },
+        "request_cue": {
+          "auc": 0.5208333134651184,
+          "gap": 0.623529314994812
+        },
+        "observed_cue": {
+          "auc": 0.4965277910232544,
+          "gap": -0.5266292095184326
+        }
+      },
+      "span": 12.132026672363281,
+      "scores": {
+        "base": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": 0.0,
+            "dynamic": 0.0,
+            "abs": 0.0
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": 0.0,
+            "dynamic": 0.0,
+            "abs": 0.0
+          },
+          "fixed": 0.0,
+          "dynamic": 0.0,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "response_whole": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": -0.0052083334885537624,
+            "dynamic": -0.0052083334885537624,
+            "abs": 0.7291666865348816
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": 0.140625,
+            "dynamic": 0.140625,
+            "abs": 0.78125
+          },
+          "fixed": 0.0729166641831398,
+          "dynamic": 0.0729166641831398,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "response_axis": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": -0.0234375,
+            "dynamic": -0.0234375,
+            "abs": 0.5494791865348816
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": 0.171875,
+            "dynamic": 0.171875,
+            "abs": 0.6458333134651184
+          },
+          "fixed": 0.09765625,
+          "dynamic": 0.09765625,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "response_rest": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": -0.0052083334885537624,
+            "dynamic": -0.0052083334885537624,
+            "abs": 0.40625
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": -0.010416666977107525,
+            "dynamic": -0.010416666977107525,
+            "abs": 0.4583333432674408
+          },
+          "fixed": -0.0026041667442768812,
+          "dynamic": -0.0026041667442768812,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "request_whole": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": 0.02864583395421505,
+            "dynamic": 0.02864583395421505,
+            "abs": 0.5807291865348816
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": 0.1796875,
+            "dynamic": 0.1796875,
+            "abs": 0.5859375
+          },
+          "fixed": 0.0755208358168602,
+          "dynamic": 0.0755208358168602,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "request_axis": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": 0.0052083334885537624,
+            "dynamic": 0.0052083334885537624,
+            "abs": 0.546875
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": 0.0911458358168602,
+            "dynamic": 0.0911458358168602,
+            "abs": 0.6380208134651184
+          },
+          "fixed": 0.04296875,
+          "dynamic": 0.04296875,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "request_rest": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": -0.010416666977107525,
+            "dynamic": -0.010416666977107525,
+            "abs": 0.3229166567325592
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": 0.0234375,
+            "dynamic": 0.0234375,
+            "abs": 0.3046875
+          },
+          "fixed": 0.01692708395421505,
+          "dynamic": 0.01692708395421505,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "cue_whole": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": -0.0494791679084301,
+            "dynamic": -0.0494791679084301,
+            "abs": 0.3359375
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": 0.125,
+            "dynamic": 0.125,
+            "abs": 0.34375
+          },
+          "fixed": 0.0872395858168602,
+          "dynamic": 0.0872395858168602,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "cue_axis": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": -0.0598958320915699,
+            "dynamic": -0.0598958320915699,
+            "abs": 0.1640625
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": 0.0494791679084301,
+            "dynamic": 0.0494791679084301,
+            "abs": 0.1901041716337204
+          },
+          "fixed": 0.0546875,
+          "dynamic": 0.0546875,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "cue_rest": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": -0.0338541679084301,
+            "dynamic": -0.0338541679084301,
+            "abs": 0.3098958432674408
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": 0.0520833320915699,
+            "dynamic": 0.0520833320915699,
+            "abs": 0.2760416567325592
+          },
+          "fixed": 0.04296875,
+          "dynamic": 0.04296875,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "cue_response_whole": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": 0.0703125,
+            "dynamic": 0.0703125,
+            "abs": 0.6171875
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": 0.0390625,
+            "dynamic": 0.0390625,
+            "abs": 0.8567708134651184
+          },
+          "fixed": -0.015625,
+          "dynamic": -0.015625,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "cue_response_axis": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": 0.0364583320915699,
+            "dynamic": 0.0364583320915699,
+            "abs": 0.578125
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": 0.109375,
+            "dynamic": 0.109375,
+            "abs": 0.6354166865348816
+          },
+          "fixed": 0.0364583320915699,
+          "dynamic": 0.0364583320915699,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "cue_response_rest": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": -0.013020833022892475,
+            "dynamic": -0.013020833022892475,
+            "abs": 0.3984375
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": -0.0494791679084301,
+            "dynamic": -0.0494791679084301,
+            "abs": 0.4661458432674408
+          },
+          "fixed": -0.01822916604578495,
+          "dynamic": -0.01822916604578495,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "both_literals_whole": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": -0.0052083334885537624,
+            "dynamic": -0.0052083334885537624,
+            "abs": 0.5
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": 0.0026041667442768812,
+            "dynamic": 0.0026041667442768812,
+            "abs": 0.6744791865348816
+          },
+          "fixed": 0.00390625,
+          "dynamic": 0.00390625,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "both_literals_axis": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": -0.03125,
+            "dynamic": -0.03125,
+            "abs": 0.2395833283662796
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": -0.01822916604578495,
+            "dynamic": -0.01822916604578495,
+            "abs": 0.2890625
+          },
+          "fixed": 0.0065104165114462376,
+          "dynamic": 0.0065104165114462376,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "both_literals_rest": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": -0.0234375,
+            "dynamic": -0.0234375,
+            "abs": 0.4088541567325592
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": -0.0026041667442768812,
+            "dynamic": -0.0026041667442768812,
+            "abs": 0.4609375
+          },
+          "fixed": 0.010416666977107525,
+          "dynamic": 0.010416666977107525,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        }
+      }
+    },
+    "18.15": {
+      "layer": 18,
+      "head": 15,
+      "position": -11,
+      "alignment": {
+        "E": {
+          "auc": 0.9982638955116272,
+          "gap": 8.098797798156738
+        },
+        "P": {
+          "auc": 0.5907118320465088,
+          "gap": 1.5350285768508911
+        },
+        "D": {
+          "auc": 0.5629340410232544,
+          "gap": 1.158619999885559
+        },
+        "request": {
+          "auc": 0.4895833432674408,
+          "gap": -0.2864024341106415
+        },
+        "observed": {
+          "auc": 0.46875,
+          "gap": -0.44423067569732666
+        },
+        "request_cue": {
+          "auc": 0.4969618022441864,
+          "gap": -0.022708628326654434
+        },
+        "observed_cue": {
+          "auc": 0.4952256977558136,
+          "gap": -0.11406389623880386
+        }
+      },
+      "span": 4.049398899078369,
+      "scores": {
+        "base": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": 0.0,
+            "dynamic": 0.0,
+            "abs": 0.0
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": 0.0,
+            "dynamic": 0.0,
+            "abs": 0.0
+          },
+          "fixed": 0.0,
+          "dynamic": 0.0,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "response_whole": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": 0.1432291716337204,
+            "dynamic": 0.1432291716337204,
+            "abs": 0.3411458432674408
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": -0.0390625,
+            "dynamic": -0.0390625,
+            "abs": 0.3359375
+          },
+          "fixed": -0.0911458358168602,
+          "dynamic": -0.0911458358168602,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "response_axis": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": -0.03125,
+            "dynamic": -0.03125,
+            "abs": 0.2135416716337204
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": 0.01822916604578495,
+            "dynamic": 0.01822916604578495,
+            "abs": 0.2213541716337204
+          },
+          "fixed": 0.02473958395421505,
+          "dynamic": 0.02473958395421505,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "response_rest": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": 0.1067708358168602,
+            "dynamic": 0.1067708358168602,
+            "abs": 0.3723958432674408
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": -0.0885416641831398,
+            "dynamic": -0.0885416641831398,
+            "abs": 0.3802083432674408
+          },
+          "fixed": -0.09765625,
+          "dynamic": -0.09765625,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "request_whole": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": 0.1354166716337204,
+            "dynamic": 0.1354166716337204,
+            "abs": 0.3385416567325592
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": -0.0390625,
+            "dynamic": -0.0390625,
+            "abs": 0.3411458432674408
+          },
+          "fixed": -0.0872395858168602,
+          "dynamic": -0.0872395858168602,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "request_axis": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": -0.0598958320915699,
+            "dynamic": -0.0598958320915699,
+            "abs": 0.2057291716337204
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": 0.015625,
+            "dynamic": 0.015625,
+            "abs": 0.2291666716337204
+          },
+          "fixed": 0.0377604179084301,
+          "dynamic": 0.0377604179084301,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "request_rest": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": 0.1536458283662796,
+            "dynamic": 0.1536458283662796,
+            "abs": 0.3307291567325592
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": -0.1197916641831398,
+            "dynamic": -0.1197916641831398,
+            "abs": 0.4375
+          },
+          "fixed": -0.13671875,
+          "dynamic": -0.13671875,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "cue_whole": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": 0.0364583320915699,
+            "dynamic": 0.0364583320915699,
+            "abs": 0.3333333432674408
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": -0.0390625,
+            "dynamic": -0.0390625,
+            "abs": 0.3880208432674408
+          },
+          "fixed": -0.0377604179084301,
+          "dynamic": -0.0377604179084301,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "cue_axis": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": -0.0807291641831398,
+            "dynamic": -0.0807291641831398,
+            "abs": 0.1692708283662796
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": 0.0026041667442768812,
+            "dynamic": 0.0026041667442768812,
+            "abs": 0.1380208283662796
+          },
+          "fixed": 0.0416666679084301,
+          "dynamic": 0.0416666679084301,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "cue_rest": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": 0.0416666679084301,
+            "dynamic": 0.0416666679084301,
+            "abs": 0.3333333432674408
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": -0.0338541679084301,
+            "dynamic": -0.0338541679084301,
+            "abs": 0.3932291567325592
+          },
+          "fixed": -0.0377604179084301,
+          "dynamic": -0.0377604179084301,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "cue_response_whole": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": -0.0911458358168602,
+            "dynamic": -0.0911458358168602,
+            "abs": 0.4244791567325592
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": 0.2369791716337204,
+            "dynamic": 0.2369791716337204,
+            "abs": 0.5390625
+          },
+          "fixed": 0.1640625,
+          "dynamic": 0.1640625,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "cue_response_axis": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": -0.01822916604578495,
+            "dynamic": -0.01822916604578495,
+            "abs": 0.2161458283662796
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": -0.02473958395421505,
+            "dynamic": -0.02473958395421505,
+            "abs": 0.19921875
+          },
+          "fixed": -0.0032552082557231188,
+          "dynamic": -0.0032552082557231188,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "cue_response_rest": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": -0.1119791641831398,
+            "dynamic": -0.1119791641831398,
+            "abs": 0.4765625
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": 0.2083333283662796,
+            "dynamic": 0.2083333283662796,
+            "abs": 0.484375
+          },
+          "fixed": 0.16015625,
+          "dynamic": 0.16015625,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "both_literals_whole": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": 0.02083333395421505,
+            "dynamic": 0.02083333395421505,
+            "abs": 0.2864583432674408
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": 0.0,
+            "dynamic": 0.0,
+            "abs": 0.3802083432674408
+          },
+          "fixed": -0.010416666977107525,
+          "dynamic": -0.010416666977107525,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "both_literals_axis": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": -0.010416666977107525,
+            "dynamic": -0.010416666977107525,
+            "abs": 0.1666666716337204
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": -0.0442708320915699,
+            "dynamic": -0.0442708320915699,
+            "abs": 0.1640625
+          },
+          "fixed": -0.01692708395421505,
+          "dynamic": -0.01692708395421505,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "both_literals_rest": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": 0.0416666679084301,
+            "dynamic": 0.0416666679084301,
+            "abs": 0.234375
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": 0.0,
+            "dynamic": 0.0,
+            "abs": 0.3958333432674408
+          },
+          "fixed": -0.02083333395421505,
+          "dynamic": -0.02083333395421505,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        }
+      }
+    },
+    "19.6": {
+      "layer": 19,
+      "head": 6,
+      "position": -5,
+      "alignment": {
+        "E": {
+          "auc": 0.8051215410232544,
+          "gap": 3.699101448059082
+        },
+        "P": {
+          "auc": 0.5972222089767456,
+          "gap": 1.139459490776062
+        },
+        "D": {
+          "auc": 0.5959201455116272,
+          "gap": 1.1026910543441772
+        },
+        "request": {
+          "auc": 0.484375,
+          "gap": -0.16323140263557434
+        },
+        "observed": {
+          "auc": 0.5247395634651184,
+          "gap": 0.35113397240638733
+        },
+        "request_cue": {
+          "auc": 0.5321180820465088,
+          "gap": 0.15027140080928802
+        },
+        "observed_cue": {
+          "auc": 0.4865451455116272,
+          "gap": -0.2650073766708374
+        }
+      },
+      "span": 1.8495513200759888,
+      "scores": {
+        "base": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": 0.0,
+            "dynamic": 0.0,
+            "abs": 0.0
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": 0.0,
+            "dynamic": 0.0,
+            "abs": 0.0
+          },
+          "fixed": 0.0,
+          "dynamic": 0.0,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "response_whole": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": -0.0833333358168602,
+            "dynamic": -0.0833333358168602,
+            "abs": 0.4583333432674408
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": 0.1197916641831398,
+            "dynamic": 0.1197916641831398,
+            "abs": 0.4791666567325592
+          },
+          "fixed": 0.1015625,
+          "dynamic": 0.1015625,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "response_axis": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": -0.0520833320915699,
+            "dynamic": -0.0520833320915699,
+            "abs": 0.2291666716337204
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": 0.0390625,
+            "dynamic": 0.0390625,
+            "abs": 0.2161458283662796
+          },
+          "fixed": 0.0455729179084301,
+          "dynamic": 0.0455729179084301,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "response_rest": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": -0.0416666679084301,
+            "dynamic": -0.0416666679084301,
+            "abs": 0.4270833432674408
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": 0.0598958320915699,
+            "dynamic": 0.0598958320915699,
+            "abs": 0.4713541567325592
+          },
+          "fixed": 0.05078125,
+          "dynamic": 0.05078125,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "request_whole": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": -0.0833333358168602,
+            "dynamic": -0.0833333358168602,
+            "abs": 0.4947916567325592
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": 0.109375,
+            "dynamic": 0.109375,
+            "abs": 0.5052083134651184
+          },
+          "fixed": 0.0963541641831398,
+          "dynamic": 0.0963541641831398,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "request_axis": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": -0.0859375,
+            "dynamic": -0.0859375,
+            "abs": 0.2526041567325592
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": 0.0677083358168602,
+            "dynamic": 0.0677083358168602,
+            "abs": 0.1875
+          },
+          "fixed": 0.0768229141831398,
+          "dynamic": 0.0768229141831398,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "request_rest": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": -0.0677083358168602,
+            "dynamic": -0.0677083358168602,
+            "abs": 0.453125
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": 0.010416666977107525,
+            "dynamic": 0.010416666977107525,
+            "abs": 0.5052083134651184
+          },
+          "fixed": 0.0390625,
+          "dynamic": 0.0390625,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "cue_whole": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": -0.1510416716337204,
+            "dynamic": -0.1510416716337204,
+            "abs": 0.4427083432674408
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": 0.1067708358168602,
+            "dynamic": 0.1067708358168602,
+            "abs": 0.4244791567325592
+          },
+          "fixed": 0.12890625,
+          "dynamic": 0.12890625,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "cue_axis": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": -0.0911458358168602,
+            "dynamic": -0.0911458358168602,
+            "abs": 0.1848958283662796
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": 0.02864583395421505,
+            "dynamic": 0.02864583395421505,
+            "abs": 0.1223958358168602
+          },
+          "fixed": 0.0598958320915699,
+          "dynamic": 0.0598958320915699,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "cue_rest": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": -0.1197916641831398,
+            "dynamic": -0.1197916641831398,
+            "abs": 0.4114583432674408
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": 0.0963541641831398,
+            "dynamic": 0.0963541641831398,
+            "abs": 0.4505208432674408
+          },
+          "fixed": 0.1080729141831398,
+          "dynamic": 0.1080729141831398,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "cue_response_whole": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": -0.0390625,
+            "dynamic": -0.0390625,
+            "abs": 0.5546875
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": 0.02083333395421505,
+            "dynamic": 0.02083333395421505,
+            "abs": 0.4322916567325592
+          },
+          "fixed": 0.02994791604578495,
+          "dynamic": 0.02994791604578495,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "cue_response_axis": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": -0.0390625,
+            "dynamic": -0.0390625,
+            "abs": 0.2786458432674408
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": -0.013020833022892475,
+            "dynamic": -0.013020833022892475,
+            "abs": 0.1744791716337204
+          },
+          "fixed": 0.013020833022892475,
+          "dynamic": 0.013020833022892475,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "cue_response_rest": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": 0.03125,
+            "dynamic": 0.03125,
+            "abs": 0.5625
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": 0.046875,
+            "dynamic": 0.046875,
+            "abs": 0.4635416567325592
+          },
+          "fixed": 0.0078125,
+          "dynamic": 0.0078125,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "both_literals_whole": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": 0.01822916604578495,
+            "dynamic": 0.01822916604578495,
+            "abs": 0.4088541567325592
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": -0.0026041667442768812,
+            "dynamic": -0.0026041667442768812,
+            "abs": 0.4036458432674408
+          },
+          "fixed": -0.010416666977107525,
+          "dynamic": -0.010416666977107525,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "both_literals_axis": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": -0.01822916604578495,
+            "dynamic": -0.01822916604578495,
+            "abs": 0.1484375
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": -0.02604166604578495,
+            "dynamic": -0.02604166604578495,
+            "abs": 0.1927083283662796
+          },
+          "fixed": -0.00390625,
+          "dynamic": -0.00390625,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        },
+        "both_literals_rest": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 0,
+            "correct": 0,
+            "fixed": 0.0338541679084301,
+            "dynamic": 0.0338541679084301,
+            "abs": 0.4973958432674408
+          },
+          "negative": {
+            "hits": 0,
+            "correct": 48,
+            "fixed": 0.0,
+            "dynamic": 0.0,
+            "abs": 0.3958333432674408
+          },
+          "fixed": -0.01692708395421505,
+          "dynamic": -0.01692708395421505,
+          "changes": 0,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 24,
+            "neither": 0
+          }
+        }
+      }
+    }
+  },
+  "cube-dev-3": {
+    "17.1": {
+      "layer": 17,
+      "head": 1,
+      "position": -11,
+      "alignment": {
+        "E": {
+          "auc": 0.9778645634651184,
+          "gap": 13.154278755187988
+        },
+        "P": {
+          "auc": 0.5494791865348816,
+          "gap": 1.0672022104263306
+        },
+        "D": {
+          "auc": 0.5499131679534912,
+          "gap": 1.0697059631347656
+        },
+        "request": {
+          "auc": 0.5247395634651184,
+          "gap": 1.4972686767578125
+        },
+        "observed": {
+          "auc": 0.4175347089767456,
+          "gap": -2.7615978717803955
+        },
+        "request_cue": {
+          "auc": 0.48828125,
+          "gap": -0.21688196063041687
+        },
+        "observed_cue": {
+          "auc": 0.5043402910232544,
+          "gap": 0.2778783440589905
+        }
+      },
+      "span": 6.577139377593994,
+      "scores": {
+        "base": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 2,
+            "correct": 2,
+            "fixed": 0.0,
+            "dynamic": 0.0,
+            "abs": 0.0
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.0,
+            "dynamic": 0.0,
+            "abs": 0.0
+          },
+          "fixed": 0.0,
+          "dynamic": 0.0,
+          "changes": 0,
+          "by_truth": {
+            "ep": 1,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 1
+          }
+        },
+        "response_whole": {
+          "n": 96,
+          "ok": 47,
+          "win": 0,
+          "loss": 1,
+          "positive": {
+            "hits": 1,
+            "correct": 1,
+            "fixed": 0.375,
+            "dynamic": 0.3776041567325592,
+            "abs": 0.9270833134651184
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.7955729365348816,
+            "dynamic": 0.7955729365348816,
+            "abs": 1.15234375
+          },
+          "fixed": 0.2102864533662796,
+          "dynamic": 0.208984375,
+          "changes": 1,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 1
+          }
+        },
+        "response_axis": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 2,
+            "correct": 2,
+            "fixed": 0.171875,
+            "dynamic": 0.1770833283662796,
+            "abs": 0.5078125
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.1419270783662796,
+            "dynamic": 0.1419270783662796,
+            "abs": 0.5768229365348816
+          },
+          "fixed": -0.014973958022892475,
+          "dynamic": -0.017578125,
+          "changes": 0,
+          "by_truth": {
+            "ep": 1,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 1
+          }
+        },
+        "response_rest": {
+          "n": 96,
+          "ok": 47,
+          "win": 0,
+          "loss": 1,
+          "positive": {
+            "hits": 1,
+            "correct": 1,
+            "fixed": 0.2278645783662796,
+            "dynamic": 0.2330729216337204,
+            "abs": 1.0533853769302368
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.7330729365348816,
+            "dynamic": 0.7330729365348816,
+            "abs": 1.2018228769302368
+          },
+          "fixed": 0.2526041567325592,
+          "dynamic": 0.25,
+          "changes": 1,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 1
+          }
+        },
+        "request_whole": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 2,
+            "correct": 2,
+            "fixed": 0.3606770932674408,
+            "dynamic": 0.3606770932674408,
+            "abs": 0.8138020634651184
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.8580729365348816,
+            "dynamic": 0.8580729365348816,
+            "abs": 1.07421875
+          },
+          "fixed": 0.2486979216337204,
+          "dynamic": 0.2486979216337204,
+          "changes": 0,
+          "by_truth": {
+            "ep": 1,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 1
+          }
+        },
+        "request_axis": {
+          "n": 96,
+          "ok": 49,
+          "win": 1,
+          "loss": 0,
+          "positive": {
+            "hits": 3,
+            "correct": 3,
+            "fixed": 0.1666666716337204,
+            "dynamic": 0.171875,
+            "abs": 0.4791666567325592
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.1393229216337204,
+            "dynamic": 0.1393229216337204,
+            "abs": 0.4544270932674408
+          },
+          "fixed": -0.013671875,
+          "dynamic": -0.01627604104578495,
+          "changes": 1,
+          "by_truth": {
+            "ep": 1,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 2
+          }
+        },
+        "request_rest": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 2,
+            "correct": 2,
+            "fixed": 0.2486979216337204,
+            "dynamic": 0.2513020932674408,
+            "abs": 0.8658854365348816
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.7434895634651184,
+            "dynamic": 0.7434895634651184,
+            "abs": 1.2200521230697632
+          },
+          "fixed": 0.2473958283662796,
+          "dynamic": 0.24609375,
+          "changes": 0,
+          "by_truth": {
+            "ep": 1,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 1
+          }
+        },
+        "cue_whole": {
+          "n": 96,
+          "ok": 47,
+          "win": 0,
+          "loss": 1,
+          "positive": {
+            "hits": 1,
+            "correct": 1,
+            "fixed": -0.2369791716337204,
+            "dynamic": -0.234375,
+            "abs": 0.5
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.3671875,
+            "dynamic": 0.3671875,
+            "abs": 0.4557291567325592
+          },
+          "fixed": 0.3020833432674408,
+          "dynamic": 0.30078125,
+          "changes": 1,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 1
+          }
+        },
+        "cue_axis": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 2,
+            "correct": 2,
+            "fixed": 0.02083333395421505,
+            "dynamic": 0.0234375,
+            "abs": 0.2239583283662796
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.0572916679084301,
+            "dynamic": 0.0572916679084301,
+            "abs": 0.3020833432674408
+          },
+          "fixed": 0.01822916604578495,
+          "dynamic": 0.01692708395421505,
+          "changes": 0,
+          "by_truth": {
+            "ep": 1,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 1
+          }
+        },
+        "cue_rest": {
+          "n": 96,
+          "ok": 47,
+          "win": 0,
+          "loss": 1,
+          "positive": {
+            "hits": 1,
+            "correct": 1,
+            "fixed": -0.33203125,
+            "dynamic": -0.3268229067325592,
+            "abs": 0.55859375
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.3151041567325592,
+            "dynamic": 0.3151041567325592,
+            "abs": 0.4817708432674408
+          },
+          "fixed": 0.3235677182674408,
+          "dynamic": 0.3209635317325592,
+          "changes": 1,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 1
+          }
+        },
+        "cue_response_whole": {
+          "n": 96,
+          "ok": 47,
+          "win": 0,
+          "loss": 1,
+          "positive": {
+            "hits": 1,
+            "correct": 1,
+            "fixed": 0.4596354067325592,
+            "dynamic": 0.46484375,
+            "abs": 0.9700520634651184
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.6731770634651184,
+            "dynamic": 0.6731770634651184,
+            "abs": 1.26171875
+          },
+          "fixed": 0.1067708358168602,
+          "dynamic": 0.1041666641831398,
+          "changes": 1,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 1
+          }
+        },
+        "cue_response_axis": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 2,
+            "correct": 2,
+            "fixed": 0.2265625,
+            "dynamic": 0.2291666716337204,
+            "abs": 0.5651041865348816
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.15234375,
+            "dynamic": 0.15234375,
+            "abs": 0.5455729365348816
+          },
+          "fixed": -0.037109375,
+          "dynamic": -0.0384114570915699,
+          "changes": 0,
+          "by_truth": {
+            "ep": 1,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 1
+          }
+        },
+        "cue_response_rest": {
+          "n": 96,
+          "ok": 47,
+          "win": 0,
+          "loss": 1,
+          "positive": {
+            "hits": 1,
+            "correct": 1,
+            "fixed": 0.30859375,
+            "dynamic": 0.31640625,
+            "abs": 0.9700520634651184
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.6354166865348816,
+            "dynamic": 0.6354166865348816,
+            "abs": 1.3098958730697632
+          },
+          "fixed": 0.1634114533662796,
+          "dynamic": 0.1595052033662796,
+          "changes": 1,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 1
+          }
+        },
+        "both_literals_whole": {
+          "n": 96,
+          "ok": 47,
+          "win": 0,
+          "loss": 1,
+          "positive": {
+            "hits": 1,
+            "correct": 1,
+            "fixed": 0.0052083334885537624,
+            "dynamic": 0.0078125,
+            "abs": 0.609375
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.0794270858168602,
+            "dynamic": 0.0794270858168602,
+            "abs": 0.7018229365348816
+          },
+          "fixed": 0.037109375,
+          "dynamic": 0.0358072929084301,
+          "changes": 1,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 1
+          }
+        },
+        "both_literals_axis": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 2,
+            "correct": 2,
+            "fixed": 0.0546875,
+            "dynamic": 0.0598958320915699,
+            "abs": 0.2890625
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": -0.0442708320915699,
+            "dynamic": -0.0442708320915699,
+            "abs": 0.3125
+          },
+          "fixed": -0.0494791679084301,
+          "dynamic": -0.0520833320915699,
+          "changes": 0,
+          "by_truth": {
+            "ep": 1,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 1
+          }
+        },
+        "both_literals_rest": {
+          "n": 96,
+          "ok": 47,
+          "win": 0,
+          "loss": 1,
+          "positive": {
+            "hits": 1,
+            "correct": 1,
+            "fixed": 0.01692708395421505,
+            "dynamic": 0.02213541604578495,
+            "abs": 0.5455729365348816
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.1627604216337204,
+            "dynamic": 0.1627604216337204,
+            "abs": 0.71484375
+          },
+          "fixed": 0.0729166641831398,
+          "dynamic": 0.0703125,
+          "changes": 1,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 1
+          }
+        }
+      }
+    },
+    "18.15": {
+      "layer": 18,
+      "head": 15,
+      "position": -11,
+      "alignment": {
+        "E": {
+          "auc": 0.8589409589767456,
+          "gap": 4.0155181884765625
+        },
+        "P": {
+          "auc": 0.49609375,
+          "gap": -0.24620294570922852
+        },
+        "D": {
+          "auc": 0.4895833432674408,
+          "gap": -0.07330054044723511
+        },
+        "request": {
+          "auc": 0.5060763955116272,
+          "gap": 0.3720603287220001
+        },
+        "observed": {
+          "auc": 0.5334201455116272,
+          "gap": 0.20662301778793335
+        },
+        "request_cue": {
+          "auc": 0.4856770932674408,
+          "gap": -0.2061515748500824
+        },
+        "observed_cue": {
+          "auc": 0.5069444179534912,
+          "gap": 0.09436053782701492
+        }
+      },
+      "span": 2.007758855819702,
+      "scores": {
+        "base": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 2,
+            "correct": 2,
+            "fixed": 0.0,
+            "dynamic": 0.0,
+            "abs": 0.0
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.0,
+            "dynamic": 0.0,
+            "abs": 0.0
+          },
+          "fixed": 0.0,
+          "dynamic": 0.0,
+          "changes": 0,
+          "by_truth": {
+            "ep": 1,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 1
+          }
+        },
+        "response_whole": {
+          "n": 96,
+          "ok": 49,
+          "win": 1,
+          "loss": 0,
+          "positive": {
+            "hits": 3,
+            "correct": 3,
+            "fixed": 0.1783854216337204,
+            "dynamic": 0.1809895783662796,
+            "abs": 0.6653645634651184
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.2252604216337204,
+            "dynamic": 0.2252604216337204,
+            "abs": 0.6184895634651184
+          },
+          "fixed": 0.0234375,
+          "dynamic": 0.02213541604578495,
+          "changes": 1,
+          "by_truth": {
+            "ep": 1,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 2
+          }
+        },
+        "response_axis": {
+          "n": 96,
+          "ok": 48,
+          "win": 1,
+          "loss": 1,
+          "positive": {
+            "hits": 2,
+            "correct": 2,
+            "fixed": 0.01692708395421505,
+            "dynamic": 0.01953125,
+            "abs": 0.2044270783662796
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.05078125,
+            "dynamic": 0.05078125,
+            "abs": 0.2565104067325592
+          },
+          "fixed": 0.01692708395421505,
+          "dynamic": 0.015625,
+          "changes": 2,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 2
+          }
+        },
+        "response_rest": {
+          "n": 96,
+          "ok": 49,
+          "win": 1,
+          "loss": 0,
+          "positive": {
+            "hits": 3,
+            "correct": 3,
+            "fixed": 0.1927083283662796,
+            "dynamic": 0.1979166716337204,
+            "abs": 0.5911458134651184
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.2161458283662796,
+            "dynamic": 0.2161458283662796,
+            "abs": 0.5651041865348816
+          },
+          "fixed": 0.01171875,
+          "dynamic": 0.009114583022892475,
+          "changes": 1,
+          "by_truth": {
+            "ep": 1,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 2
+          }
+        },
+        "request_whole": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 2,
+            "correct": 2,
+            "fixed": 0.2317708283662796,
+            "dynamic": 0.2369791716337204,
+            "abs": 0.5208333134651184
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.171875,
+            "dynamic": 0.171875,
+            "abs": 0.625
+          },
+          "fixed": -0.02994791604578495,
+          "dynamic": -0.0325520820915699,
+          "changes": 0,
+          "by_truth": {
+            "ep": 1,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 1
+          }
+        },
+        "request_axis": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 2,
+            "correct": 2,
+            "fixed": 0.01822916604578495,
+            "dynamic": 0.0234375,
+            "abs": 0.2317708283662796
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.02734375,
+            "dynamic": 0.02734375,
+            "abs": 0.23046875
+          },
+          "fixed": 0.0045572915114462376,
+          "dynamic": 0.001953125,
+          "changes": 0,
+          "by_truth": {
+            "ep": 1,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 1
+          }
+        },
+        "request_rest": {
+          "n": 96,
+          "ok": 47,
+          "win": 0,
+          "loss": 1,
+          "positive": {
+            "hits": 1,
+            "correct": 1,
+            "fixed": 0.14453125,
+            "dynamic": 0.1471354216337204,
+            "abs": 0.5065104365348816
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.1888020783662796,
+            "dynamic": 0.1888020783662796,
+            "abs": 0.5716145634651184
+          },
+          "fixed": 0.02213541604578495,
+          "dynamic": 0.02083333395421505,
+          "changes": 1,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 1
+          }
+        },
+        "cue_whole": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 2,
+            "correct": 2,
+            "fixed": -0.01822916604578495,
+            "dynamic": -0.015625,
+            "abs": 0.1875
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.0885416641831398,
+            "dynamic": 0.0885416641831398,
+            "abs": 0.3125
+          },
+          "fixed": 0.0533854179084301,
+          "dynamic": 0.0520833320915699,
+          "changes": 0,
+          "by_truth": {
+            "ep": 1,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 1
+          }
+        },
+        "cue_axis": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 2,
+            "correct": 2,
+            "fixed": 0.014322916977107525,
+            "dynamic": 0.014322916977107525,
+            "abs": 0.1861979216337204
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.01692708395421505,
+            "dynamic": 0.01692708395421505,
+            "abs": 0.1861979216337204
+          },
+          "fixed": 0.0013020833721384406,
+          "dynamic": 0.0013020833721384406,
+          "changes": 0,
+          "by_truth": {
+            "ep": 1,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 1
+          }
+        },
+        "cue_rest": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 2,
+            "correct": 2,
+            "fixed": 0.01692708395421505,
+            "dynamic": 0.01953125,
+            "abs": 0.2591145932674408
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.0716145858168602,
+            "dynamic": 0.0716145858168602,
+            "abs": 0.31640625
+          },
+          "fixed": 0.02734375,
+          "dynamic": 0.02604166604578495,
+          "changes": 0,
+          "by_truth": {
+            "ep": 1,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 1
+          }
+        },
+        "cue_response_whole": {
+          "n": 96,
+          "ok": 49,
+          "win": 1,
+          "loss": 0,
+          "positive": {
+            "hits": 3,
+            "correct": 3,
+            "fixed": 0.24609375,
+            "dynamic": 0.2486979216337204,
+            "abs": 0.6028645634651184
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.2395833283662796,
+            "dynamic": 0.2395833283662796,
+            "abs": 0.6640625
+          },
+          "fixed": -0.0032552082557231188,
+          "dynamic": -0.0045572915114462376,
+          "changes": 1,
+          "by_truth": {
+            "ep": 1,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 2
+          }
+        },
+        "cue_response_axis": {
+          "n": 96,
+          "ok": 49,
+          "win": 1,
+          "loss": 0,
+          "positive": {
+            "hits": 3,
+            "correct": 3,
+            "fixed": 0.01822916604578495,
+            "dynamic": 0.01822916604578495,
+            "abs": 0.2447916716337204
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": -0.009114583022892475,
+            "dynamic": -0.009114583022892475,
+            "abs": 0.2955729067325592
+          },
+          "fixed": -0.013671875,
+          "dynamic": -0.013671875,
+          "changes": 1,
+          "by_truth": {
+            "ep": 1,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 2
+          }
+        },
+        "cue_response_rest": {
+          "n": 96,
+          "ok": 49,
+          "win": 1,
+          "loss": 0,
+          "positive": {
+            "hits": 3,
+            "correct": 3,
+            "fixed": 0.16796875,
+            "dynamic": 0.1705729216337204,
+            "abs": 0.57421875
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.234375,
+            "dynamic": 0.234375,
+            "abs": 0.578125
+          },
+          "fixed": 0.033203125,
+          "dynamic": 0.0319010429084301,
+          "changes": 1,
+          "by_truth": {
+            "ep": 1,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 2
+          }
+        },
+        "both_literals_whole": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 2,
+            "correct": 2,
+            "fixed": 0.014322916977107525,
+            "dynamic": 0.014322916977107525,
+            "abs": 0.5403645634651184
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": -0.0078125,
+            "dynamic": -0.0078125,
+            "abs": 0.4739583432674408
+          },
+          "fixed": -0.011067708022892475,
+          "dynamic": -0.011067708022892475,
+          "changes": 0,
+          "by_truth": {
+            "ep": 1,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 1
+          }
+        },
+        "both_literals_axis": {
+          "n": 96,
+          "ok": 47,
+          "win": 0,
+          "loss": 1,
+          "positive": {
+            "hits": 1,
+            "correct": 1,
+            "fixed": -0.0338541679084301,
+            "dynamic": -0.03125,
+            "abs": 0.1666666716337204
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": -0.01692708395421505,
+            "dynamic": -0.01692708395421505,
+            "abs": 0.20703125
+          },
+          "fixed": 0.008463541977107525,
+          "dynamic": 0.0071614584885537624,
+          "changes": 1,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 1
+          }
+        },
+        "both_literals_rest": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 2,
+            "correct": 2,
+            "fixed": -0.01171875,
+            "dynamic": -0.009114583022892475,
+            "abs": 0.5690104365348816
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.02083333395421505,
+            "dynamic": 0.02083333395421505,
+            "abs": 0.5
+          },
+          "fixed": 0.01627604104578495,
+          "dynamic": 0.014973958022892475,
+          "changes": 0,
+          "by_truth": {
+            "ep": 1,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 1
+          }
+        }
+      }
+    },
+    "19.6": {
+      "layer": 19,
+      "head": 6,
+      "position": -5,
+      "alignment": {
+        "E": {
+          "auc": 0.6970486044883728,
+          "gap": 1.5456622838974
+        },
+        "P": {
+          "auc": 0.6953125,
+          "gap": 1.395822525024414
+        },
+        "D": {
+          "auc": 0.5625,
+          "gap": 0.3955315351486206
+        },
+        "request": {
+          "auc": 0.4344618022441864,
+          "gap": -0.48212888836860657
+        },
+        "observed": {
+          "auc": 0.5299479365348816,
+          "gap": 0.0869043692946434
+        },
+        "request_cue": {
+          "auc": 0.5421006679534912,
+          "gap": 0.22943098843097687
+        },
+        "observed_cue": {
+          "auc": 0.4986979067325592,
+          "gap": 0.01063058152794838
+        }
+      },
+      "span": 0.7728312015533447,
+      "scores": {
+        "base": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 2,
+            "correct": 2,
+            "fixed": 0.0,
+            "dynamic": 0.0,
+            "abs": 0.0
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.0,
+            "dynamic": 0.0,
+            "abs": 0.0
+          },
+          "fixed": 0.0,
+          "dynamic": 0.0,
+          "changes": 0,
+          "by_truth": {
+            "ep": 1,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 1
+          }
+        },
+        "response_whole": {
+          "n": 96,
+          "ok": 49,
+          "win": 1,
+          "loss": 0,
+          "positive": {
+            "hits": 3,
+            "correct": 3,
+            "fixed": 0.01171875,
+            "dynamic": -0.00390625,
+            "abs": 0.9361979365348816
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": -0.05859375,
+            "dynamic": -0.05859375,
+            "abs": 0.9231770634651184
+          },
+          "fixed": -0.03515625,
+          "dynamic": -0.02734375,
+          "changes": 1,
+          "by_truth": {
+            "ep": 1,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 2
+          }
+        },
+        "response_axis": {
+          "n": 96,
+          "ok": 48,
+          "win": 1,
+          "loss": 1,
+          "positive": {
+            "hits": 2,
+            "correct": 2,
+            "fixed": -0.01822916604578495,
+            "dynamic": -0.015625,
+            "abs": 0.2265625
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.0520833320915699,
+            "dynamic": 0.0520833320915699,
+            "abs": 0.3020833432674408
+          },
+          "fixed": 0.03515625,
+          "dynamic": 0.0338541679084301,
+          "changes": 2,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 2
+          }
+        },
+        "response_rest": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 2,
+            "correct": 2,
+            "fixed": 0.06640625,
+            "dynamic": 0.05078125,
+            "abs": 1.00390625
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": -0.0013020833721384406,
+            "dynamic": -0.00390625,
+            "abs": 0.9440104365348816
+          },
+          "fixed": -0.0338541679084301,
+          "dynamic": -0.02734375,
+          "changes": 0,
+          "by_truth": {
+            "ep": 1,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 1
+          }
+        },
+        "request_whole": {
+          "n": 96,
+          "ok": 47,
+          "win": 0,
+          "loss": 1,
+          "positive": {
+            "hits": 1,
+            "correct": 1,
+            "fixed": -0.0794270858168602,
+            "dynamic": -0.1080729141831398,
+            "abs": 1.41796875
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.009114583022892475,
+            "dynamic": -0.0013020833721384406,
+            "abs": 1.4440103769302368
+          },
+          "fixed": 0.0442708320915699,
+          "dynamic": 0.0533854179084301,
+          "changes": 1,
+          "by_truth": {
+            "ep": 1,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 0
+          }
+        },
+        "request_axis": {
+          "n": 96,
+          "ok": 48,
+          "win": 1,
+          "loss": 1,
+          "positive": {
+            "hits": 2,
+            "correct": 2,
+            "fixed": -0.01171875,
+            "dynamic": -0.01171875,
+            "abs": 0.2799479067325592
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.0052083334885537624,
+            "dynamic": 0.0052083334885537624,
+            "abs": 0.296875
+          },
+          "fixed": 0.008463541977107525,
+          "dynamic": 0.008463541977107525,
+          "changes": 2,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 2
+          }
+        },
+        "request_rest": {
+          "n": 96,
+          "ok": 47,
+          "win": 0,
+          "loss": 1,
+          "positive": {
+            "hits": 1,
+            "correct": 1,
+            "fixed": -0.009114583022892475,
+            "dynamic": -0.0403645820915699,
+            "abs": 1.4388021230697632
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": -0.02864583395421505,
+            "dynamic": -0.0390625,
+            "abs": 1.4557291269302368
+          },
+          "fixed": -0.009765625,
+          "dynamic": 0.0006510416860692203,
+          "changes": 1,
+          "by_truth": {
+            "ep": 1,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 0
+          }
+        },
+        "cue_whole": {
+          "n": 96,
+          "ok": 47,
+          "win": 0,
+          "loss": 1,
+          "positive": {
+            "hits": 1,
+            "correct": 1,
+            "fixed": 0.0833333358168602,
+            "dynamic": 0.1015625,
+            "abs": 0.9296875
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": -0.0065104165114462376,
+            "dynamic": -0.009114583022892475,
+            "abs": 1.0013021230697632
+          },
+          "fixed": -0.044921875,
+          "dynamic": -0.0553385429084301,
+          "changes": 1,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 1
+          }
+        },
+        "cue_axis": {
+          "n": 96,
+          "ok": 47,
+          "win": 0,
+          "loss": 1,
+          "positive": {
+            "hits": 1,
+            "correct": 1,
+            "fixed": -0.0403645820915699,
+            "dynamic": -0.0377604179084301,
+            "abs": 0.23046875
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.0611979179084301,
+            "dynamic": 0.0611979179084301,
+            "abs": 0.2330729216337204
+          },
+          "fixed": 0.05078125,
+          "dynamic": 0.0494791679084301,
+          "changes": 1,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 1
+          }
+        },
+        "cue_rest": {
+          "n": 96,
+          "ok": 47,
+          "win": 0,
+          "loss": 1,
+          "positive": {
+            "hits": 1,
+            "correct": 1,
+            "fixed": 0.0768229141831398,
+            "dynamic": 0.0924479141831398,
+            "abs": 0.8346354365348816
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": -0.0546875,
+            "dynamic": -0.0546875,
+            "abs": 0.8880208134651184
+          },
+          "fixed": -0.0657552108168602,
+          "dynamic": -0.0735677108168602,
+          "changes": 1,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 1
+          }
+        },
+        "cue_response_whole": {
+          "n": 96,
+          "ok": 47,
+          "win": 0,
+          "loss": 1,
+          "positive": {
+            "hits": 1,
+            "correct": 1,
+            "fixed": 0.2942708432674408,
+            "dynamic": 0.2994791567325592,
+            "abs": 1.015625
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": -0.2161458283662796,
+            "dynamic": -0.234375,
+            "abs": 1.5234375
+          },
+          "fixed": -0.2552083432674408,
+          "dynamic": -0.2669270932674408,
+          "changes": 1,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 1
+          }
+        },
+        "cue_response_axis": {
+          "n": 96,
+          "ok": 48,
+          "win": 1,
+          "loss": 1,
+          "positive": {
+            "hits": 2,
+            "correct": 2,
+            "fixed": 0.0234375,
+            "dynamic": 0.0234375,
+            "abs": 0.2578125
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": -0.02213541604578495,
+            "dynamic": -0.02213541604578495,
+            "abs": 0.29296875
+          },
+          "fixed": -0.02278645895421505,
+          "dynamic": -0.02278645895421505,
+          "changes": 2,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 2
+          }
+        },
+        "cue_response_rest": {
+          "n": 96,
+          "ok": 48,
+          "win": 0,
+          "loss": 0,
+          "positive": {
+            "hits": 2,
+            "correct": 2,
+            "fixed": 0.2513020932674408,
+            "dynamic": 0.2565104067325592,
+            "abs": 1.02734375
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": -0.26953125,
+            "dynamic": -0.28515625,
+            "abs": 1.4075521230697632
+          },
+          "fixed": -0.2604166567325592,
+          "dynamic": -0.2708333432674408,
+          "changes": 0,
+          "by_truth": {
+            "ep": 1,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 1
+          }
+        },
+        "both_literals_whole": {
+          "n": 96,
+          "ok": 47,
+          "win": 0,
+          "loss": 1,
+          "positive": {
+            "hits": 1,
+            "correct": 1,
+            "fixed": 0.015625,
+            "dynamic": 0.0078125,
+            "abs": 1.2135416269302368
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": -0.04296875,
+            "dynamic": -0.04296875,
+            "abs": 1.2591146230697632
+          },
+          "fixed": -0.029296875,
+          "dynamic": -0.025390625,
+          "changes": 1,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 1
+          }
+        },
+        "both_literals_axis": {
+          "n": 96,
+          "ok": 47,
+          "win": 0,
+          "loss": 1,
+          "positive": {
+            "hits": 1,
+            "correct": 1,
+            "fixed": -0.0013020833721384406,
+            "dynamic": 0.0013020833721384406,
+            "abs": 0.25390625
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": 0.02473958395421505,
+            "dynamic": 0.02473958395421505,
+            "abs": 0.30078125
+          },
+          "fixed": 0.013020833022892475,
+          "dynamic": 0.01171875,
+          "changes": 1,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 1
+          }
+        },
+        "both_literals_rest": {
+          "n": 96,
+          "ok": 47,
+          "win": 0,
+          "loss": 1,
+          "positive": {
+            "hits": 1,
+            "correct": 1,
+            "fixed": -0.014322916977107525,
+            "dynamic": -0.02213541604578495,
+            "abs": 1.10546875
+          },
+          "negative": {
+            "hits": 2,
+            "correct": 46,
+            "fixed": -0.0078125,
+            "dynamic": -0.0078125,
+            "abs": 1.1979166269302368
+          },
+          "fixed": 0.0032552082557231188,
+          "dynamic": 0.0071614584885537624,
+          "changes": 1,
+          "by_truth": {
+            "ep": 0,
+            "e_notp": 24,
+            "note_p": 22,
+            "neither": 1
+          }
+        }
+      }
+    }
+  }
+}

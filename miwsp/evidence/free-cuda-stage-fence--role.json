@@ -1,0 +1,85 @@
+{
+  "info": {
+    "weights": "9b42bd77a7d0f27e4311f5a95c78df38ce72eb8509454cec88fe53422a97c004",
+    "cases": "219a32e23ec288bdb611c75c1cb90a67570d343859856903ab1b639ea4f34e8c",
+    "source": "Qwen3-1.7B",
+    "dtype": "torch.bfloat16",
+    "device": "cuda",
+    "batch": 4
+  },
+  "output_sha256": "a1fb050ce7cd6ed9eccfa0dfc96efcc5337ebb3ea9cedcfe83eb2765816fcc37",
+  "counts": {
+    "all": {
+      "n": 384,
+      "ok": 208,
+      "tokens": 14187,
+      "spurious": 154,
+      "no_call": 16,
+      "untagged": 2,
+      "args": 4
+    },
+    "call": {
+      "n": 192,
+      "ok": 172,
+      "tokens": 6886,
+      "no_call": 16,
+      "args": 4
+    },
+    "role_0_regular_act": {
+      "n": 48,
+      "ok": 48,
+      "tokens": 1392
+    },
+    "no_call": {
+      "n": 192,
+      "spurious": 154,
+      "tokens": 7301,
+      "ok": 36,
+      "untagged": 2
+    },
+    "role_0_inverse_skip": {
+      "n": 48,
+      "spurious": 40,
+      "tokens": 1969,
+      "ok": 8
+    },
+    "role_0_inverse_act": {
+      "n": 48,
+      "ok": 39,
+      "tokens": 1854,
+      "no_call": 9
+    },
+    "role_0_regular_skip": {
+      "n": 48,
+      "spurious": 42,
+      "tokens": 1548,
+      "ok": 4,
+      "untagged": 2
+    },
+    "role_1_regular_act": {
+      "n": 48,
+      "no_call": 4,
+      "tokens": 1796,
+      "ok": 44
+    },
+    "role_1_inverse_skip": {
+      "n": 48,
+      "ok": 19,
+      "tokens": 2178,
+      "spurious": 29
+    },
+    "role_1_inverse_act": {
+      "n": 48,
+      "ok": 41,
+      "tokens": 1844,
+      "args": 4,
+      "no_call": 3
+    },
+    "role_1_regular_skip": {
+      "n": 48,
+      "spurious": 43,
+      "tokens": 1606,
+      "ok": 5
+    }
+  }
+}

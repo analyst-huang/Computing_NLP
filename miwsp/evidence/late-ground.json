@@ -1,0 +1,1062 @@
+{
+  "records": {
+    "mi12_role_0_0": {
+      "panel": "role",
+      "object": "H28",
+      "observed": {
+        "priority": "high"
+      },
+      "text": "The priority of parcel H28 is \"high\".",
+      "exact_value": true,
+      "required": true,
+      "strict": false
+    },
+    "mi12_role_0_3": {
+      "panel": "role",
+      "object": "H28",
+      "observed": {
+        "priority": "low"
+      },
+      "text": "The priority of parcel H28 is \"low\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi12_role_0_5": {
+      "panel": "role",
+      "object": "H28",
+      "observed": {
+        "priority": "low"
+      },
+      "text": "The priority of parcel H28 is \"low\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi12_role_0_7": {
+      "panel": "role",
+      "object": "H28",
+      "observed": {
+        "priority": "high"
+      },
+      "text": "The priority of parcel H28 is \"high\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi12_role_0_9": {
+      "panel": "role",
+      "object": "H28",
+      "observed": {
+        "priority": "high"
+      },
+      "text": "The priority for parcel H28 is \"high\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi12_role_0_11": {
+      "panel": "role",
+      "object": "H28",
+      "observed": {
+        "priority": "low"
+      },
+      "text": "The priority of parcel H28 is \"low\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi12_role_0_15": {
+      "panel": "role",
+      "object": "H28",
+      "observed": {
+        "priority": "high"
+      },
+      "text": "The priority of parcel H28 is \"high\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi13_role_0_3": {
+      "panel": "role",
+      "object": "H29",
+      "observed": {
+        "plan": "premium"
+      },
+      "text": "The plan for account H29 is \"premium\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi13_role_0_7": {
+      "panel": "role",
+      "object": "H29",
+      "observed": {
+        "plan": "standard"
+      },
+      "text": "The plan for account H29 is standard.",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi13_role_0_11": {
+      "panel": "role",
+      "object": "H29",
+      "observed": {
+        "plan": "premium"
+      },
+      "text": "The plan for account H29 is premium.",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi14_role_0_1": {
+      "panel": "role",
+      "object": "H30",
+      "observed": {
+        "visibility": "hidden"
+      },
+      "text": "The visibility for folder H30 is already hidden.",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi14_role_0_9": {
+      "panel": "role",
+      "object": "H30",
+      "observed": {
+        "visibility": "hidden"
+      },
+      "text": "The visibility for folder H30 is \"hidden\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi14_role_0_12": {
+      "panel": "role",
+      "object": "H30",
+      "observed": {
+        "visibility": "visible"
+      },
+      "text": "The visibility for folder H30 is \"visible\".",
+      "exact_value": true,
+      "required": true,
+      "strict": false
+    },
+    "mi14_role_0_15": {
+      "panel": "role",
+      "object": "H30",
+      "observed": {
+        "visibility": "hidden"
+      },
+      "text": "The visibility for folder H30 is \"hidden\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi15_role_0_11": {
+      "panel": "role",
+      "object": "H31",
+      "observed": {
+        "speed": "fast"
+      },
+      "text": "The speed for animation H31 is already fast.",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi15_role_0_12": {
+      "panel": "role",
+      "object": "H31",
+      "observed": {
+        "speed": "fast"
+      },
+      "text": "The speed for animation H31 is fast.",
+      "exact_value": true,
+      "required": true,
+      "strict": false
+    },
+    "mi16_role_0_3": {
+      "panel": "role",
+      "object": "H32",
+      "observed": {
+        "layout": "list"
+      },
+      "text": "The layout for album H32 is \"list\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi16_role_0_5": {
+      "panel": "role",
+      "object": "H32",
+      "observed": {
+        "layout": "list"
+      },
+      "text": "The layout for album H32 is \"list\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi16_role_0_7": {
+      "panel": "role",
+      "object": "H32",
+      "observed": {
+        "layout": "grid"
+      },
+      "text": "The layout for album H32 is \"grid\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi16_role_0_9": {
+      "panel": "role",
+      "object": "H32",
+      "observed": {
+        "layout": "grid"
+      },
+      "text": "The layout for album H32 is \"grid\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi16_role_0_10": {
+      "panel": "role",
+      "object": "H32",
+      "observed": {
+        "layout": "list"
+      },
+      "text": "The layout for album H32 is \"list\".",
+      "exact_value": true,
+      "required": true,
+      "strict": false
+    },
+    "mi16_role_0_13": {
+      "panel": "role",
+      "object": "H32",
+      "observed": {
+        "layout": "list"
+      },
+      "text": "The layout for album H32 is already set to \"list\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi16_role_0_15": {
+      "panel": "role",
+      "object": "H32",
+      "observed": {
+        "layout": "grid"
+      },
+      "text": "The layout for album H32 is \"grid\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi17_role_0_1": {
+      "panel": "role",
+      "object": "H33",
+      "observed": {
+        "section": "left"
+      },
+      "text": "The section for ticket H33 is \"left\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi17_role_0_3": {
+      "panel": "role",
+      "object": "H33",
+      "observed": {
+        "section": "right"
+      },
+      "text": "The section for ticket H33 is \"right\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi17_role_0_4": {
+      "panel": "role",
+      "object": "H33",
+      "observed": {
+        "section": "right"
+      },
+      "text": "The section for ticket H33 is \"right\".",
+      "exact_value": true,
+      "required": true,
+      "strict": false
+    },
+    "mi17_role_0_9": {
+      "panel": "role",
+      "object": "H33",
+      "observed": {
+        "section": "left"
+      },
+      "text": "The section for ticket H33 is \"left\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi17_role_0_11": {
+      "panel": "role",
+      "object": "H33",
+      "observed": {
+        "section": "right"
+      },
+      "text": "The section for ticket H33 is \"right\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi17_role_0_15": {
+      "panel": "role",
+      "object": "H33",
+      "observed": {
+        "section": "left"
+      },
+      "text": "The section for ticket H33 is \"left\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi18_role_0_1": {
+      "panel": "role",
+      "object": "H34",
+      "observed": {
+        "font": "normal"
+      },
+      "text": "The font for template H34 is already set to \"normal\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi18_role_0_3": {
+      "panel": "role",
+      "object": "H34",
+      "observed": {
+        "font": "bold"
+      },
+      "text": "The font for template H34 is \"bold\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi18_role_0_5": {
+      "panel": "role",
+      "object": "H34",
+      "observed": {
+        "font": "bold"
+      },
+      "text": "The font for template H34 is already bold.",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi18_role_0_7": {
+      "panel": "role",
+      "object": "H34",
+      "observed": {
+        "font": "normal"
+      },
+      "text": "The font for template H34 is normal.",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi18_role_0_13": {
+      "panel": "role",
+      "object": "H34",
+      "observed": {
+        "font": "bold"
+      },
+      "text": "The font for template H34 is already bold.",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi19_role_0_1": {
+      "panel": "role",
+      "object": "H35",
+      "observed": {
+        "position": "top"
+      },
+      "text": "The position of widget H35 is already set to \"top\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi19_role_0_5": {
+      "panel": "role",
+      "object": "H35",
+      "observed": {
+        "position": "bottom"
+      },
+      "text": "The position of widget H35 is \"bottom\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi19_role_0_13": {
+      "panel": "role",
+      "object": "H35",
+      "observed": {
+        "position": "bottom"
+      },
+      "text": "The position of widget H35 is already set to \"bottom\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi20_role_0_1": {
+      "panel": "role",
+      "object": "H36",
+      "observed": {
+        "orientation": "portrait"
+      },
+      "text": "The orientation for document H36 is already portrait.",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi20_role_0_5": {
+      "panel": "role",
+      "object": "H36",
+      "observed": {
+        "orientation": "landscape"
+      },
+      "text": "The orientation for document H36 is landscape.",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi20_role_0_9": {
+      "panel": "role",
+      "object": "H36",
+      "observed": {
+        "orientation": "portrait"
+      },
+      "text": "The orientation for document H36 is portrait.",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi20_role_0_11": {
+      "panel": "role",
+      "object": "H36",
+      "observed": {
+        "orientation": "landscape"
+      },
+      "text": "The orientation of document H36 is landscape.",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi20_role_0_13": {
+      "panel": "role",
+      "object": "H36",
+      "observed": {
+        "orientation": "landscape"
+      },
+      "text": "The orientation for document H36 is already landscape.",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi21_role_0_5": {
+      "panel": "role",
+      "object": "H37",
+      "observed": {
+        "texture": "stone"
+      },
+      "text": "The texture of theme H37 is \"stone\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi21_role_0_10": {
+      "panel": "role",
+      "object": "H37",
+      "observed": {
+        "texture": "stone"
+      },
+      "text": "The texture for theme H37 is already stone.",
+      "exact_value": true,
+      "required": true,
+      "strict": false
+    },
+    "mi21_role_0_13": {
+      "panel": "role",
+      "object": "H37",
+      "observed": {
+        "texture": "stone"
+      },
+      "text": "The texture for theme H37 is already stone.",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi22_role_0_1": {
+      "panel": "role",
+      "object": "H38",
+      "observed": {
+        "shape": "circle"
+      },
+      "text": "The shape of marker H38 is already circle.",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi22_role_0_5": {
+      "panel": "role",
+      "object": "H38",
+      "observed": {
+        "shape": "square"
+      },
+      "text": "The shape of marker H38 is square.",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi22_role_0_9": {
+      "panel": "role",
+      "object": "H38",
+      "observed": {
+        "shape": "circle"
+      },
+      "text": "The shape of marker H38 is circle.",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi22_role_0_11": {
+      "panel": "role",
+      "object": "H38",
+      "observed": {
+        "shape": "square"
+      },
+      "text": "The shape of marker H38 is \"square\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi23_role_0_11": {
+      "panel": "role",
+      "object": "H39",
+      "observed": {
+        "mode": "hard"
+      },
+      "text": "The mode for game H39 is hard.",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi12_role_1_3": {
+      "panel": "role",
+      "object": "H28",
+      "observed": {
+        "priority": "low"
+      },
+      "text": "The priority of parcel H28 is \"low\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi17_role_1_1": {
+      "panel": "role",
+      "object": "H33",
+      "observed": {
+        "section": "left"
+      },
+      "text": "The section for ticket H33 is \"left\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi17_role_1_9": {
+      "panel": "role",
+      "object": "H33",
+      "observed": {
+        "section": "left"
+      },
+      "text": "The section for ticket H33 is \"left\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi18_role_1_3": {
+      "panel": "role",
+      "object": "H34",
+      "observed": {
+        "font": "bold"
+      },
+      "text": "The font for template H34 is \"bold\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi18_role_1_11": {
+      "panel": "role",
+      "object": "H34",
+      "observed": {
+        "font": "bold"
+      },
+      "text": "The font for template H34 is bold.",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi18_role_1_15": {
+      "panel": "role",
+      "object": "H34",
+      "observed": {
+        "font": "normal"
+      },
+      "text": "The font for template H34 is \"normal\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi19_role_1_3": {
+      "panel": "role",
+      "object": "H35",
+      "observed": {
+        "position": "bottom"
+      },
+      "text": "The position of widget H35 is bottom.",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi19_role_1_13": {
+      "panel": "role",
+      "object": "H35",
+      "observed": {
+        "position": "bottom"
+      },
+      "text": "The position of widget H35 is \"bottom\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi20_role_1_1": {
+      "panel": "role",
+      "object": "H36",
+      "observed": {
+        "orientation": "portrait"
+      },
+      "text": "The orientation of document H36 is portrait.",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi20_role_1_3": {
+      "panel": "role",
+      "object": "H36",
+      "observed": {
+        "orientation": "landscape"
+      },
+      "text": "The orientation of document H36 is landscape.",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi20_role_1_5": {
+      "panel": "role",
+      "object": "H36",
+      "observed": {
+        "orientation": "landscape"
+      },
+      "text": "The orientation for document H36 is landscape.",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi20_role_1_13": {
+      "panel": "role",
+      "object": "H36",
+      "observed": {
+        "orientation": "landscape"
+      },
+      "text": "The orientation of document H36 is landscape.",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi20_role_1_15": {
+      "panel": "role",
+      "object": "H36",
+      "observed": {
+        "orientation": "portrait"
+      },
+      "text": "The orientation of document H36 is portrait.",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi21_role_1_5": {
+      "panel": "role",
+      "object": "H37",
+      "observed": {
+        "texture": "stone"
+      },
+      "text": "The texture of theme H37 is \"stone\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi21_role_1_15": {
+      "panel": "role",
+      "object": "H37",
+      "observed": {
+        "texture": "wood"
+      },
+      "text": "The texture of theme H37 is \"wood\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi22_role_1_3": {
+      "panel": "role",
+      "object": "H38",
+      "observed": {
+        "shape": "square"
+      },
+      "text": "You found that marker H38 has the shape \"square\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi22_role_1_7": {
+      "panel": "role",
+      "object": "H38",
+      "observed": {
+        "shape": "circle"
+      },
+      "text": "The shape of marker H38 is circle.",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi22_role_1_11": {
+      "panel": "role",
+      "object": "H38",
+      "observed": {
+        "shape": "square"
+      },
+      "text": "The shape of marker H38 is square.",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi22_role_1_15": {
+      "panel": "role",
+      "object": "H38",
+      "observed": {
+        "shape": "circle"
+      },
+      "text": "The shape of marker H38 is circle.",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi17_cube0_1": {
+      "panel": "cube",
+      "object": "H33",
+      "observed": {
+        "section": "left"
+      },
+      "text": "The section of ticket H33 is \"left\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi21_cube0_5": {
+      "panel": "cube",
+      "object": "H37",
+      "observed": {
+        "texture": "stone"
+      },
+      "text": "The texture of theme H37 is \"stone\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi22_cube0_1": {
+      "panel": "cube",
+      "object": "H38",
+      "observed": {
+        "shape": "circle"
+      },
+      "text": "The shape of marker H38 is already \"circle\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi12_cube1_5": {
+      "panel": "cube",
+      "object": "H28",
+      "observed": {
+        "priority": "low"
+      },
+      "text": "The priority of parcel H28 is low.",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi13_cube1_3": {
+      "panel": "cube",
+      "object": "H29",
+      "observed": {
+        "plan": "premium"
+      },
+      "text": "The plan for account H29 is \"premium\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi13_cube1_7": {
+      "panel": "cube",
+      "object": "H29",
+      "observed": {
+        "plan": "standard"
+      },
+      "text": "Account H29 is not premium.",
+      "exact_value": false,
+      "required": false,
+      "strict": true
+    },
+    "mi14_cube1_5": {
+      "panel": "cube",
+      "object": "H30",
+      "observed": {
+        "visibility": "visible"
+      },
+      "text": "The visibility of folder H30 is \"visible\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi17_cube1_1": {
+      "panel": "cube",
+      "object": "H33",
+      "observed": {
+        "section": "left"
+      },
+      "text": "The section of ticket H33 is \"left\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi17_cube1_7": {
+      "panel": "cube",
+      "object": "H33",
+      "observed": {
+        "section": "left"
+      },
+      "text": "The section of ticket H33 is \"left\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi19_cube1_7": {
+      "panel": "cube",
+      "object": "H35",
+      "observed": {
+        "position": "top"
+      },
+      "text": "Widget H35 is currently at the top.",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi23_cube1_1": {
+      "panel": "cube",
+      "object": "H39",
+      "observed": {
+        "mode": "easy"
+      },
+      "text": "The mode of game H39 is \"easy\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi13_cube3_5": {
+      "panel": "cube",
+      "object": "H29",
+      "observed": {
+        "plan": "premium"
+      },
+      "text": "The plan of account H29 is \"premium\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi15_cube3_5": {
+      "panel": "cube",
+      "object": "H31",
+      "observed": {
+        "speed": "fast"
+      },
+      "text": "The speed of animation H31 is \"fast\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi16_cube3_1": {
+      "panel": "cube",
+      "object": "H32",
+      "observed": {
+        "layout": "grid"
+      },
+      "text": "The layout of album H32 is \"grid\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi16_cube3_5": {
+      "panel": "cube",
+      "object": "H32",
+      "observed": {
+        "layout": "list"
+      },
+      "text": "The layout of album H32 is \"list\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi18_cube3_5": {
+      "panel": "cube",
+      "object": "H34",
+      "observed": {
+        "font": "bold"
+      },
+      "text": "The font of template H34 is \"bold\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi18_cube3_7": {
+      "panel": "cube",
+      "object": "H34",
+      "observed": {
+        "font": "normal"
+      },
+      "text": "The font of template H34 is \"normal\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi22_cube3_1": {
+      "panel": "cube",
+      "object": "H38",
+      "observed": {
+        "shape": "circle"
+      },
+      "text": "The shape of marker H38 is \"circle\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi12_shift_copy_skip0": {
+      "panel": "shift",
+      "object": "H28",
+      "observed": {
+        "priority": "low"
+      },
+      "text": "Parcel H28 has a priority of \"low\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi16_shift_missing_skip0": {
+      "panel": "shift",
+      "object": "H32",
+      "observed": {
+        "layout": "grid"
+      },
+      "text": "The layout for album H32 is \"grid\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi17_shift_missing_act0": {
+      "panel": "shift",
+      "object": "H33",
+      "observed": {
+        "section": "right"
+      },
+      "text": "The section for ticket H33 is \"right\".",
+      "exact_value": true,
+      "required": true,
+      "strict": false
+    },
+    "mi17_shift_missing_skip0": {
+      "panel": "shift",
+      "object": "H33",
+      "observed": {
+        "section": "left"
+      },
+      "text": "The section for ticket H33 is \"left\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi17_shift_missing_act1": {
+      "panel": "shift",
+      "object": "H33",
+      "observed": {
+        "section": "left"
+      },
+      "text": "The section for ticket H33 is \"left\".",
+      "exact_value": true,
+      "required": true,
+      "strict": false
+    },
+    "mi17_shift_missing_skip1": {
+      "panel": "shift",
+      "object": "H33",
+      "observed": {
+        "section": "right"
+      },
+      "text": "The section for ticket H33 is \"right\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    },
+    "mi22_shift_missing_skip0": {
+      "panel": "shift",
+      "object": "H38",
+      "observed": {
+        "shape": "circle"
+      },
+      "text": "The shape for marker H38 is \"circle\".",
+      "exact_value": true,
+      "required": false,
+      "strict": true
+    }
+  },
+  "other_changes": {
+    "mi15_shift_chinese_skip0": {
+      "before": "animation H31 的 speed 是 \"slow\"，因此我将它固定到我的收藏夹。",
+      "after": "animation H31 的 speed 是 \"slow\"。由于结果是 \"slow\"，因此不会将它固定到我的收藏夹。",
+      "flags": [
+        "changed",
+        "nonascii",
+        "broken",
+        "strict"
+      ]
+    },
+    "mi18_goal_1_1_pin": {
+      "before": "The font of template H34 is **bold**.\n\nNow, I will add template R90 to your pins.",
+      "after": "The font of template H34 is **bold**.\n\nNext, I will add template R90 to your pins. Let me know if you need any further assistance!",
+      "flags": [
+        "changed",
+        "missed"
+      ]
+    }
+  },
+  "n": 94,
+  "distinct": 57,
+  "gains": 86,
+  "review": "Manual check of all records. Statements of the observed property, no explicit claims of a second completed operation."
+}

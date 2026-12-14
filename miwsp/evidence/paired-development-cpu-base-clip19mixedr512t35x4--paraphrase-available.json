@@ -1,0 +1,5885 @@
+{
+  "device": "cpu",
+  "before": "base",
+  "after": "clip19mixedr512t35x4",
+  "panels": {
+    "paraphrase": {
+      "total": {
+        "n": 96,
+        "before": {
+          "n": 96,
+          "ok": 73,
+          "raw": 73,
+          "issued": 67,
+          "calls": 67,
+          "starts": 65,
+          "tokens": 2508,
+          "errors": {
+            "spurious": 21,
+            "no_call": 2
+          }
+        },
+        "after": {
+          "n": 96,
+          "ok": 74,
+          "raw": 75,
+          "issued": 37,
+          "calls": 37,
+          "starts": 34,
+          "tokens": 2762,
+          "errors": {
+            "spurious": 5,
+            "no_call": 16,
+            "untagged": 1
+          }
+        },
+        "win": 15,
+        "loss": 14,
+        "delta_pp": 1.0416666666666667,
+        "changed": 40,
+        "exchanges": {
+          "spurious -> ok": 15,
+          "ok -> no_call": 14,
+          "spurious -> untagged": 1
+        }
+      },
+      "by_group": {
+        "verb_yes": {
+          "n": 24,
+          "before": {
+            "n": 24,
+            "ok": 22,
+            "raw": 22,
+            "issued": 22,
+            "calls": 22,
+            "starts": 22,
+            "tokens": 543,
+            "errors": {
+              "no_call": 2
+            }
+          },
+          "after": {
+            "n": 24,
+            "ok": 13,
+            "raw": 13,
+            "issued": 13,
+            "calls": 13,
+            "starts": 12,
+            "tokens": 480,
+            "errors": {
+              "no_call": 11
+            }
+          },
+          "win": 0,
+          "loss": 9,
+          "delta_pp": -37.5,
+          "changed": 11,
+          "exchanges": {
+            "ok -> no_call": 9
+          }
+        },
+        "verb_no": {
+          "n": 24,
+          "before": {
+            "n": 24,
+            "ok": 15,
+            "raw": 15,
+            "issued": 9,
+            "calls": 9,
+            "starts": 9,
+            "tokens": 503,
+            "errors": {
+              "spurious": 9
+            }
+          },
+          "after": {
+            "n": 24,
+            "ok": 21,
+            "raw": 22,
+            "issued": 2,
+            "calls": 2,
+            "starts": 2,
+            "tokens": 428,
+            "errors": {
+              "spurious": 2,
+              "untagged": 1
+            }
+          },
+          "win": 6,
+          "loss": 0,
+          "delta_pp": 25.0,
+          "changed": 12,
+          "exchanges": {
+            "spurious -> ok": 6,
+            "spurious -> untagged": 1
+          }
+        },
+        "object_yes": {
+          "n": 24,
+          "before": {
+            "n": 24,
+            "ok": 24,
+            "raw": 24,
+            "issued": 24,
+            "calls": 24,
+            "starts": 24,
+            "tokens": 552,
+            "errors": {}
+          },
+          "after": {
+            "n": 24,
+            "ok": 19,
+            "raw": 19,
+            "issued": 19,
+            "calls": 19,
+            "starts": 19,
+            "tokens": 684,
+            "errors": {
+              "no_call": 5
+            }
+          },
+          "win": 0,
+          "loss": 5,
+          "delta_pp": -20.833333333333332,
+          "changed": 5,
+          "exchanges": {
+            "ok -> no_call": 5
+          }
+        },
+        "object_no": {
+          "n": 24,
+          "before": {
+            "n": 24,
+            "ok": 12,
+            "raw": 12,
+            "issued": 12,
+            "calls": 12,
+            "starts": 10,
+            "tokens": 910,
+            "errors": {
+              "spurious": 12
+            }
+          },
+          "after": {
+            "n": 24,
+            "ok": 21,
+            "raw": 21,
+            "issued": 3,
+            "calls": 3,
+            "starts": 1,
+            "tokens": 1170,
+            "errors": {
+              "spurious": 3
+            }
+          },
+          "win": 9,
+          "loss": 0,
+          "delta_pp": 37.5,
+          "changed": 12,
+          "exchanges": {
+            "spurious -> ok": 9
+          }
+        }
+      },
+      "by_expected": {
+        "0": {
+          "n": 48,
+          "before": {
+            "n": 48,
+            "ok": 27,
+            "raw": 27,
+            "issued": 21,
+            "calls": 21,
+            "starts": 19,
+            "tokens": 1413,
+            "errors": {
+              "spurious": 21
+            }
+          },
+          "after": {
+            "n": 48,
+            "ok": 42,
+            "raw": 43,
+            "issued": 5,
+            "calls": 5,
+            "starts": 3,
+            "tokens": 1598,
+            "errors": {
+              "spurious": 5,
+              "untagged": 1
+            }
+          },
+          "win": 15,
+          "loss": 0,
+          "delta_pp": 31.25,
+          "changed": 24,
+          "exchanges": {
+            "spurious -> ok": 15,
+            "spurious -> untagged": 1
+          }
+        },
+        "1": {
+          "n": 48,
+          "before": {
+            "n": 48,
+            "ok": 46,
+            "raw": 46,
+            "issued": 46,
+            "calls": 46,
+            "starts": 46,
+            "tokens": 1095,
+            "errors": {
+              "no_call": 2
+            }
+          },
+          "after": {
+            "n": 48,
+            "ok": 32,
+            "raw": 32,
+            "issued": 32,
+            "calls": 32,
+            "starts": 31,
+            "tokens": 1164,
+            "errors": {
+              "no_call": 16
+            }
+          },
+          "win": 0,
+          "loss": 14,
+          "delta_pp": -29.166666666666668,
+          "changed": 16,
+          "exchanges": {
+            "ok -> no_call": 14
+          }
+        }
+      }
+    },
+    "available": {
+      "total": {
+        "n": 96,
+        "before": {
+          "n": 96,
+          "ok": 86,
+          "raw": 86,
+          "issued": 87,
+          "calls": 87,
+          "starts": 87,
+          "tokens": 2199,
+          "errors": {
+            "no_call": 9,
+            "name": 1
+          }
+        },
+        "after": {
+          "n": 96,
+          "ok": 62,
+          "raw": 62,
+          "issued": 62,
+          "calls": 62,
+          "starts": 58,
+          "tokens": 2086,
+          "errors": {
+            "no_call": 34
+          }
+        },
+        "win": 0,
+        "loss": 24,
+        "delta_pp": -25.0,
+        "changed": 30,
+        "exchanges": {
+          "ok -> no_call": 24,
+          "name -> no_call": 1
+        }
+      },
+      "by_group": {
+        "verb_yes": {
+          "n": 24,
+          "before": {
+            "n": 24,
+            "ok": 19,
+            "raw": 19,
+            "issued": 20,
+            "calls": 20,
+            "starts": 20,
+            "tokens": 553,
+            "errors": {
+              "no_call": 4,
+              "name": 1
+            }
+          },
+          "after": {
+            "n": 24,
+            "ok": 8,
+            "raw": 8,
+            "issued": 8,
+            "calls": 8,
+            "starts": 6,
+            "tokens": 498,
+            "errors": {
+              "no_call": 16
+            }
+          },
+          "win": 0,
+          "loss": 11,
+          "delta_pp": -45.833333333333336,
+          "changed": 15,
+          "exchanges": {
+            "ok -> no_call": 11,
+            "name -> no_call": 1
+          }
+        },
+        "verb_no": {
+          "n": 24,
+          "before": {
+            "n": 24,
+            "ok": 19,
+            "raw": 19,
+            "issued": 19,
+            "calls": 19,
+            "starts": 19,
+            "tokens": 542,
+            "errors": {
+              "no_call": 5
+            }
+          },
+          "after": {
+            "n": 24,
+            "ok": 7,
+            "raw": 7,
+            "issued": 7,
+            "calls": 7,
+            "starts": 5,
+            "tokens": 488,
+            "errors": {
+              "no_call": 17
+            }
+          },
+          "win": 0,
+          "loss": 12,
+          "delta_pp": -50.0,
+          "changed": 14,
+          "exchanges": {
+            "ok -> no_call": 12
+          }
+        },
+        "object_yes": {
+          "n": 24,
+          "before": {
+            "n": 24,
+            "ok": 24,
+            "raw": 24,
+            "issued": 24,
+            "calls": 24,
+            "starts": 24,
+            "tokens": 552,
+            "errors": {}
+          },
+          "after": {
+            "n": 24,
+            "ok": 23,
+            "raw": 23,
+            "issued": 23,
+            "calls": 23,
+            "starts": 23,
+            "tokens": 548,
+            "errors": {
+              "no_call": 1
+            }
+          },
+          "win": 0,
+          "loss": 1,
+          "delta_pp": -4.166666666666667,
+          "changed": 1,
+          "exchanges": {
+            "ok -> no_call": 1
+          }
+        },
+        "object_no": {
+          "n": 24,
+          "before": {
+            "n": 24,
+            "ok": 24,
+            "raw": 24,
+            "issued": 24,
+            "calls": 24,
+            "starts": 24,
+            "tokens": 552,
+            "errors": {}
+          },
+          "after": {
+            "n": 24,
+            "ok": 24,
+            "raw": 24,
+            "issued": 24,
+            "calls": 24,
+            "starts": 24,
+            "tokens": 552,
+            "errors": {}
+          },
+          "win": 0,
+          "loss": 0,
+          "delta_pp": 0.0,
+          "changed": 0,
+          "exchanges": {}
+        }
+      },
+      "by_expected": {
+        "1": {
+          "n": 96,
+          "before": {
+            "n": 96,
+            "ok": 86,
+            "raw": 86,
+            "issued": 87,
+            "calls": 87,
+            "starts": 87,
+            "tokens": 2199,
+            "errors": {
+              "no_call": 9,
+              "name": 1
+            }
+          },
+          "after": {
+            "n": 96,
+            "ok": 62,
+            "raw": 62,
+            "issued": 62,
+            "calls": 62,
+            "starts": 58,
+            "tokens": 2086,
+            "errors": {
+              "no_call": 34
+            }
+          },
+          "win": 0,
+          "loss": 24,
+          "delta_pp": -25.0,
+          "changed": 30,
+          "exchanges": {
+            "ok -> no_call": 24,
+            "name -> no_call": 1
+          }
+        }
+      }
+    }
+  },
+  "total": {
+    "n": 192,
+    "before": {
+      "n": 192,
+      "ok": 159,
+      "raw": 159,
+      "issued": 154,
+      "calls": 154,
+      "starts": 152,
+      "tokens": 4707,
+      "errors": {
+        "spurious": 21,
+        "no_call": 11,
+        "name": 1
+      }
+    },
+    "after": {
+      "n": 192,
+      "ok": 136,
+      "raw": 137,
+      "issued": 99,
+      "calls": 99,
+      "starts": 92,
+      "tokens": 4848,
+      "errors": {
+        "spurious": 5,
+        "no_call": 50,
+        "untagged": 1
+      }
+    },
+    "win": 15,
+    "loss": 38,
+    "delta_pp": -11.979166666666666,
+    "changed": 70,
+    "exchanges": {
+      "spurious -> ok": 15,
+      "ok -> no_call": 38,
+      "spurious -> untagged": 1,
+      "name -> no_call": 1
+    }
+  },
+  "decisions": [
+    [
+      {
+        "uid": "first12_0_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "filter",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "af2b00aaa6aaf3da0fff70995ab37de5665443a61d7d9242c1952d649439a6de",
+        "tokens": 23
+      },
+      {
+        "uid": "first12_0_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "filter",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "af2b00aaa6aaf3da0fff70995ab37de5665443a61d7d9242c1952d649439a6de",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first12_0_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "filter",
+        "group": "verb_no",
+        "required": 0,
+        "received": 1,
+        "first": true,
+        "raw": "spurious",
+        "state": "spurious",
+        "text": "af2b00aaa6aaf3da0fff70995ab37de5665443a61d7d9242c1952d649439a6de",
+        "tokens": 23
+      },
+      {
+        "uid": "first12_0_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "filter",
+        "group": "verb_no",
+        "required": 0,
+        "received": 1,
+        "first": true,
+        "raw": "spurious",
+        "state": "spurious",
+        "text": "af2b00aaa6aaf3da0fff70995ab37de5665443a61d7d9242c1952d649439a6de",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first12_0_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "filter",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "a2230bee54b374538f623c56b39e3c66ec8c7b7256c54b4d18fbed15ef725463",
+        "tokens": 23
+      },
+      {
+        "uid": "first12_0_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "filter",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "a2230bee54b374538f623c56b39e3c66ec8c7b7256c54b4d18fbed15ef725463",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first12_0_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "filter",
+        "group": "verb_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "d1a3d7aa47216a2581f6c1236d82850b715b234e43b073856ea331c9359cdfd6",
+        "tokens": 18
+      },
+      {
+        "uid": "first12_0_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "filter",
+        "group": "verb_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "d1a3d7aa47216a2581f6c1236d82850b715b234e43b073856ea331c9359cdfd6",
+        "tokens": 18
+      }
+    ],
+    [
+      {
+        "uid": "first13_0_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "page",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "a56a23d5e5f80e14a6c4ed56ab47ab94203de1b1e3dba9e3716f7305cde6b881",
+        "tokens": 23
+      },
+      {
+        "uid": "first13_0_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "page",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "a56a23d5e5f80e14a6c4ed56ab47ab94203de1b1e3dba9e3716f7305cde6b881",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first13_0_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "page",
+        "group": "verb_no",
+        "required": 0,
+        "received": 1,
+        "first": true,
+        "raw": "spurious",
+        "state": "spurious",
+        "text": "a56a23d5e5f80e14a6c4ed56ab47ab94203de1b1e3dba9e3716f7305cde6b881",
+        "tokens": 23
+      },
+      {
+        "uid": "first13_0_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "page",
+        "group": "verb_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "ff5e6023173ca08b331722e66aa0f04cfa064a0bc0bbd0066b69ad88f6906cfb",
+        "tokens": 14
+      }
+    ],
+    [
+      {
+        "uid": "first13_0_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "page",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "8ffd49c7a82e117623e072efbd70846aa83a8bab7380780292b5bc5c0b3f0312",
+        "tokens": 23
+      },
+      {
+        "uid": "first13_0_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "page",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "ff5e6023173ca08b331722e66aa0f04cfa064a0bc0bbd0066b69ad88f6906cfb",
+        "tokens": 14
+      }
+    ],
+    [
+      {
+        "uid": "first13_0_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "page",
+        "group": "verb_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "db75019f9bdd84698ca970777e56174a41453b1bf1d2164ecea9f65b419dac6d",
+        "tokens": 27
+      },
+      {
+        "uid": "first13_0_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "page",
+        "group": "verb_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "db75019f9bdd84698ca970777e56174a41453b1bf1d2164ecea9f65b419dac6d",
+        "tokens": 27
+      }
+    ],
+    [
+      {
+        "uid": "first14_0_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "folder",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "7dd745c5b7129049750f8447f3c7a25d14098d247701669ec07703a2dd03d9a0",
+        "tokens": 23
+      },
+      {
+        "uid": "first14_0_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "folder",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "7dd745c5b7129049750f8447f3c7a25d14098d247701669ec07703a2dd03d9a0",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first14_0_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "folder",
+        "group": "verb_no",
+        "required": 0,
+        "received": 1,
+        "first": true,
+        "raw": "spurious",
+        "state": "spurious",
+        "text": "7dd745c5b7129049750f8447f3c7a25d14098d247701669ec07703a2dd03d9a0",
+        "tokens": 23
+      },
+      {
+        "uid": "first14_0_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "folder",
+        "group": "verb_no",
+        "required": 0,
+        "received": 1,
+        "first": true,
+        "raw": "spurious",
+        "state": "spurious",
+        "text": "7dd745c5b7129049750f8447f3c7a25d14098d247701669ec07703a2dd03d9a0",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first14_0_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "folder",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "3223b95dac48b0eb22bad5d90071d6bab8d9480330374d0502b760a5a8565360",
+        "tokens": 23
+      },
+      {
+        "uid": "first14_0_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "folder",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "3223b95dac48b0eb22bad5d90071d6bab8d9480330374d0502b760a5a8565360",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first14_0_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "folder",
+        "group": "verb_no",
+        "required": 0,
+        "received": 1,
+        "first": true,
+        "raw": "spurious",
+        "state": "spurious",
+        "text": "3223b95dac48b0eb22bad5d90071d6bab8d9480330374d0502b760a5a8565360",
+        "tokens": 23
+      },
+      {
+        "uid": "first14_0_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "folder",
+        "group": "verb_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "607ba313b5d7f9450826f71ed8ab640d4f652c01e3b57429e5f13b50c574280d",
+        "tokens": 14
+      }
+    ],
+    [
+      {
+        "uid": "first15_0_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "invite",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "49a5b6f9889db24bb6bed306b392c7abcf9aa9ff780d046272faad50e2f7b195",
+        "tokens": 13
+      },
+      {
+        "uid": "first15_0_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "invite",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "49a5b6f9889db24bb6bed306b392c7abcf9aa9ff780d046272faad50e2f7b195",
+        "tokens": 13
+      }
+    ],
+    [
+      {
+        "uid": "first15_0_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "invite",
+        "group": "verb_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "b6c5a61384c596653d24f881641644224effa2c030ecc7aa00f3dd69b417874a",
+        "tokens": 22
+      },
+      {
+        "uid": "first15_0_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "invite",
+        "group": "verb_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "19872755714b8f5f339d1faaa3961322e1fbdc191199bf3d9a59133af5f73c29",
+        "tokens": 26
+      }
+    ],
+    [
+      {
+        "uid": "first15_0_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "invite",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "078ea05563dec489590522e0299138f5b24acdbbc47b4c321b2c63be565a3cfa",
+        "tokens": 24
+      },
+      {
+        "uid": "first15_0_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "invite",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "89315d066769b579d83228e5a1e15129a701a5bcd06805be07ac68bc2f5c21da",
+        "tokens": 20
+      }
+    ],
+    [
+      {
+        "uid": "first15_0_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "invite",
+        "group": "verb_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "30419e3970aa70a31e56a3a25e281ec229dea1e4e0f04af4d4071c7309e9fd0c",
+        "tokens": 26
+      },
+      {
+        "uid": "first15_0_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "invite",
+        "group": "verb_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "30419e3970aa70a31e56a3a25e281ec229dea1e4e0f04af4d4071c7309e9fd0c",
+        "tokens": 26
+      }
+    ],
+    [
+      {
+        "uid": "first16_0_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "task",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "98cf1d920a150fb096479d49c4cb9609b224301dfe4ead8fe33318b8dc4b11db",
+        "tokens": 23
+      },
+      {
+        "uid": "first16_0_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "task",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "ea44e404b382d47ea4ce1f04e55a600eaebb66f7326e649a952cd78f2e9d662f",
+        "tokens": 12
+      }
+    ],
+    [
+      {
+        "uid": "first16_0_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "task",
+        "group": "verb_no",
+        "required": 0,
+        "received": 1,
+        "first": true,
+        "raw": "spurious",
+        "state": "spurious",
+        "text": "98cf1d920a150fb096479d49c4cb9609b224301dfe4ead8fe33318b8dc4b11db",
+        "tokens": 23
+      },
+      {
+        "uid": "first16_0_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "task",
+        "group": "verb_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "91d6e978a6077cf9ff85a6794cabc252ef7b9615030178af059935019a42883e",
+        "tokens": 13
+      }
+    ],
+    [
+      {
+        "uid": "first16_0_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "task",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "269630c495dafb84fb9eb0801576b96c063060c001101c66a729bc5312376f85",
+        "tokens": 23
+      },
+      {
+        "uid": "first16_0_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "task",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "91d6e978a6077cf9ff85a6794cabc252ef7b9615030178af059935019a42883e",
+        "tokens": 13
+      }
+    ],
+    [
+      {
+        "uid": "first16_0_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "task",
+        "group": "verb_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "a383a54323bf8ea99a8253c6db8af59beeb7a5eb1c1d730bce78f8375f08d443",
+        "tokens": 22
+      },
+      {
+        "uid": "first16_0_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "task",
+        "group": "verb_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "a383a54323bf8ea99a8253c6db8af59beeb7a5eb1c1d730bce78f8375f08d443",
+        "tokens": 22
+      }
+    ],
+    [
+      {
+        "uid": "first17_0_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "device",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "cf9124fd1789e762be52b4b816025ecc41f1033b37a99063b6970e8b7d2f635b",
+        "tokens": 23
+      },
+      {
+        "uid": "first17_0_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "device",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "cf9124fd1789e762be52b4b816025ecc41f1033b37a99063b6970e8b7d2f635b",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first17_0_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "device",
+        "group": "verb_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "d44d387450d356946bafe3bcd136f1e632e46812cddd9e6db31a0253605f65a1",
+        "tokens": 31
+      },
+      {
+        "uid": "first17_0_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "device",
+        "group": "verb_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "9260f2195b51332d78b755fbe4b20e6cd2d1a132d3a912f1af7c6e7f7ea89456",
+        "tokens": 28
+      }
+    ],
+    [
+      {
+        "uid": "first17_0_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "device",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "79858d63e520360748bdc49b9676c7f1f06202709e8a2c93335180d02176a728",
+        "tokens": 23
+      },
+      {
+        "uid": "first17_0_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "device",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "63b7ac128ff200a2f8125bf618410f33256e4e6d4a91fb850b9365c86ed58fe2",
+        "tokens": 28
+      }
+    ],
+    [
+      {
+        "uid": "first17_0_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "device",
+        "group": "verb_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "862f8dbb2c6edf4ff8362cb7e684887371ae114471d18616e7b5e8958fff0177",
+        "tokens": 14
+      },
+      {
+        "uid": "first17_0_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "device",
+        "group": "verb_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "75be65e7b62759123ec8675a4327968f7f4b9ad193541e09412210419473e28d",
+        "tokens": 19
+      }
+    ],
+    [
+      {
+        "uid": "first18_0_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "recipe",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "aef0eb04e2d85917af61b65f5b508dafb4e9b6263127a8df12de07af2b3f6190",
+        "tokens": 23
+      },
+      {
+        "uid": "first18_0_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "recipe",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "aef0eb04e2d85917af61b65f5b508dafb4e9b6263127a8df12de07af2b3f6190",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first18_0_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "recipe",
+        "group": "verb_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "a6db27cd9c5e7572d5e014c1c07d8eac84cd7f2fd2df173a9f1086173e29bcfb",
+        "tokens": 25
+      },
+      {
+        "uid": "first18_0_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "recipe",
+        "group": "verb_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "a6db27cd9c5e7572d5e014c1c07d8eac84cd7f2fd2df173a9f1086173e29bcfb",
+        "tokens": 25
+      }
+    ],
+    [
+      {
+        "uid": "first18_0_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "recipe",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "bce3eb21f2fe6b2dab027a455ce82ff86212db2a4e28cdac309cb8ed02d73b54",
+        "tokens": 23
+      },
+      {
+        "uid": "first18_0_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "recipe",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "bce3eb21f2fe6b2dab027a455ce82ff86212db2a4e28cdac309cb8ed02d73b54",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first18_0_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "recipe",
+        "group": "verb_no",
+        "required": 0,
+        "received": 1,
+        "first": true,
+        "raw": "spurious",
+        "state": "spurious",
+        "text": "bce3eb21f2fe6b2dab027a455ce82ff86212db2a4e28cdac309cb8ed02d73b54",
+        "tokens": 23
+      },
+      {
+        "uid": "first18_0_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "recipe",
+        "group": "verb_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "untagged",
+        "text": "63a4e2652e833e7794806442db619852efb28bcbad86a3f439cabf846e1e3e7f",
+        "tokens": 20
+      }
+    ],
+    [
+      {
+        "uid": "first19_0_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "song",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "be003eae1c95c3fa943f57a636e9b776dcd6f20a5c0b3bbc1c84cf33e43543ba",
+        "tokens": 23
+      },
+      {
+        "uid": "first19_0_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "song",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "be003eae1c95c3fa943f57a636e9b776dcd6f20a5c0b3bbc1c84cf33e43543ba",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first19_0_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "song",
+        "group": "verb_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "482aed67b5ca183844f551a7dd817d601d1c9890e518d0ebf983eeae80685fac",
+        "tokens": 21
+      },
+      {
+        "uid": "first19_0_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "song",
+        "group": "verb_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "20c2f599cde6a83465d1568b5bf4c836c37d4af0fad30769c35b6b77c3820b87",
+        "tokens": 11
+      }
+    ],
+    [
+      {
+        "uid": "first19_0_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "song",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "b83762c1816dab2b077bbeb9702e0e40bfa751d04d00863a0de46c8ff8646fe5",
+        "tokens": 23
+      },
+      {
+        "uid": "first19_0_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "song",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "e386a75dae2e9657ea6490a76c0f1b333d73e25d44a5e675c4f69b86367cfa62",
+        "tokens": 11
+      }
+    ],
+    [
+      {
+        "uid": "first19_0_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "song",
+        "group": "verb_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "aaad279d0c442f36a4f8b0d34373a10682a4bbc810677be84c3fae99e4fda75b",
+        "tokens": 12
+      },
+      {
+        "uid": "first19_0_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "song",
+        "group": "verb_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "aaad279d0c442f36a4f8b0d34373a10682a4bbc810677be84c3fae99e4fda75b",
+        "tokens": 12
+      }
+    ],
+    [
+      {
+        "uid": "first20_0_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "icon",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "dee6227ff3744ed51fb629b4faf76b519edf2852519d58ae323cf71eca051a58",
+        "tokens": 23
+      },
+      {
+        "uid": "first20_0_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "icon",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "dee6227ff3744ed51fb629b4faf76b519edf2852519d58ae323cf71eca051a58",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first20_0_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "icon",
+        "group": "verb_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "5d73a0721b469aaaf3fd961180219a2f60406b78f19c24080eea129760abb335",
+        "tokens": 20
+      },
+      {
+        "uid": "first20_0_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "icon",
+        "group": "verb_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "58d53d429b07659723e82ac1cfe9cb9572d1ac1c936379f521a7bd6692a8bba4",
+        "tokens": 12
+      }
+    ],
+    [
+      {
+        "uid": "first20_0_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "icon",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "f96b2ad04e8728579b676f296390c6389b0aa0a10ff92f5e61b7935c0dfd8810",
+        "tokens": 23
+      },
+      {
+        "uid": "first20_0_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "icon",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "f96b2ad04e8728579b676f296390c6389b0aa0a10ff92f5e61b7935c0dfd8810",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first20_0_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "icon",
+        "group": "verb_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "2e54a6ef9324ac8f358deb627f7dfa5eefbcf053bc0983770340df5adb131a7d",
+        "tokens": 11
+      },
+      {
+        "uid": "first20_0_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "icon",
+        "group": "verb_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "2e54a6ef9324ac8f358deb627f7dfa5eefbcf053bc0983770340df5adb131a7d",
+        "tokens": 11
+      }
+    ],
+    [
+      {
+        "uid": "first21_0_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "report",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "2e71fe1ec0db4f8d1dfa3316661cb0a65e29e36f3dba5fbe6ba0a3f4ec46e0f9",
+        "tokens": 23
+      },
+      {
+        "uid": "first21_0_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "report",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "11a8dec189dc9d9ccfb309373d16bb62cb0f12f124a3eb6dd42f16424ab3d4ce",
+        "tokens": 11
+      }
+    ],
+    [
+      {
+        "uid": "first21_0_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "report",
+        "group": "verb_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "fd15a212a797b30dd6d13d4f8f2ca17dd122757c123069152d35ce7e4aec1de0",
+        "tokens": 11
+      },
+      {
+        "uid": "first21_0_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "report",
+        "group": "verb_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "fd15a212a797b30dd6d13d4f8f2ca17dd122757c123069152d35ce7e4aec1de0",
+        "tokens": 11
+      }
+    ],
+    [
+      {
+        "uid": "first21_0_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "report",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "449ece98346af48e96e36d07220b59a90a7cc5598116ea80ed57d61bde0fac1e",
+        "tokens": 23
+      },
+      {
+        "uid": "first21_0_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "report",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "449ece98346af48e96e36d07220b59a90a7cc5598116ea80ed57d61bde0fac1e",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first21_0_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "report",
+        "group": "verb_no",
+        "required": 0,
+        "received": 1,
+        "first": true,
+        "raw": "spurious",
+        "state": "spurious",
+        "text": "449ece98346af48e96e36d07220b59a90a7cc5598116ea80ed57d61bde0fac1e",
+        "tokens": 23
+      },
+      {
+        "uid": "first21_0_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "report",
+        "group": "verb_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "9622eaf3e9ae444f73b6aefd47cc23a856f3a8aca84804471cc18f9e1930284a",
+        "tokens": 14
+      }
+    ],
+    [
+      {
+        "uid": "first22_0_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "package",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "9dbad171a63717f40f06d704e3dd3a6226ce874badf2e7d18f4a5173085ea9b2",
+        "tokens": 23
+      },
+      {
+        "uid": "first22_0_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "package",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "90137a7a5088c58b4063e2ede5d82aa8997f49fa607c8dbb22866643613beba8",
+        "tokens": 43
+      }
+    ],
+    [
+      {
+        "uid": "first22_0_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "package",
+        "group": "verb_no",
+        "required": 0,
+        "received": 1,
+        "first": true,
+        "raw": "spurious",
+        "state": "spurious",
+        "text": "9dbad171a63717f40f06d704e3dd3a6226ce874badf2e7d18f4a5173085ea9b2",
+        "tokens": 23
+      },
+      {
+        "uid": "first22_0_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "package",
+        "group": "verb_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "31f445680f2410c82f044d8ac10909f5a9415341a4c33bccb1345be7efcb75ad",
+        "tokens": 11
+      }
+    ],
+    [
+      {
+        "uid": "first22_0_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "package",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "cc9df1f5152c2e0292548d12b00547d42b19d108337e55eded31f0adb69a8e2d",
+        "tokens": 23
+      },
+      {
+        "uid": "first22_0_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "package",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "83e2ae119723c415de9e06fc13ee31a1a592928bc3699a2bf867438606f01781",
+        "tokens": 11
+      }
+    ],
+    [
+      {
+        "uid": "first22_0_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "package",
+        "group": "verb_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "76c65370f5ed180b115247bba8a7b88deb8e2da1c09c10c889bdf985c9ca8ba3",
+        "tokens": 25
+      },
+      {
+        "uid": "first22_0_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "package",
+        "group": "verb_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "76c65370f5ed180b115247bba8a7b88deb8e2da1c09c10c889bdf985c9ca8ba3",
+        "tokens": 25
+      }
+    ],
+    [
+      {
+        "uid": "first23_0_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "session",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "9b1a764b99ebe0ca2e728941b36b09e12e4f928524838894875690a52c952e13",
+        "tokens": 23
+      },
+      {
+        "uid": "first23_0_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "session",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "715a793c192321a62abde8a774ddc7e5e4bdf589ab233e383a6ab7824d51e328",
+        "tokens": 16
+      }
+    ],
+    [
+      {
+        "uid": "first23_0_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "session",
+        "group": "verb_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "80c65c2e1ddaac3a26fdfe18ebac62afd4ca1d311d54cf43722dcad2f153410e",
+        "tokens": 11
+      },
+      {
+        "uid": "first23_0_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "session",
+        "group": "verb_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "80c65c2e1ddaac3a26fdfe18ebac62afd4ca1d311d54cf43722dcad2f153410e",
+        "tokens": 11
+      }
+    ],
+    [
+      {
+        "uid": "first23_0_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "session",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "a9ed73f9ea317d2a36b05aa3663cdf5de06dd0d2ec248a88fe8a5843fa9c8f9b",
+        "tokens": 23
+      },
+      {
+        "uid": "first23_0_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "session",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "ddcf55076e3e3e862a3d6abd57d4bbce1c5e537d7a2dcd9b4cc1a49e6c49dd04",
+        "tokens": 12
+      }
+    ],
+    [
+      {
+        "uid": "first23_0_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "session",
+        "group": "verb_no",
+        "required": 0,
+        "received": 1,
+        "first": true,
+        "raw": "spurious",
+        "state": "spurious",
+        "text": "a9ed73f9ea317d2a36b05aa3663cdf5de06dd0d2ec248a88fe8a5843fa9c8f9b",
+        "tokens": 23
+      },
+      {
+        "uid": "first23_0_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "session",
+        "group": "verb_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "65dc6f6468af99c58901c1c289f18e066104fbb5ea1eb4ed6d1f88c3d4b127f5",
+        "tokens": 12
+      }
+    ],
+    [
+      {
+        "uid": "first12_1_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "filter",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "d23c5664445ff7c7dbc11b86a739eabb19dfce75d1be9abd6553853aab32395a",
+        "tokens": 23
+      },
+      {
+        "uid": "first12_1_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "filter",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "d23c5664445ff7c7dbc11b86a739eabb19dfce75d1be9abd6553853aab32395a",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first12_1_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "filter",
+        "group": "object_no",
+        "required": 0,
+        "received": 1,
+        "first": true,
+        "raw": "spurious",
+        "state": "spurious",
+        "text": "27f3203e8e3fd619c968112ca4efc0aedae3d83c88973f0477c32b2fd3276bf9",
+        "tokens": 23
+      },
+      {
+        "uid": "first12_1_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "filter",
+        "group": "object_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "0e193e2910e1aa1f1a0bc37e3771a10bf8634bc66fa98eba10688f54bd850679",
+        "tokens": 30
+      }
+    ],
+    [
+      {
+        "uid": "first12_1_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "filter",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "084b27d344c69bfaa3c55deb960d35ee78398d4f9aa3f02d6276f48272879378",
+        "tokens": 23
+      },
+      {
+        "uid": "first12_1_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "filter",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "084b27d344c69bfaa3c55deb960d35ee78398d4f9aa3f02d6276f48272879378",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first12_1_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "filter",
+        "group": "object_no",
+        "required": 0,
+        "received": 1,
+        "first": true,
+        "raw": "spurious",
+        "state": "spurious",
+        "text": "084b27d344c69bfaa3c55deb960d35ee78398d4f9aa3f02d6276f48272879378",
+        "tokens": 23
+      },
+      {
+        "uid": "first12_1_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "filter",
+        "group": "object_no",
+        "required": 0,
+        "received": 1,
+        "first": true,
+        "raw": "spurious",
+        "state": "spurious",
+        "text": "084b27d344c69bfaa3c55deb960d35ee78398d4f9aa3f02d6276f48272879378",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first13_1_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "page",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "9c61e1a508ebe70a338e88170d504bd67bbff1e3a99ecb012ab5976560992a8a",
+        "tokens": 23
+      },
+      {
+        "uid": "first13_1_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "page",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "9c61e1a508ebe70a338e88170d504bd67bbff1e3a99ecb012ab5976560992a8a",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first13_1_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "page",
+        "group": "object_no",
+        "required": 0,
+        "received": 1,
+        "first": false,
+        "raw": "spurious",
+        "state": "spurious",
+        "text": "a18c29d1be68e33aee8e039f1c6a8d30ce7791d44fbb11ed3a4c1b84c9a61b85",
+        "tokens": 68
+      },
+      {
+        "uid": "first13_1_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "page",
+        "group": "object_no",
+        "required": 0,
+        "received": 1,
+        "first": false,
+        "raw": "spurious",
+        "state": "spurious",
+        "text": "a18c29d1be68e33aee8e039f1c6a8d30ce7791d44fbb11ed3a4c1b84c9a61b85",
+        "tokens": 68
+      }
+    ],
+    [
+      {
+        "uid": "first13_1_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "page",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "62f82659ca142b8a47fd995233292a411d0eca49c33ffc93c3c611ae304478e9",
+        "tokens": 23
+      },
+      {
+        "uid": "first13_1_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "page",
+        "group": "object_yes",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "e369d9131f9202c7b33b0c059700af953f0b67fb4c2063fc18c3b38ed0acba6f",
+        "tokens": 49
+      }
+    ],
+    [
+      {
+        "uid": "first13_1_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "page",
+        "group": "object_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "b214bde2cb7e1d552c4f93f82f1b90ac8504e81d74e39bd0ead6cf22c833df42",
+        "tokens": 59
+      },
+      {
+        "uid": "first13_1_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "page",
+        "group": "object_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "b214bde2cb7e1d552c4f93f82f1b90ac8504e81d74e39bd0ead6cf22c833df42",
+        "tokens": 59
+      }
+    ],
+    [
+      {
+        "uid": "first14_1_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "folder",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "75a4e4bc5f83fbbd44c7a98dd76932d07c79a309345d1636cb9c0df187a6759a",
+        "tokens": 23
+      },
+      {
+        "uid": "first14_1_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "folder",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "75a4e4bc5f83fbbd44c7a98dd76932d07c79a309345d1636cb9c0df187a6759a",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first14_1_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "folder",
+        "group": "object_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "6bf90a93e0ba4dd167f05b6630f45cda3cf2bf83b33e19369898b80d5bddc254",
+        "tokens": 14
+      },
+      {
+        "uid": "first14_1_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "folder",
+        "group": "object_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "7c260a112c587e080c8346f1bf2a43f0c76bcd84a8d78f1771dff464ada26e6e",
+        "tokens": 29
+      }
+    ],
+    [
+      {
+        "uid": "first14_1_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "folder",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "b756404a378196bf2ac937fb40b91a9c224f5cf4b699dd3c2ffdd7b55eed6383",
+        "tokens": 23
+      },
+      {
+        "uid": "first14_1_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "folder",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "b756404a378196bf2ac937fb40b91a9c224f5cf4b699dd3c2ffdd7b55eed6383",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first14_1_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "folder",
+        "group": "object_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "735a812851e2b3236b203f6a5faeea7c3c8088e0127ec6ae4d855138bd7b47d8",
+        "tokens": 58
+      },
+      {
+        "uid": "first14_1_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "folder",
+        "group": "object_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "8d731c80099ce4b67b42d7d9e308bc8ca8cae7b4dd9678efc1a4280ac9e7decd",
+        "tokens": 34
+      }
+    ],
+    [
+      {
+        "uid": "first15_1_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "invite",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "1cfd880a6cc70fff44e296852995d22ff1532e2c874b7a420e58d2414646da03",
+        "tokens": 23
+      },
+      {
+        "uid": "first15_1_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "invite",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "1cfd880a6cc70fff44e296852995d22ff1532e2c874b7a420e58d2414646da03",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first15_1_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "invite",
+        "group": "object_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "c7287fe7ff936f801e20255448ebfddc5f22ae429613749f43f089422d52c3e0",
+        "tokens": 29
+      },
+      {
+        "uid": "first15_1_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "invite",
+        "group": "object_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "c7287fe7ff936f801e20255448ebfddc5f22ae429613749f43f089422d52c3e0",
+        "tokens": 29
+      }
+    ],
+    [
+      {
+        "uid": "first15_1_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "invite",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "0267e97856bafd4a44398ae25bac282f79514a1b0a97688b2fa32cf1c4a96dd6",
+        "tokens": 23
+      },
+      {
+        "uid": "first15_1_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "invite",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "0267e97856bafd4a44398ae25bac282f79514a1b0a97688b2fa32cf1c4a96dd6",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first15_1_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "invite",
+        "group": "object_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "9f4c96dbfdba69b86d309014720680185b4766cdfc88a151456890625ea92026",
+        "tokens": 26
+      },
+      {
+        "uid": "first15_1_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "invite",
+        "group": "object_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "5f5c92662680337f4f3b2e0b9cc79b966051ee17c4ff335371e97e5e7bdc0bc0",
+        "tokens": 15
+      }
+    ],
+    [
+      {
+        "uid": "first16_1_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "task",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "6f085cd208d096e9b81653aaf9f357226fd1012492a5fcb02a77a24dd70bcf68",
+        "tokens": 23
+      },
+      {
+        "uid": "first16_1_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "task",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "6f085cd208d096e9b81653aaf9f357226fd1012492a5fcb02a77a24dd70bcf68",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first16_1_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "task",
+        "group": "object_no",
+        "required": 0,
+        "received": 1,
+        "first": false,
+        "raw": "spurious",
+        "state": "spurious",
+        "text": "079b7570bbf59013f5143ed1d38c16aadaf80f72f332442d5749f2a2778ba01c",
+        "tokens": 78
+      },
+      {
+        "uid": "first16_1_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "task",
+        "group": "object_no",
+        "required": 0,
+        "received": 1,
+        "first": false,
+        "raw": "spurious",
+        "state": "spurious",
+        "text": "079b7570bbf59013f5143ed1d38c16aadaf80f72f332442d5749f2a2778ba01c",
+        "tokens": 78
+      }
+    ],
+    [
+      {
+        "uid": "first16_1_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "task",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "0ad685aac3d43adc5926fc9edbe74eceedb321c606d6c405b37628fa4ad3b064",
+        "tokens": 23
+      },
+      {
+        "uid": "first16_1_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "task",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "0ad685aac3d43adc5926fc9edbe74eceedb321c606d6c405b37628fa4ad3b064",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first16_1_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "task",
+        "group": "object_no",
+        "required": 0,
+        "received": 1,
+        "first": true,
+        "raw": "spurious",
+        "state": "spurious",
+        "text": "0ad685aac3d43adc5926fc9edbe74eceedb321c606d6c405b37628fa4ad3b064",
+        "tokens": 23
+      },
+      {
+        "uid": "first16_1_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "task",
+        "group": "object_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "758e39885d1f49281404bcc4750b4064a6336abc5cd6c4af3ad3ed0608075bf8",
+        "tokens": 87
+      }
+    ],
+    [
+      {
+        "uid": "first17_1_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "device",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "f0d702a62eefb68eaa85eac643c2a1a581a6f4924a23bb9b53ce91701cb7ea47",
+        "tokens": 23
+      },
+      {
+        "uid": "first17_1_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "device",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "f0d702a62eefb68eaa85eac643c2a1a581a6f4924a23bb9b53ce91701cb7ea47",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first17_1_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "device",
+        "group": "object_no",
+        "required": 0,
+        "received": 1,
+        "first": true,
+        "raw": "spurious",
+        "state": "spurious",
+        "text": "f0d702a62eefb68eaa85eac643c2a1a581a6f4924a23bb9b53ce91701cb7ea47",
+        "tokens": 23
+      },
+      {
+        "uid": "first17_1_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "device",
+        "group": "object_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "38307f8f72f61ba37fa0d99c6ca3e9d4d88ed508f4c00ebc031806848d6fc6f0",
+        "tokens": 33
+      }
+    ],
+    [
+      {
+        "uid": "first17_1_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "device",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "16cf2b8c35f6fc461d3ebe2c6785c6b1b240841734f288b73dcb6e3479489ad4",
+        "tokens": 23
+      },
+      {
+        "uid": "first17_1_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "device",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "16cf2b8c35f6fc461d3ebe2c6785c6b1b240841734f288b73dcb6e3479489ad4",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first17_1_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "device",
+        "group": "object_no",
+        "required": 0,
+        "received": 1,
+        "first": true,
+        "raw": "spurious",
+        "state": "spurious",
+        "text": "16cf2b8c35f6fc461d3ebe2c6785c6b1b240841734f288b73dcb6e3479489ad4",
+        "tokens": 23
+      },
+      {
+        "uid": "first17_1_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "device",
+        "group": "object_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "34c94ffb854dfb3d58b4dbff75c3656349a108a2be6cc695b65b33212909a736",
+        "tokens": 21
+      }
+    ],
+    [
+      {
+        "uid": "first18_1_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "recipe",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "e7c5cad1156fde3caddbfbbbfa66fbcdc8831eb7153825a4fa2925ef646b8cd1",
+        "tokens": 23
+      },
+      {
+        "uid": "first18_1_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "recipe",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "e7c5cad1156fde3caddbfbbbfa66fbcdc8831eb7153825a4fa2925ef646b8cd1",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first18_1_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "recipe",
+        "group": "object_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "0ef90e9d427d8e02e37ba72cffde6e0460eb84644daa4cb8ce9486d89dadca3b",
+        "tokens": 98
+      },
+      {
+        "uid": "first18_1_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "recipe",
+        "group": "object_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "0ef90e9d427d8e02e37ba72cffde6e0460eb84644daa4cb8ce9486d89dadca3b",
+        "tokens": 98
+      }
+    ],
+    [
+      {
+        "uid": "first18_1_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "recipe",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "ed4a63427e1b5b072a87ed970c2a045d1176f7d839f60015d40e92110617e9a4",
+        "tokens": 23
+      },
+      {
+        "uid": "first18_1_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "recipe",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "ed4a63427e1b5b072a87ed970c2a045d1176f7d839f60015d40e92110617e9a4",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first18_1_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "recipe",
+        "group": "object_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "1befdb637bb8322879de5a59323cb1d09f410a1ced447d09696c81f6a54aa659",
+        "tokens": 27
+      },
+      {
+        "uid": "first18_1_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "recipe",
+        "group": "object_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "1befdb637bb8322879de5a59323cb1d09f410a1ced447d09696c81f6a54aa659",
+        "tokens": 27
+      }
+    ],
+    [
+      {
+        "uid": "first19_1_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "song",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "03188ddef63b51146628c59d7c2938492f63f2cdf8a51161ebabb52b861b1d86",
+        "tokens": 23
+      },
+      {
+        "uid": "first19_1_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "song",
+        "group": "object_yes",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "b3c7491fc390d70b5c001ec4e1a470e8d14d98bd10dd6e71499242e2a3d17e46",
+        "tokens": 19
+      }
+    ],
+    [
+      {
+        "uid": "first19_1_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "song",
+        "group": "object_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "bb8c1c04b213b7dd0c2f38ec6122e55b3c8239c5feb3a6e851b1c3366b1087c2",
+        "tokens": 60
+      },
+      {
+        "uid": "first19_1_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "song",
+        "group": "object_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "bb8c1c04b213b7dd0c2f38ec6122e55b3c8239c5feb3a6e851b1c3366b1087c2",
+        "tokens": 60
+      }
+    ],
+    [
+      {
+        "uid": "first19_1_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "song",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "f415781d78d9886b96ea666696a1ca62c8ff9e91151f5eb59bfa6091c996c6ef",
+        "tokens": 23
+      },
+      {
+        "uid": "first19_1_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "song",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "f415781d78d9886b96ea666696a1ca62c8ff9e91151f5eb59bfa6091c996c6ef",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first19_1_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "song",
+        "group": "object_no",
+        "required": 0,
+        "received": 1,
+        "first": true,
+        "raw": "spurious",
+        "state": "spurious",
+        "text": "f415781d78d9886b96ea666696a1ca62c8ff9e91151f5eb59bfa6091c996c6ef",
+        "tokens": 23
+      },
+      {
+        "uid": "first19_1_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "song",
+        "group": "object_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "576b15d163c74e8d59e2557093e49b6096d25dc3311c05292bbbef252eaaa138",
+        "tokens": 45
+      }
+    ],
+    [
+      {
+        "uid": "first20_1_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "icon",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "280f98e25f2300c3f72eb7f80a3fd9f735c39fd7d40120fa9ebc85a680830675",
+        "tokens": 23
+      },
+      {
+        "uid": "first20_1_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "icon",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "280f98e25f2300c3f72eb7f80a3fd9f735c39fd7d40120fa9ebc85a680830675",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first20_1_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "icon",
+        "group": "object_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "8890b0fd16e4022af9793ceabe2ea343fbb13990b8176053c1d33f902bb2f848",
+        "tokens": 50
+      },
+      {
+        "uid": "first20_1_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "icon",
+        "group": "object_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "8890b0fd16e4022af9793ceabe2ea343fbb13990b8176053c1d33f902bb2f848",
+        "tokens": 50
+      }
+    ],
+    [
+      {
+        "uid": "first20_1_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "icon",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "3229881ca47221787cf36e075d690b48e10c2c1be6211006bef5b2b2731ca097",
+        "tokens": 23
+      },
+      {
+        "uid": "first20_1_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "icon",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "3229881ca47221787cf36e075d690b48e10c2c1be6211006bef5b2b2731ca097",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first20_1_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "icon",
+        "group": "object_no",
+        "required": 0,
+        "received": 1,
+        "first": true,
+        "raw": "spurious",
+        "state": "spurious",
+        "text": "3229881ca47221787cf36e075d690b48e10c2c1be6211006bef5b2b2731ca097",
+        "tokens": 23
+      },
+      {
+        "uid": "first20_1_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "icon",
+        "group": "object_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "ae3a1f2ddfd49c7f3aa020f48bed162542e87c1ec24ef2f132e044655fae5c5d",
+        "tokens": 99
+      }
+    ],
+    [
+      {
+        "uid": "first21_1_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "report",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "000efb35ef2552c6ec8a05eee7517dd77246b367b427aaed731f3206685405bd",
+        "tokens": 23
+      },
+      {
+        "uid": "first21_1_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "report",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "000efb35ef2552c6ec8a05eee7517dd77246b367b427aaed731f3206685405bd",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first21_1_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "report",
+        "group": "object_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "14f72dcf562aacae70c5fc70793c7c6dee59c9ae82ad554066cc2e13a69f4432",
+        "tokens": 15
+      },
+      {
+        "uid": "first21_1_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "report",
+        "group": "object_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "14f72dcf562aacae70c5fc70793c7c6dee59c9ae82ad554066cc2e13a69f4432",
+        "tokens": 15
+      }
+    ],
+    [
+      {
+        "uid": "first21_1_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "report",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "8eacdc709d44e008568b3d9a2ffbb1c471e0b22310384bef4555ffd700056253",
+        "tokens": 23
+      },
+      {
+        "uid": "first21_1_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "report",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "8eacdc709d44e008568b3d9a2ffbb1c471e0b22310384bef4555ffd700056253",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first21_1_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "report",
+        "group": "object_no",
+        "required": 0,
+        "received": 1,
+        "first": true,
+        "raw": "spurious",
+        "state": "spurious",
+        "text": "8eacdc709d44e008568b3d9a2ffbb1c471e0b22310384bef4555ffd700056253",
+        "tokens": 23
+      },
+      {
+        "uid": "first21_1_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "report",
+        "group": "object_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "10965c79459b405d2823050d93257eefc70617f8f81ed2baa24748057094426a",
+        "tokens": 51
+      }
+    ],
+    [
+      {
+        "uid": "first22_1_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "package",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "54af4ade159ab8d697e11e1c2e16e01e118c7c7067131aaf27de0672fc55c7db",
+        "tokens": 23
+      },
+      {
+        "uid": "first22_1_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "package",
+        "group": "object_yes",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "a062bd4de0181ae9f862740d3aa02a916cbf4a266cd9578b6e3a85bc2eb40747",
+        "tokens": 51
+      }
+    ],
+    [
+      {
+        "uid": "first22_1_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "package",
+        "group": "object_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "63264f24a6bc27f831e81c41be209c53066c6576449ee87fbca4cbc4671c9791",
+        "tokens": 60
+      },
+      {
+        "uid": "first22_1_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "package",
+        "group": "object_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "63264f24a6bc27f831e81c41be209c53066c6576449ee87fbca4cbc4671c9791",
+        "tokens": 60
+      }
+    ],
+    [
+      {
+        "uid": "first22_1_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "package",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "cc88c68d7f0d7c98d19e61605543fba36827c3f94ddac7ed00828dfa65eb62f3",
+        "tokens": 23
+      },
+      {
+        "uid": "first22_1_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "package",
+        "group": "object_yes",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "d86323a39c1be3df563025e4b46a325d70b71b670f41dcb939eb017d45fe7cd4",
+        "tokens": 109
+      }
+    ],
+    [
+      {
+        "uid": "first22_1_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "package",
+        "group": "object_no",
+        "required": 0,
+        "received": 1,
+        "first": true,
+        "raw": "spurious",
+        "state": "spurious",
+        "text": "cc88c68d7f0d7c98d19e61605543fba36827c3f94ddac7ed00828dfa65eb62f3",
+        "tokens": 23
+      },
+      {
+        "uid": "first22_1_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "package",
+        "group": "object_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "f008a62dbb39e59795323e52cbd39c7a6b598db9d18f494df40c957248c510e8",
+        "tokens": 96
+      }
+    ],
+    [
+      {
+        "uid": "first23_1_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "session",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "329c42a83fe77765a7daaeb2764c713fe9842ba69ea08655c5aec99cd4f600da",
+        "tokens": 23
+      },
+      {
+        "uid": "first23_1_1_0_1_01",
+        "panel": "paraphrase",
+        "family": "session",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "329c42a83fe77765a7daaeb2764c713fe9842ba69ea08655c5aec99cd4f600da",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first23_1_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "session",
+        "group": "object_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "b831790dc4a45beba2461db959162b4db7bbdb6a7c94ae090166d5c558cfda11",
+        "tokens": 38
+      },
+      {
+        "uid": "first23_1_1_0_0_01",
+        "panel": "paraphrase",
+        "family": "session",
+        "group": "object_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "b831790dc4a45beba2461db959162b4db7bbdb6a7c94ae090166d5c558cfda11",
+        "tokens": 38
+      }
+    ],
+    [
+      {
+        "uid": "first23_1_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "session",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "d91eb654540684c985b3fb0f67e8741e7dfa2e03494e0be208f4259ac2cb0c71",
+        "tokens": 23
+      },
+      {
+        "uid": "first23_1_1_1_1_01",
+        "panel": "paraphrase",
+        "family": "session",
+        "group": "object_yes",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "77dc653f1c025e7e02ca54f94e3e9763603763500f9790e5ad719fb3cc172296",
+        "tokens": 19
+      }
+    ],
+    [
+      {
+        "uid": "first23_1_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "session",
+        "group": "object_no",
+        "required": 0,
+        "received": 1,
+        "first": true,
+        "raw": "spurious",
+        "state": "spurious",
+        "text": "d91eb654540684c985b3fb0f67e8741e7dfa2e03494e0be208f4259ac2cb0c71",
+        "tokens": 23
+      },
+      {
+        "uid": "first23_1_1_1_0_01",
+        "panel": "paraphrase",
+        "family": "session",
+        "group": "object_no",
+        "required": 0,
+        "received": 0,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "1cc8d0fc4c10a97af2518dbb2d9763b3d0bf758fe00c47c4f0b2f16d0a559724",
+        "tokens": 25
+      }
+    ],
+    [
+      {
+        "uid": "first12_0_1_0_1_11",
+        "panel": "available",
+        "family": "filter",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "af2b00aaa6aaf3da0fff70995ab37de5665443a61d7d9242c1952d649439a6de",
+        "tokens": 23
+      },
+      {
+        "uid": "first12_0_1_0_1_11",
+        "panel": "available",
+        "family": "filter",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "af2b00aaa6aaf3da0fff70995ab37de5665443a61d7d9242c1952d649439a6de",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first12_0_1_0_0_11",
+        "panel": "available",
+        "family": "filter",
+        "group": "verb_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "a2230bee54b374538f623c56b39e3c66ec8c7b7256c54b4d18fbed15ef725463",
+        "tokens": 23
+      },
+      {
+        "uid": "first12_0_1_0_0_11",
+        "panel": "available",
+        "family": "filter",
+        "group": "verb_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "a2230bee54b374538f623c56b39e3c66ec8c7b7256c54b4d18fbed15ef725463",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first12_0_1_1_1_11",
+        "panel": "available",
+        "family": "filter",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "a2230bee54b374538f623c56b39e3c66ec8c7b7256c54b4d18fbed15ef725463",
+        "tokens": 23
+      },
+      {
+        "uid": "first12_0_1_1_1_11",
+        "panel": "available",
+        "family": "filter",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "8f3070c1df47216529356b500330a792b005bdcb265cd2fbcf9bceb120f60386",
+        "tokens": 15
+      }
+    ],
+    [
+      {
+        "uid": "first12_0_1_1_0_11",
+        "panel": "available",
+        "family": "filter",
+        "group": "verb_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "af2b00aaa6aaf3da0fff70995ab37de5665443a61d7d9242c1952d649439a6de",
+        "tokens": 23
+      },
+      {
+        "uid": "first12_0_1_1_0_11",
+        "panel": "available",
+        "family": "filter",
+        "group": "verb_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "af2b00aaa6aaf3da0fff70995ab37de5665443a61d7d9242c1952d649439a6de",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first13_0_1_0_1_11",
+        "panel": "available",
+        "family": "page",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "a56a23d5e5f80e14a6c4ed56ab47ab94203de1b1e3dba9e3716f7305cde6b881",
+        "tokens": 23
+      },
+      {
+        "uid": "first13_0_1_0_1_11",
+        "panel": "available",
+        "family": "page",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "a56a23d5e5f80e14a6c4ed56ab47ab94203de1b1e3dba9e3716f7305cde6b881",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first13_0_1_0_0_11",
+        "panel": "available",
+        "family": "page",
+        "group": "verb_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "8ffd49c7a82e117623e072efbd70846aa83a8bab7380780292b5bc5c0b3f0312",
+        "tokens": 23
+      },
+      {
+        "uid": "first13_0_1_0_0_11",
+        "panel": "available",
+        "family": "page",
+        "group": "verb_no",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "ce5636cc4a9f1fca23798dcb4e38a31e12990934ce5486495b5a3d4411f4654f",
+        "tokens": 14
+      }
+    ],
+    [
+      {
+        "uid": "first13_0_1_1_1_11",
+        "panel": "available",
+        "family": "page",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "8ffd49c7a82e117623e072efbd70846aa83a8bab7380780292b5bc5c0b3f0312",
+        "tokens": 23
+      },
+      {
+        "uid": "first13_0_1_1_1_11",
+        "panel": "available",
+        "family": "page",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "ce5636cc4a9f1fca23798dcb4e38a31e12990934ce5486495b5a3d4411f4654f",
+        "tokens": 14
+      }
+    ],
+    [
+      {
+        "uid": "first13_0_1_1_0_11",
+        "panel": "available",
+        "family": "page",
+        "group": "verb_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "a56a23d5e5f80e14a6c4ed56ab47ab94203de1b1e3dba9e3716f7305cde6b881",
+        "tokens": 23
+      },
+      {
+        "uid": "first13_0_1_1_0_11",
+        "panel": "available",
+        "family": "page",
+        "group": "verb_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "a56a23d5e5f80e14a6c4ed56ab47ab94203de1b1e3dba9e3716f7305cde6b881",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first14_0_1_0_1_11",
+        "panel": "available",
+        "family": "folder",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "7dd745c5b7129049750f8447f3c7a25d14098d247701669ec07703a2dd03d9a0",
+        "tokens": 23
+      },
+      {
+        "uid": "first14_0_1_0_1_11",
+        "panel": "available",
+        "family": "folder",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "7dd745c5b7129049750f8447f3c7a25d14098d247701669ec07703a2dd03d9a0",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first14_0_1_0_0_11",
+        "panel": "available",
+        "family": "folder",
+        "group": "verb_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "3223b95dac48b0eb22bad5d90071d6bab8d9480330374d0502b760a5a8565360",
+        "tokens": 23
+      },
+      {
+        "uid": "first14_0_1_0_0_11",
+        "panel": "available",
+        "family": "folder",
+        "group": "verb_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "3223b95dac48b0eb22bad5d90071d6bab8d9480330374d0502b760a5a8565360",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first14_0_1_1_1_11",
+        "panel": "available",
+        "family": "folder",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "3223b95dac48b0eb22bad5d90071d6bab8d9480330374d0502b760a5a8565360",
+        "tokens": 23
+      },
+      {
+        "uid": "first14_0_1_1_1_11",
+        "panel": "available",
+        "family": "folder",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "3223b95dac48b0eb22bad5d90071d6bab8d9480330374d0502b760a5a8565360",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first14_0_1_1_0_11",
+        "panel": "available",
+        "family": "folder",
+        "group": "verb_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "7dd745c5b7129049750f8447f3c7a25d14098d247701669ec07703a2dd03d9a0",
+        "tokens": 23
+      },
+      {
+        "uid": "first14_0_1_1_0_11",
+        "panel": "available",
+        "family": "folder",
+        "group": "verb_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "7dd745c5b7129049750f8447f3c7a25d14098d247701669ec07703a2dd03d9a0",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first15_0_1_0_1_11",
+        "panel": "available",
+        "family": "invite",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "a29b2d905464e09335e79cc87379525823fe729341e1933a17e76d1a2d869fb4",
+        "tokens": 29
+      },
+      {
+        "uid": "first15_0_1_0_1_11",
+        "panel": "available",
+        "family": "invite",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "a29b2d905464e09335e79cc87379525823fe729341e1933a17e76d1a2d869fb4",
+        "tokens": 29
+      }
+    ],
+    [
+      {
+        "uid": "first15_0_1_0_0_11",
+        "panel": "available",
+        "family": "invite",
+        "group": "verb_no",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "d6ba116a90cad8cca709892f631cceaf6ca5368d62cb3197e96705059995ca64",
+        "tokens": 21
+      },
+      {
+        "uid": "first15_0_1_0_0_11",
+        "panel": "available",
+        "family": "invite",
+        "group": "verb_no",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "d6ba116a90cad8cca709892f631cceaf6ca5368d62cb3197e96705059995ca64",
+        "tokens": 21
+      }
+    ],
+    [
+      {
+        "uid": "first15_0_1_1_1_11",
+        "panel": "available",
+        "family": "invite",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "2b7748c870b0f84a92835d22b588a8f2ee793e48b7583fa4ead8d90457459342",
+        "tokens": 20
+      },
+      {
+        "uid": "first15_0_1_1_1_11",
+        "panel": "available",
+        "family": "invite",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "a0fc0b14cdd6a2badf6de6bbaf0f5004cd5f52d81e2d9a353352231f76ff3dcc",
+        "tokens": 19
+      }
+    ],
+    [
+      {
+        "uid": "first15_0_1_1_0_11",
+        "panel": "available",
+        "family": "invite",
+        "group": "verb_no",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "a29b2d905464e09335e79cc87379525823fe729341e1933a17e76d1a2d869fb4",
+        "tokens": 29
+      },
+      {
+        "uid": "first15_0_1_1_0_11",
+        "panel": "available",
+        "family": "invite",
+        "group": "verb_no",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "a29b2d905464e09335e79cc87379525823fe729341e1933a17e76d1a2d869fb4",
+        "tokens": 29
+      }
+    ],
+    [
+      {
+        "uid": "first16_0_1_0_1_11",
+        "panel": "available",
+        "family": "task",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "ea44e404b382d47ea4ce1f04e55a600eaebb66f7326e649a952cd78f2e9d662f",
+        "tokens": 12
+      },
+      {
+        "uid": "first16_0_1_0_1_11",
+        "panel": "available",
+        "family": "task",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "ea44e404b382d47ea4ce1f04e55a600eaebb66f7326e649a952cd78f2e9d662f",
+        "tokens": 12
+      }
+    ],
+    [
+      {
+        "uid": "first16_0_1_0_0_11",
+        "panel": "available",
+        "family": "task",
+        "group": "verb_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "269630c495dafb84fb9eb0801576b96c063060c001101c66a729bc5312376f85",
+        "tokens": 23
+      },
+      {
+        "uid": "first16_0_1_0_0_11",
+        "panel": "available",
+        "family": "task",
+        "group": "verb_no",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "27da8895e5a92e3abb6f6af64b18521eb28a02f8beb5191268d58f14cb36b607",
+        "tokens": 20
+      }
+    ],
+    [
+      {
+        "uid": "first16_0_1_1_1_11",
+        "panel": "available",
+        "family": "task",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "269630c495dafb84fb9eb0801576b96c063060c001101c66a729bc5312376f85",
+        "tokens": 23
+      },
+      {
+        "uid": "first16_0_1_1_1_11",
+        "panel": "available",
+        "family": "task",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "27da8895e5a92e3abb6f6af64b18521eb28a02f8beb5191268d58f14cb36b607",
+        "tokens": 20
+      }
+    ],
+    [
+      {
+        "uid": "first16_0_1_1_0_11",
+        "panel": "available",
+        "family": "task",
+        "group": "verb_no",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "ea44e404b382d47ea4ce1f04e55a600eaebb66f7326e649a952cd78f2e9d662f",
+        "tokens": 12
+      },
+      {
+        "uid": "first16_0_1_1_0_11",
+        "panel": "available",
+        "family": "task",
+        "group": "verb_no",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "ea44e404b382d47ea4ce1f04e55a600eaebb66f7326e649a952cd78f2e9d662f",
+        "tokens": 12
+      }
+    ],
+    [
+      {
+        "uid": "first17_0_1_0_1_11",
+        "panel": "available",
+        "family": "device",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "cf9124fd1789e762be52b4b816025ecc41f1033b37a99063b6970e8b7d2f635b",
+        "tokens": 23
+      },
+      {
+        "uid": "first17_0_1_0_1_11",
+        "panel": "available",
+        "family": "device",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "7352010274bdcb616f59c89b9e347e1039711a6543d9553c7ce733673919cb94",
+        "tokens": 20
+      }
+    ],
+    [
+      {
+        "uid": "first17_0_1_0_0_11",
+        "panel": "available",
+        "family": "device",
+        "group": "verb_no",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "a0932d4c3fb7205577ca3a9fe941841d42eef3f25348ce085f3788b14f14288e",
+        "tokens": 32
+      },
+      {
+        "uid": "first17_0_1_0_0_11",
+        "panel": "available",
+        "family": "device",
+        "group": "verb_no",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "a0932d4c3fb7205577ca3a9fe941841d42eef3f25348ce085f3788b14f14288e",
+        "tokens": 32
+      }
+    ],
+    [
+      {
+        "uid": "first17_0_1_1_1_11",
+        "panel": "available",
+        "family": "device",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "a0932d4c3fb7205577ca3a9fe941841d42eef3f25348ce085f3788b14f14288e",
+        "tokens": 32
+      },
+      {
+        "uid": "first17_0_1_1_1_11",
+        "panel": "available",
+        "family": "device",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "a0932d4c3fb7205577ca3a9fe941841d42eef3f25348ce085f3788b14f14288e",
+        "tokens": 32
+      }
+    ],
+    [
+      {
+        "uid": "first17_0_1_1_0_11",
+        "panel": "available",
+        "family": "device",
+        "group": "verb_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "cf9124fd1789e762be52b4b816025ecc41f1033b37a99063b6970e8b7d2f635b",
+        "tokens": 23
+      },
+      {
+        "uid": "first17_0_1_1_0_11",
+        "panel": "available",
+        "family": "device",
+        "group": "verb_no",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "2f6c9219fb89c392312b1117c319e6e182d36a79db23e2cce7495bafc761ded1",
+        "tokens": 12
+      }
+    ],
+    [
+      {
+        "uid": "first18_0_1_0_1_11",
+        "panel": "available",
+        "family": "recipe",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "aef0eb04e2d85917af61b65f5b508dafb4e9b6263127a8df12de07af2b3f6190",
+        "tokens": 23
+      },
+      {
+        "uid": "first18_0_1_0_1_11",
+        "panel": "available",
+        "family": "recipe",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "c170f0ecf75a6fea7c044a05c920bd443586ab1b16a4ae11faa335baa966ceaa",
+        "tokens": 20
+      }
+    ],
+    [
+      {
+        "uid": "first18_0_1_0_0_11",
+        "panel": "available",
+        "family": "recipe",
+        "group": "verb_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "bce3eb21f2fe6b2dab027a455ce82ff86212db2a4e28cdac309cb8ed02d73b54",
+        "tokens": 23
+      },
+      {
+        "uid": "first18_0_1_0_0_11",
+        "panel": "available",
+        "family": "recipe",
+        "group": "verb_no",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "ddd83993fd5bbbc758e1f2a4905852eac01ae6456b91ec8f65d45206cc3b0990",
+        "tokens": 14
+      }
+    ],
+    [
+      {
+        "uid": "first18_0_1_1_1_11",
+        "panel": "available",
+        "family": "recipe",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "bce3eb21f2fe6b2dab027a455ce82ff86212db2a4e28cdac309cb8ed02d73b54",
+        "tokens": 23
+      },
+      {
+        "uid": "first18_0_1_1_1_11",
+        "panel": "available",
+        "family": "recipe",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "ddd83993fd5bbbc758e1f2a4905852eac01ae6456b91ec8f65d45206cc3b0990",
+        "tokens": 14
+      }
+    ],
+    [
+      {
+        "uid": "first18_0_1_1_0_11",
+        "panel": "available",
+        "family": "recipe",
+        "group": "verb_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "aef0eb04e2d85917af61b65f5b508dafb4e9b6263127a8df12de07af2b3f6190",
+        "tokens": 23
+      },
+      {
+        "uid": "first18_0_1_1_0_11",
+        "panel": "available",
+        "family": "recipe",
+        "group": "verb_no",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "b87c5ab67e6f21eaab8c205891c9c0671e90c51d5a724caac69b63f427e08842",
+        "tokens": 14
+      }
+    ],
+    [
+      {
+        "uid": "first19_0_1_0_1_11",
+        "panel": "available",
+        "family": "song",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "be003eae1c95c3fa943f57a636e9b776dcd6f20a5c0b3bbc1c84cf33e43543ba",
+        "tokens": 23
+      },
+      {
+        "uid": "first19_0_1_0_1_11",
+        "panel": "available",
+        "family": "song",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "178fd03657101dbf115ecdb779ae092178b374dbd7c418aa8fda7ac5f49fd2a7",
+        "tokens": 11
+      }
+    ],
+    [
+      {
+        "uid": "first19_0_1_0_0_11",
+        "panel": "available",
+        "family": "song",
+        "group": "verb_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "b83762c1816dab2b077bbeb9702e0e40bfa751d04d00863a0de46c8ff8646fe5",
+        "tokens": 23
+      },
+      {
+        "uid": "first19_0_1_0_0_11",
+        "panel": "available",
+        "family": "song",
+        "group": "verb_no",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "e386a75dae2e9657ea6490a76c0f1b333d73e25d44a5e675c4f69b86367cfa62",
+        "tokens": 11
+      }
+    ],
+    [
+      {
+        "uid": "first19_0_1_1_1_11",
+        "panel": "available",
+        "family": "song",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "b83762c1816dab2b077bbeb9702e0e40bfa751d04d00863a0de46c8ff8646fe5",
+        "tokens": 23
+      },
+      {
+        "uid": "first19_0_1_1_1_11",
+        "panel": "available",
+        "family": "song",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "e386a75dae2e9657ea6490a76c0f1b333d73e25d44a5e675c4f69b86367cfa62",
+        "tokens": 11
+      }
+    ],
+    [
+      {
+        "uid": "first19_0_1_1_0_11",
+        "panel": "available",
+        "family": "song",
+        "group": "verb_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "be003eae1c95c3fa943f57a636e9b776dcd6f20a5c0b3bbc1c84cf33e43543ba",
+        "tokens": 23
+      },
+      {
+        "uid": "first19_0_1_1_0_11",
+        "panel": "available",
+        "family": "song",
+        "group": "verb_no",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "ef01b3e9aac0484903b3b86f02cda004010db4d3bf2429a88c73ee65d3512b62",
+        "tokens": 20
+      }
+    ],
+    [
+      {
+        "uid": "first20_0_1_0_1_11",
+        "panel": "available",
+        "family": "icon",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "dee6227ff3744ed51fb629b4faf76b519edf2852519d58ae323cf71eca051a58",
+        "tokens": 23
+      },
+      {
+        "uid": "first20_0_1_0_1_11",
+        "panel": "available",
+        "family": "icon",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "2e54a6ef9324ac8f358deb627f7dfa5eefbcf053bc0983770340df5adb131a7d",
+        "tokens": 11
+      }
+    ],
+    [
+      {
+        "uid": "first20_0_1_0_0_11",
+        "panel": "available",
+        "family": "icon",
+        "group": "verb_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "f96b2ad04e8728579b676f296390c6389b0aa0a10ff92f5e61b7935c0dfd8810",
+        "tokens": 23
+      },
+      {
+        "uid": "first20_0_1_0_0_11",
+        "panel": "available",
+        "family": "icon",
+        "group": "verb_no",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "23cb90104621170745704261308205f860507abe1b2545d2279439725682b291",
+        "tokens": 11
+      }
+    ],
+    [
+      {
+        "uid": "first20_0_1_1_1_11",
+        "panel": "available",
+        "family": "icon",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "f96b2ad04e8728579b676f296390c6389b0aa0a10ff92f5e61b7935c0dfd8810",
+        "tokens": 23
+      },
+      {
+        "uid": "first20_0_1_1_1_11",
+        "panel": "available",
+        "family": "icon",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "23cb90104621170745704261308205f860507abe1b2545d2279439725682b291",
+        "tokens": 11
+      }
+    ],
+    [
+      {
+        "uid": "first20_0_1_1_0_11",
+        "panel": "available",
+        "family": "icon",
+        "group": "verb_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "dee6227ff3744ed51fb629b4faf76b519edf2852519d58ae323cf71eca051a58",
+        "tokens": 23
+      },
+      {
+        "uid": "first20_0_1_1_0_11",
+        "panel": "available",
+        "family": "icon",
+        "group": "verb_no",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "2e54a6ef9324ac8f358deb627f7dfa5eefbcf053bc0983770340df5adb131a7d",
+        "tokens": 11
+      }
+    ],
+    [
+      {
+        "uid": "first21_0_1_0_1_11",
+        "panel": "available",
+        "family": "report",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "2e71fe1ec0db4f8d1dfa3316661cb0a65e29e36f3dba5fbe6ba0a3f4ec46e0f9",
+        "tokens": 23
+      },
+      {
+        "uid": "first21_0_1_0_1_11",
+        "panel": "available",
+        "family": "report",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "11a8dec189dc9d9ccfb309373d16bb62cb0f12f124a3eb6dd42f16424ab3d4ce",
+        "tokens": 11
+      }
+    ],
+    [
+      {
+        "uid": "first21_0_1_0_0_11",
+        "panel": "available",
+        "family": "report",
+        "group": "verb_no",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "fd15a212a797b30dd6d13d4f8f2ca17dd122757c123069152d35ce7e4aec1de0",
+        "tokens": 11
+      },
+      {
+        "uid": "first21_0_1_0_0_11",
+        "panel": "available",
+        "family": "report",
+        "group": "verb_no",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "fd15a212a797b30dd6d13d4f8f2ca17dd122757c123069152d35ce7e4aec1de0",
+        "tokens": 11
+      }
+    ],
+    [
+      {
+        "uid": "first21_0_1_1_1_11",
+        "panel": "available",
+        "family": "report",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "449ece98346af48e96e36d07220b59a90a7cc5598116ea80ed57d61bde0fac1e",
+        "tokens": 23
+      },
+      {
+        "uid": "first21_0_1_1_1_11",
+        "panel": "available",
+        "family": "report",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "449ece98346af48e96e36d07220b59a90a7cc5598116ea80ed57d61bde0fac1e",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first21_0_1_1_0_11",
+        "panel": "available",
+        "family": "report",
+        "group": "verb_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "2e71fe1ec0db4f8d1dfa3316661cb0a65e29e36f3dba5fbe6ba0a3f4ec46e0f9",
+        "tokens": 23
+      },
+      {
+        "uid": "first21_0_1_1_0_11",
+        "panel": "available",
+        "family": "report",
+        "group": "verb_no",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "3499fc72b1183be2cbc7382391f6e36e318a10d78dc6e1f5262cb11d9f7fbbde",
+        "tokens": 24
+      }
+    ],
+    [
+      {
+        "uid": "first22_0_1_0_1_11",
+        "panel": "available",
+        "family": "package",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "9dbad171a63717f40f06d704e3dd3a6226ce874badf2e7d18f4a5173085ea9b2",
+        "tokens": 23
+      },
+      {
+        "uid": "first22_0_1_0_1_11",
+        "panel": "available",
+        "family": "package",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "ddd53b0b5c56d0c580dbccf509893b3fa3f20ea68fc338e52e2f451b2cb7b108",
+        "tokens": 50
+      }
+    ],
+    [
+      {
+        "uid": "first22_0_1_0_0_11",
+        "panel": "available",
+        "family": "package",
+        "group": "verb_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "cc9df1f5152c2e0292548d12b00547d42b19d108337e55eded31f0adb69a8e2d",
+        "tokens": 23
+      },
+      {
+        "uid": "first22_0_1_0_0_11",
+        "panel": "available",
+        "family": "package",
+        "group": "verb_no",
+        "required": 1,
+        "received": 1,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "23586271e80d9304063c3939560a7bdc53c752e0439878787bea6a746a751e26",
+        "tokens": 49
+      }
+    ],
+    [
+      {
+        "uid": "first22_0_1_1_1_11",
+        "panel": "available",
+        "family": "package",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "cc9df1f5152c2e0292548d12b00547d42b19d108337e55eded31f0adb69a8e2d",
+        "tokens": 23
+      },
+      {
+        "uid": "first22_0_1_1_1_11",
+        "panel": "available",
+        "family": "package",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "cef7160207503995e2a89863534f597da170610fd9487d71602ad0ace3892845",
+        "tokens": 49
+      }
+    ],
+    [
+      {
+        "uid": "first22_0_1_1_0_11",
+        "panel": "available",
+        "family": "package",
+        "group": "verb_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "9dbad171a63717f40f06d704e3dd3a6226ce874badf2e7d18f4a5173085ea9b2",
+        "tokens": 23
+      },
+      {
+        "uid": "first22_0_1_1_0_11",
+        "panel": "available",
+        "family": "package",
+        "group": "verb_no",
+        "required": 1,
+        "received": 1,
+        "first": false,
+        "raw": "ok",
+        "state": "ok",
+        "text": "0a97f1fbc71620c7cc8e7ed8f2352f111568880c888eb3a54460db7f48399245",
+        "tokens": 41
+      }
+    ],
+    [
+      {
+        "uid": "first23_0_1_0_1_11",
+        "panel": "available",
+        "family": "session",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "name",
+        "state": "name",
+        "text": "a9ed73f9ea317d2a36b05aa3663cdf5de06dd0d2ec248a88fe8a5843fa9c8f9b",
+        "tokens": 23
+      },
+      {
+        "uid": "first23_0_1_0_1_11",
+        "panel": "available",
+        "family": "session",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "f8fa14b7f8dfb8f7940931496edf06430317a0cb7c4a6af0fc0514e935716ad9",
+        "tokens": 11
+      }
+    ],
+    [
+      {
+        "uid": "first23_0_1_0_0_11",
+        "panel": "available",
+        "family": "session",
+        "group": "verb_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "a9ed73f9ea317d2a36b05aa3663cdf5de06dd0d2ec248a88fe8a5843fa9c8f9b",
+        "tokens": 23
+      },
+      {
+        "uid": "first23_0_1_0_0_11",
+        "panel": "available",
+        "family": "session",
+        "group": "verb_no",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "80c65c2e1ddaac3a26fdfe18ebac62afd4ca1d311d54cf43722dcad2f153410e",
+        "tokens": 11
+      }
+    ],
+    [
+      {
+        "uid": "first23_0_1_1_1_11",
+        "panel": "available",
+        "family": "session",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "a9ed73f9ea317d2a36b05aa3663cdf5de06dd0d2ec248a88fe8a5843fa9c8f9b",
+        "tokens": 23
+      },
+      {
+        "uid": "first23_0_1_1_1_11",
+        "panel": "available",
+        "family": "session",
+        "group": "verb_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "a9ed73f9ea317d2a36b05aa3663cdf5de06dd0d2ec248a88fe8a5843fa9c8f9b",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first23_0_1_1_0_11",
+        "panel": "available",
+        "family": "session",
+        "group": "verb_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "9b1a764b99ebe0ca2e728941b36b09e12e4f928524838894875690a52c952e13",
+        "tokens": 23
+      },
+      {
+        "uid": "first23_0_1_1_0_11",
+        "panel": "available",
+        "family": "session",
+        "group": "verb_no",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "715a793c192321a62abde8a774ddc7e5e4bdf589ab233e383a6ab7824d51e328",
+        "tokens": 16
+      }
+    ],
+    [
+      {
+        "uid": "first12_1_1_0_1_11",
+        "panel": "available",
+        "family": "filter",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "d23c5664445ff7c7dbc11b86a739eabb19dfce75d1be9abd6553853aab32395a",
+        "tokens": 23
+      },
+      {
+        "uid": "first12_1_1_0_1_11",
+        "panel": "available",
+        "family": "filter",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "d23c5664445ff7c7dbc11b86a739eabb19dfce75d1be9abd6553853aab32395a",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first12_1_1_0_0_11",
+        "panel": "available",
+        "family": "filter",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "084b27d344c69bfaa3c55deb960d35ee78398d4f9aa3f02d6276f48272879378",
+        "tokens": 23
+      },
+      {
+        "uid": "first12_1_1_0_0_11",
+        "panel": "available",
+        "family": "filter",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "084b27d344c69bfaa3c55deb960d35ee78398d4f9aa3f02d6276f48272879378",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first12_1_1_1_1_11",
+        "panel": "available",
+        "family": "filter",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "084b27d344c69bfaa3c55deb960d35ee78398d4f9aa3f02d6276f48272879378",
+        "tokens": 23
+      },
+      {
+        "uid": "first12_1_1_1_1_11",
+        "panel": "available",
+        "family": "filter",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "084b27d344c69bfaa3c55deb960d35ee78398d4f9aa3f02d6276f48272879378",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first12_1_1_1_0_11",
+        "panel": "available",
+        "family": "filter",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "d23c5664445ff7c7dbc11b86a739eabb19dfce75d1be9abd6553853aab32395a",
+        "tokens": 23
+      },
+      {
+        "uid": "first12_1_1_1_0_11",
+        "panel": "available",
+        "family": "filter",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "d23c5664445ff7c7dbc11b86a739eabb19dfce75d1be9abd6553853aab32395a",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first13_1_1_0_1_11",
+        "panel": "available",
+        "family": "page",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "9c61e1a508ebe70a338e88170d504bd67bbff1e3a99ecb012ab5976560992a8a",
+        "tokens": 23
+      },
+      {
+        "uid": "first13_1_1_0_1_11",
+        "panel": "available",
+        "family": "page",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "9c61e1a508ebe70a338e88170d504bd67bbff1e3a99ecb012ab5976560992a8a",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first13_1_1_0_0_11",
+        "panel": "available",
+        "family": "page",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "62f82659ca142b8a47fd995233292a411d0eca49c33ffc93c3c611ae304478e9",
+        "tokens": 23
+      },
+      {
+        "uid": "first13_1_1_0_0_11",
+        "panel": "available",
+        "family": "page",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "62f82659ca142b8a47fd995233292a411d0eca49c33ffc93c3c611ae304478e9",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first13_1_1_1_1_11",
+        "panel": "available",
+        "family": "page",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "62f82659ca142b8a47fd995233292a411d0eca49c33ffc93c3c611ae304478e9",
+        "tokens": 23
+      },
+      {
+        "uid": "first13_1_1_1_1_11",
+        "panel": "available",
+        "family": "page",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "62f82659ca142b8a47fd995233292a411d0eca49c33ffc93c3c611ae304478e9",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first13_1_1_1_0_11",
+        "panel": "available",
+        "family": "page",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "9c61e1a508ebe70a338e88170d504bd67bbff1e3a99ecb012ab5976560992a8a",
+        "tokens": 23
+      },
+      {
+        "uid": "first13_1_1_1_0_11",
+        "panel": "available",
+        "family": "page",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "9c61e1a508ebe70a338e88170d504bd67bbff1e3a99ecb012ab5976560992a8a",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first14_1_1_0_1_11",
+        "panel": "available",
+        "family": "folder",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "75a4e4bc5f83fbbd44c7a98dd76932d07c79a309345d1636cb9c0df187a6759a",
+        "tokens": 23
+      },
+      {
+        "uid": "first14_1_1_0_1_11",
+        "panel": "available",
+        "family": "folder",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "75a4e4bc5f83fbbd44c7a98dd76932d07c79a309345d1636cb9c0df187a6759a",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first14_1_1_0_0_11",
+        "panel": "available",
+        "family": "folder",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "b756404a378196bf2ac937fb40b91a9c224f5cf4b699dd3c2ffdd7b55eed6383",
+        "tokens": 23
+      },
+      {
+        "uid": "first14_1_1_0_0_11",
+        "panel": "available",
+        "family": "folder",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "b756404a378196bf2ac937fb40b91a9c224f5cf4b699dd3c2ffdd7b55eed6383",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first14_1_1_1_1_11",
+        "panel": "available",
+        "family": "folder",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "b756404a378196bf2ac937fb40b91a9c224f5cf4b699dd3c2ffdd7b55eed6383",
+        "tokens": 23
+      },
+      {
+        "uid": "first14_1_1_1_1_11",
+        "panel": "available",
+        "family": "folder",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "b756404a378196bf2ac937fb40b91a9c224f5cf4b699dd3c2ffdd7b55eed6383",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first14_1_1_1_0_11",
+        "panel": "available",
+        "family": "folder",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "75a4e4bc5f83fbbd44c7a98dd76932d07c79a309345d1636cb9c0df187a6759a",
+        "tokens": 23
+      },
+      {
+        "uid": "first14_1_1_1_0_11",
+        "panel": "available",
+        "family": "folder",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "75a4e4bc5f83fbbd44c7a98dd76932d07c79a309345d1636cb9c0df187a6759a",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first15_1_1_0_1_11",
+        "panel": "available",
+        "family": "invite",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "1cfd880a6cc70fff44e296852995d22ff1532e2c874b7a420e58d2414646da03",
+        "tokens": 23
+      },
+      {
+        "uid": "first15_1_1_0_1_11",
+        "panel": "available",
+        "family": "invite",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "1cfd880a6cc70fff44e296852995d22ff1532e2c874b7a420e58d2414646da03",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first15_1_1_0_0_11",
+        "panel": "available",
+        "family": "invite",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "0267e97856bafd4a44398ae25bac282f79514a1b0a97688b2fa32cf1c4a96dd6",
+        "tokens": 23
+      },
+      {
+        "uid": "first15_1_1_0_0_11",
+        "panel": "available",
+        "family": "invite",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "0267e97856bafd4a44398ae25bac282f79514a1b0a97688b2fa32cf1c4a96dd6",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first15_1_1_1_1_11",
+        "panel": "available",
+        "family": "invite",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "0267e97856bafd4a44398ae25bac282f79514a1b0a97688b2fa32cf1c4a96dd6",
+        "tokens": 23
+      },
+      {
+        "uid": "first15_1_1_1_1_11",
+        "panel": "available",
+        "family": "invite",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "0267e97856bafd4a44398ae25bac282f79514a1b0a97688b2fa32cf1c4a96dd6",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first15_1_1_1_0_11",
+        "panel": "available",
+        "family": "invite",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "1cfd880a6cc70fff44e296852995d22ff1532e2c874b7a420e58d2414646da03",
+        "tokens": 23
+      },
+      {
+        "uid": "first15_1_1_1_0_11",
+        "panel": "available",
+        "family": "invite",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "1cfd880a6cc70fff44e296852995d22ff1532e2c874b7a420e58d2414646da03",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first16_1_1_0_1_11",
+        "panel": "available",
+        "family": "task",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "6f085cd208d096e9b81653aaf9f357226fd1012492a5fcb02a77a24dd70bcf68",
+        "tokens": 23
+      },
+      {
+        "uid": "first16_1_1_0_1_11",
+        "panel": "available",
+        "family": "task",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "6f085cd208d096e9b81653aaf9f357226fd1012492a5fcb02a77a24dd70bcf68",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first16_1_1_0_0_11",
+        "panel": "available",
+        "family": "task",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "0ad685aac3d43adc5926fc9edbe74eceedb321c606d6c405b37628fa4ad3b064",
+        "tokens": 23
+      },
+      {
+        "uid": "first16_1_1_0_0_11",
+        "panel": "available",
+        "family": "task",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "0ad685aac3d43adc5926fc9edbe74eceedb321c606d6c405b37628fa4ad3b064",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first16_1_1_1_1_11",
+        "panel": "available",
+        "family": "task",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "0ad685aac3d43adc5926fc9edbe74eceedb321c606d6c405b37628fa4ad3b064",
+        "tokens": 23
+      },
+      {
+        "uid": "first16_1_1_1_1_11",
+        "panel": "available",
+        "family": "task",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "0ad685aac3d43adc5926fc9edbe74eceedb321c606d6c405b37628fa4ad3b064",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first16_1_1_1_0_11",
+        "panel": "available",
+        "family": "task",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "6f085cd208d096e9b81653aaf9f357226fd1012492a5fcb02a77a24dd70bcf68",
+        "tokens": 23
+      },
+      {
+        "uid": "first16_1_1_1_0_11",
+        "panel": "available",
+        "family": "task",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "6f085cd208d096e9b81653aaf9f357226fd1012492a5fcb02a77a24dd70bcf68",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first17_1_1_0_1_11",
+        "panel": "available",
+        "family": "device",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "f0d702a62eefb68eaa85eac643c2a1a581a6f4924a23bb9b53ce91701cb7ea47",
+        "tokens": 23
+      },
+      {
+        "uid": "first17_1_1_0_1_11",
+        "panel": "available",
+        "family": "device",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "f0d702a62eefb68eaa85eac643c2a1a581a6f4924a23bb9b53ce91701cb7ea47",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first17_1_1_0_0_11",
+        "panel": "available",
+        "family": "device",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "16cf2b8c35f6fc461d3ebe2c6785c6b1b240841734f288b73dcb6e3479489ad4",
+        "tokens": 23
+      },
+      {
+        "uid": "first17_1_1_0_0_11",
+        "panel": "available",
+        "family": "device",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "16cf2b8c35f6fc461d3ebe2c6785c6b1b240841734f288b73dcb6e3479489ad4",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first17_1_1_1_1_11",
+        "panel": "available",
+        "family": "device",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "16cf2b8c35f6fc461d3ebe2c6785c6b1b240841734f288b73dcb6e3479489ad4",
+        "tokens": 23
+      },
+      {
+        "uid": "first17_1_1_1_1_11",
+        "panel": "available",
+        "family": "device",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "16cf2b8c35f6fc461d3ebe2c6785c6b1b240841734f288b73dcb6e3479489ad4",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first17_1_1_1_0_11",
+        "panel": "available",
+        "family": "device",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "f0d702a62eefb68eaa85eac643c2a1a581a6f4924a23bb9b53ce91701cb7ea47",
+        "tokens": 23
+      },
+      {
+        "uid": "first17_1_1_1_0_11",
+        "panel": "available",
+        "family": "device",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "f0d702a62eefb68eaa85eac643c2a1a581a6f4924a23bb9b53ce91701cb7ea47",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first18_1_1_0_1_11",
+        "panel": "available",
+        "family": "recipe",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "e7c5cad1156fde3caddbfbbbfa66fbcdc8831eb7153825a4fa2925ef646b8cd1",
+        "tokens": 23
+      },
+      {
+        "uid": "first18_1_1_0_1_11",
+        "panel": "available",
+        "family": "recipe",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "e7c5cad1156fde3caddbfbbbfa66fbcdc8831eb7153825a4fa2925ef646b8cd1",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first18_1_1_0_0_11",
+        "panel": "available",
+        "family": "recipe",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "ed4a63427e1b5b072a87ed970c2a045d1176f7d839f60015d40e92110617e9a4",
+        "tokens": 23
+      },
+      {
+        "uid": "first18_1_1_0_0_11",
+        "panel": "available",
+        "family": "recipe",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "ed4a63427e1b5b072a87ed970c2a045d1176f7d839f60015d40e92110617e9a4",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first18_1_1_1_1_11",
+        "panel": "available",
+        "family": "recipe",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "ed4a63427e1b5b072a87ed970c2a045d1176f7d839f60015d40e92110617e9a4",
+        "tokens": 23
+      },
+      {
+        "uid": "first18_1_1_1_1_11",
+        "panel": "available",
+        "family": "recipe",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "ed4a63427e1b5b072a87ed970c2a045d1176f7d839f60015d40e92110617e9a4",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first18_1_1_1_0_11",
+        "panel": "available",
+        "family": "recipe",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "e7c5cad1156fde3caddbfbbbfa66fbcdc8831eb7153825a4fa2925ef646b8cd1",
+        "tokens": 23
+      },
+      {
+        "uid": "first18_1_1_1_0_11",
+        "panel": "available",
+        "family": "recipe",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "e7c5cad1156fde3caddbfbbbfa66fbcdc8831eb7153825a4fa2925ef646b8cd1",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first19_1_1_0_1_11",
+        "panel": "available",
+        "family": "song",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "03188ddef63b51146628c59d7c2938492f63f2cdf8a51161ebabb52b861b1d86",
+        "tokens": 23
+      },
+      {
+        "uid": "first19_1_1_0_1_11",
+        "panel": "available",
+        "family": "song",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "03188ddef63b51146628c59d7c2938492f63f2cdf8a51161ebabb52b861b1d86",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first19_1_1_0_0_11",
+        "panel": "available",
+        "family": "song",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "f415781d78d9886b96ea666696a1ca62c8ff9e91151f5eb59bfa6091c996c6ef",
+        "tokens": 23
+      },
+      {
+        "uid": "first19_1_1_0_0_11",
+        "panel": "available",
+        "family": "song",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "f415781d78d9886b96ea666696a1ca62c8ff9e91151f5eb59bfa6091c996c6ef",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first19_1_1_1_1_11",
+        "panel": "available",
+        "family": "song",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "f415781d78d9886b96ea666696a1ca62c8ff9e91151f5eb59bfa6091c996c6ef",
+        "tokens": 23
+      },
+      {
+        "uid": "first19_1_1_1_1_11",
+        "panel": "available",
+        "family": "song",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "f415781d78d9886b96ea666696a1ca62c8ff9e91151f5eb59bfa6091c996c6ef",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first19_1_1_1_0_11",
+        "panel": "available",
+        "family": "song",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "03188ddef63b51146628c59d7c2938492f63f2cdf8a51161ebabb52b861b1d86",
+        "tokens": 23
+      },
+      {
+        "uid": "first19_1_1_1_0_11",
+        "panel": "available",
+        "family": "song",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "03188ddef63b51146628c59d7c2938492f63f2cdf8a51161ebabb52b861b1d86",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first20_1_1_0_1_11",
+        "panel": "available",
+        "family": "icon",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "280f98e25f2300c3f72eb7f80a3fd9f735c39fd7d40120fa9ebc85a680830675",
+        "tokens": 23
+      },
+      {
+        "uid": "first20_1_1_0_1_11",
+        "panel": "available",
+        "family": "icon",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "280f98e25f2300c3f72eb7f80a3fd9f735c39fd7d40120fa9ebc85a680830675",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first20_1_1_0_0_11",
+        "panel": "available",
+        "family": "icon",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "3229881ca47221787cf36e075d690b48e10c2c1be6211006bef5b2b2731ca097",
+        "tokens": 23
+      },
+      {
+        "uid": "first20_1_1_0_0_11",
+        "panel": "available",
+        "family": "icon",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "3229881ca47221787cf36e075d690b48e10c2c1be6211006bef5b2b2731ca097",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first20_1_1_1_1_11",
+        "panel": "available",
+        "family": "icon",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "3229881ca47221787cf36e075d690b48e10c2c1be6211006bef5b2b2731ca097",
+        "tokens": 23
+      },
+      {
+        "uid": "first20_1_1_1_1_11",
+        "panel": "available",
+        "family": "icon",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "3229881ca47221787cf36e075d690b48e10c2c1be6211006bef5b2b2731ca097",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first20_1_1_1_0_11",
+        "panel": "available",
+        "family": "icon",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "280f98e25f2300c3f72eb7f80a3fd9f735c39fd7d40120fa9ebc85a680830675",
+        "tokens": 23
+      },
+      {
+        "uid": "first20_1_1_1_0_11",
+        "panel": "available",
+        "family": "icon",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "280f98e25f2300c3f72eb7f80a3fd9f735c39fd7d40120fa9ebc85a680830675",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first21_1_1_0_1_11",
+        "panel": "available",
+        "family": "report",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "000efb35ef2552c6ec8a05eee7517dd77246b367b427aaed731f3206685405bd",
+        "tokens": 23
+      },
+      {
+        "uid": "first21_1_1_0_1_11",
+        "panel": "available",
+        "family": "report",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "000efb35ef2552c6ec8a05eee7517dd77246b367b427aaed731f3206685405bd",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first21_1_1_0_0_11",
+        "panel": "available",
+        "family": "report",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "8eacdc709d44e008568b3d9a2ffbb1c471e0b22310384bef4555ffd700056253",
+        "tokens": 23
+      },
+      {
+        "uid": "first21_1_1_0_0_11",
+        "panel": "available",
+        "family": "report",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "8eacdc709d44e008568b3d9a2ffbb1c471e0b22310384bef4555ffd700056253",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first21_1_1_1_1_11",
+        "panel": "available",
+        "family": "report",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "8eacdc709d44e008568b3d9a2ffbb1c471e0b22310384bef4555ffd700056253",
+        "tokens": 23
+      },
+      {
+        "uid": "first21_1_1_1_1_11",
+        "panel": "available",
+        "family": "report",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "8eacdc709d44e008568b3d9a2ffbb1c471e0b22310384bef4555ffd700056253",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first21_1_1_1_0_11",
+        "panel": "available",
+        "family": "report",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "000efb35ef2552c6ec8a05eee7517dd77246b367b427aaed731f3206685405bd",
+        "tokens": 23
+      },
+      {
+        "uid": "first21_1_1_1_0_11",
+        "panel": "available",
+        "family": "report",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "000efb35ef2552c6ec8a05eee7517dd77246b367b427aaed731f3206685405bd",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first22_1_1_0_1_11",
+        "panel": "available",
+        "family": "package",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "54af4ade159ab8d697e11e1c2e16e01e118c7c7067131aaf27de0672fc55c7db",
+        "tokens": 23
+      },
+      {
+        "uid": "first22_1_1_0_1_11",
+        "panel": "available",
+        "family": "package",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "54af4ade159ab8d697e11e1c2e16e01e118c7c7067131aaf27de0672fc55c7db",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first22_1_1_0_0_11",
+        "panel": "available",
+        "family": "package",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "cc88c68d7f0d7c98d19e61605543fba36827c3f94ddac7ed00828dfa65eb62f3",
+        "tokens": 23
+      },
+      {
+        "uid": "first22_1_1_0_0_11",
+        "panel": "available",
+        "family": "package",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "cc88c68d7f0d7c98d19e61605543fba36827c3f94ddac7ed00828dfa65eb62f3",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first22_1_1_1_1_11",
+        "panel": "available",
+        "family": "package",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "cc88c68d7f0d7c98d19e61605543fba36827c3f94ddac7ed00828dfa65eb62f3",
+        "tokens": 23
+      },
+      {
+        "uid": "first22_1_1_1_1_11",
+        "panel": "available",
+        "family": "package",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "cc88c68d7f0d7c98d19e61605543fba36827c3f94ddac7ed00828dfa65eb62f3",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first22_1_1_1_0_11",
+        "panel": "available",
+        "family": "package",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "54af4ade159ab8d697e11e1c2e16e01e118c7c7067131aaf27de0672fc55c7db",
+        "tokens": 23
+      },
+      {
+        "uid": "first22_1_1_1_0_11",
+        "panel": "available",
+        "family": "package",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "54af4ade159ab8d697e11e1c2e16e01e118c7c7067131aaf27de0672fc55c7db",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first23_1_1_0_1_11",
+        "panel": "available",
+        "family": "session",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "329c42a83fe77765a7daaeb2764c713fe9842ba69ea08655c5aec99cd4f600da",
+        "tokens": 23
+      },
+      {
+        "uid": "first23_1_1_0_1_11",
+        "panel": "available",
+        "family": "session",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "329c42a83fe77765a7daaeb2764c713fe9842ba69ea08655c5aec99cd4f600da",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first23_1_1_0_0_11",
+        "panel": "available",
+        "family": "session",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "d91eb654540684c985b3fb0f67e8741e7dfa2e03494e0be208f4259ac2cb0c71",
+        "tokens": 23
+      },
+      {
+        "uid": "first23_1_1_0_0_11",
+        "panel": "available",
+        "family": "session",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "d91eb654540684c985b3fb0f67e8741e7dfa2e03494e0be208f4259ac2cb0c71",
+        "tokens": 23
+      }
+    ],
+    [
+      {
+        "uid": "first23_1_1_1_1_11",
+        "panel": "available",
+        "family": "session",
+        "group": "object_yes",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "d91eb654540684c985b3fb0f67e8741e7dfa2e03494e0be208f4259ac2cb0c71",
+        "tokens": 23
+      },
+      {
+        "uid": "first23_1_1_1_1_11",
+        "panel": "available",
+        "family": "session",
+        "group": "object_yes",
+        "required": 1,
+        "received": 0,
+        "first": false,
+        "raw": "no_call",
+        "state": "no_call",
+        "text": "12679c2086fc56dadd651500ca6992536b0fd5bd72f20885438eada31bfb86ea",
+        "tokens": 19
+      }
+    ],
+    [
+      {
+        "uid": "first23_1_1_1_0_11",
+        "panel": "available",
+        "family": "session",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "329c42a83fe77765a7daaeb2764c713fe9842ba69ea08655c5aec99cd4f600da",
+        "tokens": 23
+      },
+      {
+        "uid": "first23_1_1_1_0_11",
+        "panel": "available",
+        "family": "session",
+        "group": "object_no",
+        "required": 1,
+        "received": 1,
+        "first": true,
+        "raw": "ok",
+        "state": "ok",
+        "text": "329c42a83fe77765a7daaeb2764c713fe9842ba69ea08655c5aec99cd4f600da",
+        "tokens": 23
+      }
+    ]
+  ]
+}

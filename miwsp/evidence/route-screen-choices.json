@@ -1,0 +1,1132 @@
+{
+  "base": {
+    "n": 240,
+    "early_open": 162,
+    "text_or_call": 162,
+    "bare": 0,
+    "win": 0,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 78,
+      "785": 26,
+      "40": 16
+    }
+  },
+  "routeold": {
+    "n": 240,
+    "early_open": 201,
+    "text_or_call": 191,
+    "bare": 10,
+    "win": 29,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 39,
+      "785": 53,
+      "40": 11,
+      "4913": 10,
+      "22464": 7
+    }
+  },
+  "routenew": {
+    "n": 240,
+    "early_open": 206,
+    "text_or_call": 205,
+    "bare": 1,
+    "win": 43,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 34,
+      "785": 49,
+      "40": 34,
+      "4913": 1,
+      "4064": 1,
+      "2132": 1
+    }
+  },
+  "route20t1gatepass": {
+    "n": 240,
+    "early_open": 201,
+    "text_or_call": 189,
+    "bare": 12,
+    "win": 27,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 39,
+      "785": 51,
+      "40": 11,
+      "4913": 12,
+      "22464": 7
+    }
+  },
+  "route20t1gatedrop": {
+    "n": 240,
+    "early_open": 207,
+    "text_or_call": 206,
+    "bare": 1,
+    "win": 44,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 33,
+      "785": 50,
+      "40": 34,
+      "4913": 1,
+      "4064": 1,
+      "2132": 1
+    }
+  },
+  "route20t1uppass": {
+    "n": 240,
+    "early_open": 201,
+    "text_or_call": 191,
+    "bare": 10,
+    "win": 29,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 39,
+      "785": 53,
+      "40": 11,
+      "4913": 10,
+      "22464": 7
+    }
+  },
+  "route20t1updrop": {
+    "n": 240,
+    "early_open": 206,
+    "text_or_call": 205,
+    "bare": 1,
+    "win": 43,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 34,
+      "785": 49,
+      "40": 35,
+      "4913": 1,
+      "4064": 1
+    }
+  },
+  "route20t1bothpass": {
+    "n": 240,
+    "early_open": 201,
+    "text_or_call": 190,
+    "bare": 11,
+    "win": 28,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 39,
+      "785": 53,
+      "40": 10,
+      "4913": 11,
+      "22464": 7
+    }
+  },
+  "route20t1bothdrop": {
+    "n": 240,
+    "early_open": 206,
+    "text_or_call": 205,
+    "bare": 1,
+    "win": 43,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 34,
+      "785": 49,
+      "40": 35,
+      "4913": 1,
+      "4064": 1
+    }
+  },
+  "route20t4bothpass": {
+    "n": 240,
+    "early_open": 200,
+    "text_or_call": 189,
+    "bare": 11,
+    "win": 27,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 40,
+      "785": 56,
+      "40": 10,
+      "4913": 11,
+      "22464": 3
+    }
+  },
+  "route20t4bothdrop": {
+    "n": 240,
+    "early_open": 206,
+    "text_or_call": 205,
+    "bare": 1,
+    "win": 43,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 34,
+      "785": 42,
+      "40": 42,
+      "4913": 1,
+      "4064": 1
+    }
+  },
+  "route20t16gatepass": {
+    "n": 240,
+    "early_open": 202,
+    "text_or_call": 199,
+    "bare": 3,
+    "win": 37,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 38,
+      "785": 65,
+      "40": 9,
+      "22464": 5,
+      "4913": 3
+    }
+  },
+  "route20t16gatedrop": {
+    "n": 240,
+    "early_open": 204,
+    "text_or_call": 202,
+    "bare": 2,
+    "win": 40,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 36,
+      "785": 31,
+      "40": 49,
+      "4913": 2,
+      "4064": 2
+    }
+  },
+  "route20t16uppass": {
+    "n": 240,
+    "early_open": 201,
+    "text_or_call": 190,
+    "bare": 11,
+    "win": 28,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 39,
+      "785": 60,
+      "40": 9,
+      "4913": 11,
+      "22464": 1
+    }
+  },
+  "route20t16updrop": {
+    "n": 240,
+    "early_open": 205,
+    "text_or_call": 204,
+    "bare": 1,
+    "win": 42,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 35,
+      "785": 39,
+      "40": 44,
+      "4913": 1,
+      "4064": 1
+    }
+  },
+  "route20t16bothpass": {
+    "n": 240,
+    "early_open": 203,
+    "text_or_call": 201,
+    "bare": 2,
+    "win": 39,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 37,
+      "785": 70,
+      "40": 10,
+      "4913": 2,
+      "22464": 1
+    }
+  },
+  "route20t16bothdrop": {
+    "n": 240,
+    "early_open": 204,
+    "text_or_call": 202,
+    "bare": 2,
+    "win": 40,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 36,
+      "785": 30,
+      "40": 51,
+      "4913": 2,
+      "4064": 1
+    }
+  },
+  "route20t64bothpass": {
+    "n": 240,
+    "early_open": 206,
+    "text_or_call": 204,
+    "bare": 2,
+    "win": 42,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 34,
+      "785": 72,
+      "40": 11,
+      "4913": 2,
+      "22464": 1
+    }
+  },
+  "route20t64bothdrop": {
+    "n": 240,
+    "early_open": 201,
+    "text_or_call": 199,
+    "bare": 2,
+    "win": 37,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 39,
+      "785": 24,
+      "40": 55,
+      "4913": 2
+    }
+  },
+  "route20t128bothpass": {
+    "n": 240,
+    "early_open": 206,
+    "text_or_call": 203,
+    "bare": 3,
+    "win": 41,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 34,
+      "785": 72,
+      "40": 11,
+      "4913": 3
+    }
+  },
+  "route20t128bothdrop": {
+    "n": 240,
+    "early_open": 198,
+    "text_or_call": 195,
+    "bare": 3,
+    "win": 33,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 42,
+      "785": 44,
+      "40": 31,
+      "4913": 3
+    }
+  },
+  "route20reversebothpass": {
+    "n": 240,
+    "early_open": 199,
+    "text_or_call": 193,
+    "bare": 6,
+    "win": 31,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 41,
+      "785": 47,
+      "40": 15,
+      "4913": 6,
+      "22464": 8,
+      "39814": 3
+    }
+  },
+  "route20reversebothdrop": {
+    "n": 240,
+    "early_open": 206,
+    "text_or_call": 205,
+    "bare": 1,
+    "win": 43,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 34,
+      "785": 70,
+      "40": 15,
+      "4913": 1
+    }
+  },
+  "route20r16bothpass": {
+    "n": 240,
+    "early_open": 201,
+    "text_or_call": 193,
+    "bare": 8,
+    "win": 31,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 39,
+      "785": 53,
+      "40": 11,
+      "4913": 8,
+      "22464": 7,
+      "66625": 1,
+      "78348": 1
+    }
+  },
+  "route20r16bothdrop": {
+    "n": 240,
+    "early_open": 206,
+    "text_or_call": 205,
+    "bare": 1,
+    "win": 43,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 34,
+      "785": 49,
+      "40": 34,
+      "4913": 1,
+      "4064": 1,
+      "2132": 1
+    }
+  },
+  "route20r64bothpass": {
+    "n": 240,
+    "early_open": 204,
+    "text_or_call": 203,
+    "bare": 1,
+    "win": 41,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 36,
+      "785": 53,
+      "40": 13,
+      "22464": 11,
+      "3330": 1,
+      "4913": 1,
+      "48853": 3,
+      "49679": 1,
+      "66625": 1
+    }
+  },
+  "route20r64bothdrop": {
+    "n": 240,
+    "early_open": 204,
+    "text_or_call": 202,
+    "bare": 2,
+    "win": 40,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 36,
+      "785": 63,
+      "40": 19,
+      "4913": 2
+    }
+  },
+  "route24t1gatepass": {
+    "n": 240,
+    "early_open": 200,
+    "text_or_call": 195,
+    "bare": 5,
+    "win": 33,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 40,
+      "785": 56,
+      "40": 11,
+      "22464": 7,
+      "4913": 5,
+      "63068": 1
+    }
+  },
+  "route24t1gatedrop": {
+    "n": 240,
+    "early_open": 206,
+    "text_or_call": 205,
+    "bare": 1,
+    "win": 43,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 34,
+      "785": 54,
+      "40": 30,
+      "4913": 1,
+      "2132": 1
+    }
+  },
+  "route24t1uppass": {
+    "n": 240,
+    "early_open": 200,
+    "text_or_call": 192,
+    "bare": 8,
+    "win": 30,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 40,
+      "785": 55,
+      "40": 11,
+      "4913": 8,
+      "22464": 6
+    }
+  },
+  "route24t1updrop": {
+    "n": 240,
+    "early_open": 206,
+    "text_or_call": 205,
+    "bare": 1,
+    "win": 43,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 34,
+      "785": 50,
+      "40": 35,
+      "4913": 1
+    }
+  },
+  "route24t1bothpass": {
+    "n": 240,
+    "early_open": 200,
+    "text_or_call": 197,
+    "bare": 3,
+    "win": 35,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 40,
+      "785": 56,
+      "40": 11,
+      "22464": 9,
+      "4913": 3,
+      "63068": 1
+    }
+  },
+  "route24t1bothdrop": {
+    "n": 240,
+    "early_open": 206,
+    "text_or_call": 205,
+    "bare": 1,
+    "win": 43,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 34,
+      "785": 54,
+      "40": 31,
+      "4913": 1
+    }
+  },
+  "route24t4bothpass": {
+    "n": 240,
+    "early_open": 200,
+    "text_or_call": 196,
+    "bare": 4,
+    "win": 34,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 40,
+      "785": 54,
+      "40": 11,
+      "22464": 9,
+      "4913": 4,
+      "63068": 1,
+      "66625": 1
+    }
+  },
+  "route24t4bothdrop": {
+    "n": 240,
+    "early_open": 206,
+    "text_or_call": 205,
+    "bare": 1,
+    "win": 43,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 34,
+      "785": 50,
+      "40": 35,
+      "4913": 1
+    }
+  },
+  "route24t16gatepass": {
+    "n": 240,
+    "early_open": 200,
+    "text_or_call": 189,
+    "bare": 11,
+    "win": 27,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 40,
+      "785": 58,
+      "40": 9,
+      "4913": 11,
+      "22464": 2
+    }
+  },
+  "route24t16gatedrop": {
+    "n": 240,
+    "early_open": 206,
+    "text_or_call": 205,
+    "bare": 1,
+    "win": 43,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 34,
+      "785": 38,
+      "40": 46,
+      "4913": 1,
+      "4064": 1
+    }
+  },
+  "route24t16uppass": {
+    "n": 240,
+    "early_open": 200,
+    "text_or_call": 193,
+    "bare": 7,
+    "win": 31,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 40,
+      "785": 52,
+      "40": 12,
+      "4913": 7,
+      "22464": 8,
+      "66625": 1
+    }
+  },
+  "route24t16updrop": {
+    "n": 240,
+    "early_open": 206,
+    "text_or_call": 205,
+    "bare": 1,
+    "win": 43,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 34,
+      "785": 54,
+      "40": 31,
+      "4913": 1
+    }
+  },
+  "route24t16bothpass": {
+    "n": 240,
+    "early_open": 199,
+    "text_or_call": 191,
+    "bare": 8,
+    "win": 29,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 41,
+      "785": 57,
+      "40": 10,
+      "4913": 8,
+      "22464": 4
+    }
+  },
+  "route24t16bothdrop": {
+    "n": 240,
+    "early_open": 206,
+    "text_or_call": 205,
+    "bare": 1,
+    "win": 43,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 34,
+      "785": 40,
+      "40": 45,
+      "4913": 1
+    }
+  },
+  "route24t64bothpass": {
+    "n": 240,
+    "early_open": 203,
+    "text_or_call": 201,
+    "bare": 2,
+    "win": 39,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 37,
+      "785": 64,
+      "40": 9,
+      "22464": 8,
+      "4913": 2
+    }
+  },
+  "route24t64bothdrop": {
+    "n": 240,
+    "early_open": 204,
+    "text_or_call": 202,
+    "bare": 2,
+    "win": 40,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 36,
+      "785": 27,
+      "40": 55,
+      "4913": 2
+    }
+  },
+  "route24t128bothpass": {
+    "n": 240,
+    "early_open": 202,
+    "text_or_call": 200,
+    "bare": 2,
+    "win": 38,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 38,
+      "785": 66,
+      "40": 9,
+      "22464": 5,
+      "4913": 2
+    }
+  },
+  "route24t128bothdrop": {
+    "n": 240,
+    "early_open": 205,
+    "text_or_call": 203,
+    "bare": 2,
+    "win": 41,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 35,
+      "785": 22,
+      "40": 61,
+      "4913": 2
+    }
+  },
+  "route24reversebothpass": {
+    "n": 240,
+    "early_open": 200,
+    "text_or_call": 186,
+    "bare": 14,
+    "win": 24,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 40,
+      "785": 52,
+      "40": 12,
+      "4913": 14,
+      "22464": 2
+    }
+  },
+  "route24reversebothdrop": {
+    "n": 240,
+    "early_open": 206,
+    "text_or_call": 205,
+    "bare": 1,
+    "win": 43,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 34,
+      "785": 60,
+      "40": 24,
+      "4913": 1,
+      "4064": 1
+    }
+  },
+  "route24r16bothpass": {
+    "n": 240,
+    "early_open": 201,
+    "text_or_call": 184,
+    "bare": 17,
+    "win": 22,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 39,
+      "785": 50,
+      "40": 11,
+      "4913": 17,
+      "22464": 3
+    }
+  },
+  "route24r16bothdrop": {
+    "n": 240,
+    "early_open": 207,
+    "text_or_call": 206,
+    "bare": 1,
+    "win": 44,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 33,
+      "785": 52,
+      "40": 34,
+      "4913": 1
+    }
+  },
+  "route24r64bothpass": {
+    "n": 240,
+    "early_open": 200,
+    "text_or_call": 183,
+    "bare": 17,
+    "win": 21,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 40,
+      "785": 52,
+      "40": 10,
+      "4913": 17,
+      "22464": 1
+    }
+  },
+  "route24r64bothdrop": {
+    "n": 240,
+    "early_open": 207,
+    "text_or_call": 206,
+    "bare": 1,
+    "win": 44,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 33,
+      "785": 49,
+      "40": 37,
+      "4913": 1
+    }
+  },
+  "route27t1gatepass": {
+    "n": 240,
+    "early_open": 201,
+    "text_or_call": 190,
+    "bare": 11,
+    "win": 28,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 39,
+      "785": 52,
+      "40": 11,
+      "4913": 11,
+      "22464": 7
+    }
+  },
+  "route27t1gatedrop": {
+    "n": 240,
+    "early_open": 206,
+    "text_or_call": 205,
+    "bare": 1,
+    "win": 43,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 34,
+      "785": 50,
+      "40": 33,
+      "4913": 1,
+      "4064": 1,
+      "2132": 1
+    }
+  },
+  "route27t1uppass": {
+    "n": 240,
+    "early_open": 201,
+    "text_or_call": 192,
+    "bare": 9,
+    "win": 30,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 39,
+      "785": 55,
+      "40": 11,
+      "4913": 9,
+      "22464": 6
+    }
+  },
+  "route27t1updrop": {
+    "n": 240,
+    "early_open": 206,
+    "text_or_call": 205,
+    "bare": 1,
+    "win": 43,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 34,
+      "785": 54,
+      "40": 30,
+      "4913": 1,
+      "2132": 1
+    }
+  },
+  "route27t1bothpass": {
+    "n": 240,
+    "early_open": 201,
+    "text_or_call": 192,
+    "bare": 9,
+    "win": 30,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 39,
+      "785": 55,
+      "40": 11,
+      "4913": 9,
+      "22464": 6
+    }
+  },
+  "route27t1bothdrop": {
+    "n": 240,
+    "early_open": 206,
+    "text_or_call": 205,
+    "bare": 1,
+    "win": 43,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 34,
+      "785": 52,
+      "40": 32,
+      "4913": 1,
+      "2132": 1
+    }
+  },
+  "route27t4bothpass": {
+    "n": 240,
+    "early_open": 201,
+    "text_or_call": 193,
+    "bare": 8,
+    "win": 31,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 39,
+      "785": 58,
+      "40": 10,
+      "4913": 8,
+      "22464": 5
+    }
+  },
+  "route27t4bothdrop": {
+    "n": 240,
+    "early_open": 206,
+    "text_or_call": 205,
+    "bare": 1,
+    "win": 43,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 34,
+      "785": 48,
+      "40": 35,
+      "4913": 1,
+      "4064": 1,
+      "2132": 1
+    }
+  },
+  "route27t16gatepass": {
+    "n": 240,
+    "early_open": 201,
+    "text_or_call": 196,
+    "bare": 5,
+    "win": 34,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 39,
+      "785": 62,
+      "40": 9,
+      "22464": 5,
+      "4913": 5
+    }
+  },
+  "route27t16gatedrop": {
+    "n": 240,
+    "early_open": 206,
+    "text_or_call": 205,
+    "bare": 1,
+    "win": 43,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 34,
+      "785": 48,
+      "40": 35,
+      "4913": 1,
+      "4064": 1,
+      "2132": 1
+    }
+  },
+  "route27t16uppass": {
+    "n": 240,
+    "early_open": 199,
+    "text_or_call": 192,
+    "bare": 7,
+    "win": 30,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 41,
+      "785": 56,
+      "40": 11,
+      "4913": 7,
+      "22464": 5
+    }
+  },
+  "route27t16updrop": {
+    "n": 240,
+    "early_open": 206,
+    "text_or_call": 205,
+    "bare": 1,
+    "win": 43,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 34,
+      "785": 48,
+      "40": 35,
+      "4913": 1,
+      "4064": 1,
+      "2132": 1
+    }
+  },
+  "route27t16bothpass": {
+    "n": 240,
+    "early_open": 202,
+    "text_or_call": 198,
+    "bare": 4,
+    "win": 36,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 38,
+      "785": 66,
+      "40": 9,
+      "22464": 3,
+      "4913": 4
+    }
+  },
+  "route27t16bothdrop": {
+    "n": 240,
+    "early_open": 206,
+    "text_or_call": 205,
+    "bare": 1,
+    "win": 43,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 34,
+      "785": 39,
+      "40": 41,
+      "4064": 4,
+      "4913": 1,
+      "2132": 1
+    }
+  },
+  "route27t64bothpass": {
+    "n": 240,
+    "early_open": 203,
+    "text_or_call": 201,
+    "bare": 2,
+    "win": 39,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 37,
+      "785": 69,
+      "40": 8,
+      "22464": 4,
+      "4913": 2
+    }
+  },
+  "route27t64bothdrop": {
+    "n": 240,
+    "early_open": 205,
+    "text_or_call": 203,
+    "bare": 2,
+    "win": 41,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 35,
+      "785": 31,
+      "40": 46,
+      "4064": 6,
+      "4913": 2
+    }
+  },
+  "route27t128bothpass": {
+    "n": 240,
+    "early_open": 203,
+    "text_or_call": 201,
+    "bare": 2,
+    "win": 39,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 37,
+      "785": 67,
+      "40": 9,
+      "22464": 5,
+      "4913": 2
+    }
+  },
+  "route27t128bothdrop": {
+    "n": 240,
+    "early_open": 205,
+    "text_or_call": 203,
+    "bare": 2,
+    "win": 41,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 35,
+      "785": 37,
+      "40": 42,
+      "4913": 2,
+      "4064": 4
+    }
+  },
+  "route27reversebothpass": {
+    "n": 240,
+    "early_open": 202,
+    "text_or_call": 193,
+    "bare": 9,
+    "win": 31,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 38,
+      "785": 53,
+      "40": 12,
+      "4913": 9,
+      "22464": 8
+    }
+  },
+  "route27reversebothdrop": {
+    "n": 240,
+    "early_open": 206,
+    "text_or_call": 205,
+    "bare": 1,
+    "win": 43,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 34,
+      "785": 61,
+      "40": 24,
+      "4913": 1
+    }
+  },
+  "route27r16bothpass": {
+    "n": 240,
+    "early_open": 199,
+    "text_or_call": 195,
+    "bare": 4,
+    "win": 33,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 41,
+      "785": 55,
+      "40": 12,
+      "22464": 7,
+      "4913": 4,
+      "63068": 1
+    }
+  },
+  "route27r16bothdrop": {
+    "n": 240,
+    "early_open": 207,
+    "text_or_call": 206,
+    "bare": 1,
+    "win": 44,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 33,
+      "785": 54,
+      "40": 31,
+      "4913": 1,
+      "4064": 1
+    }
+  },
+  "route27r64bothpass": {
+    "n": 240,
+    "early_open": 200,
+    "text_or_call": 195,
+    "bare": 5,
+    "win": 33,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 40,
+      "785": 55,
+      "40": 12,
+      "4913": 5,
+      "22464": 6,
+      "63068": 1,
+      "8044": 1
+    }
+  },
+  "route27r64bothdrop": {
+    "n": 240,
+    "early_open": 206,
+    "text_or_call": 205,
+    "bare": 1,
+    "win": 43,
+    "loss": 0,
+    "vocabulary": {
+      "151657": 34,
+      "785": 63,
+      "40": 22,
+      "4913": 1
+    }
+  }
+}

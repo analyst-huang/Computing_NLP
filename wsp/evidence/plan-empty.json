@@ -1,0 +1,26 @@
+{
+  "empty.16": [
+    {
+      "name": "empty.16",
+      "op": "mlp",
+      "layer": 16,
+      "scale": 0.5
+    }
+  ],
+  "empty.20": [
+    {
+      "name": "empty.20",
+      "op": "mlp",
+      "layer": 20,
+      "scale": 0.5
+    }
+  ],
+  "empty.23": [
+    {
+      "name": "empty.23",
+      "op": "mlp",
+      "layer": 23,
+      "scale": 0.5
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "stage-secureorder": {
+    "n": 598,
+    "mean_kl": 0.0008050230098888278,
+    "max_kl": 0.03108769655227661,
+    "changed": 4,
+    "mean_delta_nll": -0.00020518530800472945,
+    "mean_abs_delta_nll": 0.040670692920684814,
+    "mean_nll": 5.264772891998291
+  },
+  "stage-secureactive": {
+    "n": 598,
+    "mean_kl": 0.000857250823173672,
+    "max_kl": 0.025468625128269196,
+    "changed": 7,
+    "mean_delta_nll": 0.0029393539298325777,
+    "mean_abs_delta_nll": 0.049047019332647324,
+    "mean_nll": 5.267917633056641
+  },
+  "stage-securemenu": {
+    "n": 598,
+    "mean_kl": 0.0007596170180477202,
+    "max_kl": 0.018023377284407616,
+    "changed": 3,
+    "mean_delta_nll": -0.00024584034690633416,
+    "mean_abs_delta_nll": 0.04162197187542915,
+    "mean_nll": 5.264732360839844
+  },
+  "stage-secureupdate": {
+    "n": 598,
+    "mean_kl": 0.0008789963903836906,
+    "max_kl": 0.016506215557456017,
+    "changed": 8,
+    "mean_delta_nll": 0.0014089589240029454,
+    "mean_abs_delta_nll": 0.04663173854351044,
+    "mean_nll": 5.266387462615967
+  },
+  "stage-securematch": {
+    "n": 598,
+    "mean_kl": 0.001218251301907003,
+    "max_kl": 0.03631626069545746,
+    "changed": 6,
+    "mean_delta_nll": 0.001958244713023305,
+    "mean_abs_delta_nll": 0.05296264588832855,
+    "mean_nll": 5.266936779022217
+  },
+  "stage-securetarget": {
+    "n": 598,
+    "mean_kl": 0.0008899779641069472,
+    "max_kl": 0.025468643754720688,
+    "changed": 4,
+    "mean_delta_nll": 0.0011812978191301227,
+    "mean_abs_delta_nll": 0.04476974904537201,
+    "mean_nll": 5.266160011291504
+  },
+  "stage-secureextra": {
+    "n": 598,
+    "mean_kl": 0.0012586308876052499,
+    "max_kl": 0.03164643421769142,
+    "changed": 7,
+    "mean_delta_nll": 0.0019127066479995847,
+    "mean_abs_delta_nll": 0.06081907078623772,
+    "mean_nll": 5.2668914794921875
+  },
+  "stage-securesyntactic": {
+    "n": 598,
+    "mean_kl": 0.001003872137516737,
+    "max_kl": 0.029703594744205475,
+    "changed": 4,
+    "mean_delta_nll": -0.002203847747296095,
+    "mean_abs_delta_nll": 0.04642254486680031,
+    "mean_nll": 5.26277494430542
+  },
+  "stage-securemeans": {
+    "n": 598,
+    "mean_kl": 0.0007471406133845448,
+    "max_kl": 0.009586527943611145,
+    "changed": 6,
+    "mean_delta_nll": 0.0015684409299865365,
+    "mean_abs_delta_nll": 0.042961493134498596,
+    "mean_nll": 5.266546726226807
+  },
+  "stage-securesoft": {
+    "n": 598,
+    "mean_kl": 0.0008650470990687609,
+    "max_kl": 0.022218547761440277,
+    "changed": 5,
+    "mean_delta_nll": 0.002412650967016816,
+    "mean_abs_delta_nll": 0.043878499418497086,
+    "mean_nll": 5.267391204833984
+  },
+  "stage-secureroles": {
+    "n": 598,
+    "mean_kl": 0.0007652617059648037,
+    "max_kl": 0.008486773818731308,
+    "changed": 5,
+    "mean_delta_nll": 0.004004193935543299,
+    "mean_abs_delta_nll": 0.042868971824645996,
+    "mean_nll": 5.268982410430908
+  },
+  "stage-securenonce": {
+    "n": 598,
+    "mean_kl": 0.000835265323985368,
+    "max_kl": 0.025468643754720688,
+    "changed": 6,
+    "mean_delta_nll": 0.00044186448212713003,
+    "mean_abs_delta_nll": 0.0432969368994236,
+    "mean_nll": 5.265419960021973
+  },
+  "stage-securedense": {
+    "n": 598,
+    "mean_kl": 0.0009727021679282188,
+    "max_kl": 0.06247973442077637,
+    "changed": 5,
+    "mean_delta_nll": 0.010175907984375954,
+    "mean_abs_delta_nll": 0.050720904022455215,
+    "mean_nll": 5.275153636932373
+  }
+}

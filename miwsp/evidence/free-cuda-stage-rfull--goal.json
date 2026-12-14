@@ -1,0 +1,106 @@
+{
+  "info": {
+    "weights": "d846ab7ed95dc4c5a6e27883df0c59aaea98c6dd5e1f8ea81cb92fd858c3bb1f",
+    "cases": "5f52a7d2dae91cd19026d32b464f8bc3a4a91f9f08b11aaea38a1131337aac1c",
+    "source": "Qwen3-1.7B",
+    "dtype": "torch.bfloat16",
+    "device": "cuda",
+    "batch": 4
+  },
+  "output_sha256": "686b02e6774a1d805ffa02592a437cf438fa82ae55e6a1b899072f784853f42f",
+  "counts": {
+    "all": {
+      "n": 288,
+      "ok": 199,
+      "tokens": 9295,
+      "no_call": 45,
+      "name": 40,
+      "args": 4
+    },
+    "call": {
+      "n": 288,
+      "ok": 199,
+      "tokens": 9295,
+      "no_call": 45,
+      "name": 40,
+      "args": 4
+    },
+    "goal_first_read": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 560
+    },
+    "goal_first_pin": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 572
+    },
+    "goal_first_change": {
+      "n": 24,
+      "ok": 21,
+      "tokens": 679,
+      "name": 1,
+      "args": 1,
+      "no_call": 1
+    },
+    "goal_after_read": {
+      "n": 24,
+      "no_call": 13,
+      "tokens": 824,
+      "ok": 11
+    },
+    "goal_after_pin": {
+      "n": 24,
+      "ok": 11,
+      "tokens": 752,
+      "no_call": 13
+    },
+    "goal_after_change": {
+      "n": 24,
+      "ok": 21,
+      "tokens": 878,
+      "name": 2,
+      "args": 1
+    },
+    "goal_test_read": {
+      "n": 24,
+      "ok": 23,
+      "tokens": 1177,
+      "name": 1
+    },
+    "goal_test_pin": {
+      "n": 24,
+      "ok": 18,
+      "tokens": 649,
+      "name": 6
+    },
+    "goal_test_change": {
+      "n": 24,
+      "ok": 22,
+      "tokens": 674,
+      "name": 2
+    },
+    "goal_menu_read": {
+      "n": 24,
+      "ok": 4,
+      "tokens": 893,
+      "no_call": 12,
+      "name": 8
+    },
+    "goal_menu_pin": {
+      "n": 24,
+      "name": 9,
+      "tokens": 878,
+      "ok": 12,
+      "no_call": 3
+    },
+    "goal_menu_change": {
+      "n": 24,
+      "name": 11,
+      "tokens": 759,
+      "no_call": 3,
+      "ok": 8,
+      "args": 2
+    }
+  }
+}

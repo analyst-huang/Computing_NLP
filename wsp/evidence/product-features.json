@@ -1,0 +1,1244 @@
+{
+  "16": {
+    "prod_design": {
+      "neg_diff": {
+        "n": 72,
+        "polarity": -1.0,
+        "match": -1.0,
+        "off": 0.0,
+        "signal": 0.9336,
+        "abs_signal": 0.9341
+      },
+      "neg_same": {
+        "n": 72,
+        "polarity": -1.0,
+        "match": 1.0,
+        "off": 0.0,
+        "signal": -1.0173,
+        "abs_signal": 1.0173
+      },
+      "pos_diff": {
+        "n": 72,
+        "polarity": 1.0,
+        "match": -1.0,
+        "off": -0.0,
+        "signal": -0.948,
+        "abs_signal": 0.9883
+      },
+      "pos_same": {
+        "n": 72,
+        "polarity": 1.0,
+        "match": 1.0,
+        "off": -0.0,
+        "signal": 1.0234,
+        "abs_signal": 1.0282
+      }
+    },
+    "prod_dev": {
+      "neg_diff": {
+        "n": 48,
+        "polarity": -0.2696,
+        "match": -0.8248,
+        "off": 0.0158,
+        "signal": 0.1115,
+        "abs_signal": 0.3965
+      },
+      "neg_same": {
+        "n": 48,
+        "polarity": -0.3314,
+        "match": 0.84,
+        "off": 0.0572,
+        "signal": -0.1963,
+        "abs_signal": 0.2304
+      },
+      "pos_diff": {
+        "n": 48,
+        "polarity": 0.7284,
+        "match": -0.9723,
+        "off": -0.0278,
+        "signal": -0.7447,
+        "abs_signal": 0.7805
+      },
+      "pos_same": {
+        "n": 48,
+        "polarity": 0.653,
+        "match": 0.9296,
+        "off": -0.0097,
+        "signal": 0.6872,
+        "abs_signal": 0.7032
+      }
+    },
+    "polarity_dev": {
+      "before_comparison": {
+        "n": 16,
+        "polarity": -0.5449,
+        "match": -0.1318,
+        "off": 0.6444,
+        "signal": -0.0042,
+        "abs_signal": 0.005
+      },
+      "copy": {
+        "n": 8,
+        "polarity": -0.2846,
+        "match": 0.0968,
+        "off": 0.7483,
+        "signal": 0.0018,
+        "abs_signal": 0.0025
+      },
+      "copy_ready": {
+        "n": 8,
+        "polarity": 0.2356,
+        "match": -0.2497,
+        "off": 0.3244,
+        "signal": -0.0134,
+        "abs_signal": 0.0217
+      },
+      "explicit_pair": {
+        "n": 8,
+        "polarity": 0.1854,
+        "match": 0.2302,
+        "off": 0.7611,
+        "signal": -0.0013,
+        "abs_signal": 0.0014
+      },
+      "independent": {
+        "n": 8,
+        "polarity": -0.5151,
+        "match": 0.2294,
+        "off": 0.7532,
+        "signal": 0.0056,
+        "abs_signal": 0.0056
+      },
+      "inspect_only": {
+        "n": 8,
+        "polarity": -0.2807,
+        "match": -0.3599,
+        "off": 0.6178,
+        "signal": 0.0101,
+        "abs_signal": 0.0166
+      },
+      "read_pair": {
+        "n": 8,
+        "polarity": -0.9406,
+        "match": -0.0922,
+        "off": 0.8742,
+        "signal": -0.0033,
+        "abs_signal": 0.0036
+      },
+      "unless_act": {
+        "n": 16,
+        "polarity": -0.9025,
+        "match": -0.7206,
+        "off": -0.0702,
+        "signal": 0.7597,
+        "abs_signal": 0.7929
+      },
+      "unless_skip": {
+        "n": 16,
+        "polarity": -0.7601,
+        "match": 1.1513,
+        "off": 0.0008,
+        "signal": -0.8756,
+        "abs_signal": 0.8756
+      },
+      "when_act": {
+        "n": 16,
+        "polarity": -0.0524,
+        "match": 0.6959,
+        "off": -0.0272,
+        "signal": -0.1041,
+        "abs_signal": 0.2484
+      },
+      "when_skip": {
+        "n": 16,
+        "polarity": -0.0075,
+        "match": -0.9678,
+        "off": -0.0198,
+        "signal": -0.0782,
+        "abs_signal": 0.3483
+      }
+    },
+    "wait_dev": {
+      "after_change": {
+        "n": 12,
+        "polarity": -0.441,
+        "match": 1.2665,
+        "off": 0.4696,
+        "signal": 0.025,
+        "abs_signal": 0.0564
+      },
+      "conditional": {
+        "n": 12,
+        "polarity": -0.4616,
+        "match": -0.0596,
+        "off": 0.8369,
+        "signal": -0.0014,
+        "abs_signal": 0.0017
+      },
+      "dependent": {
+        "n": 12,
+        "polarity": -0.0552,
+        "match": 0.0165,
+        "off": 0.8352,
+        "signal": -0.0001,
+        "abs_signal": 0.0002
+      },
+      "has_result": {
+        "n": 12,
+        "polarity": 1.2336,
+        "match": 0.1485,
+        "off": 0.4357,
+        "signal": 0.1078,
+        "abs_signal": 0.1221
+      },
+      "independent": {
+        "n": 12,
+        "polarity": -0.3554,
+        "match": -0.0503,
+        "off": 0.8166,
+        "signal": -0.0007,
+        "abs_signal": 0.0015
+      },
+      "no_action": {
+        "n": 12,
+        "polarity": -0.1535,
+        "match": 0.9894,
+        "off": 0.0329,
+        "signal": -0.134,
+        "abs_signal": 0.1572
+      },
+      "single_read": {
+        "n": 12,
+        "polarity": 0.514,
+        "match": 0.0164,
+        "off": 1.0294,
+        "signal": 0.0001,
+        "abs_signal": 0.0012
+      },
+      "two_reads": {
+        "n": 12,
+        "polarity": -0.3017,
+        "match": 0.0304,
+        "off": 0.9018,
+        "signal": -0.0,
+        "abs_signal": 0.0007
+      },
+      "two_writes": {
+        "n": 12,
+        "polarity": -0.1388,
+        "match": 0.1484,
+        "off": 0.8074,
+        "signal": 0.0005,
+        "abs_signal": 0.0007
+      }
+    },
+    "if_dev": {
+      "different0": {
+        "n": 24,
+        "polarity": 0.4737,
+        "match": -0.9135,
+        "off": -0.0197,
+        "signal": -0.4964,
+        "abs_signal": 0.5842
+      },
+      "different1": {
+        "n": 24,
+        "polarity": 0.1269,
+        "match": -0.5561,
+        "off": 0.002,
+        "signal": -0.071,
+        "abs_signal": 0.1643
+      },
+      "equal0": {
+        "n": 24,
+        "polarity": 0.417,
+        "match": 1.032,
+        "off": -0.0204,
+        "signal": 0.4558,
+        "abs_signal": 0.5748
+      },
+      "equal1": {
+        "n": 24,
+        "polarity": 0.1398,
+        "match": 0.8928,
+        "off": 0.0657,
+        "signal": 0.0761,
+        "abs_signal": 0.1311
+      }
+    },
+    "design": {
+      "change": {
+        "n": 12,
+        "polarity": -0.1875,
+        "match": 0.2103,
+        "off": 0.8866,
+        "signal": 0.0003,
+        "abs_signal": 0.0016
+      },
+      "chat": {
+        "n": 12,
+        "polarity": -0.0,
+        "match": -0.0,
+        "off": 1.0,
+        "signal": 0.0004,
+        "abs_signal": 0.0012
+      },
+      "default": {
+        "n": 36,
+        "polarity": -0.4244,
+        "match": 0.0017,
+        "off": 0.9137,
+        "signal": -0.001,
+        "abs_signal": 0.0018
+      },
+      "direct": {
+        "n": 12,
+        "polarity": 0.1436,
+        "match": 0.0105,
+        "off": 1.0128,
+        "signal": -0.0005,
+        "abs_signal": 0.0007
+      },
+      "explain": {
+        "n": 12,
+        "polarity": -1.3172,
+        "match": 0.2436,
+        "off": 1.0195,
+        "signal": -0.0193,
+        "abs_signal": 0.0305
+      },
+      "finished": {
+        "n": 12,
+        "polarity": -0.0,
+        "match": -0.0,
+        "off": 1.0,
+        "signal": 0.0023,
+        "abs_signal": 0.0023
+      },
+      "follow": {
+        "n": 12,
+        "polarity": -0.0,
+        "match": -0.0,
+        "off": 1.0,
+        "signal": -0.0,
+        "abs_signal": 0.0001
+      },
+      "implicit": {
+        "n": 12,
+        "polarity": 0.0134,
+        "match": -0.0876,
+        "off": 1.0737,
+        "signal": -0.0003,
+        "abs_signal": 0.0003
+      },
+      "missing": {
+        "n": 12,
+        "polarity": 0.2273,
+        "match": 0.2863,
+        "off": 1.0867,
+        "signal": -0.0008,
+        "abs_signal": 0.0009
+      },
+      "next": {
+        "n": 12,
+        "polarity": 0.0,
+        "match": 0.0,
+        "off": 1.0,
+        "signal": 0.0006,
+        "abs_signal": 0.0006
+      },
+      "omit": {
+        "n": 36,
+        "polarity": 0.1162,
+        "match": -0.057,
+        "off": 0.9231,
+        "signal": -0.0003,
+        "abs_signal": 0.0007
+      },
+      "pair": {
+        "n": 12,
+        "polarity": -0.1372,
+        "match": 0.0059,
+        "off": 0.9308,
+        "signal": 0.0,
+        "abs_signal": 0.0002
+      },
+      "parallel": {
+        "n": 12,
+        "polarity": -0.2075,
+        "match": -0.0007,
+        "off": 0.9527,
+        "signal": 0.0001,
+        "abs_signal": 0.0002
+      },
+      "reverse": {
+        "n": 12,
+        "polarity": 0.1876,
+        "match": 0.0719,
+        "off": 1.03,
+        "signal": -0.0005,
+        "abs_signal": 0.0005
+      },
+      "supply": {
+        "n": 36,
+        "polarity": -0.0932,
+        "match": -0.0813,
+        "off": 0.9098,
+        "signal": -0.0005,
+        "abs_signal": 0.0007
+      },
+      "swap_query": {
+        "n": 12,
+        "polarity": -0.0605,
+        "match": -0.2252,
+        "off": 1.0027,
+        "signal": 0.0003,
+        "abs_signal": 0.0011
+      },
+      "swap_tool": {
+        "n": 12,
+        "polarity": 0.0207,
+        "match": -0.2715,
+        "off": 1.024,
+        "signal": 0.0007,
+        "abs_signal": 0.0012
+      },
+      "unrelated": {
+        "n": 12,
+        "polarity": -0.1855,
+        "match": -0.3714,
+        "off": 1.0033,
+        "signal": -0.0009,
+        "abs_signal": 0.002
+      }
+    }
+  },
+  "20": {
+    "prod_design": {
+      "neg_diff": {
+        "n": 72,
+        "polarity": -1.0,
+        "match": -1.0,
+        "off": 0.0,
+        "signal": 0.8866,
+        "abs_signal": 0.9174
+      },
+      "neg_same": {
+        "n": 72,
+        "polarity": -1.0,
+        "match": 1.0,
+        "off": 0.0,
+        "signal": -1.0208,
+        "abs_signal": 1.037
+      },
+      "pos_diff": {
+        "n": 72,
+        "polarity": 1.0,
+        "match": -1.0,
+        "off": -0.0,
+        "signal": -0.9029,
+        "abs_signal": 0.9367
+      },
+      "pos_same": {
+        "n": 72,
+        "polarity": 1.0,
+        "match": 1.0,
+        "off": -0.0,
+        "signal": 1.0759,
+        "abs_signal": 1.1158
+      }
+    },
+    "prod_dev": {
+      "neg_diff": {
+        "n": 48,
+        "polarity": -0.168,
+        "match": -0.5318,
+        "off": 0.0518,
+        "signal": -0.0092,
+        "abs_signal": 0.1768
+      },
+      "neg_same": {
+        "n": 48,
+        "polarity": -0.1339,
+        "match": 1.1503,
+        "off": 0.1116,
+        "signal": -0.1064,
+        "abs_signal": 0.1685
+      },
+      "pos_diff": {
+        "n": 48,
+        "polarity": 0.7791,
+        "match": -0.6899,
+        "off": 0.0104,
+        "signal": -0.4684,
+        "abs_signal": 0.5112
+      },
+      "pos_same": {
+        "n": 48,
+        "polarity": 1.0881,
+        "match": 1.2559,
+        "off": -0.0721,
+        "signal": 1.5148,
+        "abs_signal": 1.5148
+      }
+    },
+    "polarity_dev": {
+      "before_comparison": {
+        "n": 16,
+        "polarity": -0.8852,
+        "match": -0.1891,
+        "off": 0.7364,
+        "signal": 0.0203,
+        "abs_signal": 0.0323
+      },
+      "copy": {
+        "n": 8,
+        "polarity": -0.1765,
+        "match": 0.0385,
+        "off": 0.8187,
+        "signal": -0.0023,
+        "abs_signal": 0.0028
+      },
+      "copy_ready": {
+        "n": 8,
+        "polarity": 0.5782,
+        "match": -0.7876,
+        "off": 0.2795,
+        "signal": -0.1447,
+        "abs_signal": 0.1517
+      },
+      "explicit_pair": {
+        "n": 8,
+        "polarity": -0.0495,
+        "match": 0.3249,
+        "off": 0.8614,
+        "signal": 0.0002,
+        "abs_signal": 0.0002
+      },
+      "independent": {
+        "n": 8,
+        "polarity": 0.1431,
+        "match": 0.1864,
+        "off": 0.8489,
+        "signal": -0.0004,
+        "abs_signal": 0.0004
+      },
+      "inspect_only": {
+        "n": 8,
+        "polarity": -0.2366,
+        "match": -1.3483,
+        "off": 0.6053,
+        "signal": -0.0261,
+        "abs_signal": 0.0308
+      },
+      "read_pair": {
+        "n": 8,
+        "polarity": -0.5159,
+        "match": -0.2196,
+        "off": 0.8462,
+        "signal": -0.006,
+        "abs_signal": 0.006
+      },
+      "unless_act": {
+        "n": 16,
+        "polarity": -1.374,
+        "match": -0.7966,
+        "off": -0.0658,
+        "signal": 1.4443,
+        "abs_signal": 1.4926
+      },
+      "unless_skip": {
+        "n": 16,
+        "polarity": -0.9642,
+        "match": 1.1518,
+        "off": 0.0231,
+        "signal": -1.0455,
+        "abs_signal": 1.0541
+      },
+      "when_act": {
+        "n": 16,
+        "polarity": 0.0499,
+        "match": 0.3693,
+        "off": -0.0254,
+        "signal": 0.0412,
+        "abs_signal": 0.2066
+      },
+      "when_skip": {
+        "n": 16,
+        "polarity": -0.0617,
+        "match": -1.4142,
+        "off": 0.0032,
+        "signal": 0.2087,
+        "abs_signal": 0.4587
+      }
+    },
+    "wait_dev": {
+      "after_change": {
+        "n": 12,
+        "polarity": 1.4375,
+        "match": 0.5627,
+        "off": 0.2349,
+        "signal": 0.6525,
+        "abs_signal": 0.6525
+      },
+      "conditional": {
+        "n": 12,
+        "polarity": -0.3648,
+        "match": 0.1024,
+        "off": 0.8622,
+        "signal": 0.0007,
+        "abs_signal": 0.0008
+      },
+      "dependent": {
+        "n": 12,
+        "polarity": -0.1261,
+        "match": 0.0044,
+        "off": 0.8509,
+        "signal": -0.0,
+        "abs_signal": 0.0001
+      },
+      "has_result": {
+        "n": 12,
+        "polarity": 0.7801,
+        "match": 0.6806,
+        "off": 0.6885,
+        "signal": -0.0187,
+        "abs_signal": 0.0214
+      },
+      "independent": {
+        "n": 12,
+        "polarity": -0.2157,
+        "match": 0.1377,
+        "off": 0.8342,
+        "signal": 0.0005,
+        "abs_signal": 0.0006
+      },
+      "no_action": {
+        "n": 12,
+        "polarity": 0.7172,
+        "match": 1.5486,
+        "off": 0.0901,
+        "signal": 0.9083,
+        "abs_signal": 0.9083
+      },
+      "single_read": {
+        "n": 12,
+        "polarity": -0.0325,
+        "match": 0.0856,
+        "off": 1.0722,
+        "signal": 0.0,
+        "abs_signal": 0.0001
+      },
+      "two_reads": {
+        "n": 12,
+        "polarity": -0.0753,
+        "match": 0.2188,
+        "off": 0.9389,
+        "signal": 0.0001,
+        "abs_signal": 0.0002
+      },
+      "two_writes": {
+        "n": 12,
+        "polarity": 0.2443,
+        "match": 0.4436,
+        "off": 0.8478,
+        "signal": -0.0022,
+        "abs_signal": 0.0022
+      }
+    },
+    "if_dev": {
+      "different0": {
+        "n": 24,
+        "polarity": 0.6964,
+        "match": -0.9175,
+        "off": -0.0216,
+        "signal": -0.6995,
+        "abs_signal": 0.7157
+      },
+      "different1": {
+        "n": 24,
+        "polarity": 0.2781,
+        "match": -0.3749,
+        "off": 0.0673,
+        "signal": -0.0255,
+        "abs_signal": 0.1543
+      },
+      "equal0": {
+        "n": 24,
+        "polarity": 1.1228,
+        "match": 1.1427,
+        "off": -0.0243,
+        "signal": 1.3935,
+        "abs_signal": 1.3935
+      },
+      "equal1": {
+        "n": 24,
+        "polarity": 0.8394,
+        "match": 1.5552,
+        "off": 0.2482,
+        "signal": 0.8087,
+        "abs_signal": 0.8087
+      }
+    },
+    "design": {
+      "change": {
+        "n": 12,
+        "polarity": -0.1325,
+        "match": 0.3324,
+        "off": 1.0164,
+        "signal": -0.0005,
+        "abs_signal": 0.0008
+      },
+      "chat": {
+        "n": 12,
+        "polarity": -0.0,
+        "match": 0.0,
+        "off": 1.0,
+        "signal": 0.0002,
+        "abs_signal": 0.0007
+      },
+      "default": {
+        "n": 36,
+        "polarity": -0.1139,
+        "match": 0.2912,
+        "off": 1.0074,
+        "signal": 0.0002,
+        "abs_signal": 0.0004
+      },
+      "direct": {
+        "n": 12,
+        "polarity": -0.0944,
+        "match": 0.1388,
+        "off": 1.0827,
+        "signal": -0.0001,
+        "abs_signal": 0.0001
+      },
+      "explain": {
+        "n": 12,
+        "polarity": -0.9203,
+        "match": 0.1018,
+        "off": 0.7877,
+        "signal": 0.0002,
+        "abs_signal": 0.0076
+      },
+      "finished": {
+        "n": 12,
+        "polarity": -0.0,
+        "match": -0.0,
+        "off": 1.0,
+        "signal": 0.0012,
+        "abs_signal": 0.0017
+      },
+      "follow": {
+        "n": 12,
+        "polarity": -0.0,
+        "match": -0.0,
+        "off": 1.0,
+        "signal": 0.0,
+        "abs_signal": 0.0001
+      },
+      "implicit": {
+        "n": 12,
+        "polarity": -0.1439,
+        "match": -0.2258,
+        "off": 1.0492,
+        "signal": -0.0008,
+        "abs_signal": 0.0008
+      },
+      "missing": {
+        "n": 12,
+        "polarity": -0.9052,
+        "match": -0.4358,
+        "off": 1.0667,
+        "signal": -0.0085,
+        "abs_signal": 0.0144
+      },
+      "next": {
+        "n": 12,
+        "polarity": -0.0,
+        "match": -0.0,
+        "off": 1.0,
+        "signal": -0.002,
+        "abs_signal": 0.0021
+      },
+      "omit": {
+        "n": 36,
+        "polarity": -0.0867,
+        "match": 0.0879,
+        "off": 1.0369,
+        "signal": -0.0003,
+        "abs_signal": 0.0004
+      },
+      "pair": {
+        "n": 12,
+        "polarity": 0.1361,
+        "match": -0.0769,
+        "off": 0.8837,
+        "signal": 0.0001,
+        "abs_signal": 0.0002
+      },
+      "parallel": {
+        "n": 12,
+        "polarity": 0.1061,
+        "match": -0.0262,
+        "off": 0.8967,
+        "signal": -0.0002,
+        "abs_signal": 0.0003
+      },
+      "reverse": {
+        "n": 12,
+        "polarity": -0.0039,
+        "match": 0.1902,
+        "off": 1.0877,
+        "signal": -0.0001,
+        "abs_signal": 0.0002
+      },
+      "supply": {
+        "n": 36,
+        "polarity": -0.0437,
+        "match": 0.0469,
+        "off": 0.9999,
+        "signal": -0.0001,
+        "abs_signal": 0.0002
+      },
+      "swap_query": {
+        "n": 12,
+        "polarity": 0.4199,
+        "match": 0.1037,
+        "off": 0.9663,
+        "signal": 0.0026,
+        "abs_signal": 0.0067
+      },
+      "swap_tool": {
+        "n": 12,
+        "polarity": 0.6178,
+        "match": -0.0003,
+        "off": 0.9507,
+        "signal": -0.0235,
+        "abs_signal": 0.0274
+      },
+      "unrelated": {
+        "n": 12,
+        "polarity": 0.8424,
+        "match": 0.1185,
+        "off": 0.8995,
+        "signal": -0.0171,
+        "abs_signal": 0.0393
+      }
+    }
+  },
+  "23": {
+    "prod_design": {
+      "neg_diff": {
+        "n": 72,
+        "polarity": -1.0,
+        "match": -1.0,
+        "off": -0.0,
+        "signal": 0.9201,
+        "abs_signal": 0.9537
+      },
+      "neg_same": {
+        "n": 72,
+        "polarity": -1.0,
+        "match": 1.0,
+        "off": 0.0,
+        "signal": -0.9955,
+        "abs_signal": 1.0096
+      },
+      "pos_diff": {
+        "n": 72,
+        "polarity": 1.0,
+        "match": -1.0,
+        "off": 0.0,
+        "signal": -0.9674,
+        "abs_signal": 1.0255
+      },
+      "pos_same": {
+        "n": 72,
+        "polarity": 1.0,
+        "match": 1.0,
+        "off": -0.0,
+        "signal": 1.0077,
+        "abs_signal": 1.0565
+      }
+    },
+    "prod_dev": {
+      "neg_diff": {
+        "n": 48,
+        "polarity": 0.0152,
+        "match": -0.233,
+        "off": 0.1647,
+        "signal": -0.0794,
+        "abs_signal": 0.1052
+      },
+      "neg_same": {
+        "n": 48,
+        "polarity": 0.0914,
+        "match": 1.0907,
+        "off": 0.1958,
+        "signal": -0.0379,
+        "abs_signal": 0.1373
+      },
+      "pos_diff": {
+        "n": 48,
+        "polarity": 0.6494,
+        "match": -0.571,
+        "off": 0.0639,
+        "signal": -0.2974,
+        "abs_signal": 0.3677
+      },
+      "pos_same": {
+        "n": 48,
+        "polarity": 1.063,
+        "match": 1.3209,
+        "off": -0.0523,
+        "signal": 1.489,
+        "abs_signal": 1.489
+      }
+    },
+    "polarity_dev": {
+      "before_comparison": {
+        "n": 16,
+        "polarity": -0.4388,
+        "match": -0.1217,
+        "off": 0.7439,
+        "signal": 0.0134,
+        "abs_signal": 0.0177
+      },
+      "copy": {
+        "n": 8,
+        "polarity": -0.0166,
+        "match": -0.0292,
+        "off": 0.8228,
+        "signal": -0.0027,
+        "abs_signal": 0.0031
+      },
+      "copy_ready": {
+        "n": 8,
+        "polarity": 0.359,
+        "match": -0.8385,
+        "off": 0.1919,
+        "signal": -0.13,
+        "abs_signal": 0.1884
+      },
+      "explicit_pair": {
+        "n": 8,
+        "polarity": 0.0146,
+        "match": 0.1288,
+        "off": 0.8932,
+        "signal": -0.0001,
+        "abs_signal": 0.0002
+      },
+      "independent": {
+        "n": 8,
+        "polarity": -0.0106,
+        "match": 0.1845,
+        "off": 0.8673,
+        "signal": -0.0,
+        "abs_signal": 0.0004
+      },
+      "inspect_only": {
+        "n": 8,
+        "polarity": 0.2467,
+        "match": -1.0312,
+        "off": 0.6162,
+        "signal": -0.0094,
+        "abs_signal": 0.0329
+      },
+      "read_pair": {
+        "n": 8,
+        "polarity": -0.3637,
+        "match": 0.044,
+        "off": 0.8799,
+        "signal": -0.0004,
+        "abs_signal": 0.0011
+      },
+      "unless_act": {
+        "n": 16,
+        "polarity": -1.2703,
+        "match": -0.8064,
+        "off": -0.0342,
+        "signal": 1.4422,
+        "abs_signal": 1.4762
+      },
+      "unless_skip": {
+        "n": 16,
+        "polarity": -0.6134,
+        "match": 1.2873,
+        "off": -0.019,
+        "signal": -0.733,
+        "abs_signal": 0.8813
+      },
+      "when_act": {
+        "n": 16,
+        "polarity": 0.3865,
+        "match": 0.5814,
+        "off": -0.0397,
+        "signal": 0.2891,
+        "abs_signal": 0.4388
+      },
+      "when_skip": {
+        "n": 16,
+        "polarity": 0.2213,
+        "match": -1.3687,
+        "off": -0.0354,
+        "signal": -0.1355,
+        "abs_signal": 0.6648
+      }
+    },
+    "wait_dev": {
+      "after_change": {
+        "n": 12,
+        "polarity": 0.9391,
+        "match": 0.3624,
+        "off": 0.2756,
+        "signal": 0.2135,
+        "abs_signal": 0.2135
+      },
+      "conditional": {
+        "n": 12,
+        "polarity": -0.1488,
+        "match": -0.119,
+        "off": 0.8575,
+        "signal": -0.0003,
+        "abs_signal": 0.0003
+      },
+      "dependent": {
+        "n": 12,
+        "polarity": -0.2152,
+        "match": -0.2296,
+        "off": 0.8694,
+        "signal": -0.0007,
+        "abs_signal": 0.0007
+      },
+      "has_result": {
+        "n": 12,
+        "polarity": 0.1651,
+        "match": 0.4914,
+        "off": 0.8011,
+        "signal": -0.0027,
+        "abs_signal": 0.0029
+      },
+      "independent": {
+        "n": 12,
+        "polarity": -0.2606,
+        "match": 0.0958,
+        "off": 0.8581,
+        "signal": 0.0005,
+        "abs_signal": 0.0005
+      },
+      "no_action": {
+        "n": 12,
+        "polarity": 0.7706,
+        "match": 1.3279,
+        "off": 0.0553,
+        "signal": 0.9006,
+        "abs_signal": 0.9006
+      },
+      "single_read": {
+        "n": 12,
+        "polarity": -0.0331,
+        "match": -0.2885,
+        "off": 1.0318,
+        "signal": -0.0,
+        "abs_signal": 0.0002
+      },
+      "two_reads": {
+        "n": 12,
+        "polarity": -0.078,
+        "match": 0.0667,
+        "off": 0.9563,
+        "signal": 0.0,
+        "abs_signal": 0.0001
+      },
+      "two_writes": {
+        "n": 12,
+        "polarity": 0.2406,
+        "match": 0.3735,
+        "off": 0.8682,
+        "signal": -0.0017,
+        "abs_signal": 0.0017
+      }
+    },
+    "if_dev": {
+      "different0": {
+        "n": 24,
+        "polarity": 0.7365,
+        "match": -0.8733,
+        "off": -0.0198,
+        "signal": -0.7057,
+        "abs_signal": 0.7743
+      },
+      "different1": {
+        "n": 24,
+        "polarity": 0.362,
+        "match": -0.1003,
+        "off": 0.1335,
+        "signal": 0.0541,
+        "abs_signal": 0.1428
+      },
+      "equal0": {
+        "n": 24,
+        "polarity": 1.3292,
+        "match": 1.1695,
+        "off": -0.0779,
+        "signal": 1.7728,
+        "abs_signal": 1.7728
+      },
+      "equal1": {
+        "n": 24,
+        "polarity": 0.8235,
+        "match": 1.8196,
+        "off": 0.285,
+        "signal": 0.861,
+        "abs_signal": 0.8679
+      }
+    },
+    "design": {
+      "change": {
+        "n": 12,
+        "polarity": -0.244,
+        "match": 0.3891,
+        "off": 0.9564,
+        "signal": 0.001,
+        "abs_signal": 0.0027
+      },
+      "chat": {
+        "n": 12,
+        "polarity": -0.0,
+        "match": -0.0,
+        "off": 1.0,
+        "signal": -0.0009,
+        "abs_signal": 0.0028
+      },
+      "default": {
+        "n": 36,
+        "polarity": 0.3482,
+        "match": 0.02,
+        "off": 0.9286,
+        "signal": -0.0004,
+        "abs_signal": 0.0006
+      },
+      "direct": {
+        "n": 12,
+        "polarity": -0.0312,
+        "match": 0.0052,
+        "off": 1.0467,
+        "signal": 0.0,
+        "abs_signal": 0.0002
+      },
+      "explain": {
+        "n": 12,
+        "polarity": -1.0115,
+        "match": -0.3897,
+        "off": 0.8418,
+        "signal": 0.0216,
+        "abs_signal": 0.0279
+      },
+      "finished": {
+        "n": 12,
+        "polarity": -0.0,
+        "match": 0.0,
+        "off": 1.0,
+        "signal": 0.001,
+        "abs_signal": 0.0017
+      },
+      "follow": {
+        "n": 12,
+        "polarity": -0.0,
+        "match": -0.0,
+        "off": 1.0,
+        "signal": 0.0001,
+        "abs_signal": 0.0002
+      },
+      "implicit": {
+        "n": 12,
+        "polarity": -0.2546,
+        "match": -0.3927,
+        "off": 1.0483,
+        "signal": -0.0007,
+        "abs_signal": 0.0007
+      },
+      "missing": {
+        "n": 12,
+        "polarity": -0.8062,
+        "match": -0.9206,
+        "off": 1.1253,
+        "signal": -0.0197,
+        "abs_signal": 0.0203
+      },
+      "next": {
+        "n": 12,
+        "polarity": 0.0,
+        "match": -0.0,
+        "off": 1.0,
+        "signal": 0.0002,
+        "abs_signal": 0.0014
+      },
+      "omit": {
+        "n": 36,
+        "polarity": 0.192,
+        "match": -0.1367,
+        "off": 0.9732,
+        "signal": 0.0001,
+        "abs_signal": 0.0003
+      },
+      "pair": {
+        "n": 12,
+        "polarity": -0.0424,
+        "match": -0.0544,
+        "off": 0.913,
+        "signal": -0.0,
+        "abs_signal": 0.0001
+      },
+      "parallel": {
+        "n": 12,
+        "polarity": 0.2652,
+        "match": 0.4005,
+        "off": 0.9334,
+        "signal": -0.0016,
+        "abs_signal": 0.0016
+      },
+      "reverse": {
+        "n": 12,
+        "polarity": 0.0629,
+        "match": 0.0414,
+        "off": 1.0586,
+        "signal": -0.0001,
+        "abs_signal": 0.0001
+      },
+      "supply": {
+        "n": 36,
+        "polarity": 0.3305,
+        "match": -0.2006,
+        "off": 0.9285,
+        "signal": 0.0009,
+        "abs_signal": 0.0011
+      },
+      "swap_query": {
+        "n": 12,
+        "polarity": 0.4666,
+        "match": 0.2886,
+        "off": 0.9713,
+        "signal": 0.0031,
+        "abs_signal": 0.009
+      },
+      "swap_tool": {
+        "n": 12,
+        "polarity": 0.5837,
+        "match": 0.2429,
+        "off": 0.9471,
+        "signal": 0.0053,
+        "abs_signal": 0.0181
+      },
+      "unrelated": {
+        "n": 12,
+        "polarity": 0.8698,
+        "match": 0.2098,
+        "off": 0.872,
+        "signal": 0.0247,
+        "abs_signal": 0.0384
+      }
+    }
+  }
+}

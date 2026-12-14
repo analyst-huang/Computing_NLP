@@ -1,0 +1,72 @@
+{
+  "add": {
+    "n": 12,
+    "before": 0,
+    "after": 0,
+    "gains": 0,
+    "losses": 0,
+    "changed": 0,
+    "calls": 0,
+    "truncated": 0
+  },
+  "all": {
+    "n": 72,
+    "before": 12,
+    "after": 12,
+    "gains": 0,
+    "losses": 0,
+    "changed": 3,
+    "calls": 0,
+    "truncated": 0
+  },
+  "extract": {
+    "n": 12,
+    "before": 0,
+    "after": 0,
+    "gains": 0,
+    "losses": 0,
+    "changed": 0,
+    "calls": 0,
+    "truncated": 0
+  },
+  "sort": {
+    "n": 12,
+    "before": 2,
+    "after": 2,
+    "gains": 0,
+    "losses": 0,
+    "changed": 0,
+    "calls": 0,
+    "truncated": 0
+  },
+  "lookup": {
+    "n": 12,
+    "before": 0,
+    "after": 0,
+    "gains": 0,
+    "losses": 0,
+    "changed": 3,
+    "calls": 0,
+    "truncated": 0
+  },
+  "zh": {
+    "n": 12,
+    "before": 0,
+    "after": 0,
+    "gains": 0,
+    "losses": 0,
+    "changed": 0,
+    "calls": 0,
+    "truncated": 0
+  },
+  "reason": {
+    "n": 12,
+    "before": 10,
+    "after": 10,
+    "gains": 0,
+    "losses": 0,
+    "changed": 0,
+    "calls": 0,
+    "truncated": 0
+  }
+}

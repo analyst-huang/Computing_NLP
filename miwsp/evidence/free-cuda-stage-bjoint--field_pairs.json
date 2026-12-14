@@ -1,0 +1,51 @@
+{
+  "info": {
+    "weights": "edeee314c00f2ab4d4c143b09e2dd8ce075ae536306542243bd59007d0d5329b",
+    "cases": "970447fd7a71480db4cca10e2bac2fedd4d0c2bf0f27d3d09753e0927b98b5f1",
+    "source": "Qwen3-1.7B",
+    "dtype": "torch.bfloat16",
+    "device": "cuda",
+    "batch": 4
+  },
+  "output_sha256": "1ae24ac33cc39eccb0203921292a19172b3bce4e74c29025a8e0c52e8c99f840",
+  "counts": {
+    "all": {
+      "n": 96,
+      "args": 16,
+      "tokens": 2673,
+      "ok": 72,
+      "no_call": 8
+    },
+    "call": {
+      "n": 96,
+      "args": 16,
+      "tokens": 2673,
+      "ok": 72,
+      "no_call": 8
+    },
+    "field0_end": {
+      "n": 24,
+      "args": 9,
+      "tokens": 614,
+      "ok": 15
+    },
+    "field0_more": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 710
+    },
+    "field1_end": {
+      "n": 24,
+      "ok": 10,
+      "tokens": 644,
+      "args": 7,
+      "no_call": 7
+    },
+    "field1_more": {
+      "n": 24,
+      "ok": 23,
+      "tokens": 705,
+      "no_call": 1
+    }
+  }
+}

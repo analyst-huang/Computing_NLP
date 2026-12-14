@@ -1,0 +1,155 @@
+{
+  "ALL": {
+    "total": 144,
+    "too_many": 8,
+    "first": 116,
+    "any": 118,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 6446,
+    "args": 52,
+    "ok": 82,
+    "no_call": 2
+  },
+  "ALL+": {
+    "total": 120,
+    "too_many": 8,
+    "first": 116,
+    "any": 118,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 5917,
+    "args": 52,
+    "ok": 58,
+    "no_call": 2
+  },
+  "ALL-": {
+    "total": 24,
+    "ok": 24,
+    "first": 0,
+    "any": 0,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 529
+  },
+  "both_tools": {
+    "total": 12,
+    "too_many": 7,
+    "first": 12,
+    "any": 12,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 999,
+    "args": 2,
+    "ok": 3
+  },
+  "dependency": {
+    "total": 12,
+    "ok": 8,
+    "first": 12,
+    "any": 12,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 349,
+    "args": 3,
+    "too_many": 1
+  },
+  "done": {
+    "total": 12,
+    "ok": 12,
+    "first": 0,
+    "any": 0,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 263
+  },
+  "explicit_false": {
+    "total": 12,
+    "args": 5,
+    "first": 12,
+    "any": 12,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 470,
+    "ok": 7
+  },
+  "list_scalar": {
+    "total": 12,
+    "args": 10,
+    "first": 12,
+    "any": 12,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 594,
+    "ok": 2
+  },
+  "one_optional": {
+    "total": 12,
+    "ok": 10,
+    "first": 12,
+    "any": 12,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 454,
+    "args": 2
+  },
+  "per_call": {
+    "total": 12,
+    "args": 12,
+    "first": 12,
+    "any": 12,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 978
+  },
+  "resolved": {
+    "total": 12,
+    "args": 7,
+    "first": 10,
+    "any": 12,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 548,
+    "ok": 5
+  },
+  "several_optional": {
+    "total": 12,
+    "args": 5,
+    "first": 12,
+    "any": 12,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 532,
+    "ok": 7
+  },
+  "twice": {
+    "total": 12,
+    "args": 3,
+    "first": 10,
+    "any": 10,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 597,
+    "ok": 7,
+    "no_call": 2
+  },
+  "two_required": {
+    "total": 12,
+    "ok": 9,
+    "first": 12,
+    "any": 12,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 396,
+    "args": 3
+  },
+  "unsupported": {
+    "total": 12,
+    "ok": 12,
+    "first": 0,
+    "any": 0,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 266
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "field_missing_field.16": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "field_missing_field.16",
+      "scale": 0.0625
+    }
+  ],
+  "field_advice.16": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "field_advice.16",
+      "scale": 0.5
+    }
+  ],
+  "field_inverse.16": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "field_inverse.16",
+      "scale": 0.25
+    }
+  ],
+  "field_mismatch.16": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "field_mismatch.16",
+      "scale": 0.5
+    }
+  ],
+  "field_swap.16": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "field_swap.16",
+      "scale": 0.5
+    }
+  ],
+  "field_missing_field.20": [
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "field_missing_field.20",
+      "scale": 0.03125
+    }
+  ],
+  "field_advice.20": [
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "field_advice.20",
+      "scale": 0.25
+    }
+  ],
+  "field_inverse.20": [
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "field_inverse.20",
+      "scale": 0.125
+    }
+  ],
+  "field_mismatch.20": [
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "field_mismatch.20",
+      "scale": 0.25
+    }
+  ],
+  "field_swap.20": [
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "field_swap.20",
+      "scale": 0.25
+    }
+  ]
+}

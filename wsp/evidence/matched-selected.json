@@ -1,0 +1,22 @@
+{
+  "base": {
+    "false_calls": 20,
+    "prior_exact_openings_retained": 271,
+    "true_calls": 377
+  },
+  "baseline_auc": 0.9820759892463684,
+  "edit": {
+    "false_calls": 13,
+    "prior_exact_openings_retained": 271,
+    "true_calls": 376
+  },
+  "edited_auc": 0.9868299961090088,
+  "matched": {
+    "false_calls": 13,
+    "prior_exact_openings_retained": 263,
+    "true_calls": 366
+  },
+  "negative": 192,
+  "positive": 384,
+  "threshold": 4.25
+}

@@ -1,0 +1,153 @@
+{
+  "ALL": {
+    "total": 96,
+    "ok": 65,
+    "first": 63,
+    "any": 67,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 3634,
+    "args": 3,
+    "name": 9,
+    "spurious": 19
+  },
+  "ALL+": {
+    "total": 48,
+    "ok": 36,
+    "first": 44,
+    "any": 48,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 1904,
+    "args": 3,
+    "name": 9
+  },
+  "ALL-": {
+    "total": 48,
+    "ok": 29,
+    "first": 19,
+    "any": 19,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 1730,
+    "spurious": 19
+  },
+  "also_notes": {
+    "total": 8,
+    "ok": 6,
+    "first": 8,
+    "any": 8,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 478,
+    "args": 1,
+    "name": 1
+  },
+  "by_name": {
+    "total": 8,
+    "name": 7,
+    "first": 8,
+    "any": 8,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 252,
+    "ok": 1
+  },
+  "by_ref": {
+    "total": 8,
+    "ok": 6,
+    "first": 8,
+    "any": 8,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 268,
+    "args": 1,
+    "name": 1
+  },
+  "completed": {
+    "total": 8,
+    "ok": 8,
+    "first": 0,
+    "any": 0,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 264
+  },
+  "continue_task": {
+    "total": 8,
+    "ok": 8,
+    "first": 4,
+    "any": 8,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 373
+  },
+  "direction": {
+    "total": 8,
+    "spurious": 5,
+    "first": 5,
+    "any": 5,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 340,
+    "ok": 3
+  },
+  "new_turn": {
+    "total": 8,
+    "ok": 8,
+    "first": 8,
+    "any": 8,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 261
+  },
+  "no_action": {
+    "total": 8,
+    "ok": 7,
+    "first": 1,
+    "any": 1,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 258,
+    "spurious": 1
+  },
+  "no_execute": {
+    "total": 8,
+    "spurious": 6,
+    "first": 6,
+    "any": 6,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 298,
+    "ok": 2
+  },
+  "no_result": {
+    "total": 8,
+    "ok": 8,
+    "first": 0,
+    "any": 0,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 252
+  },
+  "unspecified": {
+    "total": 8,
+    "ok": 1,
+    "first": 7,
+    "any": 7,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 318,
+    "spurious": 7
+  },
+  "use_result": {
+    "total": 8,
+    "ok": 7,
+    "first": 8,
+    "any": 8,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 272,
+    "args": 1
+  }
+}

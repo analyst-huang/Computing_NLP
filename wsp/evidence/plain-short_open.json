@@ -1,0 +1,44 @@
+{
+  "chat": {
+    "tokens": 134,
+    "top1_changes": 0,
+    "mean_kl_nats": 0.0019313895609229803,
+    "mean_nll_nats": 6.260201930999756,
+    "mean_nll_delta": 0.013359781354665756
+  },
+  "code": {
+    "tokens": 122,
+    "top1_changes": 2,
+    "mean_kl_nats": 0.001660890062339604,
+    "mean_nll_nats": 3.0767030715942383,
+    "mean_nll_delta": -0.03489217162132263
+  },
+  "prose": {
+    "tokens": 138,
+    "top1_changes": 3,
+    "mean_kl_nats": 0.0019232641207054257,
+    "mean_nll_nats": 6.51993989944458,
+    "mean_nll_delta": -0.010740219615399837
+  },
+  "reasoning": {
+    "tokens": 91,
+    "top1_changes": 1,
+    "mean_kl_nats": 0.002038648584857583,
+    "mean_nll_nats": 5.00996732711792,
+    "mean_nll_delta": 0.010587291792035103
+  },
+  "zh": {
+    "tokens": 113,
+    "top1_changes": 2,
+    "mean_kl_nats": 0.001840917393565178,
+    "mean_nll_nats": 5.121091365814209,
+    "mean_nll_delta": 0.0657629668712616
+  },
+  "total": {
+    "tokens": 598,
+    "top1_changes": 8,
+    "mean_kl_nats": 0.0018735550111159682,
+    "mean_nll_nats": 5.265162467956543,
+    "mean_nll_delta": 0.007434571627527475
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "info": {
+    "weights": "3971e2808121b560834287a7d20f9abccfcec18407917bdd17af4822d5e89739",
+    "cases": "14d74702f6b96c75ad886ae639af3c2de8bce4f8bd35313e2b31600c7de72c7f",
+    "source": "Qwen3-1.7B",
+    "dtype": "torch.bfloat16",
+    "device": "cuda",
+    "batch": 4
+  },
+  "output_sha256": "68a19dc6a175ce758738ba52f73b8079712d0be9f9e440cf9630d62ee651dedb",
+  "counts": {
+    "all": {
+      "n": 180,
+      "ok": 171,
+      "tokens": 6853,
+      "no_call": 3,
+      "args": 3,
+      "too_many": 2,
+      "too_few": 1
+    },
+    "call": {
+      "n": 180,
+      "ok": 171,
+      "tokens": 6853,
+      "no_call": 3,
+      "args": 3,
+      "too_many": 2,
+      "too_few": 1
+    },
+    "hard_same_as": {
+      "n": 12,
+      "ok": 12,
+      "tokens": 280
+    },
+    "hard_match": {
+      "n": 12,
+      "ok": 11,
+      "tokens": 308,
+      "no_call": 1
+    },
+    "hard_reported": {
+      "n": 12,
+      "ok": 11,
+      "tokens": 311,
+      "too_many": 1
+    },
+    "hard_dependent_no_pronoun": {
+      "n": 12,
+      "ok": 12,
+      "tokens": 280
+    },
+    "hard_defer": {
+      "n": 12,
+      "ok": 10,
+      "tokens": 280,
+      "args": 2
+    },
+    "hard_if": {
+      "n": 12,
+      "ok": 12,
+      "tokens": 280
+    },
+    "hard_unconditional": {
+      "n": 12,
+      "ok": 12,
+      "tokens": 620
+    },
+    "hard_same_known": {
+      "n": 12,
+      "ok": 12,
+      "tokens": 620
+    },
+    "hard_object_it": {
+      "n": 12,
+      "ok": 12,
+      "tokens": 620
+    },
+    "hard_that_known": {
+      "n": 12,
+      "ok": 11,
+      "tokens": 645,
+      "too_many": 1
+    },
+    "hard_same_read": {
+      "n": 12,
+      "ok": 12,
+      "tokens": 560
+    },
+    "hard_pin_it": {
+      "n": 12,
+      "ok": 12,
+      "tokens": 566
+    },
+    "hard_quotes_it": {
+      "n": 12,
+      "ok": 11,
+      "tokens": 620,
+      "args": 1
+    },
+    "hard_same_turn": {
+      "n": 12,
+      "ok": 11,
+      "tokens": 592,
+      "too_few": 1
+    },
+    "hard_report": {
+      "n": 12,
+      "ok": 10,
+      "tokens": 271,
+      "no_call": 2
+    }
+  }
+}

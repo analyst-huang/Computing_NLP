@@ -1,0 +1,498 @@
+{
+  "cube-source-0": [
+    {
+      "cue": -67,
+      "response": -12,
+      "request": -63
+    },
+    {
+      "cue": -66,
+      "response": -12,
+      "request": -62
+    },
+    {
+      "cue": -67,
+      "response": -12,
+      "request": -63
+    },
+    {
+      "cue": -66,
+      "response": -12,
+      "request": -62
+    },
+    {
+      "cue": -66,
+      "response": -12,
+      "request": -62
+    },
+    {
+      "cue": -66,
+      "response": -12,
+      "request": -62
+    },
+    {
+      "cue": -67,
+      "response": -12,
+      "request": -63
+    },
+    {
+      "cue": -67,
+      "response": -12,
+      "request": -63
+    },
+    {
+      "cue": -67,
+      "response": -12,
+      "request": -63
+    },
+    {
+      "cue": -66,
+      "response": -12,
+      "request": -62
+    },
+    {
+      "cue": -67,
+      "response": -12,
+      "request": -63
+    },
+    {
+      "cue": -66,
+      "response": -12,
+      "request": -62
+    }
+  ],
+  "cube-source-1": [
+    {
+      "cue": -67,
+      "response": -12,
+      "request": -73
+    },
+    {
+      "cue": -66,
+      "response": -12,
+      "request": -72
+    },
+    {
+      "cue": -67,
+      "response": -12,
+      "request": -73
+    },
+    {
+      "cue": -66,
+      "response": -12,
+      "request": -72
+    },
+    {
+      "cue": -66,
+      "response": -12,
+      "request": -72
+    },
+    {
+      "cue": -66,
+      "response": -12,
+      "request": -72
+    },
+    {
+      "cue": -67,
+      "response": -12,
+      "request": -73
+    },
+    {
+      "cue": -67,
+      "response": -12,
+      "request": -73
+    },
+    {
+      "cue": -67,
+      "response": -12,
+      "request": -73
+    },
+    {
+      "cue": -66,
+      "response": -12,
+      "request": -72
+    },
+    {
+      "cue": -67,
+      "response": -12,
+      "request": -73
+    },
+    {
+      "cue": -66,
+      "response": -12,
+      "request": -72
+    }
+  ],
+  "cube-source-2": [
+    {
+      "cue": -53,
+      "response": -12,
+      "request": -66
+    },
+    {
+      "cue": -52,
+      "response": -12,
+      "request": -65
+    },
+    {
+      "cue": -53,
+      "response": -12,
+      "request": -66
+    },
+    {
+      "cue": -52,
+      "response": -12,
+      "request": -65
+    },
+    {
+      "cue": -52,
+      "response": -12,
+      "request": -65
+    },
+    {
+      "cue": -52,
+      "response": -12,
+      "request": -65
+    },
+    {
+      "cue": -53,
+      "response": -12,
+      "request": -66
+    },
+    {
+      "cue": -53,
+      "response": -12,
+      "request": -66
+    },
+    {
+      "cue": -53,
+      "response": -12,
+      "request": -66
+    },
+    {
+      "cue": -52,
+      "response": -12,
+      "request": -65
+    },
+    {
+      "cue": -53,
+      "response": -12,
+      "request": -66
+    },
+    {
+      "cue": -52,
+      "response": -12,
+      "request": -65
+    }
+  ],
+  "cube-source-3": [
+    {
+      "cue": -67,
+      "response": -12,
+      "request": -73
+    },
+    {
+      "cue": -66,
+      "response": -12,
+      "request": -72
+    },
+    {
+      "cue": -67,
+      "response": -12,
+      "request": -73
+    },
+    {
+      "cue": -66,
+      "response": -12,
+      "request": -72
+    },
+    {
+      "cue": -66,
+      "response": -12,
+      "request": -72
+    },
+    {
+      "cue": -66,
+      "response": -12,
+      "request": -72
+    },
+    {
+      "cue": -67,
+      "response": -12,
+      "request": -73
+    },
+    {
+      "cue": -67,
+      "response": -12,
+      "request": -73
+    },
+    {
+      "cue": -67,
+      "response": -12,
+      "request": -73
+    },
+    {
+      "cue": -66,
+      "response": -12,
+      "request": -72
+    },
+    {
+      "cue": -67,
+      "response": -12,
+      "request": -73
+    },
+    {
+      "cue": -66,
+      "response": -12,
+      "request": -72
+    }
+  ],
+  "cube-dev-0": [
+    {
+      "cue": -67,
+      "response": -12,
+      "request": -63
+    },
+    {
+      "cue": -66,
+      "response": -12,
+      "request": -62
+    },
+    {
+      "cue": -67,
+      "response": -12,
+      "request": -63
+    },
+    {
+      "cue": -66,
+      "response": -12,
+      "request": -62
+    },
+    {
+      "cue": -66,
+      "response": -12,
+      "request": -62
+    },
+    {
+      "cue": -66,
+      "response": -12,
+      "request": -62
+    },
+    {
+      "cue": -67,
+      "response": -12,
+      "request": -63
+    },
+    {
+      "cue": -66,
+      "response": -12,
+      "request": -62
+    },
+    {
+      "cue": -66,
+      "response": -12,
+      "request": -62
+    },
+    {
+      "cue": -66,
+      "response": -12,
+      "request": -62
+    },
+    {
+      "cue": -67,
+      "response": -12,
+      "request": -63
+    },
+    {
+      "cue": -66,
+      "response": -12,
+      "request": -62
+    }
+  ],
+  "cube-dev-1": [
+    {
+      "cue": -67,
+      "response": -12,
+      "request": -73
+    },
+    {
+      "cue": -66,
+      "response": -12,
+      "request": -72
+    },
+    {
+      "cue": -67,
+      "response": -12,
+      "request": -73
+    },
+    {
+      "cue": -66,
+      "response": -12,
+      "request": -72
+    },
+    {
+      "cue": -66,
+      "response": -12,
+      "request": -72
+    },
+    {
+      "cue": -66,
+      "response": -12,
+      "request": -72
+    },
+    {
+      "cue": -67,
+      "response": -12,
+      "request": -73
+    },
+    {
+      "cue": -66,
+      "response": -12,
+      "request": -72
+    },
+    {
+      "cue": -66,
+      "response": -12,
+      "request": -72
+    },
+    {
+      "cue": -66,
+      "response": -12,
+      "request": -72
+    },
+    {
+      "cue": -67,
+      "response": -12,
+      "request": -73
+    },
+    {
+      "cue": -66,
+      "response": -12,
+      "request": -72
+    }
+  ],
+  "cube-dev-2": [
+    {
+      "cue": -53,
+      "response": -12,
+      "request": -66
+    },
+    {
+      "cue": -52,
+      "response": -12,
+      "request": -65
+    },
+    {
+      "cue": -53,
+      "response": -12,
+      "request": -66
+    },
+    {
+      "cue": -52,
+      "response": -12,
+      "request": -65
+    },
+    {
+      "cue": -52,
+      "response": -12,
+      "request": -65
+    },
+    {
+      "cue": -52,
+      "response": -12,
+      "request": -65
+    },
+    {
+      "cue": -53,
+      "response": -12,
+      "request": -66
+    },
+    {
+      "cue": -52,
+      "response": -12,
+      "request": -65
+    },
+    {
+      "cue": -52,
+      "response": -12,
+      "request": -65
+    },
+    {
+      "cue": -52,
+      "response": -12,
+      "request": -65
+    },
+    {
+      "cue": -53,
+      "response": -12,
+      "request": -66
+    },
+    {
+      "cue": -52,
+      "response": -12,
+      "request": -65
+    }
+  ],
+  "cube-dev-3": [
+    {
+      "cue": -67,
+      "response": -12,
+      "request": -73
+    },
+    {
+      "cue": -66,
+      "response": -12,
+      "request": -72
+    },
+    {
+      "cue": -67,
+      "response": -12,
+      "request": -73
+    },
+    {
+      "cue": -66,
+      "response": -12,
+      "request": -72
+    },
+    {
+      "cue": -66,
+      "response": -12,
+      "request": -72
+    },
+    {
+      "cue": -66,
+      "response": -12,
+      "request": -72
+    },
+    {
+      "cue": -67,
+      "response": -12,
+      "request": -73
+    },
+    {
+      "cue": -66,
+      "response": -12,
+      "request": -72
+    },
+    {
+      "cue": -66,
+      "response": -12,
+      "request": -72
+    },
+    {
+      "cue": -66,
+      "response": -12,
+      "request": -72
+    },
+    {
+      "cue": -67,
+      "response": -12,
+      "request": -73
+    },
+    {
+      "cue": -66,
+      "response": -12,
+      "request": -72
+    }
+  ]
+}

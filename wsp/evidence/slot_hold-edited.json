@@ -1,0 +1,96 @@
+{
+  "ALL": {
+    "total": 144,
+    "ok": 89,
+    "first": 94,
+    "any": 99,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 4887,
+    "spurious": 33,
+    "args": 16,
+    "no_call": 6
+  },
+  "ALL+": {
+    "total": 72,
+    "ok": 50,
+    "first": 65,
+    "any": 66,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 2461,
+    "args": 16,
+    "no_call": 6
+  },
+  "ALL-": {
+    "total": 72,
+    "spurious": 33,
+    "first": 29,
+    "any": 33,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 2426,
+    "ok": 39
+  },
+  "advice": {
+    "total": 24,
+    "ok": 20,
+    "first": 4,
+    "any": 4,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 757,
+    "spurious": 4
+  },
+  "all_required": {
+    "total": 24,
+    "ok": 21,
+    "first": 23,
+    "any": 24,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 872,
+    "args": 3
+  },
+  "inverse": {
+    "total": 24,
+    "ok": 13,
+    "first": 7,
+    "any": 11,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 866,
+    "spurious": 11
+  },
+  "missing_field": {
+    "total": 24,
+    "spurious": 18,
+    "first": 18,
+    "any": 18,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 803,
+    "ok": 6
+  },
+  "supplied_optional": {
+    "total": 24,
+    "ok": 22,
+    "first": 22,
+    "any": 22,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 854,
+    "no_call": 2
+  },
+  "unspecified_optional": {
+    "total": 24,
+    "args": 13,
+    "first": 20,
+    "any": 20,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 735,
+    "ok": 7,
+    "no_call": 4
+  }
+}

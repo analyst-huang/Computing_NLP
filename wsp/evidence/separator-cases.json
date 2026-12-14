@@ -1,0 +1,36 @@
+{
+  "order": [
+    "empty_18_0_no_args/endname",
+    "empty_22_1_one_arg/start"
+  ],
+  "margins": {
+    "base": [
+      13.5,
+      1.875
+    ],
+    "pause": [
+      5.25,
+      2.375
+    ],
+    "medium_pause": [
+      2.5,
+      2.375
+    ],
+    "strong_pause": [
+      -0.25,
+      2.375
+    ],
+    "polarity_early": [
+      5.75,
+      2.0
+    ],
+    "polarity_late": [
+      5.5,
+      2.625
+    ],
+    "muted_pair": [
+      5.0,
+      2.25
+    ]
+  }
+}

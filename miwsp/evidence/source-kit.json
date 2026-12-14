@@ -1,0 +1,10 @@
+{
+  "name": "Qwen3-1.7B-MI-WSP-construction.zip",
+  "sha256": "19c53a6e6af681b88f3f85782279f39b93b704d59d0779d37923ff321d51fe39",
+  "bytes": 4742617776,
+  "inputs": 5992802750,
+  "entries": 441,
+  "recovered_files": 38,
+  "programs": 19,
+  "fingerprint": "673484c43cac0d41ee30919a9d1e906637150524bdf5c8bbae187e2276077b6b"
+}

@@ -1,0 +1,143 @@
+{
+  "adapt": {
+    "name": "adapt19cr512pt60x4",
+    "fp32": 0,
+    "max_source": 0.0,
+    "bf16": 0,
+    "by_operation": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_bf16": 0.0
+  },
+  "less": {
+    "name": "reply19allx4",
+    "fp32": 0,
+    "max_source": 0.0,
+    "bf16": 0,
+    "by_operation": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_bf16": 0.0
+  },
+  "all": {
+    "name": "reply19allx6",
+    "fp32": 0,
+    "max_source": 0.0,
+    "bf16": 0,
+    "by_operation": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_bf16": 0.0
+  },
+  "timing": {
+    "name": "round6weakb512g2s24",
+    "fp32": 0,
+    "max_source": 0.0,
+    "bf16": 0,
+    "by_operation": [
+      0,
+      0,
+      0
+    ],
+    "max_bf16": 0.0
+  },
+  "field": {
+    "name": "argxtr512t50dx8",
+    "fp32": 0,
+    "max_source": 0.0,
+    "bf16": 0,
+    "by_operation": [
+      0,
+      0,
+      0
+    ],
+    "max_bf16": 0.0
+  },
+  "early": {
+    "name": "early15drec1t60ex4",
+    "fp32": 0,
+    "max_source": 0.0,
+    "bf16": 0,
+    "by_operation": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_bf16": 0.0
+  },
+  "fenceh": {
+    "name": "fence17hab200x4",
+    "fp32": 0,
+    "max_source": 0.0,
+    "bf16": 0,
+    "by_operation": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_bf16": 0.0
+  },
+  "fence": {
+    "name": "fence17wab200x4",
+    "fp32": 0,
+    "max_source": 0.0,
+    "bf16": 0,
+    "by_operation": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_bf16": 0.0
+  },
+  "inv": {
+    "name": "joininverseallx6",
+    "fp32": 0,
+    "max_source": 0.0,
+    "bf16": 0,
+    "by_operation": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_bf16": 0.0
+  }
+}

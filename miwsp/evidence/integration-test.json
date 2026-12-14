@@ -1,0 +1,27 @@
+{
+  "purpose": "temporary integration check",
+  "ingredients": [
+    "stage-timing",
+    "stage-varied",
+    "stage-adapt",
+    "stage-field"
+  ],
+  "variants": {
+    "shuffled": "5ef0638809b655b52035ddf994729a5451ecf460ab976140878e628cb9e4fbeb",
+    "mi": "414b658a4dc98f732f243f660365979363a6ea309d339762cf06791b1ae04db7"
+  },
+  "base": "94a8345686d623b0db5b1524d30a6a62dbbc3027e79ff539a3e397176d2df1f5",
+  "verified": 311,
+  "changed": 36843,
+  "package": {
+    "name": "deliver.zip",
+    "bytes": 280856,
+    "sha256": "6462da032065cddd817faa6b631b79af275bdbe87edf87a571413486c670c4b2",
+    "entries": 14
+  },
+  "extracted": {
+    "rebuild": 311,
+    "verify": 311,
+    "verified_files": 9
+  }
+}

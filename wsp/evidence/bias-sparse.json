@@ -1,0 +1,266 @@
+{
+  "after_256": {
+    "positive": 384,
+    "negative": 192,
+    "base": {
+      "true_calls": 377,
+      "false_calls": 20,
+      "prior_exact_openings_retained": 271
+    },
+    "edit": {
+      "true_calls": 377,
+      "false_calls": 20,
+      "prior_exact_openings_retained": 271
+    },
+    "baseline_auc": 0.9820759892463684,
+    "edited_auc": 0.9823540449142456,
+    "threshold": 0.0,
+    "matched": {
+      "true_calls": 377,
+      "false_calls": 20,
+      "prior_exact_openings_retained": 271
+    }
+  },
+  "after_64": {
+    "positive": 384,
+    "negative": 192,
+    "base": {
+      "true_calls": 377,
+      "false_calls": 20,
+      "prior_exact_openings_retained": 271
+    },
+    "edit": {
+      "true_calls": 377,
+      "false_calls": 20,
+      "prior_exact_openings_retained": 271
+    },
+    "baseline_auc": 0.9820759892463684,
+    "edited_auc": 0.9820963740348816,
+    "threshold": 0.0,
+    "matched": {
+      "true_calls": 377,
+      "false_calls": 20,
+      "prior_exact_openings_retained": 271
+    }
+  },
+  "after_full": {
+    "positive": 384,
+    "negative": 192,
+    "base": {
+      "true_calls": 377,
+      "false_calls": 20,
+      "prior_exact_openings_retained": 271
+    },
+    "edit": {
+      "true_calls": 377,
+      "false_calls": 20,
+      "prior_exact_openings_retained": 271
+    },
+    "baseline_auc": 0.9820759892463684,
+    "edited_auc": 0.9820624589920044,
+    "threshold": 0.0,
+    "matched": {
+      "true_calls": 377,
+      "false_calls": 20,
+      "prior_exact_openings_retained": 271
+    }
+  },
+  "conservative": {
+    "positive": 384,
+    "negative": 192,
+    "base": {
+      "true_calls": 377,
+      "false_calls": 20,
+      "prior_exact_openings_retained": 271
+    },
+    "edit": {
+      "true_calls": 376,
+      "false_calls": 16,
+      "prior_exact_openings_retained": 271
+    },
+    "baseline_auc": 0.9820759892463684,
+    "edited_auc": 0.9844157099723816,
+    "threshold": 2.6875,
+    "matched": {
+      "true_calls": 373,
+      "false_calls": 16,
+      "prior_exact_openings_retained": 268
+    }
+  },
+  "reverse": {
+    "positive": 384,
+    "negative": 192,
+    "base": {
+      "true_calls": 377,
+      "false_calls": 20,
+      "prior_exact_openings_retained": 271
+    },
+    "edit": {
+      "true_calls": 381,
+      "false_calls": 41,
+      "prior_exact_openings_retained": 271
+    },
+    "baseline_auc": 0.9820759892463684,
+    "edited_auc": 0.9664170742034912,
+    "threshold": -14.90625,
+    "matched": {
+      "true_calls": 382,
+      "false_calls": 41,
+      "prior_exact_openings_retained": 271
+    }
+  },
+  "shuffled": {
+    "positive": 384,
+    "negative": 192,
+    "base": {
+      "true_calls": 377,
+      "false_calls": 20,
+      "prior_exact_openings_retained": 271
+    },
+    "edit": {
+      "true_calls": 377,
+      "false_calls": 21,
+      "prior_exact_openings_retained": 271
+    },
+    "baseline_auc": 0.9820759892463684,
+    "edited_auc": 0.9805704951286316,
+    "threshold": -0.9375,
+    "matched": {
+      "true_calls": 377,
+      "false_calls": 21,
+      "prior_exact_openings_retained": 271
+    }
+  },
+  "strong": {
+    "positive": 384,
+    "negative": 192,
+    "base": {
+      "true_calls": 377,
+      "false_calls": 20,
+      "prior_exact_openings_retained": 271
+    },
+    "edit": {
+      "true_calls": 370,
+      "false_calls": 10,
+      "prior_exact_openings_retained": 268
+    },
+    "baseline_auc": 0.9820759892463684,
+    "edited_auc": 0.9845241904258728,
+    "threshold": 5.375,
+    "matched": {
+      "true_calls": 359,
+      "false_calls": 10,
+      "prior_exact_openings_retained": 258
+    }
+  },
+  "swap_128": {
+    "positive": 384,
+    "negative": 192,
+    "base": {
+      "true_calls": 377,
+      "false_calls": 20,
+      "prior_exact_openings_retained": 271
+    },
+    "edit": {
+      "true_calls": 376,
+      "false_calls": 13,
+      "prior_exact_openings_retained": 271
+    },
+    "baseline_auc": 0.9820759892463684,
+    "edited_auc": 0.9848768711090088,
+    "threshold": 4.25,
+    "matched": {
+      "true_calls": 366,
+      "false_calls": 13,
+      "prior_exact_openings_retained": 263
+    }
+  },
+  "swap_256": {
+    "positive": 384,
+    "negative": 192,
+    "base": {
+      "true_calls": 377,
+      "false_calls": 20,
+      "prior_exact_openings_retained": 271
+    },
+    "edit": {
+      "true_calls": 376,
+      "false_calls": 13,
+      "prior_exact_openings_retained": 271
+    },
+    "baseline_auc": 0.9820759892463684,
+    "edited_auc": 0.9847276210784912,
+    "threshold": 4.25,
+    "matched": {
+      "true_calls": 366,
+      "false_calls": 13,
+      "prior_exact_openings_retained": 263
+    }
+  },
+  "swap_32": {
+    "positive": 384,
+    "negative": 192,
+    "base": {
+      "true_calls": 377,
+      "false_calls": 20,
+      "prior_exact_openings_retained": 271
+    },
+    "edit": {
+      "true_calls": 377,
+      "false_calls": 14,
+      "prior_exact_openings_retained": 271
+    },
+    "baseline_auc": 0.9820759892463684,
+    "edited_auc": 0.9838731288909912,
+    "threshold": 3.75,
+    "matched": {
+      "true_calls": 368,
+      "false_calls": 14,
+      "prior_exact_openings_retained": 265
+    }
+  },
+  "swap_64": {
+    "positive": 384,
+    "negative": 192,
+    "base": {
+      "true_calls": 377,
+      "false_calls": 20,
+      "prior_exact_openings_retained": 271
+    },
+    "edit": {
+      "true_calls": 376,
+      "false_calls": 13,
+      "prior_exact_openings_retained": 271
+    },
+    "baseline_auc": 0.9820759892463684,
+    "edited_auc": 0.9839680790901184,
+    "threshold": 4.25,
+    "matched": {
+      "true_calls": 366,
+      "false_calls": 13,
+      "prior_exact_openings_retained": 263
+    }
+  },
+  "swap_full": {
+    "positive": 384,
+    "negative": 192,
+    "base": {
+      "true_calls": 377,
+      "false_calls": 20,
+      "prior_exact_openings_retained": 271
+    },
+    "edit": {
+      "true_calls": 376,
+      "false_calls": 13,
+      "prior_exact_openings_retained": 271
+    },
+    "baseline_auc": 0.9820759892463684,
+    "edited_auc": 0.9847208857536316,
+    "threshold": 4.25,
+    "matched": {
+      "true_calls": 366,
+      "false_calls": 13,
+      "prior_exact_openings_retained": 263
+    }
+  }
+}

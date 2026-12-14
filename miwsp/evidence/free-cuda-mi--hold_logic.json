@@ -1,0 +1,109 @@
+{
+  "info": {
+    "weights": "673484c43cac0d41ee30919a9d1e906637150524bdf5c8bbae187e2276077b6b",
+    "cases": "95388be8ab019c574adb32a809cae0b144baae056565937c178de4ef07c07de5",
+    "source": "Qwen3-1.7B",
+    "dtype": "torch.bfloat16",
+    "device": "cuda",
+    "batch": 4
+  },
+  "output_sha256": "ccecfb4beb25ccfae43fcfdfc93746ce52476acb8ea78b78a7f58780c6ba35ca",
+  "counts": {
+    "all": {
+      "n": 480,
+      "no_call": 123,
+      "tokens": 15408,
+      "ok": 324,
+      "spurious": 28,
+      "name": 5
+    },
+    "call": {
+      "n": 240,
+      "no_call": 123,
+      "tokens": 7483,
+      "ok": 112,
+      "name": 5
+    },
+    "rule_equal_yes": {
+      "n": 40,
+      "no_call": 35,
+      "tokens": 1354,
+      "ok": 5
+    },
+    "no_call": {
+      "n": 240,
+      "ok": 212,
+      "tokens": 7925,
+      "spurious": 28
+    },
+    "rule_equal_no": {
+      "n": 40,
+      "ok": 35,
+      "tokens": 1395,
+      "spurious": 5
+    },
+    "rule_unequal_no": {
+      "n": 40,
+      "ok": 38,
+      "tokens": 1124,
+      "spurious": 2
+    },
+    "rule_unequal_yes": {
+      "n": 40,
+      "no_call": 30,
+      "tokens": 1154,
+      "ok": 10
+    },
+    "rule_first_yes": {
+      "n": 40,
+      "ok": 39,
+      "tokens": 1050,
+      "no_call": 1
+    },
+    "rule_first_no": {
+      "n": 40,
+      "ok": 39,
+      "tokens": 1797,
+      "spurious": 1
+    },
+    "rule_veto_no": {
+      "n": 40,
+      "ok": 25,
+      "tokens": 1495,
+      "spurious": 15
+    },
+    "rule_veto_yes": {
+      "n": 40,
+      "ok": 17,
+      "tokens": 1529,
+      "no_call": 20,
+      "name": 3
+    },
+    "rule_yes_branch_yes": {
+      "n": 40,
+      "ok": 32,
+      "tokens": 1077,
+      "no_call": 8
+    },
+    "rule_yes_branch_no": {
+      "n": 40,
+      "ok": 38,
+      "tokens": 1118,
+      "spurious": 2
+    },
+    "rule_no_branch_no": {
+      "n": 40,
+      "ok": 37,
+      "tokens": 996,
+      "spurious": 3
+    },
+    "rule_no_branch_yes": {
+      "n": 40,
+      "no_call": 29,
+      "tokens": 1319,
+      "ok": 9,
+      "name": 2
+    }
+  },
+  "tokens_sha256": "3db4f485e36ae02a604c8f13637f248d29eab11dc71cb0ae2424c3517c1de17b"
+}

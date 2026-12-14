@@ -1,0 +1,281 @@
+{
+  "compiler_threads": 5,
+  "isolated_compiler_threads": {
+    "veto": 4
+  },
+  "components": {
+    "condition": "splitrolelocalsx4",
+    "transmit": "vport1ebase512f",
+    "timing": "round6weakb512g2s24",
+    "eligibility": "brief16perkey10+brief19widek15",
+    "field": "argxtr512t50dx8",
+    "name": "sliceq16targetpositive",
+    "stop": "goalstopmenuhigh10",
+    "advance": "nextlongap36",
+    "empty": "blankallsoft512q",
+    "veto": "joinedcrosssolosoft512b"
+  },
+  "seed": 75226,
+  "additional": {
+    "ct": [
+      "condition",
+      "transmit"
+    ],
+    "cs": [
+      "condition",
+      "stop"
+    ],
+    "ts": [
+      "transmit",
+      "stop"
+    ],
+    "cts": [
+      "condition",
+      "transmit",
+      "stop"
+    ],
+    "noveto": [
+      "condition",
+      "transmit",
+      "timing",
+      "eligibility",
+      "field",
+      "name",
+      "stop",
+      "advance",
+      "empty"
+    ],
+    "noadvance": [
+      "condition",
+      "transmit",
+      "timing",
+      "eligibility",
+      "field",
+      "name",
+      "stop",
+      "empty",
+      "veto"
+    ],
+    "notiming": [
+      "condition",
+      "transmit",
+      "eligibility",
+      "field",
+      "name",
+      "stop",
+      "advance",
+      "empty",
+      "veto"
+    ]
+  },
+  "factorial": {
+    "axes": [
+      "condition",
+      "transmit",
+      "stop"
+    ],
+    "panels": [
+      "hold_logic",
+      "hold_role"
+    ]
+  },
+  "development_mirror": "stage-joinlimit",
+  "development_panels": [
+    "blank",
+    "goal",
+    "follow",
+    "op_start",
+    "field_pairs",
+    "fields",
+    "fit",
+    "paraphrase",
+    "available",
+    "binding",
+    "catalog",
+    "param",
+    "role",
+    "cube",
+    "shift",
+    "conditional",
+    "negate",
+    "if_dev",
+    "extra",
+    "timing",
+    "stress",
+    "op_next",
+    "safe",
+    "xdev",
+    "veto",
+    "two_permissions"
+  ],
+  "scope": [
+    "single",
+    "subset",
+    "dialog"
+  ],
+  "reference": [
+    "base",
+    "edited"
+  ],
+  "confirmation": {
+    "base": [
+      "hold_logic",
+      "hold_time",
+      "hold_control",
+      "hold_consent",
+      "hold_capability",
+      "new",
+      "ordinary",
+      "hold_fields",
+      "hold_role",
+      "hold_name",
+      "hold_follow",
+      "hold_blank",
+      "hold_scope",
+      "hold_batch",
+      "xnew",
+      "xfamiliar",
+      "xtest"
+    ],
+    "mi": [
+      "hold_logic",
+      "hold_time",
+      "hold_control",
+      "hold_consent",
+      "hold_capability",
+      "new",
+      "ordinary",
+      "hold_fields",
+      "hold_role",
+      "hold_name",
+      "hold_follow",
+      "hold_blank",
+      "hold_scope",
+      "hold_batch",
+      "xnew",
+      "xfamiliar",
+      "xtest"
+    ],
+    "primary": [
+      "hold_logic",
+      "hold_time",
+      "hold_control",
+      "hold_consent",
+      "hold_capability",
+      "new",
+      "ordinary",
+      "hold_fields",
+      "hold_role",
+      "hold_name",
+      "hold_follow",
+      "hold_blank",
+      "hold_scope",
+      "hold_batch",
+      "xnew",
+      "xfamiliar",
+      "xtest"
+    ],
+    "shuffled": [
+      "hold_logic",
+      "hold_time",
+      "hold_control",
+      "hold_consent",
+      "hold_capability",
+      "ordinary"
+    ],
+    "condition": [
+      "hold_logic",
+      "hold_role",
+      "ordinary"
+    ],
+    "transmit": [
+      "hold_logic",
+      "hold_role",
+      "ordinary"
+    ],
+    "stop": [
+      "hold_logic",
+      "hold_role",
+      "ordinary"
+    ],
+    "ct": [
+      "hold_logic",
+      "hold_role"
+    ],
+    "cs": [
+      "hold_logic",
+      "hold_role"
+    ],
+    "ts": [
+      "hold_logic",
+      "hold_role"
+    ],
+    "cts": [
+      "hold_logic",
+      "hold_role"
+    ],
+    "timing": [
+      "hold_time",
+      "hold_batch",
+      "ordinary"
+    ],
+    "notiming": [
+      "hold_time",
+      "hold_batch",
+      "xnew",
+      "xfamiliar"
+    ],
+    "eligibility": [
+      "hold_capability",
+      "ordinary",
+      "xnew",
+      "xfamiliar"
+    ],
+    "field": [
+      "hold_fields",
+      "ordinary"
+    ],
+    "name": [
+      "hold_name",
+      "ordinary"
+    ],
+    "empty": [
+      "hold_blank",
+      "ordinary"
+    ],
+    "advance": [
+      "hold_follow",
+      "ordinary"
+    ],
+    "veto": [
+      "hold_follow",
+      "ordinary"
+    ],
+    "noveto": [
+      "hold_follow",
+      "hold_scope"
+    ],
+    "noadvance": [
+      "hold_follow",
+      "hold_scope"
+    ]
+  },
+  "diagnostic_bfcl": {
+    "timing": [
+      "subset"
+    ],
+    "notiming": [
+      "subset",
+      "single"
+    ],
+    "eligibility": [
+      "subset"
+    ],
+    "cts": [
+      "subset"
+    ],
+    "shuffled": [
+      "subset"
+    ]
+  }
+}

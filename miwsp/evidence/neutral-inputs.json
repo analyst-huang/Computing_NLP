@@ -1,0 +1,32 @@
+{
+  "literal": {
+    "n": 384,
+    "changed_token_checks": {
+      "cue": 384,
+      "tested": 384,
+      "observed": 384,
+      "proposed": 384
+    },
+    "sha256": "2fee6d7e70c6760ccd9aa25cfa6994a255b0fd5c2dc1c55d02e471cf45d6f3b4"
+  },
+  "symbol": {
+    "n": 384,
+    "changed_token_checks": {
+      "cue": 384,
+      "tested": 384,
+      "observed": 384,
+      "proposed": 384
+    },
+    "sha256": "1f2cf74af5ac33e61228a0c89bee3a68ee23296f5641f40731c05893c2fba1f8"
+  },
+  "wrapper": {
+    "n": 384,
+    "changed_token_checks": {
+      "cue": 384,
+      "tested": 384,
+      "observed": 384,
+      "proposed": 384
+    },
+    "sha256": "0706e6df8e688cd0bf8ce1de68b5fe36b8c8106889d866c34e13f676e49f9bde"
+  }
+}

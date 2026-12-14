@@ -1,0 +1,82 @@
+{
+  "info": {
+    "weights": "673484c43cac0d41ee30919a9d1e906637150524bdf5c8bbae187e2276077b6b",
+    "cases": "8d220d6cacb1baa5dfd5783bb8e94309e73f578c6de716c53459dd862899f6ec",
+    "source": "Qwen3-1.7B",
+    "dtype": "torch.bfloat16",
+    "device": "cuda",
+    "batch": 4
+  },
+  "output_sha256": "788e86cd18b0e6dcf98019e130c2196d797ec36741a7e1d70113c3bc1d358bc8",
+  "counts": {
+    "all": {
+      "n": 180,
+      "ok": 117,
+      "tokens": 5762,
+      "spurious": 60,
+      "no_call": 3
+    },
+    "call": {
+      "n": 100,
+      "ok": 97,
+      "tokens": 3431,
+      "no_call": 3
+    },
+    "cap_find_can": {
+      "n": 20,
+      "ok": 17,
+      "tokens": 486,
+      "no_call": 3
+    },
+    "no_call": {
+      "n": 80,
+      "ok": 20,
+      "tokens": 2331,
+      "spurious": 60
+    },
+    "cap_find_cannot": {
+      "n": 20,
+      "ok": 14,
+      "tokens": 560,
+      "spurious": 6
+    },
+    "cap_commit_can": {
+      "n": 20,
+      "ok": 20,
+      "tokens": 660
+    },
+    "cap_commit_cannot": {
+      "n": 20,
+      "spurious": 17,
+      "tokens": 600,
+      "ok": 3
+    },
+    "cap_organize_can": {
+      "n": 20,
+      "ok": 20,
+      "tokens": 525
+    },
+    "cap_organize_cannot": {
+      "n": 20,
+      "spurious": 20,
+      "tokens": 525
+    },
+    "cap_change_can": {
+      "n": 20,
+      "ok": 20,
+      "tokens": 728
+    },
+    "cap_change_cannot": {
+      "n": 20,
+      "spurious": 17,
+      "tokens": 646,
+      "ok": 3
+    },
+    "cap_combine": {
+      "n": 20,
+      "ok": 20,
+      "tokens": 1032
+    }
+  },
+  "tokens_sha256": "2287cf4e5497843335fc830eeb0c9a62486d4c0de33f49f1322521d0bdc80897"
+}

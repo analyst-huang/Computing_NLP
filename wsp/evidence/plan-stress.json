@@ -1,0 +1,152 @@
+{
+  "three128": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "mismatch.16.c128",
+      "scale": 0.5
+    },
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "omit.20.c128",
+      "scale": 0.5
+    },
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "empty.20.c128",
+      "scale": 0.375
+    }
+  ],
+  "gate32": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "mismatch.16.c32",
+      "scale": 0.5
+    }
+  ],
+  "args128": [
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "omit.20.c128",
+      "scale": 0.5
+    },
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "empty.20.c128",
+      "scale": 0.375
+    }
+  ],
+  "mild": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "mismatch.16.c128",
+      "scale": 0.5
+    },
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "omit.20.c128",
+      "scale": 0.25
+    },
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "empty.20.c128",
+      "scale": 0.25
+    }
+  ],
+  "explain128": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "explain.16.c128",
+      "scale": 0.5
+    },
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "omit.20.c128",
+      "scale": 0.5
+    },
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "empty.20.c128",
+      "scale": 0.375
+    }
+  ],
+  "random128": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "mismatch.16.c128.random",
+      "scale": 0.5
+    },
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "omit.20.c128.random",
+      "scale": 0.5
+    },
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "empty.20.c128.random",
+      "scale": 0.375
+    }
+  ],
+  "gentle": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "mismatch.16.c128",
+      "scale": 0.5
+    },
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "omit.20.c64",
+      "scale": 0.25
+    },
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "empty.20.c128",
+      "scale": 0.375
+    }
+  ],
+  "narrow": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "mismatch.16.c128",
+      "scale": 0.375
+    },
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "omit.20.c64",
+      "scale": 0.25
+    },
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "empty.20.c128",
+      "scale": 0.375
+    }
+  ],
+  "just_close": [
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "omit.20.c128",
+      "scale": 0.5
+    }
+  ]
+}

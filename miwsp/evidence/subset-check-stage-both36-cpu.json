@@ -1,0 +1,26 @@
+{
+  "stage": "stage-both36",
+  "components": [
+    "splitrolelocalsx4",
+    "vport1ebase512f",
+    "round6weakb512g2s24",
+    "brief16perkey10+brief19widek15",
+    "argxtr512t50dx8",
+    "sliceq16targetpositive",
+    "goalstopmenuhigh10",
+    "nextlongap36",
+    "blankallsoft512q"
+  ],
+  "tail": 468,
+  "n": 515,
+  "seconds": {
+    "slow": 1147.8110494201537,
+    "fast": 1047.9978232651483
+  },
+  "all_logits_identical": true,
+  "prompts": [
+    "Please locate the order with number 74 and fetch tracking.",
+    "The order has arrived. Never send another reminder."
+  ],
+  "device": "cpu"
+}

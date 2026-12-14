@@ -1,0 +1,83 @@
+{
+  "stage-goaljointhigh5": {
+    "n": 598,
+    "mean_kl": 0.00171176390722394,
+    "max_kl": 0.18121449649333954,
+    "changed": 7,
+    "mean_delta_nll": -0.00011917679512407631,
+    "mean_abs_delta_nll": 0.06141228228807449,
+    "mean_nll": 5.264859199523926
+  },
+  "stage-goaljointhigh10": {
+    "n": 598,
+    "mean_kl": 0.0014739279868081212,
+    "max_kl": 0.18121449649333954,
+    "changed": 7,
+    "mean_delta_nll": 0.0008101784042082727,
+    "mean_abs_delta_nll": 0.06088973209261894,
+    "mean_nll": 5.2657880783081055
+  },
+  "stage-goalmenuhigh10": {
+    "n": 598,
+    "mean_kl": 0.001473499578423798,
+    "max_kl": 0.18121449649333954,
+    "changed": 7,
+    "mean_delta_nll": 0.0006038163555786014,
+    "mean_abs_delta_nll": 0.0606892891228199,
+    "mean_nll": 5.2655816078186035
+  },
+  "stage-goalmenuhigh20": {
+    "n": 598,
+    "mean_kl": 0.0014734889846295118,
+    "max_kl": 0.18121449649333954,
+    "changed": 7,
+    "mean_delta_nll": 0.0006039869622327387,
+    "mean_abs_delta_nll": 0.06068911775946617,
+    "mean_nll": 5.26558256149292
+  },
+  "stage-goalmenusharp10": {
+    "n": 598,
+    "mean_kl": 0.0021811581682413816,
+    "max_kl": 0.42332667112350464,
+    "changed": 7,
+    "mean_delta_nll": -0.0005194568657316267,
+    "mean_abs_delta_nll": 0.061812564730644226,
+    "mean_nll": 5.264459133148193
+  },
+  "stage-goaltaskshigh10": {
+    "n": 598,
+    "mean_kl": 0.0018722638487815857,
+    "max_kl": 0.23860788345336914,
+    "changed": 7,
+    "mean_delta_nll": -0.0003051257517654449,
+    "mean_abs_delta_nll": 0.06159823387861252,
+    "mean_nll": 5.264672756195068
+  },
+  "stage-goalextrahigh10": {
+    "n": 598,
+    "mean_kl": 0.001473489566706121,
+    "max_kl": 0.18121449649333954,
+    "changed": 7,
+    "mean_delta_nll": 0.000603990163654089,
+    "mean_abs_delta_nll": 0.06068911775946617,
+    "mean_nll": 5.26558256149292
+  },
+  "stage-goaltighthigh10": {
+    "n": 598,
+    "mean_kl": 0.0014734889846295118,
+    "max_kl": 0.18121449649333954,
+    "changed": 7,
+    "mean_delta_nll": 0.0006039869622327387,
+    "mean_abs_delta_nll": 0.06068911775946617,
+    "mean_nll": 5.26558256149292
+  },
+  "stage-goalallhigh10": {
+    "n": 598,
+    "mean_kl": 0.001473489566706121,
+    "max_kl": 0.18121449649333954,
+    "changed": 7,
+    "mean_delta_nll": 0.000603990163654089,
+    "mean_abs_delta_nll": 0.06068911775946617,
+    "mean_nll": 5.26558256149292
+  }
+}

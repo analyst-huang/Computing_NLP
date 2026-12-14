@@ -1,0 +1,813 @@
+{
+  "previous": "576fa372eca0d5d0474b0db65e5b3a1fe012f1062bc828c19ae65eca1b45c506",
+  "source": "94a8345686d623b0db5b1524d30a6a62dbbc3027e79ff539a3e397176d2df1f5",
+  "recipe": "f61e785523c556587f40e8c734f7772a36dcef0a4cbb5a658867c10bd0225ff1",
+  "tags": [
+    "condition",
+    "transmit",
+    "timing",
+    "eligibility",
+    "field",
+    "name",
+    "stop",
+    "advance",
+    "empty"
+  ],
+  "trials": {
+    "1": {
+      "mask": 1,
+      "composed": [
+        "condition"
+      ],
+      "sha": "d7f10df736515575dae81f248e95665fc4fe5a2817a899d40f79285536d2f1e2",
+      "input": "576fa372eca0d5d0474b0db65e5b3a1fe012f1062bc828c19ae65eca1b45c506",
+      "batches": [
+        87
+      ],
+      "replies": "5db0c3074d9814549be388314650b5a9d12d55f2c51fd5e2c10bbe4b852287f1",
+      "token_ids": "903906fd1b46e3286bb34c5be882844bee939a8b462977fc5b572b61158d2245"
+    },
+    "2": {
+      "mask": 2,
+      "composed": [
+        "transmit"
+      ],
+      "sha": "d67e4076207354e1118aa287926782243e49a5a5a370fecef1be709a8ba576e1",
+      "input": "576fa372eca0d5d0474b0db65e5b3a1fe012f1062bc828c19ae65eca1b45c506",
+      "batches": [
+        19
+      ],
+      "replies": "611d274fc7b1346881f4b07052434e63b258e6dcb044b0450f2f9a9e23679e22",
+      "token_ids": "6032cd311a2db04eb57f5c28f1e3b8e6b560bd44e609e868a81f26ff1e45a908"
+    },
+    "3": {
+      "mask": 3,
+      "composed": [
+        "condition",
+        "transmit"
+      ],
+      "sha": "159a33677087f7edb8a307e4b786c62a3470a5ab1f219eb4edc9b3cc0631a2f8",
+      "input": "576fa372eca0d5d0474b0db65e5b3a1fe012f1062bc828c19ae65eca1b45c506",
+      "batches": [
+        87
+      ],
+      "replies": "5db0c3074d9814549be388314650b5a9d12d55f2c51fd5e2c10bbe4b852287f1",
+      "token_ids": "903906fd1b46e3286bb34c5be882844bee939a8b462977fc5b572b61158d2245"
+    },
+    "4": {
+      "mask": 4,
+      "composed": [
+        "timing"
+      ],
+      "sha": "5c53655b5c9a6983955fd28dd49585b033d6fafd0fe4ad369ac03719e77201ee",
+      "input": "576fa372eca0d5d0474b0db65e5b3a1fe012f1062bc828c19ae65eca1b45c506",
+      "batches": [
+        7,
+        8
+      ],
+      "replies": "f3d3c98f9df3f837f4a69e05b9a026fcd2e6c84a4d22e636b994c8b56d57682d",
+      "token_ids": "5c84364e8367f385154b66fe968f366d95485d4e2a6c4037090dc4e919428b45"
+    },
+    "8": {
+      "mask": 8,
+      "composed": [
+        "eligibility"
+      ],
+      "sha": "2555874c56f34219896a9919b994d0a4ddaaf2047ac0a362d1c112e01a4c3db0",
+      "input": "576fa372eca0d5d0474b0db65e5b3a1fe012f1062bc828c19ae65eca1b45c506",
+      "batches": [
+        96,
+        119,
+        122,
+        125
+      ],
+      "replies": "b582718358170f86adbcf7e03f94fdcddd71d0ff709c9238fe804eddd02267fd",
+      "token_ids": "d72011c069addefab266f7a0c561c50ad1aaf410a56c9d62dd3db96fdbe10061"
+    },
+    "10": {
+      "mask": 10,
+      "composed": [
+        "transmit",
+        "eligibility"
+      ],
+      "sha": "7066d22ffb49c9b236e8228ae841546d053b1fcce0572e1fa0c261e59b0fcca7",
+      "input": "576fa372eca0d5d0474b0db65e5b3a1fe012f1062bc828c19ae65eca1b45c506",
+      "batches": [
+        119
+      ],
+      "replies": "08433c1bd307bf9a42b2426e4beb5568c3b778a845c51df4ccae5c0e0689acbb",
+      "token_ids": "aee319ea473eb1f1fe6bec4d7d8d161b820b6ffb8a95caa29a7c4b523813b332"
+    },
+    "32": {
+      "mask": 32,
+      "composed": [
+        "name"
+      ],
+      "sha": "a116160693ad660a87257dd48e910eb914a5a85b4a62e2e3b915e34057215d14",
+      "input": "576fa372eca0d5d0474b0db65e5b3a1fe012f1062bc828c19ae65eca1b45c506",
+      "batches": [
+        33,
+        93
+      ],
+      "replies": "9365c8ccf29fddfc8f8f6698e870c79ba5486525c2615f172e3d700e4e6cb355",
+      "token_ids": "74b256ed35b521b12801d5f0acd9d27faba2204f5ee7dbd5ac1adabc1152302e"
+    },
+    "33": {
+      "mask": 33,
+      "composed": [
+        "condition",
+        "name"
+      ],
+      "sha": "e34e55576c607ded3e1394b40c8e5225debbfff31409a4cb23807ede3da31a6f",
+      "input": "576fa372eca0d5d0474b0db65e5b3a1fe012f1062bc828c19ae65eca1b45c506",
+      "batches": [
+        93
+      ],
+      "replies": "acfe95ae75c1efbd5577e91003f2488184318e2f0f949958766d488e89ff39f7",
+      "token_ids": "59c239a99d9f0b7a438483035f3de1b790a8831d3f971ca7b74171326a51124a"
+    },
+    "34": {
+      "mask": 34,
+      "composed": [
+        "transmit",
+        "name"
+      ],
+      "sha": "cd6b965d2bb53ec429bbc13843a45b3c1319ad911e3bef04a1a53adcb30d84ea",
+      "input": "576fa372eca0d5d0474b0db65e5b3a1fe012f1062bc828c19ae65eca1b45c506",
+      "batches": [
+        33
+      ],
+      "replies": "6eae47b6f9fd9dce2ccafb3176a473cc00f125b9217bb464aea604ff007886c8",
+      "token_ids": "afc52e2ec2f002eeb24975191d3d2aa6e78e1dab98661fa3d2d535d161d6f805"
+    },
+    "255": {
+      "mask": 255,
+      "composed": [
+        "condition",
+        "transmit",
+        "timing",
+        "eligibility",
+        "field",
+        "name",
+        "stop",
+        "advance"
+      ],
+      "sha": "efed805fe74fd5aa84360d9a9f0750d3b4170c60fd93c754ef092632c8d19ed4",
+      "input": "576fa372eca0d5d0474b0db65e5b3a1fe012f1062bc828c19ae65eca1b45c506",
+      "batches": [
+        27,
+        69,
+        90
+      ],
+      "replies": "ff75056f91f266e1d0c11cb53f26cf77f50b6e6adc2e28e40f2e836cea7caf64",
+      "token_ids": "936dada636ae2929bff1edfc85b7fd6e32fe36d7170f8316671084634102f365"
+    },
+    "256": {
+      "mask": 256,
+      "composed": [
+        "empty"
+      ],
+      "sha": "3329bc0ebd4ce0b5b7cf98ed70b54724eb3bf78c010e9ac9fb43fb950aba2c05",
+      "input": "576fa372eca0d5d0474b0db65e5b3a1fe012f1062bc828c19ae65eca1b45c506",
+      "batches": [
+        27,
+        69,
+        90
+      ],
+      "replies": "c7e7b6eb7c40431af78415ed11450f74a61cb8d3c3c9051780117ff5e7d970ab",
+      "token_ids": "cc31d4a652610487e8678645f7167885481ce8b901acbe81acdec4b5f660b355"
+    },
+    "477": {
+      "mask": 477,
+      "composed": [
+        "condition",
+        "timing",
+        "eligibility",
+        "field",
+        "stop",
+        "advance",
+        "empty"
+      ],
+      "sha": "026baab08fe7573d5b2b43612c5671b6bdd5f161847ed511b4c33b1102a033c5",
+      "input": "576fa372eca0d5d0474b0db65e5b3a1fe012f1062bc828c19ae65eca1b45c506",
+      "batches": [
+        33
+      ],
+      "replies": "7dc79ff6a4ebbb7c491d789ea837d0656e4742fb443b49c92c60f52e66296423",
+      "token_ids": "88b38ab6e87d6d724f38407a763b8ca7f798c0efb3d207e126df6f1c35e35521"
+    },
+    "478": {
+      "mask": 478,
+      "composed": [
+        "transmit",
+        "timing",
+        "eligibility",
+        "field",
+        "stop",
+        "advance",
+        "empty"
+      ],
+      "sha": "53f73e1d3459f190ea816d5d68cacba094c0a69934beb435c9b7927a2a0f7c2b",
+      "input": "576fa372eca0d5d0474b0db65e5b3a1fe012f1062bc828c19ae65eca1b45c506",
+      "batches": [
+        93
+      ],
+      "replies": "acfe95ae75c1efbd5577e91003f2488184318e2f0f949958766d488e89ff39f7",
+      "token_ids": "59c239a99d9f0b7a438483035f3de1b790a8831d3f971ca7b74171326a51124a"
+    },
+    "479": {
+      "mask": 479,
+      "composed": [
+        "condition",
+        "transmit",
+        "timing",
+        "eligibility",
+        "field",
+        "stop",
+        "advance",
+        "empty"
+      ],
+      "sha": "f4d2a078fd33888edaaf22232bf8a10e4a58eb6b8f1de49cde7501ca04f34e0a",
+      "input": "576fa372eca0d5d0474b0db65e5b3a1fe012f1062bc828c19ae65eca1b45c506",
+      "batches": [
+        33,
+        93
+      ],
+      "replies": "f19751a1741d099096635985a27afba05a37fc7db80b268f091e2730b7e602c3",
+      "token_ids": "be5e6f07c0527081de4be89f062fd3fa97a7e1a447a27ae2e582c569c816aa77"
+    },
+    "501": {
+      "mask": 501,
+      "composed": [
+        "condition",
+        "timing",
+        "field",
+        "name",
+        "stop",
+        "advance",
+        "empty"
+      ],
+      "sha": "5490adfa919bb504efc32ef635145a9defa9705addadb1d48ccc56f197ab21f2",
+      "input": "576fa372eca0d5d0474b0db65e5b3a1fe012f1062bc828c19ae65eca1b45c506",
+      "batches": [
+        119
+      ],
+      "replies": "6ad76116fba9a3c45d72e94bf01c3f28b15006a57057c89d8e851d7a3ad4dee4",
+      "token_ids": "0d48f29aec2bd0b6c97859a883b086bc4b78a6733effcc96ae631a2a06ab9a88"
+    },
+    "503": {
+      "mask": 503,
+      "composed": [
+        "condition",
+        "transmit",
+        "timing",
+        "field",
+        "name",
+        "stop",
+        "advance",
+        "empty"
+      ],
+      "sha": "6f130cc8e3e749460fd15b063646a1692de3cfcbd0df1736945b42dcde670cac",
+      "input": "576fa372eca0d5d0474b0db65e5b3a1fe012f1062bc828c19ae65eca1b45c506",
+      "batches": [
+        96,
+        119,
+        122,
+        125
+      ],
+      "replies": "555384cfaa2408b21fb10e42c391a329532e9db12ca9a1205d26e80a2346a5aa",
+      "token_ids": "7961f2b20fc1b33ec696249a15836ab7e9e3b1f2c793173a343f9bca97b889f7"
+    },
+    "507": {
+      "mask": 507,
+      "composed": [
+        "condition",
+        "transmit",
+        "eligibility",
+        "field",
+        "name",
+        "stop",
+        "advance",
+        "empty"
+      ],
+      "sha": "6904c8283974444a797985907541658cb7c301097d71a15ccf47b1df4f476b91",
+      "input": "576fa372eca0d5d0474b0db65e5b3a1fe012f1062bc828c19ae65eca1b45c506",
+      "batches": [
+        7,
+        8
+      ],
+      "replies": "12d32087058a7d013bb7289decefec3438338ae0b8eb9dde37e26efcb3fc3b09",
+      "token_ids": "54d49fdbfe2f291906a3c59a5f19b2e7d6d5bfac475fcb06415273ca43c646c9"
+    },
+    "508": {
+      "mask": 508,
+      "composed": [
+        "timing",
+        "eligibility",
+        "field",
+        "name",
+        "stop",
+        "advance",
+        "empty"
+      ],
+      "sha": "759c8921df4cb82955ec82d1730045c54e2776711a4f5c656e194883e35792d5",
+      "input": "576fa372eca0d5d0474b0db65e5b3a1fe012f1062bc828c19ae65eca1b45c506",
+      "batches": [
+        87
+      ],
+      "replies": "5db0c3074d9814549be388314650b5a9d12d55f2c51fd5e2c10bbe4b852287f1",
+      "token_ids": "903906fd1b46e3286bb34c5be882844bee939a8b462977fc5b572b61158d2245"
+    },
+    "509": {
+      "mask": 509,
+      "composed": [
+        "condition",
+        "timing",
+        "eligibility",
+        "field",
+        "name",
+        "stop",
+        "advance",
+        "empty"
+      ],
+      "sha": "5c4716b8aca6ba18c06f739f7a88cb2c6d1ea0438916f53cd26ff67b4b8c524c",
+      "input": "576fa372eca0d5d0474b0db65e5b3a1fe012f1062bc828c19ae65eca1b45c506",
+      "batches": [
+        19
+      ],
+      "replies": "ac73a820879d36b682855136908ae61e24bad8475c89b658f72f08c8fc720db3",
+      "token_ids": "1ab81de30c46eaa352f7f5022918a058e9cbebfafdb8ce72ff1c49c7bfeecef8"
+    },
+    "510": {
+      "mask": 510,
+      "composed": [
+        "transmit",
+        "timing",
+        "eligibility",
+        "field",
+        "name",
+        "stop",
+        "advance",
+        "empty"
+      ],
+      "sha": "d539fd9f814b1bd5b93e55364f2ec474ecd61f71ef6e6240e8915c4ad319926a",
+      "input": "576fa372eca0d5d0474b0db65e5b3a1fe012f1062bc828c19ae65eca1b45c506",
+      "batches": [
+        87
+      ],
+      "replies": "5db0c3074d9814549be388314650b5a9d12d55f2c51fd5e2c10bbe4b852287f1",
+      "token_ids": "903906fd1b46e3286bb34c5be882844bee939a8b462977fc5b572b61158d2245"
+    }
+  },
+  "rows": {
+    "xn6542": {
+      "order": [
+        "eligibility",
+        "transmit"
+      ],
+      "win": true,
+      "old": "spurious",
+      "new": "ok",
+      "results": {
+        "only": {
+          "mask": 8,
+          "controlled": "updated",
+          "natural": "updated",
+          "status": "ok",
+          "matches_edited": true,
+          "same_original": false,
+          "same_edited": false
+        },
+        "only_two": {
+          "mask": 10,
+          "controlled": "updated",
+          "natural": "updated",
+          "status": "ok",
+          "matches_edited": true,
+          "same_original": false,
+          "same_edited": true
+        },
+        "remove_two": {
+          "mask": 501,
+          "controlled": "original",
+          "natural": "original",
+          "status": "spurious",
+          "matches_edited": false,
+          "same_original": false,
+          "same_edited": false
+        },
+        "remove": {
+          "mask": 503,
+          "controlled": "updated",
+          "natural": "updated",
+          "status": "ok",
+          "matches_edited": true,
+          "same_original": false,
+          "same_edited": true
+        }
+      }
+    },
+    "xp17721": {
+      "order": [
+        "name",
+        "condition"
+      ],
+      "win": false,
+      "old": "ok",
+      "new": "args",
+      "results": {
+        "only": {
+          "mask": 32,
+          "controlled": "original",
+          "natural": "original",
+          "status": "ok",
+          "matches_edited": false,
+          "same_original": true,
+          "same_edited": false
+        },
+        "only_two": {
+          "mask": 33,
+          "controlled": "updated",
+          "natural": "updated",
+          "status": "args",
+          "matches_edited": true,
+          "same_original": false,
+          "same_edited": true
+        },
+        "remove_two": {
+          "mask": 478,
+          "controlled": "updated",
+          "natural": "updated",
+          "status": "args",
+          "matches_edited": true,
+          "same_original": false,
+          "same_edited": true
+        },
+        "remove": {
+          "mask": 479,
+          "controlled": "original",
+          "natural": "original",
+          "status": "ok",
+          "matches_edited": false,
+          "same_original": true,
+          "same_edited": false
+        }
+      }
+    },
+    "xp4674": {
+      "order": [
+        "timing",
+        "condition"
+      ],
+      "win": false,
+      "old": "ok",
+      "new": "too_few",
+      "results": {
+        "only": {
+          "mask": 4,
+          "controlled": "updated",
+          "natural": "updated",
+          "status": "too_few",
+          "matches_edited": true,
+          "same_original": false,
+          "same_edited": true
+        },
+        "remove": {
+          "mask": 507,
+          "controlled": "original",
+          "natural": "original",
+          "status": "ok",
+          "matches_edited": false,
+          "same_original": true,
+          "same_edited": false
+        }
+      }
+    },
+    "xp13177": {
+      "order": [
+        "condition",
+        "transmit"
+      ],
+      "win": false,
+      "old": "ok",
+      "new": "args",
+      "results": {
+        "only": {
+          "mask": 1,
+          "controlled": "updated",
+          "natural": "updated",
+          "status": "args",
+          "matches_edited": true,
+          "same_original": false,
+          "same_edited": true
+        },
+        "only_two": {
+          "mask": 3,
+          "controlled": "updated",
+          "natural": "updated",
+          "status": "args",
+          "matches_edited": true,
+          "same_original": false,
+          "same_edited": true
+        },
+        "remove_two": {
+          "mask": 508,
+          "controlled": "updated",
+          "natural": "updated",
+          "status": "args",
+          "matches_edited": true,
+          "same_original": false,
+          "same_edited": true
+        },
+        "remove": {
+          "mask": 510,
+          "controlled": "updated",
+          "natural": "updated",
+          "status": "args",
+          "matches_edited": true,
+          "same_original": false,
+          "same_edited": true
+        }
+      }
+    },
+    "xn4287": {
+      "order": [
+        "eligibility",
+        "transmit"
+      ],
+      "win": true,
+      "old": "spurious",
+      "new": "ok",
+      "results": {
+        "only": {
+          "mask": 8,
+          "controlled": "updated",
+          "natural": "updated",
+          "status": "ok",
+          "matches_edited": true,
+          "same_original": false,
+          "same_edited": false
+        },
+        "remove": {
+          "mask": 503,
+          "controlled": "original",
+          "natural": "original",
+          "status": "spurious",
+          "matches_edited": false,
+          "same_original": true,
+          "same_edited": false
+        }
+      }
+    },
+    "xn164": {
+      "order": [
+        "eligibility",
+        "transmit"
+      ],
+      "win": true,
+      "old": "spurious",
+      "new": "ok",
+      "results": {
+        "only": {
+          "mask": 8,
+          "controlled": "updated",
+          "natural": "updated",
+          "status": "ok",
+          "matches_edited": true,
+          "same_original": false,
+          "same_edited": true
+        },
+        "remove": {
+          "mask": 503,
+          "controlled": "original",
+          "natural": "original",
+          "status": "spurious",
+          "matches_edited": false,
+          "same_original": true,
+          "same_edited": false
+        }
+      }
+    },
+    "xn7242": {
+      "order": [
+        "eligibility",
+        "name"
+      ],
+      "win": true,
+      "old": "spurious",
+      "new": "ok",
+      "results": {
+        "only": {
+          "mask": 8,
+          "controlled": "updated",
+          "natural": "updated",
+          "status": "ok",
+          "matches_edited": true,
+          "same_original": false,
+          "same_edited": true
+        },
+        "remove": {
+          "mask": 503,
+          "controlled": "original",
+          "natural": "original",
+          "status": "spurious",
+          "matches_edited": false,
+          "same_original": true,
+          "same_edited": false
+        }
+      }
+    },
+    "xp28126": {
+      "order": [
+        "name",
+        "transmit"
+      ],
+      "win": true,
+      "old": "name",
+      "new": "ok",
+      "results": {
+        "only": {
+          "mask": 32,
+          "controlled": "original",
+          "natural": "original",
+          "status": "name",
+          "matches_edited": false,
+          "same_original": true,
+          "same_edited": false
+        },
+        "only_two": {
+          "mask": 34,
+          "controlled": "updated",
+          "natural": "updated",
+          "status": "ok",
+          "matches_edited": true,
+          "same_original": false,
+          "same_edited": true
+        },
+        "remove_two": {
+          "mask": 477,
+          "controlled": "original",
+          "natural": "original",
+          "status": "name",
+          "matches_edited": false,
+          "same_original": true,
+          "same_edited": false
+        },
+        "remove": {
+          "mask": 479,
+          "controlled": "original",
+          "natural": "original",
+          "status": "name",
+          "matches_edited": false,
+          "same_original": true,
+          "same_edited": false
+        }
+      }
+    },
+    "xp295": {
+      "order": [
+        "empty",
+        "transmit"
+      ],
+      "win": true,
+      "old": "args",
+      "new": "ok",
+      "results": {
+        "remove": {
+          "mask": 255,
+          "controlled": "original",
+          "natural": "original",
+          "status": "args",
+          "matches_edited": false,
+          "same_original": true,
+          "same_edited": false
+        },
+        "only": {
+          "mask": 256,
+          "controlled": "updated",
+          "natural": "updated",
+          "status": "ok",
+          "matches_edited": true,
+          "same_original": false,
+          "same_edited": true
+        }
+      }
+    },
+    "xp46713": {
+      "order": [
+        "empty",
+        "eligibility"
+      ],
+      "win": true,
+      "old": "args",
+      "new": "ok",
+      "results": {
+        "remove": {
+          "mask": 255,
+          "controlled": "original",
+          "natural": "original",
+          "status": "args",
+          "matches_edited": false,
+          "same_original": true,
+          "same_edited": false
+        },
+        "only": {
+          "mask": 256,
+          "controlled": "updated",
+          "natural": "updated",
+          "status": "ok",
+          "matches_edited": true,
+          "same_original": false,
+          "same_edited": true
+        }
+      }
+    },
+    "xp25206": {
+      "order": [
+        "timing",
+        "name"
+      ],
+      "win": false,
+      "old": "ok",
+      "new": "too_few",
+      "results": {
+        "only": {
+          "mask": 4,
+          "controlled": "updated",
+          "natural": "updated",
+          "status": "too_few",
+          "matches_edited": true,
+          "same_original": false,
+          "same_edited": true
+        },
+        "remove": {
+          "mask": 507,
+          "controlled": "original",
+          "natural": "original",
+          "status": "ok",
+          "matches_edited": false,
+          "same_original": true,
+          "same_edited": false
+        }
+      }
+    },
+    "xp28819": {
+      "order": [
+        "transmit",
+        "name"
+      ],
+      "win": true,
+      "old": "args",
+      "new": "ok",
+      "results": {
+        "only": {
+          "mask": 2,
+          "controlled": "updated",
+          "natural": "updated",
+          "status": "ok",
+          "matches_edited": true,
+          "same_original": false,
+          "same_edited": true
+        },
+        "remove": {
+          "mask": 509,
+          "controlled": "original",
+          "natural": "original",
+          "status": "args",
+          "matches_edited": false,
+          "same_original": true,
+          "same_edited": false
+        }
+      }
+    },
+    "xp24238": {
+      "order": [
+        "empty",
+        "transmit"
+      ],
+      "win": true,
+      "old": "args",
+      "new": "ok",
+      "results": {
+        "remove": {
+          "mask": 255,
+          "controlled": "original",
+          "natural": "original",
+          "status": "args",
+          "matches_edited": false,
+          "same_original": true,
+          "same_edited": false
+        },
+        "only": {
+          "mask": 256,
+          "controlled": "updated",
+          "natural": "updated",
+          "status": "ok",
+          "matches_edited": true,
+          "same_original": false,
+          "same_edited": true
+        }
+      }
+    }
+  }
+}

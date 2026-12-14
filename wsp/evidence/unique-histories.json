@@ -1,0 +1,29 @@
+{
+  "full": {
+    "n": 1904,
+    "base": 1354,
+    "edited": 1421,
+    "gain": 87,
+    "loss": 20,
+    "base_clean": 1352,
+    "edited_clean": 1420
+  },
+  "new_history": {
+    "n": 1892,
+    "base": 1342,
+    "edited": 1409,
+    "gain": 87,
+    "loss": 20,
+    "base_clean": 1340,
+    "edited_clean": 1408
+  },
+  "overlap": {
+    "n": 12,
+    "base": 12,
+    "edited": 12,
+    "gain": 0,
+    "loss": 0,
+    "base_clean": 12,
+    "edited_clean": 12
+  }
+}

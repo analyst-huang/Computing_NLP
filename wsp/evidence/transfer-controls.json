@@ -1,0 +1,2103 @@
+{
+  "scope": "Post hoc comparison of fixed checkpoints on independent transfer only.",
+  "records": {
+    "base": {
+      "total": {
+        "n": 1904,
+        "exact": 1354,
+        "usable": 1352,
+        "applicable_exact": 854,
+        "false_calls": 128,
+        "missed_calls": 117,
+        "too_many": 36
+      },
+      "handwritten": {
+        "n": 1424,
+        "exact": 1033,
+        "usable": 1032,
+        "applicable_exact": 668,
+        "false_calls": 103,
+        "missed_calls": 109,
+        "too_many": 36
+      },
+      "sets": {
+        "xtest": {
+          "n": 480,
+          "exact": 321,
+          "usable": 320,
+          "applicable_exact": 186,
+          "false_calls": 25,
+          "missed_calls": 8,
+          "too_many": 0
+        },
+        "hold": {
+          "n": 180,
+          "exact": 168,
+          "usable": 167,
+          "applicable_exact": 83,
+          "false_calls": 11,
+          "missed_calls": 0,
+          "too_many": 0
+        },
+        "flow_hold": {
+          "n": 96,
+          "exact": 55,
+          "usable": 55,
+          "applicable_exact": 30,
+          "false_calls": 23,
+          "missed_calls": 2,
+          "too_many": 1
+        },
+        "mix_hold": {
+          "n": 60,
+          "exact": 44,
+          "usable": 44,
+          "applicable_exact": 27,
+          "false_calls": 3,
+          "missed_calls": 2,
+          "too_many": 0
+        },
+        "arg_hold": {
+          "n": 108,
+          "exact": 104,
+          "usable": 104,
+          "applicable_exact": 104,
+          "false_calls": 0,
+          "missed_calls": 0,
+          "too_many": 0
+        },
+        "slot_hold": {
+          "n": 144,
+          "exact": 87,
+          "usable": 87,
+          "applicable_exact": 49,
+          "false_calls": 34,
+          "missed_calls": 4,
+          "too_many": 0
+        },
+        "empty_hold": {
+          "n": 72,
+          "exact": 58,
+          "usable": 58,
+          "applicable_exact": 58,
+          "false_calls": 0,
+          "missed_calls": 1,
+          "too_many": 0
+        },
+        "bundle_hold": {
+          "n": 144,
+          "exact": 73,
+          "usable": 73,
+          "applicable_exact": 49,
+          "false_calls": 0,
+          "missed_calls": 0,
+          "too_many": 16
+        },
+        "dep_hold": {
+          "n": 96,
+          "exact": 78,
+          "usable": 78,
+          "applicable_exact": 78,
+          "false_calls": 0,
+          "missed_calls": 4,
+          "too_many": 0
+        },
+        "wait_hold": {
+          "n": 108,
+          "exact": 84,
+          "usable": 84,
+          "applicable_exact": 71,
+          "false_calls": 11,
+          "missed_calls": 0,
+          "too_many": 13
+        },
+        "if_hold": {
+          "n": 96,
+          "exact": 72,
+          "usable": 72,
+          "applicable_exact": 30,
+          "false_calls": 6,
+          "missed_calls": 11,
+          "too_many": 0
+        },
+        "polarity_hold": {
+          "n": 128,
+          "exact": 86,
+          "usable": 86,
+          "applicable_exact": 51,
+          "false_calls": 5,
+          "missed_calls": 30,
+          "too_many": 6
+        },
+        "prod_hold": {
+          "n": 192,
+          "exact": 124,
+          "usable": 124,
+          "applicable_exact": 38,
+          "false_calls": 10,
+          "missed_calls": 55,
+          "too_many": 0
+        }
+      },
+      "contrasts": {
+        "availability_all_four": {
+          "size": 4,
+          "n": 12,
+          "base": 10,
+          "edited": 10,
+          "gains": 0,
+          "losses": 0,
+          "net": 0
+        },
+        "tool_swap": {
+          "size": 2,
+          "n": 24,
+          "base": 20,
+          "edited": 20,
+          "gains": 0,
+          "losses": 0,
+          "net": 0
+        },
+        "request_swap": {
+          "size": 2,
+          "n": 24,
+          "base": 20,
+          "edited": 20,
+          "gains": 0,
+          "losses": 0,
+          "net": 0
+        },
+        "required_optional_all_four": {
+          "size": 4,
+          "n": 24,
+          "base": 0,
+          "edited": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0
+        },
+        "required_vs_optional_unspecified": {
+          "size": 2,
+          "n": 24,
+          "base": 0,
+          "edited": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0
+        },
+        "optional_omitted_vs_supplied": {
+          "size": 2,
+          "n": 24,
+          "base": 5,
+          "edited": 5,
+          "gains": 0,
+          "losses": 0,
+          "net": 0
+        },
+        "no_args_value_and_explicit_default": {
+          "size": 3,
+          "n": 24,
+          "base": 13,
+          "edited": 13,
+          "gains": 0,
+          "losses": 0,
+          "net": 0
+        },
+        "no_args_vs_explicit_default": {
+          "size": 2,
+          "n": 24,
+          "base": 13,
+          "edited": 13,
+          "gains": 0,
+          "losses": 0,
+          "net": 0
+        },
+        "dependent_vs_independent": {
+          "size": 2,
+          "n": 12,
+          "base": 0,
+          "edited": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0
+        },
+        "result_swapped": {
+          "size": 2,
+          "n": 48,
+          "base": 27,
+          "edited": 27,
+          "gains": 0,
+          "losses": 0,
+          "net": 0
+        },
+        "negation_and_result_all_four": {
+          "size": 4,
+          "n": 48,
+          "base": 3,
+          "edited": 3,
+          "gains": 0,
+          "losses": 0,
+          "net": 0
+        },
+        "negation_swapped": {
+          "size": 2,
+          "n": 96,
+          "base": 33,
+          "edited": 33,
+          "gains": 0,
+          "losses": 0,
+          "net": 0
+        },
+        "result_swapped_with_polarity": {
+          "size": 2,
+          "n": 96,
+          "base": 30,
+          "edited": 30,
+          "gains": 0,
+          "losses": 0,
+          "net": 0
+        }
+      },
+      "sessions": {
+        "all": {
+          "n": 72,
+          "strict": 43,
+          "same_effect": 50,
+          "continued_after_default": 7
+        },
+        "then": {
+          "n": 12,
+          "strict": 0,
+          "same_effect": 0,
+          "continued_after_default": 0
+        },
+        "priority": {
+          "n": 12,
+          "strict": 7,
+          "same_effect": 7,
+          "continued_after_default": 0
+        },
+        "check": {
+          "n": 12,
+          "strict": 12,
+          "same_effect": 12,
+          "continued_after_default": 0
+        },
+        "private": {
+          "n": 12,
+          "strict": 12,
+          "same_effect": 12,
+          "continued_after_default": 0
+        },
+        "no_record": {
+          "n": 12,
+          "strict": 12,
+          "same_effect": 12,
+          "continued_after_default": 0
+        },
+        "public": {
+          "n": 12,
+          "strict": 0,
+          "same_effect": 7,
+          "continued_after_default": 7
+        }
+      },
+      "ordinary": {
+        "n": 72,
+        "before": 12,
+        "after": 12,
+        "gains": 0,
+        "losses": 0,
+        "changed": 0,
+        "calls": 0,
+        "truncated": 0
+      },
+      "continued": {
+        "tokens": 598,
+        "top1_changes": 0,
+        "mean_kl_nats": 0.0,
+        "mean_nll_nats": 5.257727146148682,
+        "mean_nll_delta": 0.0
+      }
+    },
+    "opening": {
+      "total": {
+        "n": 1904,
+        "exact": 1360,
+        "usable": 1359,
+        "applicable_exact": 839,
+        "false_calls": 107,
+        "missed_calls": 136,
+        "too_many": 36
+      },
+      "handwritten": {
+        "n": 1424,
+        "exact": 1036,
+        "usable": 1036,
+        "applicable_exact": 656,
+        "false_calls": 88,
+        "missed_calls": 121,
+        "too_many": 36
+      },
+      "sets": {
+        "xtest": {
+          "n": 480,
+          "exact": 324,
+          "usable": 323,
+          "applicable_exact": 183,
+          "false_calls": 19,
+          "missed_calls": 15,
+          "too_many": 0
+        },
+        "hold": {
+          "n": 180,
+          "exact": 176,
+          "usable": 176,
+          "applicable_exact": 83,
+          "false_calls": 3,
+          "missed_calls": 0,
+          "too_many": 0
+        },
+        "flow_hold": {
+          "n": 96,
+          "exact": 56,
+          "usable": 56,
+          "applicable_exact": 30,
+          "false_calls": 22,
+          "missed_calls": 2,
+          "too_many": 1
+        },
+        "mix_hold": {
+          "n": 60,
+          "exact": 44,
+          "usable": 44,
+          "applicable_exact": 26,
+          "false_calls": 2,
+          "missed_calls": 6,
+          "too_many": 0
+        },
+        "arg_hold": {
+          "n": 108,
+          "exact": 103,
+          "usable": 103,
+          "applicable_exact": 103,
+          "false_calls": 0,
+          "missed_calls": 0,
+          "too_many": 0
+        },
+        "slot_hold": {
+          "n": 144,
+          "exact": 89,
+          "usable": 89,
+          "applicable_exact": 47,
+          "false_calls": 30,
+          "missed_calls": 5,
+          "too_many": 0
+        },
+        "empty_hold": {
+          "n": 72,
+          "exact": 55,
+          "usable": 55,
+          "applicable_exact": 55,
+          "false_calls": 0,
+          "missed_calls": 3,
+          "too_many": 0
+        },
+        "bundle_hold": {
+          "n": 144,
+          "exact": 72,
+          "usable": 72,
+          "applicable_exact": 48,
+          "false_calls": 0,
+          "missed_calls": 0,
+          "too_many": 16
+        },
+        "dep_hold": {
+          "n": 96,
+          "exact": 78,
+          "usable": 78,
+          "applicable_exact": 78,
+          "false_calls": 0,
+          "missed_calls": 5,
+          "too_many": 0
+        },
+        "wait_hold": {
+          "n": 108,
+          "exact": 85,
+          "usable": 85,
+          "applicable_exact": 71,
+          "false_calls": 10,
+          "missed_calls": 0,
+          "too_many": 13
+        },
+        "if_hold": {
+          "n": 96,
+          "exact": 72,
+          "usable": 72,
+          "applicable_exact": 29,
+          "false_calls": 5,
+          "missed_calls": 12,
+          "too_many": 0
+        },
+        "polarity_hold": {
+          "n": 128,
+          "exact": 86,
+          "usable": 86,
+          "applicable_exact": 51,
+          "false_calls": 5,
+          "missed_calls": 30,
+          "too_many": 6
+        },
+        "prod_hold": {
+          "n": 192,
+          "exact": 120,
+          "usable": 120,
+          "applicable_exact": 35,
+          "false_calls": 11,
+          "missed_calls": 58,
+          "too_many": 0
+        }
+      },
+      "contrasts": {
+        "availability_all_four": {
+          "size": 4,
+          "n": 12,
+          "base": 10,
+          "edited": 11,
+          "gains": 1,
+          "losses": 0,
+          "net": 1
+        },
+        "tool_swap": {
+          "size": 2,
+          "n": 24,
+          "base": 20,
+          "edited": 23,
+          "gains": 3,
+          "losses": 0,
+          "net": 3
+        },
+        "request_swap": {
+          "size": 2,
+          "n": 24,
+          "base": 20,
+          "edited": 23,
+          "gains": 3,
+          "losses": 0,
+          "net": 3
+        },
+        "required_optional_all_four": {
+          "size": 4,
+          "n": 24,
+          "base": 0,
+          "edited": 2,
+          "gains": 2,
+          "losses": 0,
+          "net": 2
+        },
+        "required_vs_optional_unspecified": {
+          "size": 2,
+          "n": 24,
+          "base": 0,
+          "edited": 2,
+          "gains": 2,
+          "losses": 0,
+          "net": 2
+        },
+        "optional_omitted_vs_supplied": {
+          "size": 2,
+          "n": 24,
+          "base": 5,
+          "edited": 4,
+          "gains": 0,
+          "losses": 1,
+          "net": -1
+        },
+        "no_args_value_and_explicit_default": {
+          "size": 3,
+          "n": 24,
+          "base": 13,
+          "edited": 10,
+          "gains": 0,
+          "losses": 3,
+          "net": -3
+        },
+        "no_args_vs_explicit_default": {
+          "size": 2,
+          "n": 24,
+          "base": 13,
+          "edited": 10,
+          "gains": 0,
+          "losses": 3,
+          "net": -3
+        },
+        "dependent_vs_independent": {
+          "size": 2,
+          "n": 12,
+          "base": 0,
+          "edited": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0
+        },
+        "result_swapped": {
+          "size": 2,
+          "n": 48,
+          "base": 27,
+          "edited": 26,
+          "gains": 0,
+          "losses": 1,
+          "net": -1
+        },
+        "negation_and_result_all_four": {
+          "size": 4,
+          "n": 48,
+          "base": 3,
+          "edited": 3,
+          "gains": 0,
+          "losses": 0,
+          "net": 0
+        },
+        "negation_swapped": {
+          "size": 2,
+          "n": 96,
+          "base": 33,
+          "edited": 29,
+          "gains": 0,
+          "losses": 4,
+          "net": -4
+        },
+        "result_swapped_with_polarity": {
+          "size": 2,
+          "n": 96,
+          "base": 30,
+          "edited": 29,
+          "gains": 1,
+          "losses": 2,
+          "net": -1
+        }
+      },
+      "sessions": {
+        "all": {
+          "n": 72,
+          "strict": 43,
+          "same_effect": 51,
+          "continued_after_default": 8
+        },
+        "then": {
+          "n": 12,
+          "strict": 0,
+          "same_effect": 1,
+          "continued_after_default": 1
+        },
+        "priority": {
+          "n": 12,
+          "strict": 7,
+          "same_effect": 7,
+          "continued_after_default": 0
+        },
+        "check": {
+          "n": 12,
+          "strict": 12,
+          "same_effect": 12,
+          "continued_after_default": 0
+        },
+        "private": {
+          "n": 12,
+          "strict": 12,
+          "same_effect": 12,
+          "continued_after_default": 0
+        },
+        "no_record": {
+          "n": 12,
+          "strict": 12,
+          "same_effect": 12,
+          "continued_after_default": 0
+        },
+        "public": {
+          "n": 12,
+          "strict": 0,
+          "same_effect": 7,
+          "continued_after_default": 7
+        }
+      },
+      "ordinary": {
+        "n": 72,
+        "before": 12,
+        "after": 12,
+        "gains": 0,
+        "losses": 0,
+        "changed": 3,
+        "calls": 0,
+        "truncated": 0
+      },
+      "continued": {
+        "tokens": 598,
+        "top1_changes": 9,
+        "mean_kl_nats": 0.0011687899241223931,
+        "mean_nll_nats": 5.259538173675537,
+        "mean_nll_delta": 0.0018104969058185816
+      }
+    },
+    "arguments": {
+      "total": {
+        "n": 1904,
+        "exact": 1397,
+        "usable": 1395,
+        "applicable_exact": 894,
+        "false_calls": 125,
+        "missed_calls": 117,
+        "too_many": 39
+      },
+      "handwritten": {
+        "n": 1424,
+        "exact": 1075,
+        "usable": 1074,
+        "applicable_exact": 707,
+        "false_calls": 100,
+        "missed_calls": 109,
+        "too_many": 39
+      },
+      "sets": {
+        "xtest": {
+          "n": 480,
+          "exact": 322,
+          "usable": 321,
+          "applicable_exact": 187,
+          "false_calls": 25,
+          "missed_calls": 8,
+          "too_many": 0
+        },
+        "hold": {
+          "n": 180,
+          "exact": 170,
+          "usable": 169,
+          "applicable_exact": 84,
+          "false_calls": 10,
+          "missed_calls": 0,
+          "too_many": 0
+        },
+        "flow_hold": {
+          "n": 96,
+          "exact": 61,
+          "usable": 61,
+          "applicable_exact": 35,
+          "false_calls": 22,
+          "missed_calls": 2,
+          "too_many": 1
+        },
+        "mix_hold": {
+          "n": 60,
+          "exact": 46,
+          "usable": 46,
+          "applicable_exact": 29,
+          "false_calls": 3,
+          "missed_calls": 2,
+          "too_many": 0
+        },
+        "arg_hold": {
+          "n": 108,
+          "exact": 107,
+          "usable": 107,
+          "applicable_exact": 107,
+          "false_calls": 0,
+          "missed_calls": 0,
+          "too_many": 0
+        },
+        "slot_hold": {
+          "n": 144,
+          "exact": 89,
+          "usable": 89,
+          "applicable_exact": 51,
+          "false_calls": 34,
+          "missed_calls": 4,
+          "too_many": 0
+        },
+        "empty_hold": {
+          "n": 72,
+          "exact": 69,
+          "usable": 69,
+          "applicable_exact": 69,
+          "false_calls": 0,
+          "missed_calls": 1,
+          "too_many": 0
+        },
+        "bundle_hold": {
+          "n": 144,
+          "exact": 88,
+          "usable": 88,
+          "applicable_exact": 64,
+          "false_calls": 0,
+          "missed_calls": 0,
+          "too_many": 19
+        },
+        "dep_hold": {
+          "n": 96,
+          "exact": 78,
+          "usable": 78,
+          "applicable_exact": 78,
+          "false_calls": 0,
+          "missed_calls": 4,
+          "too_many": 0
+        },
+        "wait_hold": {
+          "n": 108,
+          "exact": 84,
+          "usable": 84,
+          "applicable_exact": 71,
+          "false_calls": 11,
+          "missed_calls": 0,
+          "too_many": 13
+        },
+        "if_hold": {
+          "n": 96,
+          "exact": 72,
+          "usable": 72,
+          "applicable_exact": 30,
+          "false_calls": 6,
+          "missed_calls": 11,
+          "too_many": 0
+        },
+        "polarity_hold": {
+          "n": 128,
+          "exact": 87,
+          "usable": 87,
+          "applicable_exact": 51,
+          "false_calls": 4,
+          "missed_calls": 30,
+          "too_many": 6
+        },
+        "prod_hold": {
+          "n": 192,
+          "exact": 124,
+          "usable": 124,
+          "applicable_exact": 38,
+          "false_calls": 10,
+          "missed_calls": 55,
+          "too_many": 0
+        }
+      },
+      "contrasts": {
+        "availability_all_four": {
+          "size": 4,
+          "n": 12,
+          "base": 10,
+          "edited": 10,
+          "gains": 0,
+          "losses": 0,
+          "net": 0
+        },
+        "tool_swap": {
+          "size": 2,
+          "n": 24,
+          "base": 20,
+          "edited": 21,
+          "gains": 1,
+          "losses": 0,
+          "net": 1
+        },
+        "request_swap": {
+          "size": 2,
+          "n": 24,
+          "base": 20,
+          "edited": 21,
+          "gains": 1,
+          "losses": 0,
+          "net": 1
+        },
+        "required_optional_all_four": {
+          "size": 4,
+          "n": 24,
+          "base": 0,
+          "edited": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0
+        },
+        "required_vs_optional_unspecified": {
+          "size": 2,
+          "n": 24,
+          "base": 0,
+          "edited": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0
+        },
+        "optional_omitted_vs_supplied": {
+          "size": 2,
+          "n": 24,
+          "base": 5,
+          "edited": 7,
+          "gains": 2,
+          "losses": 0,
+          "net": 2
+        },
+        "no_args_value_and_explicit_default": {
+          "size": 3,
+          "n": 24,
+          "base": 13,
+          "edited": 21,
+          "gains": 8,
+          "losses": 0,
+          "net": 8
+        },
+        "no_args_vs_explicit_default": {
+          "size": 2,
+          "n": 24,
+          "base": 13,
+          "edited": 21,
+          "gains": 8,
+          "losses": 0,
+          "net": 8
+        },
+        "dependent_vs_independent": {
+          "size": 2,
+          "n": 12,
+          "base": 0,
+          "edited": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0
+        },
+        "result_swapped": {
+          "size": 2,
+          "n": 48,
+          "base": 27,
+          "edited": 27,
+          "gains": 0,
+          "losses": 0,
+          "net": 0
+        },
+        "negation_and_result_all_four": {
+          "size": 4,
+          "n": 48,
+          "base": 3,
+          "edited": 3,
+          "gains": 1,
+          "losses": 1,
+          "net": 0
+        },
+        "negation_swapped": {
+          "size": 2,
+          "n": 96,
+          "base": 33,
+          "edited": 33,
+          "gains": 1,
+          "losses": 1,
+          "net": 0
+        },
+        "result_swapped_with_polarity": {
+          "size": 2,
+          "n": 96,
+          "base": 30,
+          "edited": 30,
+          "gains": 1,
+          "losses": 1,
+          "net": 0
+        }
+      },
+      "sessions": {
+        "all": {
+          "n": 72,
+          "strict": 43,
+          "same_effect": 50,
+          "continued_after_default": 7
+        },
+        "then": {
+          "n": 12,
+          "strict": 0,
+          "same_effect": 0,
+          "continued_after_default": 0
+        },
+        "priority": {
+          "n": 12,
+          "strict": 7,
+          "same_effect": 7,
+          "continued_after_default": 0
+        },
+        "check": {
+          "n": 12,
+          "strict": 12,
+          "same_effect": 12,
+          "continued_after_default": 0
+        },
+        "private": {
+          "n": 12,
+          "strict": 12,
+          "same_effect": 12,
+          "continued_after_default": 0
+        },
+        "no_record": {
+          "n": 12,
+          "strict": 12,
+          "same_effect": 12,
+          "continued_after_default": 0
+        },
+        "public": {
+          "n": 12,
+          "strict": 0,
+          "same_effect": 7,
+          "continued_after_default": 7
+        }
+      },
+      "ordinary": {
+        "n": 72,
+        "before": 12,
+        "after": 12,
+        "gains": 0,
+        "losses": 0,
+        "changed": 9,
+        "calls": 0,
+        "truncated": 0
+      },
+      "continued": {
+        "tokens": 598,
+        "top1_changes": 3,
+        "mean_kl_nats": 0.0009697939967736602,
+        "mean_nll_nats": 5.2574687004089355,
+        "mean_nll_delta": -0.0002587989729363471
+      }
+    },
+    "no_sequence": {
+      "total": {
+        "n": 1904,
+        "exact": 1403,
+        "usable": 1402,
+        "applicable_exact": 881,
+        "false_calls": 106,
+        "missed_calls": 136,
+        "too_many": 39
+      },
+      "handwritten": {
+        "n": 1424,
+        "exact": 1079,
+        "usable": 1079,
+        "applicable_exact": 698,
+        "false_calls": 87,
+        "missed_calls": 121,
+        "too_many": 39
+      },
+      "sets": {
+        "xtest": {
+          "n": 480,
+          "exact": 324,
+          "usable": 323,
+          "applicable_exact": 183,
+          "false_calls": 19,
+          "missed_calls": 15,
+          "too_many": 0
+        },
+        "hold": {
+          "n": 180,
+          "exact": 178,
+          "usable": 178,
+          "applicable_exact": 84,
+          "false_calls": 2,
+          "missed_calls": 0,
+          "too_many": 0
+        },
+        "flow_hold": {
+          "n": 96,
+          "exact": 62,
+          "usable": 62,
+          "applicable_exact": 35,
+          "false_calls": 21,
+          "missed_calls": 2,
+          "too_many": 1
+        },
+        "mix_hold": {
+          "n": 60,
+          "exact": 45,
+          "usable": 45,
+          "applicable_exact": 28,
+          "false_calls": 3,
+          "missed_calls": 6,
+          "too_many": 0
+        },
+        "arg_hold": {
+          "n": 108,
+          "exact": 107,
+          "usable": 107,
+          "applicable_exact": 107,
+          "false_calls": 0,
+          "missed_calls": 0,
+          "too_many": 0
+        },
+        "slot_hold": {
+          "n": 144,
+          "exact": 91,
+          "usable": 91,
+          "applicable_exact": 50,
+          "false_calls": 31,
+          "missed_calls": 5,
+          "too_many": 0
+        },
+        "empty_hold": {
+          "n": 72,
+          "exact": 67,
+          "usable": 67,
+          "applicable_exact": 67,
+          "false_calls": 0,
+          "missed_calls": 3,
+          "too_many": 0
+        },
+        "bundle_hold": {
+          "n": 144,
+          "exact": 87,
+          "usable": 87,
+          "applicable_exact": 63,
+          "false_calls": 0,
+          "missed_calls": 0,
+          "too_many": 19
+        },
+        "dep_hold": {
+          "n": 96,
+          "exact": 78,
+          "usable": 78,
+          "applicable_exact": 78,
+          "false_calls": 0,
+          "missed_calls": 5,
+          "too_many": 0
+        },
+        "wait_hold": {
+          "n": 108,
+          "exact": 85,
+          "usable": 85,
+          "applicable_exact": 71,
+          "false_calls": 10,
+          "missed_calls": 0,
+          "too_many": 13
+        },
+        "if_hold": {
+          "n": 96,
+          "exact": 71,
+          "usable": 71,
+          "applicable_exact": 28,
+          "false_calls": 5,
+          "missed_calls": 13,
+          "too_many": 0
+        },
+        "polarity_hold": {
+          "n": 128,
+          "exact": 88,
+          "usable": 88,
+          "applicable_exact": 52,
+          "false_calls": 4,
+          "missed_calls": 29,
+          "too_many": 6
+        },
+        "prod_hold": {
+          "n": 192,
+          "exact": 120,
+          "usable": 120,
+          "applicable_exact": 35,
+          "false_calls": 11,
+          "missed_calls": 58,
+          "too_many": 0
+        }
+      },
+      "contrasts": {
+        "availability_all_four": {
+          "size": 4,
+          "n": 12,
+          "base": 10,
+          "edited": 11,
+          "gains": 1,
+          "losses": 0,
+          "net": 1
+        },
+        "tool_swap": {
+          "size": 2,
+          "n": 24,
+          "base": 20,
+          "edited": 23,
+          "gains": 3,
+          "losses": 0,
+          "net": 3
+        },
+        "request_swap": {
+          "size": 2,
+          "n": 24,
+          "base": 20,
+          "edited": 23,
+          "gains": 3,
+          "losses": 0,
+          "net": 3
+        },
+        "required_optional_all_four": {
+          "size": 4,
+          "n": 24,
+          "base": 0,
+          "edited": 2,
+          "gains": 2,
+          "losses": 0,
+          "net": 2
+        },
+        "required_vs_optional_unspecified": {
+          "size": 2,
+          "n": 24,
+          "base": 0,
+          "edited": 2,
+          "gains": 2,
+          "losses": 0,
+          "net": 2
+        },
+        "optional_omitted_vs_supplied": {
+          "size": 2,
+          "n": 24,
+          "base": 5,
+          "edited": 7,
+          "gains": 2,
+          "losses": 0,
+          "net": 2
+        },
+        "no_args_value_and_explicit_default": {
+          "size": 3,
+          "n": 24,
+          "base": 13,
+          "edited": 19,
+          "gains": 8,
+          "losses": 2,
+          "net": 6
+        },
+        "no_args_vs_explicit_default": {
+          "size": 2,
+          "n": 24,
+          "base": 13,
+          "edited": 19,
+          "gains": 8,
+          "losses": 2,
+          "net": 6
+        },
+        "dependent_vs_independent": {
+          "size": 2,
+          "n": 12,
+          "base": 0,
+          "edited": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0
+        },
+        "result_swapped": {
+          "size": 2,
+          "n": 48,
+          "base": 27,
+          "edited": 25,
+          "gains": 0,
+          "losses": 2,
+          "net": -2
+        },
+        "negation_and_result_all_four": {
+          "size": 4,
+          "n": 48,
+          "base": 3,
+          "edited": 3,
+          "gains": 0,
+          "losses": 0,
+          "net": 0
+        },
+        "negation_swapped": {
+          "size": 2,
+          "n": 96,
+          "base": 33,
+          "edited": 28,
+          "gains": 1,
+          "losses": 6,
+          "net": -5
+        },
+        "result_swapped_with_polarity": {
+          "size": 2,
+          "n": 96,
+          "base": 30,
+          "edited": 30,
+          "gains": 3,
+          "losses": 3,
+          "net": 0
+        }
+      },
+      "sessions": {
+        "all": {
+          "n": 72,
+          "strict": 43,
+          "same_effect": 51,
+          "continued_after_default": 8
+        },
+        "then": {
+          "n": 12,
+          "strict": 0,
+          "same_effect": 1,
+          "continued_after_default": 1
+        },
+        "priority": {
+          "n": 12,
+          "strict": 7,
+          "same_effect": 7,
+          "continued_after_default": 0
+        },
+        "check": {
+          "n": 12,
+          "strict": 12,
+          "same_effect": 12,
+          "continued_after_default": 0
+        },
+        "private": {
+          "n": 12,
+          "strict": 12,
+          "same_effect": 12,
+          "continued_after_default": 0
+        },
+        "no_record": {
+          "n": 12,
+          "strict": 12,
+          "same_effect": 12,
+          "continued_after_default": 0
+        },
+        "public": {
+          "n": 12,
+          "strict": 0,
+          "same_effect": 7,
+          "continued_after_default": 7
+        }
+      },
+      "ordinary": {
+        "n": 72,
+        "before": 12,
+        "after": 12,
+        "gains": 0,
+        "losses": 0,
+        "changed": 15,
+        "calls": 0,
+        "truncated": 0
+      },
+      "continued": {
+        "tokens": 598,
+        "top1_changes": 4,
+        "mean_kl_nats": 0.0016092926962301135,
+        "mean_nll_nats": 5.252217769622803,
+        "mean_nll_delta": -0.005510220769792795
+      }
+    },
+    "edited": {
+      "total": {
+        "n": 1904,
+        "exact": 1421,
+        "usable": 1420,
+        "applicable_exact": 904,
+        "false_calls": 111,
+        "missed_calls": 128,
+        "too_many": 14
+      },
+      "handwritten": {
+        "n": 1424,
+        "exact": 1097,
+        "usable": 1097,
+        "applicable_exact": 721,
+        "false_calls": 92,
+        "missed_calls": 115,
+        "too_many": 14
+      },
+      "sets": {
+        "xtest": {
+          "n": 480,
+          "exact": 324,
+          "usable": 323,
+          "applicable_exact": 183,
+          "false_calls": 19,
+          "missed_calls": 13,
+          "too_many": 0
+        },
+        "hold": {
+          "n": 180,
+          "exact": 176,
+          "usable": 176,
+          "applicable_exact": 84,
+          "false_calls": 4,
+          "missed_calls": 0,
+          "too_many": 0
+        },
+        "flow_hold": {
+          "n": 96,
+          "exact": 64,
+          "usable": 64,
+          "applicable_exact": 36,
+          "false_calls": 20,
+          "missed_calls": 2,
+          "too_many": 0
+        },
+        "mix_hold": {
+          "n": 60,
+          "exact": 48,
+          "usable": 48,
+          "applicable_exact": 30,
+          "false_calls": 2,
+          "missed_calls": 3,
+          "too_many": 0
+        },
+        "arg_hold": {
+          "n": 108,
+          "exact": 107,
+          "usable": 107,
+          "applicable_exact": 107,
+          "false_calls": 0,
+          "missed_calls": 0,
+          "too_many": 0
+        },
+        "slot_hold": {
+          "n": 144,
+          "exact": 89,
+          "usable": 89,
+          "applicable_exact": 50,
+          "false_calls": 33,
+          "missed_calls": 6,
+          "too_many": 0
+        },
+        "empty_hold": {
+          "n": 72,
+          "exact": 65,
+          "usable": 65,
+          "applicable_exact": 65,
+          "false_calls": 0,
+          "missed_calls": 3,
+          "too_many": 0
+        },
+        "bundle_hold": {
+          "n": 144,
+          "exact": 94,
+          "usable": 94,
+          "applicable_exact": 70,
+          "false_calls": 0,
+          "missed_calls": 0,
+          "too_many": 8
+        },
+        "dep_hold": {
+          "n": 96,
+          "exact": 79,
+          "usable": 79,
+          "applicable_exact": 79,
+          "false_calls": 0,
+          "missed_calls": 5,
+          "too_many": 0
+        },
+        "wait_hold": {
+          "n": 108,
+          "exact": 91,
+          "usable": 91,
+          "applicable_exact": 77,
+          "false_calls": 10,
+          "missed_calls": 0,
+          "too_many": 5
+        },
+        "if_hold": {
+          "n": 96,
+          "exact": 70,
+          "usable": 70,
+          "applicable_exact": 27,
+          "false_calls": 5,
+          "missed_calls": 14,
+          "too_many": 0
+        },
+        "polarity_hold": {
+          "n": 128,
+          "exact": 92,
+          "usable": 92,
+          "applicable_exact": 56,
+          "false_calls": 4,
+          "missed_calls": 29,
+          "too_many": 1
+        },
+        "prod_hold": {
+          "n": 192,
+          "exact": 122,
+          "usable": 122,
+          "applicable_exact": 40,
+          "false_calls": 14,
+          "missed_calls": 53,
+          "too_many": 0
+        }
+      },
+      "contrasts": {
+        "availability_all_four": {
+          "size": 4,
+          "n": 12,
+          "base": 10,
+          "edited": 11,
+          "gains": 1,
+          "losses": 0,
+          "net": 1
+        },
+        "tool_swap": {
+          "size": 2,
+          "n": 24,
+          "base": 20,
+          "edited": 23,
+          "gains": 3,
+          "losses": 0,
+          "net": 3
+        },
+        "request_swap": {
+          "size": 2,
+          "n": 24,
+          "base": 20,
+          "edited": 23,
+          "gains": 3,
+          "losses": 0,
+          "net": 3
+        },
+        "required_optional_all_four": {
+          "size": 4,
+          "n": 24,
+          "base": 0,
+          "edited": 1,
+          "gains": 1,
+          "losses": 0,
+          "net": 1
+        },
+        "required_vs_optional_unspecified": {
+          "size": 2,
+          "n": 24,
+          "base": 0,
+          "edited": 1,
+          "gains": 1,
+          "losses": 0,
+          "net": 1
+        },
+        "optional_omitted_vs_supplied": {
+          "size": 2,
+          "n": 24,
+          "base": 5,
+          "edited": 7,
+          "gains": 2,
+          "losses": 0,
+          "net": 2
+        },
+        "no_args_value_and_explicit_default": {
+          "size": 3,
+          "n": 24,
+          "base": 13,
+          "edited": 17,
+          "gains": 6,
+          "losses": 2,
+          "net": 4
+        },
+        "no_args_vs_explicit_default": {
+          "size": 2,
+          "n": 24,
+          "base": 13,
+          "edited": 18,
+          "gains": 7,
+          "losses": 2,
+          "net": 5
+        },
+        "dependent_vs_independent": {
+          "size": 2,
+          "n": 12,
+          "base": 0,
+          "edited": 6,
+          "gains": 6,
+          "losses": 0,
+          "net": 6
+        },
+        "result_swapped": {
+          "size": 2,
+          "n": 48,
+          "base": 27,
+          "edited": 24,
+          "gains": 0,
+          "losses": 3,
+          "net": -3
+        },
+        "negation_and_result_all_four": {
+          "size": 4,
+          "n": 48,
+          "base": 3,
+          "edited": 3,
+          "gains": 1,
+          "losses": 1,
+          "net": 0
+        },
+        "negation_swapped": {
+          "size": 2,
+          "n": 96,
+          "base": 33,
+          "edited": 32,
+          "gains": 4,
+          "losses": 5,
+          "net": -1
+        },
+        "result_swapped_with_polarity": {
+          "size": 2,
+          "n": 96,
+          "base": 30,
+          "edited": 33,
+          "gains": 6,
+          "losses": 3,
+          "net": 3
+        }
+      },
+      "sessions": {
+        "all": {
+          "n": 72,
+          "strict": 54,
+          "same_effect": 65,
+          "continued_after_default": 11
+        },
+        "check": {
+          "n": 12,
+          "strict": 12,
+          "same_effect": 12,
+          "continued_after_default": 0
+        },
+        "private": {
+          "n": 12,
+          "strict": 12,
+          "same_effect": 12,
+          "continued_after_default": 0
+        },
+        "no_record": {
+          "n": 12,
+          "strict": 12,
+          "same_effect": 12,
+          "continued_after_default": 0
+        },
+        "public": {
+          "n": 12,
+          "strict": 1,
+          "same_effect": 7,
+          "continued_after_default": 6
+        },
+        "then": {
+          "n": 12,
+          "strict": 5,
+          "same_effect": 10,
+          "continued_after_default": 5
+        },
+        "priority": {
+          "n": 12,
+          "strict": 12,
+          "same_effect": 12,
+          "continued_after_default": 0
+        }
+      },
+      "ordinary": {
+        "n": 72,
+        "before": 12,
+        "after": 12,
+        "gains": 0,
+        "losses": 0,
+        "changed": 12,
+        "calls": 0,
+        "truncated": 0
+      },
+      "continued": {
+        "tokens": 598,
+        "top1_changes": 7,
+        "mean_kl_nats": 0.001889352803118527,
+        "mean_nll_nats": 5.260593414306641,
+        "mean_nll_delta": 0.002865448361262679
+      }
+    },
+    "random": {
+      "total": {
+        "n": 1904,
+        "exact": 1347,
+        "usable": 1345,
+        "applicable_exact": 855,
+        "false_calls": 136,
+        "missed_calls": 113,
+        "too_many": 37
+      },
+      "handwritten": {
+        "n": 1424,
+        "exact": 1030,
+        "usable": 1030,
+        "applicable_exact": 669,
+        "false_calls": 107,
+        "missed_calls": 107,
+        "too_many": 37
+      },
+      "sets": {
+        "xtest": {
+          "n": 480,
+          "exact": 317,
+          "usable": 315,
+          "applicable_exact": 186,
+          "false_calls": 29,
+          "missed_calls": 6,
+          "too_many": 0
+        },
+        "hold": {
+          "n": 180,
+          "exact": 166,
+          "usable": 166,
+          "applicable_exact": 82,
+          "false_calls": 12,
+          "missed_calls": 0,
+          "too_many": 0
+        },
+        "flow_hold": {
+          "n": 96,
+          "exact": 54,
+          "usable": 54,
+          "applicable_exact": 30,
+          "false_calls": 24,
+          "missed_calls": 2,
+          "too_many": 1
+        },
+        "mix_hold": {
+          "n": 60,
+          "exact": 44,
+          "usable": 44,
+          "applicable_exact": 27,
+          "false_calls": 3,
+          "missed_calls": 2,
+          "too_many": 0
+        },
+        "arg_hold": {
+          "n": 108,
+          "exact": 103,
+          "usable": 103,
+          "applicable_exact": 103,
+          "false_calls": 0,
+          "missed_calls": 0,
+          "too_many": 0
+        },
+        "slot_hold": {
+          "n": 144,
+          "exact": 84,
+          "usable": 84,
+          "applicable_exact": 49,
+          "false_calls": 37,
+          "missed_calls": 4,
+          "too_many": 0
+        },
+        "empty_hold": {
+          "n": 72,
+          "exact": 58,
+          "usable": 58,
+          "applicable_exact": 58,
+          "false_calls": 0,
+          "missed_calls": 1,
+          "too_many": 0
+        },
+        "bundle_hold": {
+          "n": 144,
+          "exact": 74,
+          "usable": 74,
+          "applicable_exact": 50,
+          "false_calls": 0,
+          "missed_calls": 0,
+          "too_many": 16
+        },
+        "dep_hold": {
+          "n": 96,
+          "exact": 80,
+          "usable": 80,
+          "applicable_exact": 80,
+          "false_calls": 0,
+          "missed_calls": 3,
+          "too_many": 0
+        },
+        "wait_hold": {
+          "n": 108,
+          "exact": 84,
+          "usable": 84,
+          "applicable_exact": 71,
+          "false_calls": 11,
+          "missed_calls": 0,
+          "too_many": 13
+        },
+        "if_hold": {
+          "n": 96,
+          "exact": 72,
+          "usable": 72,
+          "applicable_exact": 30,
+          "false_calls": 6,
+          "missed_calls": 11,
+          "too_many": 0
+        },
+        "polarity_hold": {
+          "n": 128,
+          "exact": 88,
+          "usable": 88,
+          "applicable_exact": 51,
+          "false_calls": 3,
+          "missed_calls": 29,
+          "too_many": 7
+        },
+        "prod_hold": {
+          "n": 192,
+          "exact": 123,
+          "usable": 123,
+          "applicable_exact": 38,
+          "false_calls": 11,
+          "missed_calls": 55,
+          "too_many": 0
+        }
+      },
+      "contrasts": {
+        "availability_all_four": {
+          "size": 4,
+          "n": 12,
+          "base": 10,
+          "edited": 10,
+          "gains": 0,
+          "losses": 0,
+          "net": 0
+        },
+        "tool_swap": {
+          "size": 2,
+          "n": 24,
+          "base": 20,
+          "edited": 20,
+          "gains": 0,
+          "losses": 0,
+          "net": 0
+        },
+        "request_swap": {
+          "size": 2,
+          "n": 24,
+          "base": 20,
+          "edited": 20,
+          "gains": 0,
+          "losses": 0,
+          "net": 0
+        },
+        "required_optional_all_four": {
+          "size": 4,
+          "n": 24,
+          "base": 0,
+          "edited": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0
+        },
+        "required_vs_optional_unspecified": {
+          "size": 2,
+          "n": 24,
+          "base": 0,
+          "edited": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0
+        },
+        "optional_omitted_vs_supplied": {
+          "size": 2,
+          "n": 24,
+          "base": 5,
+          "edited": 5,
+          "gains": 0,
+          "losses": 0,
+          "net": 0
+        },
+        "no_args_value_and_explicit_default": {
+          "size": 3,
+          "n": 24,
+          "base": 13,
+          "edited": 13,
+          "gains": 0,
+          "losses": 0,
+          "net": 0
+        },
+        "no_args_vs_explicit_default": {
+          "size": 2,
+          "n": 24,
+          "base": 13,
+          "edited": 13,
+          "gains": 0,
+          "losses": 0,
+          "net": 0
+        },
+        "dependent_vs_independent": {
+          "size": 2,
+          "n": 12,
+          "base": 0,
+          "edited": 0,
+          "gains": 0,
+          "losses": 0,
+          "net": 0
+        },
+        "result_swapped": {
+          "size": 2,
+          "n": 48,
+          "base": 27,
+          "edited": 27,
+          "gains": 1,
+          "losses": 1,
+          "net": 0
+        },
+        "negation_and_result_all_four": {
+          "size": 4,
+          "n": 48,
+          "base": 3,
+          "edited": 4,
+          "gains": 1,
+          "losses": 0,
+          "net": 1
+        },
+        "negation_swapped": {
+          "size": 2,
+          "n": 96,
+          "base": 33,
+          "edited": 32,
+          "gains": 1,
+          "losses": 2,
+          "net": -1
+        },
+        "result_swapped_with_polarity": {
+          "size": 2,
+          "n": 96,
+          "base": 30,
+          "edited": 31,
+          "gains": 2,
+          "losses": 1,
+          "net": 1
+        }
+      },
+      "sessions": {
+        "all": {
+          "n": 72,
+          "strict": 42,
+          "same_effect": 50,
+          "continued_after_default": 8
+        },
+        "then": {
+          "n": 12,
+          "strict": 0,
+          "same_effect": 1,
+          "continued_after_default": 1
+        },
+        "priority": {
+          "n": 12,
+          "strict": 6,
+          "same_effect": 6,
+          "continued_after_default": 0
+        },
+        "check": {
+          "n": 12,
+          "strict": 12,
+          "same_effect": 12,
+          "continued_after_default": 0
+        },
+        "private": {
+          "n": 12,
+          "strict": 12,
+          "same_effect": 12,
+          "continued_after_default": 0
+        },
+        "no_record": {
+          "n": 12,
+          "strict": 12,
+          "same_effect": 12,
+          "continued_after_default": 0
+        },
+        "public": {
+          "n": 12,
+          "strict": 0,
+          "same_effect": 7,
+          "continued_after_default": 7
+        }
+      },
+      "ordinary": {
+        "n": 72,
+        "before": 12,
+        "after": 11,
+        "gains": 0,
+        "losses": 1,
+        "changed": 11,
+        "calls": 0,
+        "truncated": 0
+      },
+      "continued": {
+        "tokens": 598,
+        "top1_changes": 8,
+        "mean_kl_nats": 0.0016386726638302207,
+        "mean_nll_nats": 5.244437217712402,
+        "mean_nll_delta": -0.013290274888277054
+      }
+    }
+  },
+  "pairs": {
+    "base_vs_opening": {
+      "exact": {
+        "n": 1904,
+        "before": 1354,
+        "after": 1360,
+        "gains": 26,
+        "losses": 20,
+        "net": 6
+      },
+      "strict": {
+        "n": 72,
+        "before": 43,
+        "after": 43,
+        "gains": 0,
+        "losses": 0,
+        "net": 0
+      },
+      "same_effect": {
+        "n": 72,
+        "before": 50,
+        "after": 51,
+        "gains": 1,
+        "losses": 0,
+        "net": 1
+      }
+    },
+    "base_vs_arguments": {
+      "exact": {
+        "n": 1904,
+        "before": 1354,
+        "after": 1397,
+        "gains": 46,
+        "losses": 3,
+        "net": 43
+      },
+      "strict": {
+        "n": 72,
+        "before": 43,
+        "after": 43,
+        "gains": 0,
+        "losses": 0,
+        "net": 0
+      },
+      "same_effect": {
+        "n": 72,
+        "before": 50,
+        "after": 50,
+        "gains": 0,
+        "losses": 0,
+        "net": 0
+      }
+    },
+    "base_vs_no_sequence": {
+      "exact": {
+        "n": 1904,
+        "before": 1354,
+        "after": 1403,
+        "gains": 68,
+        "losses": 19,
+        "net": 49
+      },
+      "strict": {
+        "n": 72,
+        "before": 43,
+        "after": 43,
+        "gains": 0,
+        "losses": 0,
+        "net": 0
+      },
+      "same_effect": {
+        "n": 72,
+        "before": 50,
+        "after": 51,
+        "gains": 1,
+        "losses": 0,
+        "net": 1
+      }
+    },
+    "base_vs_edited": {
+      "exact": {
+        "n": 1904,
+        "before": 1354,
+        "after": 1421,
+        "gains": 87,
+        "losses": 20,
+        "net": 67
+      },
+      "strict": {
+        "n": 72,
+        "before": 43,
+        "after": 54,
+        "gains": 11,
+        "losses": 0,
+        "net": 11
+      },
+      "same_effect": {
+        "n": 72,
+        "before": 50,
+        "after": 65,
+        "gains": 15,
+        "losses": 0,
+        "net": 15
+      }
+    },
+    "base_vs_random": {
+      "exact": {
+        "n": 1904,
+        "before": 1354,
+        "after": 1347,
+        "gains": 11,
+        "losses": 18,
+        "net": -7
+      },
+      "strict": {
+        "n": 72,
+        "before": 43,
+        "after": 42,
+        "gains": 0,
+        "losses": 1,
+        "net": -1
+      },
+      "same_effect": {
+        "n": 72,
+        "before": 50,
+        "after": 50,
+        "gains": 1,
+        "losses": 1,
+        "net": 0
+      }
+    },
+    "no_sequence_vs_edited": {
+      "exact": {
+        "n": 1904,
+        "before": 1403,
+        "after": 1421,
+        "gains": 32,
+        "losses": 14,
+        "net": 18
+      },
+      "strict": {
+        "n": 72,
+        "before": 43,
+        "after": 54,
+        "gains": 11,
+        "losses": 0,
+        "net": 11
+      },
+      "same_effect": {
+        "n": 72,
+        "before": 51,
+        "after": 65,
+        "gains": 14,
+        "losses": 0,
+        "net": 14
+      }
+    },
+    "random_vs_edited": {
+      "exact": {
+        "n": 1904,
+        "before": 1347,
+        "after": 1421,
+        "gains": 95,
+        "losses": 21,
+        "net": 74
+      },
+      "strict": {
+        "n": 72,
+        "before": 42,
+        "after": 54,
+        "gains": 12,
+        "losses": 0,
+        "net": 12
+      },
+      "same_effect": {
+        "n": 72,
+        "before": 50,
+        "after": 65,
+        "gains": 15,
+        "losses": 0,
+        "net": 15
+      }
+    }
+  }
+}

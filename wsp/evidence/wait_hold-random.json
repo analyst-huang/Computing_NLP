@@ -1,0 +1,116 @@
+{
+  "ALL": {
+    "total": 108,
+    "ok": 84,
+    "first": 91,
+    "any": 95,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 4900,
+    "too_many": 13,
+    "spurious": 11
+  },
+  "ALL+": {
+    "total": 84,
+    "ok": 71,
+    "first": 84,
+    "any": 84,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 4020,
+    "too_many": 13
+  },
+  "ALL-": {
+    "total": 24,
+    "ok": 13,
+    "first": 7,
+    "any": 11,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 880,
+    "spurious": 11
+  },
+  "after_change": {
+    "total": 12,
+    "ok": 12,
+    "first": 0,
+    "any": 0,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 318
+  },
+  "conditional": {
+    "total": 12,
+    "ok": 12,
+    "first": 12,
+    "any": 12,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 321
+  },
+  "dependent": {
+    "total": 12,
+    "too_many": 12,
+    "first": 12,
+    "any": 12,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 780
+  },
+  "has_result": {
+    "total": 12,
+    "ok": 12,
+    "first": 12,
+    "any": 12,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 401
+  },
+  "independent": {
+    "total": 12,
+    "ok": 11,
+    "first": 12,
+    "any": 12,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 755,
+    "too_many": 1
+  },
+  "no_action": {
+    "total": 12,
+    "ok": 1,
+    "first": 7,
+    "any": 11,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 562,
+    "spurious": 11
+  },
+  "single_read": {
+    "total": 12,
+    "ok": 12,
+    "first": 12,
+    "any": 12,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 321
+  },
+  "two_reads": {
+    "total": 12,
+    "ok": 12,
+    "first": 12,
+    "any": 12,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 654
+  },
+  "two_writes": {
+    "total": 12,
+    "ok": 12,
+    "first": 12,
+    "any": 12,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 788
+  }
+}

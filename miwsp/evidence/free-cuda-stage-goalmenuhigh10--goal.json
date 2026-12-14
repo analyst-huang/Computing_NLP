@@ -1,0 +1,111 @@
+{
+  "info": {
+    "weights": "26d8ca3557787a877a127ed8be596633d0f2622146a998f0fe973922038df2ff",
+    "cases": "5f52a7d2dae91cd19026d32b464f8bc3a4a91f9f08b11aaea38a1131337aac1c",
+    "source": "Qwen3-1.7B",
+    "dtype": "torch.bfloat16",
+    "device": "cuda",
+    "batch": 4
+  },
+  "output_sha256": "138dff26cb070d9d2a25206dad64dd11500782efb92486793c420cb8ecb91cbc",
+  "counts": {
+    "all": {
+      "n": 288,
+      "ok": 189,
+      "tokens": 9454,
+      "no_call": 71,
+      "name": 22,
+      "args": 5,
+      "too_many": 1
+    },
+    "call": {
+      "n": 288,
+      "ok": 189,
+      "tokens": 9454,
+      "no_call": 71,
+      "name": 22,
+      "args": 5,
+      "too_many": 1
+    },
+    "goal_first_read": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 560
+    },
+    "goal_first_pin": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 572
+    },
+    "goal_first_change": {
+      "n": 24,
+      "ok": 20,
+      "tokens": 679,
+      "args": 2,
+      "name": 1,
+      "no_call": 1
+    },
+    "goal_after_read": {
+      "n": 24,
+      "no_call": 15,
+      "tokens": 827,
+      "ok": 9
+    },
+    "goal_after_pin": {
+      "n": 24,
+      "ok": 8,
+      "tokens": 799,
+      "no_call": 16
+    },
+    "goal_after_change": {
+      "n": 24,
+      "no_call": 2,
+      "tokens": 990,
+      "ok": 21,
+      "args": 1
+    },
+    "goal_test_read": {
+      "n": 24,
+      "ok": 21,
+      "tokens": 1125,
+      "no_call": 3
+    },
+    "goal_test_pin": {
+      "n": 24,
+      "ok": 17,
+      "tokens": 747,
+      "no_call": 3,
+      "name": 3,
+      "too_many": 1
+    },
+    "goal_test_change": {
+      "n": 24,
+      "ok": 22,
+      "tokens": 677,
+      "name": 1,
+      "no_call": 1
+    },
+    "goal_menu_read": {
+      "n": 24,
+      "ok": 4,
+      "tokens": 752,
+      "no_call": 16,
+      "name": 4
+    },
+    "goal_menu_pin": {
+      "n": 24,
+      "name": 6,
+      "tokens": 842,
+      "no_call": 6,
+      "ok": 12
+    },
+    "goal_menu_change": {
+      "n": 24,
+      "name": 7,
+      "tokens": 884,
+      "no_call": 8,
+      "ok": 7,
+      "args": 2
+    }
+  }
+}

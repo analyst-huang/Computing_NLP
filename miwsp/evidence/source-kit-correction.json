@@ -1,0 +1,7 @@
+{
+  "file": "miwsp/rederive.py",
+  "old": "assert torch.get_grad_enabled() is False",
+  "new": "assert torch.is_grad_enabled() is False",
+  "sealed": "56bcc817ea2de42281974ef856c13c54a530508d41d36ca69848693bb7b5e9f3",
+  "packed": "66c83aeff29cb9f6303947e2be8086b9aa75da4d89416b7a69319ed56ebf9f8f"
+}

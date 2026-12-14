@@ -1,0 +1,27 @@
+{
+  "recipe": "finalists/medium_pause",
+  "all_position_summaries_equal": true,
+  "complete": {
+    "syntax_empty_dev": {
+      "n": 72,
+      "baseline": 47,
+      "gain": 17,
+      "loss": 0,
+      "delta": 17
+    },
+    "wait_dev": {
+      "n": 108,
+      "baseline": 86,
+      "gain": 11,
+      "loss": 0,
+      "delta": 11
+    },
+    "bundle_dev": {
+      "n": 144,
+      "baseline": 60,
+      "gain": 21,
+      "loss": 2,
+      "delta": 19
+    }
+  }
+}

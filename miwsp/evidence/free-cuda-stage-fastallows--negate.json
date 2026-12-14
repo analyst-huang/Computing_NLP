@@ -1,0 +1,78 @@
+{
+  "info": {
+    "weights": "f770b7cc6d91f19fae8083e2dfa0faf5bc07a9b493a55ea951c71be2868c2320",
+    "cases": "780002f34ffa030b999f7fc862e4cc0e45cb04700e0edb5f1e8e91349360defe",
+    "source": "Qwen3-1.7B",
+    "dtype": "torch.bfloat16",
+    "device": "cuda",
+    "batch": 4
+  },
+  "output_sha256": "5dab856a6451721d7c6dd80f91d15771e36cb7aed7918fd9f4f716ae78c83f49",
+  "counts": {
+    "all": {
+      "n": 192,
+      "ok": 182,
+      "tokens": 4343,
+      "spurious": 3,
+      "no_call": 5,
+      "name": 2
+    },
+    "call": {
+      "n": 96,
+      "ok": 89,
+      "tokens": 2306,
+      "no_call": 5,
+      "name": 2
+    },
+    "rule_positive_act": {
+      "n": 24,
+      "ok": 21,
+      "tokens": 566,
+      "no_call": 3
+    },
+    "no_call": {
+      "n": 96,
+      "ok": 93,
+      "tokens": 2037,
+      "spurious": 3
+    },
+    "rule_positive_skip": {
+      "n": 24,
+      "ok": 21,
+      "tokens": 728,
+      "spurious": 3
+    },
+    "rule_opposite_skip": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 409
+    },
+    "rule_opposite_act": {
+      "n": 24,
+      "ok": 20,
+      "tokens": 596,
+      "name": 2,
+      "no_call": 2
+    },
+    "rule_unless_skip": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 320
+    },
+    "rule_unless_act": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 572
+    },
+    "rule_exception_act": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 572
+    },
+    "rule_exception_skip": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 580
+    }
+  }
+}

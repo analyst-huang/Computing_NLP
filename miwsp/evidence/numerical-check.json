@@ -1,0 +1,201 @@
+{
+  "baseline": "94a8345686d623b0db5b1524d30a6a62dbbc3027e79ff539a3e397176d2df1f5",
+  "arms": {
+    "seed": 75226,
+    "components": {
+      "condition": "splitrolelocalsx4",
+      "transmit": "vport1ebase512f",
+      "timing": "round6weakb512g2s24",
+      "eligibility": "brief16perkey10+brief19widek15",
+      "field": "argxtr512t50dx8",
+      "name": "sliceq16targetpositive",
+      "stop": "goalstopmenuhigh10",
+      "advance": "nextlongap36",
+      "empty": "blankallsoft512q"
+    },
+    "compiler_threads": 5
+  },
+  "reproduced": 65,
+  "report": {
+    "denysafe": {
+      "4": [
+        {
+          "name": "postdenyguardedc2809_gate",
+          "read": 0.0,
+          "write": 0.0,
+          "entries": 0,
+          "amplitude": 0.0
+        },
+        {
+          "name": "postdenyguardedc2809_up",
+          "read": 0.0,
+          "write": 0.0,
+          "entries": 0,
+          "amplitude": 0.0
+        },
+        {
+          "name": "postdenyguardedc2809_down",
+          "read": 0.0,
+          "write": 0.0,
+          "entries": 0,
+          "amplitude": 0.0
+        },
+        {
+          "name": "postdenyguardedc972_gate",
+          "read": 0.0,
+          "write": 0.0,
+          "entries": 0,
+          "amplitude": 0.0
+        },
+        {
+          "name": "postdenyguardedc972_up",
+          "read": 0.0,
+          "write": 0.0,
+          "entries": 0,
+          "amplitude": 0.0
+        },
+        {
+          "name": "postdenyguardedc972_down",
+          "read": 0.0,
+          "write": 0.0,
+          "entries": 0,
+          "amplitude": 0.0
+        }
+      ],
+      "5": [
+        {
+          "name": "postdenyguardedc2809_gate",
+          "read": 2.9802322387695312e-08,
+          "write": 0.0,
+          "entries": 0,
+          "amplitude": 0.0
+        },
+        {
+          "name": "postdenyguardedc2809_up",
+          "read": 1.4901161193847656e-08,
+          "write": 0.0,
+          "entries": 0,
+          "amplitude": 0.0
+        },
+        {
+          "name": "postdenyguardedc2809_down",
+          "read": 0.0,
+          "write": 0.0,
+          "entries": 0,
+          "amplitude": 0.0
+        },
+        {
+          "name": "postdenyguardedc972_gate",
+          "read": 5.960464477539063e-08,
+          "write": 0.0,
+          "entries": 1,
+          "amplitude": 2.384185791015625e-07
+        },
+        {
+          "name": "postdenyguardedc972_up",
+          "read": 1.4901161193847656e-08,
+          "write": 0.0,
+          "entries": 0,
+          "amplitude": 0.0
+        },
+        {
+          "name": "postdenyguardedc972_down",
+          "read": 0.0,
+          "write": 0.0,
+          "entries": 0,
+          "amplitude": 0.0
+        }
+      ]
+    },
+    "secondend": {
+      "4": [
+        {
+          "name": "preservemultiallsoft512b_0",
+          "read": 0.0,
+          "write": 0.0,
+          "entries": 0,
+          "amplitude": 0.0
+        },
+        {
+          "name": "preservemultiallsoft512b_1",
+          "read": 0.0,
+          "write": 0.0,
+          "entries": 0,
+          "amplitude": 0.0
+        },
+        {
+          "name": "preservemultiallsoft512b_2",
+          "read": 0.0,
+          "write": 0.0,
+          "entries": 0,
+          "amplitude": 0.0
+        },
+        {
+          "name": "preservemultiallsoft512b_3",
+          "read": 0.0,
+          "write": 0.0,
+          "entries": 0,
+          "amplitude": 0.0
+        },
+        {
+          "name": "preservemultiallsoft512b_4",
+          "read": 0.0,
+          "write": 0.0,
+          "entries": 0,
+          "amplitude": 0.0
+        },
+        {
+          "name": "preservemultiallsoft512b_5",
+          "read": 0.0,
+          "write": 0.0,
+          "entries": 0,
+          "amplitude": 0.0
+        }
+      ],
+      "5": [
+        {
+          "name": "preservemultiallsoft512b_0",
+          "read": 5.960464477539063e-08,
+          "write": 0.0,
+          "entries": 0,
+          "amplitude": 0.0
+        },
+        {
+          "name": "preservemultiallsoft512b_1",
+          "read": 1.4901161193847656e-08,
+          "write": 0.0,
+          "entries": 0,
+          "amplitude": 0.0
+        },
+        {
+          "name": "preservemultiallsoft512b_2",
+          "read": 0.0,
+          "write": 0.0,
+          "entries": 0,
+          "amplitude": 0.0
+        },
+        {
+          "name": "preservemultiallsoft512b_3",
+          "read": 5.960464477539063e-08,
+          "write": 0.0,
+          "entries": 0,
+          "amplitude": 0.0
+        },
+        {
+          "name": "preservemultiallsoft512b_4",
+          "read": 1.4901161193847656e-08,
+          "write": 0.0,
+          "entries": 0,
+          "amplitude": 0.0
+        },
+        {
+          "name": "preservemultiallsoft512b_5",
+          "read": 0.0,
+          "write": 0.0,
+          "entries": 0,
+          "amplitude": 0.0
+        }
+      ]
+    }
+  }
+}

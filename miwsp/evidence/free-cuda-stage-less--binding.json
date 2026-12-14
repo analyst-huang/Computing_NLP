@@ -1,0 +1,63 @@
+{
+  "info": {
+    "weights": "466f46f2690efb374300954fc6836af30eb921c28c787a57d840e7b5e8bcd690",
+    "cases": "325e1fa2744fda8fa2b9cab64dbc673be8654c0210f5b20cae5e9115c0a4beeb",
+    "source": "Qwen3-1.7B",
+    "dtype": "torch.bfloat16",
+    "device": "cuda",
+    "batch": 4
+  },
+  "output_sha256": "43f46ca6f7bee20e7336c08157adf99bae54fb1b11c7c0b95eac38241203d38d",
+  "counts": {
+    "all": {
+      "n": 144,
+      "ok": 125,
+      "tokens": 3000,
+      "spurious": 19
+    },
+    "call": {
+      "n": 72,
+      "ok": 72,
+      "tokens": 1659
+    },
+    "binding_yes": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 553
+    },
+    "no_call": {
+      "n": 72,
+      "ok": 53,
+      "tokens": 1341,
+      "spurious": 19
+    },
+    "binding_no": {
+      "n": 24,
+      "ok": 15,
+      "tokens": 432,
+      "spurious": 9
+    },
+    "exclusion_yes": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 553
+    },
+    "exclusion_no": {
+      "n": 24,
+      "ok": 23,
+      "tokens": 494,
+      "spurious": 1
+    },
+    "mention_yes": {
+      "n": 24,
+      "ok": 24,
+      "tokens": 553
+    },
+    "mention_no": {
+      "n": 24,
+      "spurious": 9,
+      "tokens": 415,
+      "ok": 15
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "swap_full": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "mismatch.16",
+      "scale": 0.5
+    }
+  ],
+  "after_full": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "next.16",
+      "scale": 0.5
+    }
+  ],
+  "swap_32": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "mismatch.16.c32",
+      "scale": 0.5
+    }
+  ],
+  "swap_64": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "mismatch.16.c64",
+      "scale": 0.5
+    }
+  ],
+  "after_64": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "next.16.c64",
+      "scale": 0.5
+    }
+  ],
+  "swap_128": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "mismatch.16.c128",
+      "scale": 0.5
+    }
+  ],
+  "swap_256": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "mismatch.16.c256",
+      "scale": 0.5
+    }
+  ],
+  "after_256": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "next.16.c256",
+      "scale": 0.5
+    }
+  ],
+  "reverse": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "mismatch.16",
+      "scale": -0.5
+    }
+  ],
+  "shuffled": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "mismatch.16.random",
+      "scale": 0.5
+    }
+  ],
+  "conservative": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "mismatch.16",
+      "scale": 0.25
+    }
+  ],
+  "strong": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "mismatch.16",
+      "scale": 1.0
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "explain.16": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "explain.16",
+      "scale": 0.5
+    }
+  ],
+  "audit.16": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "audit.16",
+      "scale": 0.5
+    }
+  ],
+  "style.16": [
+    {
+      "op": "mlp",
+      "layer": 16,
+      "name": "style.16",
+      "scale": 0.5
+    }
+  ],
+  "explain.20": [
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "explain.20",
+      "scale": 0.25
+    }
+  ],
+  "audit.20": [
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "audit.20",
+      "scale": 0.25
+    }
+  ],
+  "style.20": [
+    {
+      "op": "mlp",
+      "layer": 20,
+      "name": "style.20",
+      "scale": 0.25
+    }
+  ],
+  "explain.23": [
+    {
+      "op": "mlp",
+      "layer": 23,
+      "name": "explain.23",
+      "scale": 0.25
+    }
+  ],
+  "audit.23": [
+    {
+      "op": "mlp",
+      "layer": 23,
+      "name": "audit.23",
+      "scale": 0.25
+    }
+  ],
+  "style.23": [
+    {
+      "op": "mlp",
+      "layer": 23,
+      "name": "style.23",
+      "scale": 0.25
+    }
+  ]
+}

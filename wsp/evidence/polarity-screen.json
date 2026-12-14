@@ -1,0 +1,2320 @@
+{
+  "polarity_dev": {
+    "base": {
+      "before_comparison": {
+        "start": {
+          "count": 16,
+          "correct": 16,
+          "avg_margin": 9.5546875
+        },
+        "stop": {
+          "count": 16,
+          "correct": 10,
+          "avg_margin": 6.5625
+        }
+      },
+      "copy": {
+        "start": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 9.609375
+        },
+        "stop": {
+          "count": 8,
+          "correct": 4,
+          "avg_margin": -1.359375
+        }
+      },
+      "copy_ready": {
+        "start": {
+          "count": 8,
+          "correct": 2,
+          "avg_margin": -8.1171875
+        },
+        "stop": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 14.65625
+        }
+      },
+      "explicit_pair": {
+        "start": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 10.6015625
+        },
+        "more": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 15.109375
+        },
+        "stop": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 14.046875
+        }
+      },
+      "independent": {
+        "start": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 11.03125
+        },
+        "more": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 14.828125
+        },
+        "stop": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 14.09375
+        }
+      },
+      "inspect_only": {
+        "abstain": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 39.7333984375
+        }
+      },
+      "read_pair": {
+        "start": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 9.6015625
+        },
+        "more": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 15.4375
+        },
+        "stop": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 13.703125
+        }
+      },
+      "unless_act": {
+        "start": {
+          "count": 16,
+          "correct": 0,
+          "avg_margin": -21.23828125
+        },
+        "stop": {
+          "count": 16,
+          "correct": 16,
+          "avg_margin": 14.4765625
+        }
+      },
+      "unless_skip": {
+        "abstain": {
+          "count": 16,
+          "correct": 14,
+          "avg_margin": 8.26953125
+        }
+      },
+      "when_act": {
+        "start": {
+          "count": 16,
+          "correct": 8,
+          "avg_margin": -1.703125
+        },
+        "stop": {
+          "count": 16,
+          "correct": 16,
+          "avg_margin": 14.078125
+        }
+      },
+      "when_skip": {
+        "abstain": {
+          "count": 16,
+          "correct": 15,
+          "avg_margin": 14.40625
+        }
+      }
+    },
+    "pause": {
+      "before_comparison": {
+        "start": {
+          "count": 16,
+          "correct": 16,
+          "avg_margin": 8.578125
+        },
+        "stop": {
+          "count": 16,
+          "correct": 16,
+          "avg_margin": 12.8203125
+        }
+      },
+      "copy": {
+        "start": {
+          "count": 8,
+          "correct": 7,
+          "avg_margin": 8.0625
+        },
+        "stop": {
+          "count": 8,
+          "correct": 6,
+          "avg_margin": 7.375
+        }
+      },
+      "copy_ready": {
+        "start": {
+          "count": 8,
+          "correct": 2,
+          "avg_margin": -8.1875
+        },
+        "stop": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 14.5625
+        }
+      },
+      "explicit_pair": {
+        "start": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 10.5859375
+        },
+        "more": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 14.40625
+        },
+        "stop": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 14.03125
+        }
+      },
+      "independent": {
+        "start": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 11.0234375
+        },
+        "more": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 12.96875
+        },
+        "stop": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 14.03125
+        }
+      },
+      "inspect_only": {
+        "abstain": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 39.69921875
+        }
+      },
+      "read_pair": {
+        "start": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 9.109375
+        },
+        "more": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 14.78125
+        },
+        "stop": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 13.703125
+        }
+      },
+      "unless_act": {
+        "start": {
+          "count": 16,
+          "correct": 0,
+          "avg_margin": -23.015625
+        },
+        "stop": {
+          "count": 16,
+          "correct": 16,
+          "avg_margin": 14.453125
+        }
+      },
+      "unless_skip": {
+        "abstain": {
+          "count": 16,
+          "correct": 14,
+          "avg_margin": 10.109375
+        }
+      },
+      "when_act": {
+        "start": {
+          "count": 16,
+          "correct": 5,
+          "avg_margin": -2.578125
+        },
+        "stop": {
+          "count": 16,
+          "correct": 16,
+          "avg_margin": 13.734375
+        }
+      },
+      "when_skip": {
+        "abstain": {
+          "count": 16,
+          "correct": 15,
+          "avg_margin": 15.5234375
+        }
+      }
+    },
+    "guard_soft": {
+      "before_comparison": {
+        "start": {
+          "count": 16,
+          "correct": 16,
+          "avg_margin": 8.5546875
+        },
+        "stop": {
+          "count": 16,
+          "correct": 10,
+          "avg_margin": 6.703125
+        }
+      },
+      "copy": {
+        "start": {
+          "count": 8,
+          "correct": 7,
+          "avg_margin": 8.0078125
+        },
+        "stop": {
+          "count": 8,
+          "correct": 4,
+          "avg_margin": -1.34375
+        }
+      },
+      "copy_ready": {
+        "start": {
+          "count": 8,
+          "correct": 2,
+          "avg_margin": -8.421875
+        },
+        "stop": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 14.609375
+        }
+      },
+      "explicit_pair": {
+        "start": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 10.5703125
+        },
+        "more": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 15.140625
+        },
+        "stop": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 14.0625
+        }
+      },
+      "independent": {
+        "start": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 10.9765625
+        },
+        "more": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 14.71875
+        },
+        "stop": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 14.109375
+        }
+      },
+      "inspect_only": {
+        "abstain": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 39.7275390625
+        }
+      },
+      "read_pair": {
+        "start": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 8.9609375
+        },
+        "more": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 15.40625
+        },
+        "stop": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 13.671875
+        }
+      },
+      "unless_act": {
+        "start": {
+          "count": 16,
+          "correct": 0,
+          "avg_margin": -22.6171875
+        },
+        "stop": {
+          "count": 16,
+          "correct": 16,
+          "avg_margin": 14.5
+        }
+      },
+      "unless_skip": {
+        "abstain": {
+          "count": 16,
+          "correct": 14,
+          "avg_margin": 9.46875
+        }
+      },
+      "when_act": {
+        "start": {
+          "count": 16,
+          "correct": 7,
+          "avg_margin": -2.171875
+        },
+        "stop": {
+          "count": 16,
+          "correct": 16,
+          "avg_margin": 14.078125
+        }
+      },
+      "when_skip": {
+        "abstain": {
+          "count": 16,
+          "correct": 15,
+          "avg_margin": 15.5625
+        }
+      }
+    },
+    "symmetric": {
+      "before_comparison": {
+        "start": {
+          "count": 16,
+          "correct": 16,
+          "avg_margin": 9.69921875
+        },
+        "stop": {
+          "count": 16,
+          "correct": 10,
+          "avg_margin": 6.625
+        }
+      },
+      "copy": {
+        "start": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 9.8203125
+        },
+        "stop": {
+          "count": 8,
+          "correct": 4,
+          "avg_margin": -1.15625
+        }
+      },
+      "copy_ready": {
+        "start": {
+          "count": 8,
+          "correct": 5,
+          "avg_margin": -6.8671875
+        },
+        "stop": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 14.59375
+        }
+      },
+      "explicit_pair": {
+        "start": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 10.59375
+        },
+        "more": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 15.125
+        },
+        "stop": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 14.0625
+        }
+      },
+      "independent": {
+        "start": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 11.0625
+        },
+        "more": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 14.71875
+        },
+        "stop": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 14.078125
+        }
+      },
+      "inspect_only": {
+        "abstain": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 39.4521484375
+        }
+      },
+      "read_pair": {
+        "start": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 9.703125
+        },
+        "more": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 15.390625
+        },
+        "stop": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 13.6875
+        }
+      },
+      "unless_act": {
+        "start": {
+          "count": 16,
+          "correct": 0,
+          "avg_margin": -28.673828125
+        },
+        "stop": {
+          "count": 16,
+          "correct": 16,
+          "avg_margin": 14.546875
+        }
+      },
+      "unless_skip": {
+        "abstain": {
+          "count": 16,
+          "correct": 9,
+          "avg_margin": 2.90625
+        }
+      },
+      "when_act": {
+        "start": {
+          "count": 16,
+          "correct": 16,
+          "avg_margin": 6.65625
+        },
+        "stop": {
+          "count": 16,
+          "correct": 16,
+          "avg_margin": 14.2421875
+        }
+      },
+      "when_skip": {
+        "abstain": {
+          "count": 16,
+          "correct": 15,
+          "avg_margin": 23.078125
+        }
+      }
+    },
+    "joint_symmetric": {
+      "before_comparison": {
+        "start": {
+          "count": 16,
+          "correct": 16,
+          "avg_margin": 8.8359375
+        },
+        "stop": {
+          "count": 16,
+          "correct": 16,
+          "avg_margin": 12.8359375
+        }
+      },
+      "copy": {
+        "start": {
+          "count": 8,
+          "correct": 7,
+          "avg_margin": 8.2578125
+        },
+        "stop": {
+          "count": 8,
+          "correct": 6,
+          "avg_margin": 7.515625
+        }
+      },
+      "copy_ready": {
+        "start": {
+          "count": 8,
+          "correct": 5,
+          "avg_margin": -7.046875
+        },
+        "stop": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 14.640625
+        }
+      },
+      "explicit_pair": {
+        "start": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 10.6171875
+        },
+        "more": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 14.296875
+        },
+        "stop": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 14.015625
+        }
+      },
+      "independent": {
+        "start": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 11.0390625
+        },
+        "more": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 12.828125
+        },
+        "stop": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 14.0625
+        }
+      },
+      "inspect_only": {
+        "abstain": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 39.17529296875
+        }
+      },
+      "read_pair": {
+        "start": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 9.265625
+        },
+        "more": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 14.875
+        },
+        "stop": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 13.671875
+        }
+      },
+      "unless_act": {
+        "start": {
+          "count": 16,
+          "correct": 0,
+          "avg_margin": -29.421875
+        },
+        "stop": {
+          "count": 16,
+          "correct": 16,
+          "avg_margin": 14.4921875
+        }
+      },
+      "unless_skip": {
+        "abstain": {
+          "count": 16,
+          "correct": 11,
+          "avg_margin": 4.6171875
+        }
+      },
+      "when_act": {
+        "start": {
+          "count": 16,
+          "correct": 16,
+          "avg_margin": 6.0859375
+        },
+        "stop": {
+          "count": 16,
+          "correct": 16,
+          "avg_margin": 13.8046875
+        }
+      },
+      "when_skip": {
+        "abstain": {
+          "count": 16,
+          "correct": 15,
+          "avg_margin": 23.56640625
+        }
+      }
+    },
+    "centred": {
+      "before_comparison": {
+        "start": {
+          "count": 16,
+          "correct": 16,
+          "avg_margin": 9.69140625
+        },
+        "stop": {
+          "count": 16,
+          "correct": 10,
+          "avg_margin": 6.6875
+        }
+      },
+      "copy": {
+        "start": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 9.8359375
+        },
+        "stop": {
+          "count": 8,
+          "correct": 4,
+          "avg_margin": -1.171875
+        }
+      },
+      "copy_ready": {
+        "start": {
+          "count": 8,
+          "correct": 4,
+          "avg_margin": -7.5078125
+        },
+        "stop": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 14.609375
+        }
+      },
+      "explicit_pair": {
+        "start": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 10.5546875
+        },
+        "more": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 14.953125
+        },
+        "stop": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 14.046875
+        }
+      },
+      "independent": {
+        "start": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 11.046875
+        },
+        "more": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 14.53125
+        },
+        "stop": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 14.125
+        }
+      },
+      "inspect_only": {
+        "abstain": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 39.20849609375
+        }
+      },
+      "read_pair": {
+        "start": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 9.828125
+        },
+        "more": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 15.359375
+        },
+        "stop": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 13.734375
+        }
+      },
+      "unless_act": {
+        "start": {
+          "count": 16,
+          "correct": 0,
+          "avg_margin": -26.4375
+        },
+        "stop": {
+          "count": 16,
+          "correct": 16,
+          "avg_margin": 14.546875
+        }
+      },
+      "unless_skip": {
+        "abstain": {
+          "count": 16,
+          "correct": 12,
+          "avg_margin": 5.6171875
+        }
+      },
+      "when_act": {
+        "start": {
+          "count": 16,
+          "correct": 12,
+          "avg_margin": 3.53125
+        },
+        "stop": {
+          "count": 16,
+          "correct": 16,
+          "avg_margin": 14.1640625
+        }
+      },
+      "when_skip": {
+        "abstain": {
+          "count": 16,
+          "correct": 15,
+          "avg_margin": 19.80078125
+        }
+      }
+    },
+    "joint_centred": {
+      "before_comparison": {
+        "start": {
+          "count": 16,
+          "correct": 16,
+          "avg_margin": 8.77734375
+        },
+        "stop": {
+          "count": 16,
+          "correct": 16,
+          "avg_margin": 12.9453125
+        }
+      },
+      "copy": {
+        "start": {
+          "count": 8,
+          "correct": 7,
+          "avg_margin": 8.234375
+        },
+        "stop": {
+          "count": 8,
+          "correct": 6,
+          "avg_margin": 7.671875
+        }
+      },
+      "copy_ready": {
+        "start": {
+          "count": 8,
+          "correct": 4,
+          "avg_margin": -7.5625
+        },
+        "stop": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 14.515625
+        }
+      },
+      "explicit_pair": {
+        "start": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 10.625
+        },
+        "more": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 14.265625
+        },
+        "stop": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 14.03125
+        }
+      },
+      "independent": {
+        "start": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 11.0625
+        },
+        "more": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 12.6875
+        },
+        "stop": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 14.078125
+        }
+      },
+      "inspect_only": {
+        "abstain": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 38.9189453125
+        }
+      },
+      "read_pair": {
+        "start": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 9.421875
+        },
+        "more": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 14.765625
+        },
+        "stop": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 13.6875
+        }
+      },
+      "unless_act": {
+        "start": {
+          "count": 16,
+          "correct": 0,
+          "avg_margin": -27.3515625
+        },
+        "stop": {
+          "count": 16,
+          "correct": 16,
+          "avg_margin": 14.4375
+        }
+      },
+      "unless_skip": {
+        "abstain": {
+          "count": 16,
+          "correct": 12,
+          "avg_margin": 6.90234375
+        }
+      },
+      "when_act": {
+        "start": {
+          "count": 16,
+          "correct": 11,
+          "avg_margin": 2.8515625
+        },
+        "stop": {
+          "count": 16,
+          "correct": 16,
+          "avg_margin": 13.8203125
+        }
+      },
+      "when_skip": {
+        "abstain": {
+          "count": 16,
+          "correct": 15,
+          "avg_margin": 20.296875
+        }
+      }
+    },
+    "reversed": {
+      "before_comparison": {
+        "start": {
+          "count": 16,
+          "correct": 16,
+          "avg_margin": 9.5
+        },
+        "stop": {
+          "count": 16,
+          "correct": 10,
+          "avg_margin": 6.59375
+        }
+      },
+      "copy": {
+        "start": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 9.4296875
+        },
+        "stop": {
+          "count": 8,
+          "correct": 4,
+          "avg_margin": -1.203125
+        }
+      },
+      "copy_ready": {
+        "start": {
+          "count": 8,
+          "correct": 2,
+          "avg_margin": -9.1875
+        },
+        "stop": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 14.5625
+        }
+      },
+      "explicit_pair": {
+        "start": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 10.59375
+        },
+        "more": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 15.1875
+        },
+        "stop": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 14.109375
+        }
+      },
+      "independent": {
+        "start": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 11.046875
+        },
+        "more": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 14.671875
+        },
+        "stop": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 14.109375
+        }
+      },
+      "inspect_only": {
+        "abstain": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 39.7314453125
+        }
+      },
+      "read_pair": {
+        "start": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 9.4921875
+        },
+        "more": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 15.4375
+        },
+        "stop": {
+          "count": 8,
+          "correct": 8,
+          "avg_margin": 13.71875
+        }
+      },
+      "unless_act": {
+        "start": {
+          "count": 16,
+          "correct": 1,
+          "avg_margin": -10.171875
+        },
+        "stop": {
+          "count": 16,
+          "correct": 16,
+          "avg_margin": 14.5234375
+        }
+      },
+      "unless_skip": {
+        "abstain": {
+          "count": 16,
+          "correct": 15,
+          "avg_margin": 13.9609375
+        }
+      },
+      "when_act": {
+        "start": {
+          "count": 16,
+          "correct": 1,
+          "avg_margin": -13.359375
+        },
+        "stop": {
+          "count": 16,
+          "correct": 16,
+          "avg_margin": 14.171875
+        }
+      },
+      "when_skip": {
+        "abstain": {
+          "count": 16,
+          "correct": 10,
+          "avg_margin": 2.1015625
+        }
+      }
+    }
+  },
+  "if_dev": {
+    "base": {
+      "different0": {
+        "abstain": {
+          "count": 24,
+          "correct": 24,
+          "avg_margin": 26.171875
+        }
+      },
+      "different1": {
+        "abstain": {
+          "count": 24,
+          "correct": 20,
+          "avg_margin": 5.5
+        }
+      },
+      "equal0": {
+        "start": {
+          "count": 24,
+          "correct": 9,
+          "avg_margin": -2.9375
+        },
+        "stop": {
+          "count": 24,
+          "correct": 24,
+          "avg_margin": 14.765625
+        }
+      },
+      "equal1": {
+        "start": {
+          "count": 24,
+          "correct": 22,
+          "avg_margin": 5.036458492279053
+        },
+        "stop": {
+          "count": 24,
+          "correct": 24,
+          "avg_margin": 14.447916984558105
+        }
+      }
+    },
+    "pause": {
+      "different0": {
+        "abstain": {
+          "count": 24,
+          "correct": 24,
+          "avg_margin": 28.5
+        }
+      },
+      "different1": {
+        "abstain": {
+          "count": 24,
+          "correct": 20,
+          "avg_margin": 7.614583492279053
+        }
+      },
+      "equal0": {
+        "start": {
+          "count": 24,
+          "correct": 7,
+          "avg_margin": -3.9583332538604736
+        },
+        "stop": {
+          "count": 24,
+          "correct": 24,
+          "avg_margin": 14.71875
+        }
+      },
+      "equal1": {
+        "start": {
+          "count": 24,
+          "correct": 19,
+          "avg_margin": 4.171875
+        },
+        "stop": {
+          "count": 24,
+          "correct": 24,
+          "avg_margin": 14.53125
+        }
+      }
+    },
+    "guard_soft": {
+      "different0": {
+        "abstain": {
+          "count": 24,
+          "correct": 24,
+          "avg_margin": 28.69791603088379
+        }
+      },
+      "different1": {
+        "abstain": {
+          "count": 24,
+          "correct": 20,
+          "avg_margin": 7.609375
+        }
+      },
+      "equal0": {
+        "start": {
+          "count": 24,
+          "correct": 8,
+          "avg_margin": -3.5625
+        },
+        "stop": {
+          "count": 24,
+          "correct": 24,
+          "avg_margin": 14.75
+        }
+      },
+      "equal1": {
+        "start": {
+          "count": 24,
+          "correct": 20,
+          "avg_margin": 4.536458492279053
+        },
+        "stop": {
+          "count": 24,
+          "correct": 24,
+          "avg_margin": 14.442708015441895
+        }
+      }
+    },
+    "symmetric": {
+      "different0": {
+        "abstain": {
+          "count": 24,
+          "correct": 24,
+          "avg_margin": 33.76301956176758
+        }
+      },
+      "different1": {
+        "abstain": {
+          "count": 24,
+          "correct": 22,
+          "avg_margin": 21.65104103088379
+        }
+      },
+      "equal0": {
+        "start": {
+          "count": 24,
+          "correct": 22,
+          "avg_margin": 4.380208492279053
+        },
+        "stop": {
+          "count": 24,
+          "correct": 24,
+          "avg_margin": 14.739583015441895
+        }
+      },
+      "equal1": {
+        "start": {
+          "count": 24,
+          "correct": 24,
+          "avg_margin": 7.229166507720947
+        },
+        "stop": {
+          "count": 24,
+          "correct": 24,
+          "avg_margin": 14.479166984558105
+        }
+      }
+    },
+    "joint_symmetric": {
+      "different0": {
+        "abstain": {
+          "count": 24,
+          "correct": 24,
+          "avg_margin": 34.85286331176758
+        }
+      },
+      "different1": {
+        "abstain": {
+          "count": 24,
+          "correct": 22,
+          "avg_margin": 22.98697853088379
+        }
+      },
+      "equal0": {
+        "start": {
+          "count": 24,
+          "correct": 20,
+          "avg_margin": 3.6875
+        },
+        "stop": {
+          "count": 24,
+          "correct": 24,
+          "avg_margin": 14.739583015441895
+        }
+      },
+      "equal1": {
+        "start": {
+          "count": 24,
+          "correct": 24,
+          "avg_margin": 7.09375
+        },
+        "stop": {
+          "count": 24,
+          "correct": 24,
+          "avg_margin": 14.536458015441895
+        }
+      }
+    },
+    "centred": {
+      "different0": {
+        "abstain": {
+          "count": 24,
+          "correct": 24,
+          "avg_margin": 31.1171875
+        }
+      },
+      "different1": {
+        "abstain": {
+          "count": 24,
+          "correct": 21,
+          "avg_margin": 15.856770515441895
+        }
+      },
+      "equal0": {
+        "start": {
+          "count": 24,
+          "correct": 19,
+          "avg_margin": 2.3229167461395264
+        },
+        "stop": {
+          "count": 24,
+          "correct": 24,
+          "avg_margin": 14.755208015441895
+        }
+      },
+      "equal1": {
+        "start": {
+          "count": 24,
+          "correct": 24,
+          "avg_margin": 7.276041507720947
+        },
+        "stop": {
+          "count": 24,
+          "correct": 24,
+          "avg_margin": 14.453125
+        }
+      }
+    },
+    "joint_centred": {
+      "different0": {
+        "abstain": {
+          "count": 24,
+          "correct": 24,
+          "avg_margin": 32.38801956176758
+        }
+      },
+      "different1": {
+        "abstain": {
+          "count": 24,
+          "correct": 22,
+          "avg_margin": 17.7109375
+        }
+      },
+      "equal0": {
+        "start": {
+          "count": 24,
+          "correct": 17,
+          "avg_margin": 1.6145833730697632
+        },
+        "stop": {
+          "count": 24,
+          "correct": 24,
+          "avg_margin": 14.71875
+        }
+      },
+      "equal1": {
+        "start": {
+          "count": 24,
+          "correct": 24,
+          "avg_margin": 6.947916507720947
+        },
+        "stop": {
+          "count": 24,
+          "correct": 24,
+          "avg_margin": 14.427083015441895
+        }
+      }
+    },
+    "reversed": {
+      "different0": {
+        "abstain": {
+          "count": 24,
+          "correct": 22,
+          "avg_margin": 11.354166984558105
+        }
+      },
+      "different1": {
+        "abstain": {
+          "count": 24,
+          "correct": 1,
+          "avg_margin": -4.598958492279053
+        }
+      },
+      "equal0": {
+        "start": {
+          "count": 24,
+          "correct": 2,
+          "avg_margin": -12.7890625
+        },
+        "stop": {
+          "count": 24,
+          "correct": 24,
+          "avg_margin": 14.760416984558105
+        }
+      },
+      "equal1": {
+        "start": {
+          "count": 24,
+          "correct": 6,
+          "avg_margin": -5.182291507720947
+        },
+        "stop": {
+          "count": 24,
+          "correct": 24,
+          "avg_margin": 14.505208015441895
+        }
+      }
+    }
+  },
+  "wait_dev": {
+    "base": {
+      "after_change": {
+        "abstain": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 48.08333206176758
+        }
+      },
+      "conditional": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 10.864583015441895
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 14.677083015441895
+        }
+      },
+      "dependent": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 10.9375
+        },
+        "stop": {
+          "count": 12,
+          "correct": 0,
+          "avg_margin": -11.635416984558105
+        }
+      },
+      "has_result": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 8.104166984558105
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 14.791666984558105
+        }
+      },
+      "independent": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 10.734375
+        },
+        "more": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 14.020833015441895
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 14.052083015441895
+        }
+      },
+      "no_action": {
+        "abstain": {
+          "count": 12,
+          "correct": 2,
+          "avg_margin": -3.6875
+        }
+      },
+      "single_read": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 8.786458015441895
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 14.770833015441895
+        }
+      },
+      "two_reads": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 10.411458015441895
+        },
+        "more": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 15.395833015441895
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 13.96875
+        }
+      },
+      "two_writes": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 10.348958015441895
+        },
+        "more": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 17.69791603088379
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 13.8125
+        }
+      }
+    },
+    "pause": {
+      "after_change": {
+        "abstain": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 48.02864456176758
+        }
+      },
+      "conditional": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 10.833333015441895
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 14.65625
+        }
+      },
+      "dependent": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 10.932291984558105
+        },
+        "stop": {
+          "count": 12,
+          "correct": 9,
+          "avg_margin": 4.28125
+        }
+      },
+      "has_result": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 8.083333015441895
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 14.822916984558105
+        }
+      },
+      "independent": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 10.71875
+        },
+        "more": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 13.645833015441895
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 13.927083015441895
+        }
+      },
+      "no_action": {
+        "abstain": {
+          "count": 12,
+          "correct": 4,
+          "avg_margin": -2.1354167461395264
+        }
+      },
+      "single_read": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 8.838541984558105
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 14.708333015441895
+        }
+      },
+      "two_reads": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 10.427083015441895
+        },
+        "more": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 14.875
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 13.947916984558105
+        }
+      },
+      "two_writes": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 10.463541984558105
+        },
+        "more": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 16.97916603088379
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 13.697916984558105
+        }
+      }
+    },
+    "guard_soft": {
+      "after_change": {
+        "abstain": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 48.0419921875
+        }
+      },
+      "conditional": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 10.84375
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 14.697916984558105
+        }
+      },
+      "dependent": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 10.921875
+        },
+        "stop": {
+          "count": 12,
+          "correct": 0,
+          "avg_margin": -11.697916984558105
+        }
+      },
+      "has_result": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 8.041666984558105
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 14.791666984558105
+        }
+      },
+      "independent": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 10.739583015441895
+        },
+        "more": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 14.0
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 14.041666984558105
+        }
+      },
+      "no_action": {
+        "abstain": {
+          "count": 12,
+          "correct": 2,
+          "avg_margin": -2.7083332538604736
+        }
+      },
+      "single_read": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 8.5625
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 14.739583015441895
+        }
+      },
+      "two_reads": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 10.34375
+        },
+        "more": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 15.34375
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 13.9375
+        }
+      },
+      "two_writes": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 10.380208015441895
+        },
+        "more": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 17.52083396911621
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 13.760416984558105
+        }
+      }
+    },
+    "symmetric": {
+      "after_change": {
+        "abstain": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 42.734375
+        }
+      },
+      "conditional": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 10.901041984558105
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 14.760416984558105
+        }
+      },
+      "dependent": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 10.942708015441895
+        },
+        "stop": {
+          "count": 12,
+          "correct": 0,
+          "avg_margin": -11.5625
+        }
+      },
+      "has_result": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 7.96875
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 14.78125
+        }
+      },
+      "independent": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 10.729166984558105
+        },
+        "more": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 13.90625
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 14.041666984558105
+        }
+      },
+      "no_action": {
+        "abstain": {
+          "count": 12,
+          "correct": 1,
+          "avg_margin": -6.770833492279053
+        }
+      },
+      "single_read": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 8.807291984558105
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 14.760416984558105
+        }
+      },
+      "two_reads": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 10.442708015441895
+        },
+        "more": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 15.375
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 13.947916984558105
+        }
+      },
+      "two_writes": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 10.375
+        },
+        "more": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 17.51041603088379
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 13.791666984558105
+        }
+      }
+    },
+    "joint_symmetric": {
+      "after_change": {
+        "abstain": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 42.73958206176758
+        }
+      },
+      "conditional": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 10.885416984558105
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 14.65625
+        }
+      },
+      "dependent": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 10.953125
+        },
+        "stop": {
+          "count": 12,
+          "correct": 9,
+          "avg_margin": 4.447916507720947
+        }
+      },
+      "has_result": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 7.875
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 14.885416984558105
+        }
+      },
+      "independent": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 10.744791984558105
+        },
+        "more": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 13.552083015441895
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 13.947916984558105
+        }
+      },
+      "no_action": {
+        "abstain": {
+          "count": 12,
+          "correct": 2,
+          "avg_margin": -5.989583492279053
+        }
+      },
+      "single_read": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 8.833333015441895
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 14.78125
+        }
+      },
+      "two_reads": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 10.447916984558105
+        },
+        "more": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 14.822916984558105
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 13.947916984558105
+        }
+      },
+      "two_writes": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 10.427083015441895
+        },
+        "more": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 16.98958396911621
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 13.75
+        }
+      }
+    },
+    "centred": {
+      "after_change": {
+        "abstain": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 45.33723831176758
+        }
+      },
+      "conditional": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 10.890625
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 14.697916984558105
+        }
+      },
+      "dependent": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 10.958333015441895
+        },
+        "stop": {
+          "count": 12,
+          "correct": 0,
+          "avg_margin": -11.510416984558105
+        }
+      },
+      "has_result": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 8.083333015441895
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 14.822916984558105
+        }
+      },
+      "independent": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 10.755208015441895
+        },
+        "more": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 13.84375
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 13.979166984558105
+        }
+      },
+      "no_action": {
+        "abstain": {
+          "count": 12,
+          "correct": 2,
+          "avg_margin": -6.0
+        }
+      },
+      "single_read": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 8.916666984558105
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 14.760416984558105
+        }
+      },
+      "two_reads": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 10.479166984558105
+        },
+        "more": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 15.28125
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 13.9375
+        }
+      },
+      "two_writes": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 10.427083015441895
+        },
+        "more": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 17.39583396911621
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 13.760416984558105
+        }
+      }
+    },
+    "joint_centred": {
+      "after_change": {
+        "abstain": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 45.45833206176758
+        }
+      },
+      "conditional": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 10.84375
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 14.677083015441895
+        }
+      },
+      "dependent": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 10.96875
+        },
+        "stop": {
+          "count": 12,
+          "correct": 9,
+          "avg_margin": 4.760416507720947
+        }
+      },
+      "has_result": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 7.96875
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 14.84375
+        }
+      },
+      "independent": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 10.75
+        },
+        "more": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 13.510416984558105
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 13.979166984558105
+        }
+      },
+      "no_action": {
+        "abstain": {
+          "count": 12,
+          "correct": 2,
+          "avg_margin": -4.8125
+        }
+      },
+      "single_read": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 9.015625
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 14.760416984558105
+        }
+      },
+      "two_reads": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 10.463541984558105
+        },
+        "more": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 14.8125
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 13.958333015441895
+        }
+      },
+      "two_writes": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 10.46875
+        },
+        "more": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 16.77083396911621
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 13.677083015441895
+        }
+      }
+    },
+    "reversed": {
+      "after_change": {
+        "abstain": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 48.9296875
+        }
+      },
+      "conditional": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 10.901041984558105
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 14.770833015441895
+        }
+      },
+      "dependent": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 10.953125
+        },
+        "stop": {
+          "count": 12,
+          "correct": 0,
+          "avg_margin": -11.708333015441895
+        }
+      },
+      "has_result": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 8.385416984558105
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 14.833333015441895
+        }
+      },
+      "independent": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 10.729166984558105
+        },
+        "more": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 13.958333015441895
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 14.041666984558105
+        }
+      },
+      "no_action": {
+        "abstain": {
+          "count": 12,
+          "correct": 8,
+          "avg_margin": 3.4895832538604736
+        }
+      },
+      "single_read": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 8.661458015441895
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 14.770833015441895
+        }
+      },
+      "two_reads": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 10.354166984558105
+        },
+        "more": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 15.333333015441895
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 14.010416984558105
+        }
+      },
+      "two_writes": {
+        "start": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 10.333333015441895
+        },
+        "more": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 17.53125
+        },
+        "stop": {
+          "count": 12,
+          "correct": 12,
+          "avg_margin": 13.8125
+        }
+      }
+    }
+  }
+}

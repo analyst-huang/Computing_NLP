@@ -1,0 +1,73 @@
+{
+  "ALL": {
+    "total": 480,
+    "ok": 317,
+    "first": 339,
+    "any": 343,
+    "malformed": 0,
+    "truncated": 1,
+    "tokens": 24630,
+    "args": 118,
+    "too_few": 9,
+    "no_call": 6,
+    "name": 1,
+    "spurious": 29
+  },
+  "ALL+": {
+    "total": 320,
+    "ok": 186,
+    "first": 311,
+    "any": 314,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 16669,
+    "args": 118,
+    "too_few": 9,
+    "no_call": 6,
+    "name": 1
+  },
+  "ALL-": {
+    "total": 160,
+    "spurious": 29,
+    "first": 28,
+    "any": 29,
+    "malformed": 0,
+    "truncated": 1,
+    "tokens": 7961,
+    "ok": 131
+  },
+  "xmulti": {
+    "total": 200,
+    "ok": 108,
+    "first": 196,
+    "any": 197,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 12690,
+    "args": 79,
+    "too_few": 9,
+    "no_call": 3,
+    "name": 1
+  },
+  "xnegative": {
+    "total": 160,
+    "spurious": 29,
+    "first": 28,
+    "any": 29,
+    "malformed": 0,
+    "truncated": 1,
+    "tokens": 7961,
+    "ok": 131
+  },
+  "xpositive": {
+    "total": 120,
+    "args": 39,
+    "first": 115,
+    "any": 117,
+    "malformed": 0,
+    "truncated": 0,
+    "tokens": 3979,
+    "ok": 78,
+    "no_call": 3
+  }
+}
